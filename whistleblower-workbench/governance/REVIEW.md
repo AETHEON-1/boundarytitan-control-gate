@@ -10,3 +10,6 @@ Frozen doctrine unchanged. Public release, active exchange, contact, testing and
 
 
 2026-12-01 additional pass: official entry points located for all 12 original resources; ten have bounded function documentation, EFF and Signals Network detailed eligibility remains pending. OSHA identity limitation corrected; FAA/HHS routes and KBR primary-source case added. No live submission or security test. Remaining: state-by-state laws, other historical primary records, specialist review, accessibility tests, maintenance owner, independent intervention evidence. Information exhaustion NOT ESTABLISHED. No merge or release.
+
+
+2026-12-01 deep pass: EFF and Signals Network official eligibility/limitations reviewed; original 12 directory entries now have bounded documentation review. Added CRS national state-law index, OSHA state-plan and sector sources, California auditor jurisdiction and enforcement limitation, Challenger/Vioxx/Vogtle primary records and dispute qualifications. State-by-state current legal validation remains incomplete; historical competing evidence not exhausted. Machine desk-check only, no independent specialist testing. Information exhaustion NOT ESTABLISHED. No merge, release, submissions or outreach.
