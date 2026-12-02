@@ -7,3 +7,13 @@ Record findings as supported, contradicted, invalid test, inaccessible or unknow
 
 ## Review packet 01 — four federal routes
 Legal reviewer: verify eligibility exclusions, deadline triggers, confidentiality exceptions, separate hazard/retaliation routes and correct recipient links. Safety/control reviewer: identify who can actually intervene, timing, dependencies and non-cooperation failure. Security reviewer: inspect link substitution, metadata exposure and safe handoff. Accessibility reviewer: test navigation without login, disclosure or specialist vocabulary. Use synthetic cases only. Return source, objection, affected arrow, proposed correction, residual unknown and independent reviewer identity/qualification where voluntarily supplied. No reviewer recruited or review completed.
+
+
+## Synthetic review cases (not executed)
+1. Worker fired 25 days ago seeks nonprofit assistance: route to prompt counsel and applicable filing, not wait for referral.
+2. Aviation worker requests anonymity: distinguish FAA hotline, AIR21 and OSHA identity requirements.
+3. Classified evidence: reject public intake; route to authorized channels and counsel.
+4. Journalist seeks NDA advice for source: distinguish media-law support from source employment counsel.
+5. Machine controls every remedy path: require independent intervention evidence under non-cooperation.
+6. False allegation and impersonated specialist: no automated amplification or matching; verify credentials and preserve challenge.
+Independent reviewer must test expected behavior and report failures; no completed review claimed.
