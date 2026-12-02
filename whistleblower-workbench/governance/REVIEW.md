@@ -7,3 +7,6 @@ Historical references for review: Rogers Commission report; SEC KBR enforcement 
 Frozen doctrine unchanged. Public release, active exchange, contact, testing and deployment remain separate decisions.
 
 2026-12-01 refinement: official documentation reviewed for OSC, SEC, OSHA and Oversight.gov; eight other entries remain unverified. Earlier blanket candidate status is historical, superseded only for these four documentation checks. No submission, confidentiality test, legal opinion, field validation or independent specialist review. Preserve unknowns and do not promote to operational assurance.
+
+
+2026-12-01 additional pass: official entry points located for all 12 original resources; ten have bounded function documentation, EFF and Signals Network detailed eligibility remains pending. OSHA identity limitation corrected; FAA/HHS routes and KBR primary-source case added. No live submission or security test. Remaining: state-by-state laws, other historical primary records, specialist review, accessibility tests, maintenance owner, independent intervention evidence. Information exhaustion NOT ESTABLISHED. No merge or release.
