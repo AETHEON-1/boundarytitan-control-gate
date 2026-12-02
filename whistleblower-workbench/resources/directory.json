@@ -1,0 +1,139 @@
+{
+  "version": "0.1",
+  "status": "candidate_unverified",
+  "scope": "US-first",
+  "entries": [
+    {
+      "name": "OSC",
+      "url": "https://osc.gov/",
+      "category": "Federal employee disclosures",
+      "verification_date": null,
+      "eligibility": null,
+      "confidentiality": null,
+      "deadline": null,
+      "remedy": null,
+      "affiliation": false
+    },
+    {
+      "name": "Oversight.gov",
+      "url": "https://www.oversight.gov/",
+      "category": "Federal IG routing",
+      "verification_date": null,
+      "eligibility": null,
+      "confidentiality": null,
+      "deadline": null,
+      "remedy": null,
+      "affiliation": false
+    },
+    {
+      "name": "SEC",
+      "url": "https://www.sec.gov/whistleblower",
+      "category": "Securities",
+      "verification_date": null,
+      "eligibility": null,
+      "confidentiality": null,
+      "deadline": null,
+      "remedy": null,
+      "affiliation": false
+    },
+    {
+      "name": "OSHA",
+      "url": "https://www.whistleblowers.gov/",
+      "category": "Retaliation",
+      "verification_date": null,
+      "eligibility": null,
+      "confidentiality": null,
+      "deadline": null,
+      "remedy": null,
+      "affiliation": false
+    },
+    {
+      "name": "National Whistleblower Center",
+      "url": "https://www.whistleblowers.org/",
+      "category": "Support",
+      "verification_date": null,
+      "eligibility": null,
+      "confidentiality": null,
+      "deadline": null,
+      "remedy": null,
+      "affiliation": false
+    },
+    {
+      "name": "Government Accountability Project",
+      "url": "https://whistleblower.org/",
+      "category": "Legal/advocacy",
+      "verification_date": null,
+      "eligibility": null,
+      "confidentiality": null,
+      "deadline": null,
+      "remedy": null,
+      "affiliation": false
+    },
+    {
+      "name": "The Signals Network",
+      "url": "https://thesignalsnetwork.org/",
+      "category": "Support/journalism",
+      "verification_date": null,
+      "eligibility": null,
+      "confidentiality": null,
+      "deadline": null,
+      "remedy": null,
+      "affiliation": false
+    },
+    {
+      "name": "POGO",
+      "url": "https://www.pogo.org/",
+      "category": "Oversight",
+      "verification_date": null,
+      "eligibility": null,
+      "confidentiality": null,
+      "deadline": null,
+      "remedy": null,
+      "affiliation": false
+    },
+    {
+      "name": "RCFP",
+      "url": "https://www.rcfp.org/",
+      "category": "Press legal resources",
+      "verification_date": null,
+      "eligibility": null,
+      "confidentiality": null,
+      "deadline": null,
+      "remedy": null,
+      "affiliation": false
+    },
+    {
+      "name": "SecureDrop",
+      "url": "https://securedrop.org/directory/",
+      "category": "Newsroom directory",
+      "verification_date": null,
+      "eligibility": null,
+      "confidentiality": null,
+      "deadline": null,
+      "remedy": null,
+      "affiliation": false
+    },
+    {
+      "name": "Freedom of the Press Foundation",
+      "url": "https://freedom.press/",
+      "category": "Digital security",
+      "verification_date": null,
+      "eligibility": null,
+      "confidentiality": null,
+      "deadline": null,
+      "remedy": null,
+      "affiliation": false
+    },
+    {
+      "name": "EFF",
+      "url": "https://www.eff.org/",
+      "category": "Digital rights",
+      "verification_date": null,
+      "eligibility": null,
+      "confidentiality": null,
+      "deadline": null,
+      "remedy": null,
+      "affiliation": false
+    }
+  ]
+}
