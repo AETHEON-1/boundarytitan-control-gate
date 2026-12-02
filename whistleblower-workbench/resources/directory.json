@@ -1,6 +1,6 @@
 {
   "version": "0.1",
-  "status": "all_original_entries_source_located_partial_function_review",
+  "status": "original_entries_documentation_reviewed_not_operationally_tested",
   "scope": "US-first",
   "entries": [
     {
@@ -103,18 +103,18 @@
     },
     {
       "name": "The Signals Network",
-      "url": "https://thesignalsnetwork.org/",
+      "url": "https://thesignalsnetwork.org/whistleblower-protection-program/",
       "category": "Support/journalism",
       "verification_date": "2026-12-01",
-      "eligibility": null,
-      "confidentiality": null,
+      "eligibility": "Work-related public-interest disclosures, contemplated or made; US and international; case-by-case.",
+      "confidentiality": "Organization distinguishes legal-advice privilege from other confidential communications.",
       "deadline": null,
-      "remedy": null,
+      "remedy": "Free tailored support, not guaranteed; no enforcement authority established.",
       "affiliation": false,
-      "verification_status": "official_entry_located_details_pending",
-      "notes": "Whistleblower and journalist support; specific eligibility and intake conditions require further review.",
+      "verification_status": "official_documentation_reviewed_not_operationally_tested",
+      "notes": "Verify current contact instructions directly; no reliance on assistance in advance.",
       "sources": [
-        "https://thesignalsnetwork.org/"
+        "https://thesignalsnetwork.org/whistleblower-protection-program/"
       ]
     },
     {
@@ -186,13 +186,13 @@
       "url": "https://www.eff.org/pages/legal-assistance",
       "category": "Digital rights",
       "verification_date": "2026-12-01",
-      "eligibility": null,
-      "confidentiality": null,
+      "eligibility": "Selective digital civil liberties cases with broader legal impact; not general employment counsel.",
+      "confidentiality": "EFF states counsel-seeking communications are privileged; referral list may include adverse counsel; specify information not to share.",
       "deadline": null,
-      "remedy": null,
+      "remedy": "Possible representation or referral; cooperating attorneys not screened by EFF; no guarantee.",
       "affiliation": false,
-      "verification_status": "official_entry_located_details_pending",
-      "notes": "Digital rights legal resource; eligibility and intake conditions require further review.",
+      "verification_status": "official_documentation_reviewed_not_operationally_tested",
+      "notes": "Independently evaluate referred counsel.",
       "sources": [
         "https://www.eff.org/pages/legal-assistance"
       ]
