@@ -1,0 +1,6 @@
+# Independent specialist handoff
+Invite independent attorneys, journalists, safety engineers, cybersecurity specialists, investigators, accessibility specialists and constitutional scholars to challenge this proposal.
+Review scope: routing accuracy, deadlines, confidentiality, retaliation, identity exposure, impersonation, evidence integrity, independent intervention and remedy latency.
+For a private handoff (never submit here): concern category; jurisdiction; urgency; non-identifying summary; evidence availability (not evidence itself); requested expertise; consent and safe contact preferences; recipient verification; conflicts; next human decision.
+Specialists must not infer identities or contact people without consent. No verified specialist roster or matching service exists. Verify credentials through independent professional bodies.
+Record findings as supported, contradicted, invalid test, inaccessible or unknown; preserve dissent and correction history. No self-certification. No public intake until separately approved.
