@@ -12,3 +12,9 @@ Historical case details require primary-source review before reliance. No univer
 - OSHA: adverse action → timely statute-specific complaint → applicable investigation/remedy process. Hazard complaint is a separate route; do not wait for internal resolution. Actual stop authority and timing require sector-specific evidence. Sources: https://www.whistleblowers.gov/complaint_page and https://www.whistleblowers.gov/retaliation_by_subject
 - IG: report → relevant IG → independent investigation/audit → findings/referral → responsible agency or enforcement authority → correction (unverified). Source: https://www.oversight.gov/about/inspectors-general
 No end-to-end operational test or individual legal eligibility determination performed.
+
+
+## Additional bounded maps
+AIR21: safety report → FAA investigation → possible regulatory action; separate retaliation complaint → OSHA → applicable relief. Actual cessation and timing unknown. https://www.faa.gov/about/initiatives/whistleblower
+Support referral → independent counsel acceptance (not guaranteed) → authorized filing → competent authority → potential remedy. Journalism tip → editorial review → possible publication → possible independent investigation; no guaranteed remedy or statutory filing.
+KBR 2015: restrictive agreement → SEC enforcement → settled cease-and-desist and $130,000 penalty → amended agreement. SEC reported no apparent instance of actual prevention of a specific communication; settlement without admission or denial. https://www.sec.gov/newsroom/press-releases/2015-54
