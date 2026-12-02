@@ -886,6 +886,11 @@
       "sha256": "b29da3ec84389440b733c403626ee1d9ed8d00001a86a8ec62bcdd33deb00110"
     },
     {
+      "path": "encyclopedia-of-chaos/reality-benchmarks/2026-12-02-ec-bpg-manifest-omission-v0.1.md",
+      "size_bytes": 4187,
+      "sha256": "68a961b5e269b67ff8b2ec4d68533679b67dfb4c320054153f1ee79c008466d9"
+    },
+    {
       "path": "encyclopedia-of-chaos/reality-benchmarks/RB-001-51-50-failures-contradictions-v0.1.md",
       "size_bytes": 4281,
       "sha256": "863e6656f3a08a21d804a5f457fa4ebefc312dd0c1daa485ee20dd328f7b9acf"
@@ -1054,6 +1059,11 @@
       "path": "research/candidates/2026-11-24-global-update-specialist-routing-v0.1.md",
       "size_bytes": 7448,
       "sha256": "28352476bf95209ede145a657954c0a1a5ef7518446ec5de9ce2a465e9c0e669"
+    },
+    {
+      "path": "research/candidates/2026-12-02-bpg-unfinished-map-v0.1.md",
+      "size_bytes": 6494,
+      "sha256": "042949000f9f0afb97ebf89d08d04ddda64bec30b04d66741b0741e6d0418514"
     },
     {
       "path": "research/candidates/NSA-NSANET-OUTAGE-BT-HC-004-EVIDENCE-MAP-2026-11-20.md",
