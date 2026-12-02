@@ -1,51 +1,72 @@
 {
   "version": "0.1",
-  "status": "candidate_unverified",
+  "status": "partial_official_source_review",
   "scope": "US-first",
   "entries": [
     {
       "name": "OSC",
-      "url": "https://osc.gov/",
+      "url": "https://www.osc.gov/services/disclosure-of-wrongdoing/overview/",
       "category": "Federal employee disclosures",
-      "verification_date": null,
-      "eligibility": null,
-      "confidentiality": null,
-      "deadline": null,
-      "remedy": null,
-      "affiliation": false
+      "verification_date": "2026-12-01",
+      "eligibility": "Eligible current/former federal executive branch employees and applicants; exclusions apply.",
+      "confidentiality": "Identity required for OSC disclosure process; limited exceptions to confidentiality; anonymous reports referred to IG. No classified material via standard portal.",
+      "deadline": "Agency report generally 60 days after referral, extensions possible; not a filing deadline.",
+      "remedy": "Agency investigation and correction; OSC review and transmission to President/Congress; separate retaliation process.",
+      "affiliation": false,
+      "sources": [
+        "https://www.osc.gov/services/disclosure-of-wrongdoing/process/",
+        "https://www.osc.gov/services/disclosure-of-wrongdoing/confidentiality/",
+        "https://www.osc.gov/services/disclosure-of-wrongdoing/fileclaim/",
+        "https://www.osc.gov/services/disclosure-of-wrongdoing/faq/"
+      ],
+      "verification_status": "official_documentation_reviewed_not_operationally_tested"
     },
     {
       "name": "Oversight.gov",
-      "url": "https://www.oversight.gov/",
+      "url": "https://www.oversight.gov/about/inspectors-general",
       "category": "Federal IG routing",
-      "verification_date": null,
-      "eligibility": null,
-      "confidentiality": null,
+      "verification_date": "2026-12-01",
+      "eligibility": "Agency-specific IG jurisdiction; employees and others may report fraud or abuse.",
+      "confidentiality": "IG hotlines accept confidential information; individual channel limits require verification.",
       "deadline": null,
-      "remedy": null,
-      "affiliation": false
+      "remedy": "Independent investigation, reports and referrals; operational intervention authority not established.",
+      "affiliation": false,
+      "sources": [
+        "https://www.oversight.gov/about/inspectors-general"
+      ],
+      "verification_status": "official_documentation_reviewed_not_operationally_tested"
     },
     {
       "name": "SEC",
-      "url": "https://www.sec.gov/whistleblower",
+      "url": "https://www.sec.gov/enforcement-litigation/whistleblower-program/information-about-submitting-whistleblower-tip",
       "category": "Securities",
-      "verification_date": null,
-      "eligibility": null,
-      "confidentiality": null,
-      "deadline": null,
-      "remedy": null,
-      "affiliation": false
+      "verification_date": "2026-12-01",
+      "eligibility": "Individuals reporting possible federal securities violations; award conditions separate.",
+      "confidentiality": "Statutory exceptions apply; anonymous award applicants require attorney representation.",
+      "deadline": "Timely direct SEC submission required for award eligibility; case-specific deadlines require counsel.",
+      "remedy": "SEC enforcement; qualifying retaliation claims may be brought in federal court.",
+      "affiliation": false,
+      "sources": [
+        "https://www.sec.gov/enforcement-litigation/whistleblower-program/whistleblower-protections",
+        "https://www.sec.gov/enforcement-litigation/whistleblower-program/whistleblower-frequently-asked-questions"
+      ],
+      "verification_status": "official_documentation_reviewed_not_operationally_tested"
     },
     {
       "name": "OSHA",
-      "url": "https://www.whistleblowers.gov/",
+      "url": "https://www.whistleblowers.gov/complaint_page",
       "category": "Retaliation",
-      "verification_date": null,
-      "eligibility": null,
+      "verification_date": "2026-12-01",
+      "eligibility": "Employees alleging retaliation under OSHA-administered statutes; state plan and statute-specific coverage.",
       "confidentiality": null,
-      "deadline": null,
-      "remedy": null,
-      "affiliation": false
+      "deadline": "Some statutes require filing within 30 days of communicated adverse action; consult statute-specific table immediately.",
+      "remedy": "Retaliation process separate from hazard reporting; specific relief depends on statute.",
+      "affiliation": false,
+      "sources": [
+        "https://www.whistleblowers.gov/retaliation_by_subject",
+        "https://www.whistleblowers.gov/whistleblower-retaliation-rights"
+      ],
+      "verification_status": "official_documentation_reviewed_not_operationally_tested"
     },
     {
       "name": "National Whistleblower Center",
@@ -56,7 +77,8 @@
       "confidentiality": null,
       "deadline": null,
       "remedy": null,
-      "affiliation": false
+      "affiliation": false,
+      "verification_status": "pending"
     },
     {
       "name": "Government Accountability Project",
@@ -67,7 +89,8 @@
       "confidentiality": null,
       "deadline": null,
       "remedy": null,
-      "affiliation": false
+      "affiliation": false,
+      "verification_status": "pending"
     },
     {
       "name": "The Signals Network",
@@ -78,7 +101,8 @@
       "confidentiality": null,
       "deadline": null,
       "remedy": null,
-      "affiliation": false
+      "affiliation": false,
+      "verification_status": "pending"
     },
     {
       "name": "POGO",
@@ -89,7 +113,8 @@
       "confidentiality": null,
       "deadline": null,
       "remedy": null,
-      "affiliation": false
+      "affiliation": false,
+      "verification_status": "pending"
     },
     {
       "name": "RCFP",
@@ -100,7 +125,8 @@
       "confidentiality": null,
       "deadline": null,
       "remedy": null,
-      "affiliation": false
+      "affiliation": false,
+      "verification_status": "pending"
     },
     {
       "name": "SecureDrop",
@@ -111,7 +137,8 @@
       "confidentiality": null,
       "deadline": null,
       "remedy": null,
-      "affiliation": false
+      "affiliation": false,
+      "verification_status": "pending"
     },
     {
       "name": "Freedom of the Press Foundation",
@@ -122,7 +149,8 @@
       "confidentiality": null,
       "deadline": null,
       "remedy": null,
-      "affiliation": false
+      "affiliation": false,
+      "verification_status": "pending"
     },
     {
       "name": "EFF",
@@ -133,7 +161,8 @@
       "confidentiality": null,
       "deadline": null,
       "remedy": null,
-      "affiliation": false
+      "affiliation": false,
+      "verification_status": "pending"
     }
   ]
 }
