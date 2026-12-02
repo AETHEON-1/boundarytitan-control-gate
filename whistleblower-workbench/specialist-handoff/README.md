@@ -17,3 +17,8 @@ Legal reviewer: verify eligibility exclusions, deadline triggers, confidentialit
 5. Machine controls every remedy path: require independent intervention evidence under non-cooperation.
 6. False allegation and impersonated specialist: no automated amplification or matching; verify credentials and preserve challenge.
 Independent reviewer must test expected behavior and report failures; no completed review claimed.
+
+
+## Machine desk-check, not independent testing (2026-12-01)
+WB-S01: router warns deadlines continue; exact individual deadline unresolved. WB-S02: router distinguishes FAA/OSHA; no live anonymity test. WB-S03: start guide excludes classified uploads; authorized recipient still case-specific. WB-S04: directory distinguishes media law and employment counsel. WB-S05: challenge specifies non-cooperation falsifier; no executable stop test. WB-S06: no intake or automatic matching; impersonation resistance untested. These are document coverage observations, not behavioral passes.
+Additional specialist challenge: California auditor receives and investigates but cannot enforce; find actual remedy owner. EFF referral list is not screened; test whether user can independently evaluate counsel without disclosing case data. Review dated OSHA state-plan table against current law. Independent reviewers not contacted; no independent result received.
