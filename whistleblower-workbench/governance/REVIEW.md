@@ -5,3 +5,5 @@ Named maintenance owner and correction/reopening process require human dispositi
 No case evidence or identities collected. No partnership, legal advice, anonymity, protection or successful remedy promised.
 Historical references for review: Rogers Commission report; SEC KBR enforcement 2015; OSC disclosure process; Senate Vioxx testimony 2004; NRC Vogtle confirmatory order 2019; DOJ False Claims Act statistics. Primary source verification remains pending.
 Frozen doctrine unchanged. Public release, active exchange, contact, testing and deployment remain separate decisions.
+
+2026-12-01 refinement: official documentation reviewed for OSC, SEC, OSHA and Oversight.gov; eight other entries remain unverified. Earlier blanket candidate status is historical, superseded only for these four documentation checks. No submission, confidentiality test, legal opinion, field validation or independent specialist review. Preserve unknowns and do not promote to operational assurance.
