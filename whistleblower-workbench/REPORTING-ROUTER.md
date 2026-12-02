@@ -18,3 +18,10 @@ Candidate routes, not legal advice. Eligibility, deadlines, confidentiality and 
 | Public-interest reporting | Independent newsroom or press-support organization | Investigation/public awareness, not guaranteed correction |
 
 Separate protection against retaliation from correction of the underlying hazard. No universal AI reporting channel is asserted. Do not treat a public news submission as legally protected merely because a regulator submission might be.
+
+## Additional source-backed routing distinctions
+- Aviation: FAA investigates safety; OSHA investigates AIR21 retaliation (90 days from awareness of discrimination). FAA AIR21 does not accept anonymous input; FAA hotline is a separate route. https://www.faa.gov/about/initiatives/whistleblower/complaint
+- HHS OIG: eligible HHS employees and certain HHS-funded employers; online retaliation route unclassified only. https://tips.oig.hhs.gov/report-whistleblower-retaliation
+- OSHA: statute-specific 30/60/90/180 day windows; retaliation filing not anonymous. https://www.whistleblowers.gov/complaint_page ; https://www.osha.gov/whistleblower/wbcomplaint
+- State plan routing: use OSHA subject and complaint pages; state-specific coverage and deadlines remain unresolved.
+- Legal assistance applications do not toll deadlines; media tips do not substitute for statutory filings. https://whistleblower.org/how-to-request-assistance/
