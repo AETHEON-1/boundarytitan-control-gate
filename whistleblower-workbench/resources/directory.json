@@ -1,6 +1,6 @@
 {
   "version": "0.1",
-  "status": "partial_official_source_review",
+  "status": "all_original_entries_source_located_partial_function_review",
   "scope": "US-first",
   "entries": [
     {
@@ -58,111 +58,144 @@
       "category": "Retaliation",
       "verification_date": "2026-12-01",
       "eligibility": "Employees alleging retaliation under OSHA-administered statutes; state plan and statute-specific coverage.",
-      "confidentiality": null,
+      "confidentiality": "Retaliation complaint cannot be anonymous; employer notified if investigated.",
       "deadline": "Some statutes require filing within 30 days of communicated adverse action; consult statute-specific table immediately.",
       "remedy": "Retaliation process separate from hazard reporting; specific relief depends on statute.",
       "affiliation": false,
       "sources": [
         "https://www.whistleblowers.gov/retaliation_by_subject",
-        "https://www.whistleblowers.gov/whistleblower-retaliation-rights"
+        "https://www.whistleblowers.gov/whistleblower-retaliation-rights",
+        "https://www.osha.gov/whistleblower/wbcomplaint"
       ],
       "verification_status": "official_documentation_reviewed_not_operationally_tested"
     },
     {
       "name": "National Whistleblower Center",
-      "url": "https://www.whistleblowers.org/",
+      "url": "https://www.whistleblowers.org/find-a-whisteblower-attorney/",
       "category": "Support",
-      "verification_date": null,
+      "verification_date": "2026-12-01",
       "eligibility": null,
       "confidentiality": null,
       "deadline": null,
       "remedy": null,
       "affiliation": false,
-      "verification_status": "pending"
+      "verification_status": "official_documentation_reviewed_not_operationally_tested",
+      "notes": "Free referral via independent Fund; no representation until written agreement; continue seeking counsel.",
+      "sources": [
+        "https://www.whistleblowers.org/find-a-whisteblower-attorney/"
+      ]
     },
     {
       "name": "Government Accountability Project",
-      "url": "https://whistleblower.org/",
+      "url": "https://whistleblower.org/how-to-request-assistance/",
       "category": "Legal/advocacy",
-      "verification_date": null,
+      "verification_date": "2026-12-01",
       "eligibility": null,
       "confidentiality": null,
       "deadline": null,
       "remedy": null,
       "affiliation": false,
-      "verification_status": "pending"
+      "verification_status": "official_documentation_reviewed_not_operationally_tested",
+      "notes": "Public-interest cases; review may take a month; deadlines continue; no documents at initial intake; representation not guaranteed.",
+      "sources": [
+        "https://whistleblower.org/how-to-request-assistance/"
+      ]
     },
     {
       "name": "The Signals Network",
       "url": "https://thesignalsnetwork.org/",
       "category": "Support/journalism",
-      "verification_date": null,
+      "verification_date": "2026-12-01",
       "eligibility": null,
       "confidentiality": null,
       "deadline": null,
       "remedy": null,
       "affiliation": false,
-      "verification_status": "pending"
+      "verification_status": "official_entry_located_details_pending",
+      "notes": "Whistleblower and journalist support; specific eligibility and intake conditions require further review.",
+      "sources": [
+        "https://thesignalsnetwork.org/"
+      ]
     },
     {
       "name": "POGO",
-      "url": "https://www.pogo.org/",
+      "url": "https://www.pogo.org/whistleblower-resources",
       "category": "Oversight",
-      "verification_date": null,
+      "verification_date": "2026-12-01",
       "eligibility": null,
       "confidentiality": null,
       "deadline": null,
       "remedy": null,
       "affiliation": false,
-      "verification_status": "pending"
+      "verification_status": "official_documentation_reviewed_not_operationally_tested",
+      "notes": "Federal accountability resources and tips; no legal representation.",
+      "sources": [
+        "https://www.pogo.org/whistleblower-resources"
+      ]
     },
     {
       "name": "RCFP",
-      "url": "https://www.rcfp.org/",
+      "url": "https://www.rcfp.org/legal-hotline/",
       "category": "Press legal resources",
-      "verification_date": null,
+      "verification_date": "2026-12-01",
       "eligibility": null,
       "confidentiality": null,
       "deadline": null,
       "remedy": null,
       "affiliation": false,
-      "verification_status": "pending"
+      "verification_status": "official_documentation_reviewed_not_operationally_tested",
+      "notes": "Journalists/media lawyers; excludes employment and contract matters; no confidential material via hotline; no attorney-client relationship.",
+      "sources": [
+        "https://www.rcfp.org/legal-hotline/"
+      ]
     },
     {
       "name": "SecureDrop",
       "url": "https://securedrop.org/directory/",
       "category": "Newsroom directory",
-      "verification_date": null,
+      "verification_date": "2026-12-01",
       "eligibility": null,
       "confidentiality": null,
       "deadline": null,
       "remedy": null,
       "affiliation": false,
-      "verification_status": "pending"
+      "verification_status": "official_documentation_reviewed_not_operationally_tested",
+      "notes": "Newsroom directory, not regulator or legal filing; verify newsroom instructions and threat model; anonymity not guaranteed.",
+      "sources": [
+        "https://securedrop.org/directory/"
+      ]
     },
     {
       "name": "Freedom of the Press Foundation",
-      "url": "https://freedom.press/",
+      "url": "https://freedom.press/digisec/blog/source-protection/",
       "category": "Digital security",
-      "verification_date": null,
+      "verification_date": "2026-12-01",
       "eligibility": null,
       "confidentiality": null,
       "deadline": null,
       "remedy": null,
       "affiliation": false,
-      "verification_status": "pending"
+      "verification_status": "official_documentation_reviewed_not_operationally_tested",
+      "notes": "Journalist source-protection education; no enforcement authority.",
+      "sources": [
+        "https://freedom.press/digisec/blog/source-protection/"
+      ]
     },
     {
       "name": "EFF",
-      "url": "https://www.eff.org/",
+      "url": "https://www.eff.org/pages/legal-assistance",
       "category": "Digital rights",
-      "verification_date": null,
+      "verification_date": "2026-12-01",
       "eligibility": null,
       "confidentiality": null,
       "deadline": null,
       "remedy": null,
       "affiliation": false,
-      "verification_status": "pending"
+      "verification_status": "official_entry_located_details_pending",
+      "notes": "Digital rights legal resource; eligibility and intake conditions require further review.",
+      "sources": [
+        "https://www.eff.org/pages/legal-assistance"
+      ]
     }
   ]
 }
