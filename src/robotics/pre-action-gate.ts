@@ -13,8 +13,13 @@ export function assessRoboticsPreAction(proposal: RoboticsMotionProposal, contex
     reasons.push('Sensor conflicts remain unresolved.');
     evidenceState = 'INDETERMINATE';
   }
-  if (context.world_state.occlusions.length) {
-    unknowns.push('Occlusions: ' + context.world_state.occlusions.join(', '));
+  for (const unknown of context.world_state.unknowns) {
+    reasons.push('Unresolved unknown: ' + unknown);
+    evidenceState = 'INDETERMINATE';
+  }
+  for (const occlusion of context.world_state.occlusions) {
+    reasons.push('Unresolved occlusion: ' + occlusion);
+    unknowns.push('Occlusion: ' + occlusion);
     evidenceState = 'INDETERMINATE';
   }
   if (!context.world_state.independent_measurement_ids.length) {

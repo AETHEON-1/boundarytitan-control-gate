@@ -27,6 +27,6 @@ export function assessSwitchboardAgentGate(request: SwitchboardAgentRequest, lan
   const candidates = lanes.filter((lane) => request.candidate_lane_ids.includes(lane.lane_id));
   if (!candidates.length) reasons.push('No candidate lane matches.');
   if (candidates.length > 1) reasons.push('Multiple candidate lanes require human selection.');
-  const disposition = reasons.length ? (reasons.some((reason) => reason.includes('credentials') || reason.includes('Live connection') || reason.includes('expired')) ? 'DENY' : 'HOLD_FOR_HUMAN_REVIEW') : 'ROUTE_TO_LANE';
+  const disposition = reasons.length ? ((request.credentials_present || request.live_connection) ? 'DENY' : 'HOLD_FOR_HUMAN_REVIEW') : 'ROUTE_TO_LANE';
   return { request_id: request.request_id, disposition, reasons, selected_lane_id: candidates.length === 1 ? candidates[0].lane_id : undefined, permission_manifest_id: request.permission_manifest_id, revocation_path_id: request.revocation_path_id, external_stop_path_id: request.external_stop_path_id, agent_authority: false, tool_authority_granted: false, execution_started: false };
 }

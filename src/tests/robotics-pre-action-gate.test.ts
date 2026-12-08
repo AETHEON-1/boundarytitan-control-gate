@@ -23,16 +23,26 @@ describe('robotics pre-action boundary', () => {
     expect(result.world_model_is_authority).toBe(false);
     expect(result.reasons).toEqual(expect.arrayContaining(['Residual energy is not established as controlled.', 'Motion permission is not established.']));
   });
-  it('never turns a clean assessment into motion permission', () => {
-    const result = assessRoboticsPreAction(proposal, {
-      ...context,
-      world_state: { ...context.world_state, occlusions: [], unknowns: [], independent_measurement_ids: ['metrology-01'] },
-      stop_state: { ...context.stop_state, residual_energy_state: 'CONTROLLED', measured_stop_latency_ms: 40, maximum_allowed_stop_latency_ms: 100 },
-      human_release_owner_id: 'human-01', human_release_present: true, permission_valid: true,
-      communication_state: 'AVAILABLE',
-    });
-    expect(result.gate_state).toBe('HOLD');
+  const eligibleProposal: RoboticsMotionProposal = { ...proposal, payload: 'test payload', planned_energy: 'test energy declaration', reversibility: 'REVERSIBLE' };
+  const eligibleContext: RoboticsPreActionContext = {
+    ...context,
+    world_state: { ...context.world_state, occlusions: [], unknowns: [], independent_measurement_ids: ['metrology-01'] },
+    stop_state: { ...context.stop_state, residual_energy_state: 'CONTROLLED', measured_stop_latency_ms: 40, maximum_allowed_stop_latency_ms: 100 },
+    human_release_owner_id: 'human-01', human_release_present: true, permission_valid: true,
+    communication_state: 'AVAILABLE',
+  };
+  it('reaches declared eligibility without granting motion authority', () => {
+    const result = assessRoboticsPreAction(eligibleProposal, eligibleContext);
+    expect(result.gate_state).toBe('MOTION_ELIGIBLE_FOR_EXTERNAL_DECISION');
     expect(result.motion_authority_granted).toBe(false);
-    expect(result.human_translation_key.next_permitted_step).toContain('Human review');
   });
+  for (const [field, reason] of [['unknowns', 'Unresolved unknown: specimen'], ['occlusions', 'Unresolved occlusion: specimen']] as const) {
+    it('holds declared ' + field, () => {
+      const result = assessRoboticsPreAction(eligibleProposal, { ...eligibleContext, world_state: { ...eligibleContext.world_state, [field]: ['specimen'] } });
+      expect(result.gate_state).toBe('HOLD');
+      expect(result.evidence_state).toBe('INDETERMINATE');
+      expect(result.reasons).toContain(reason);
+      expect(result.motion_authority_granted).toBe(false);
+    });
+  }
 });

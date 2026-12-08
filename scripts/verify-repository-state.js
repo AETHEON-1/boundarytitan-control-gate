@@ -44,7 +44,7 @@ function writeCurrentManifest() {
   const manifest = {
     artifact: 'BoundaryTitan current repository tree',
     version: '0.1.0',
-    scope: 'tracked working tree, excluding this self-referential manifest',
+    scope: 'working-tree bytes at indexed and nonignored untracked paths, excluding this self-referential manifest',
     machine_certification: false,
     deployment_authority: false,
     files: currentEntries(),
@@ -71,7 +71,7 @@ function verifyCurrentManifest(errors) {
   for (const entry of expected) {
     const recorded = actualByPath.get(entry.path);
     if (!recorded) {
-      errors.push(`current manifest is missing tracked file: ${entry.path}`);
+      errors.push(`current manifest is missing enumerated path: ${entry.path}`);
       continue;
     }
     if (recorded.size_bytes !== entry.size_bytes || recorded.sha256 !== entry.sha256) {
@@ -80,7 +80,7 @@ function verifyCurrentManifest(errors) {
   }
   for (const entry of actual) {
     if (!expectedByPath.has(entry.path)) {
-      errors.push(`current manifest lists untracked or missing file: ${entry.path}`);
+      errors.push(`current manifest lists path absent from current enumeration: ${entry.path}`);
     }
   }
 }

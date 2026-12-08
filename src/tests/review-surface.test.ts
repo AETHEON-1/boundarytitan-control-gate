@@ -14,6 +14,9 @@ describe('read-only review surface', () => {
     expect(deriveReviewStatus(missingOwnerReviewReceipt)).toBe('RED');
     expect(checkReceiptCompleteness(missingOwnerReviewReceipt).map((finding) => finding.code)).toContain('MISSING_OWNER');
   });
+  test('ignores caller-supplied empty findings at runtime', () => {
+    expect(Reflect.apply(deriveReviewStatus, undefined, [missingOwnerReviewReceipt, []])).toBe('RED');
+  });
   test('downgrades unknown dependency context without requiring artificial dependencies', () => {
     expect(deriveReviewStatus(unknownDependencyReviewReceipt)).toBe('YELLOW');
     expect(checkReceiptCompleteness(unknownDependencyReviewReceipt).map((finding) => finding.code)).toContain('UNKNOWN_DEPENDENCY_CONTEXT');

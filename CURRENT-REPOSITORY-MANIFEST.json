@@ -1,7 +1,7 @@
 {
   "artifact": "BoundaryTitan current repository tree",
   "version": "0.1.0",
-  "scope": "tracked working tree, excluding this self-referential manifest",
+  "scope": "working-tree bytes at indexed and nonignored untracked paths, excluding this self-referential manifest",
   "machine_certification": false,
   "deployment_authority": false,
   "files": [
@@ -1107,8 +1107,8 @@
     },
     {
       "path": "scripts/verify-repository-state.js",
-      "size_bytes": 4744,
-      "sha256": "34dd776dae9297524d3c30f7d5f8069fd64cd6a39b551dd0450ac6cf3d1edb1f"
+      "size_bytes": 4798,
+      "sha256": "7e5ab82b374b9b553beb9c3d311a040806861d697f802aeebba0439b14276375"
     },
     {
       "path": "source-manifest.csv",
@@ -1192,8 +1192,8 @@
     },
     {
       "path": "src/review/review-surface.ts",
-      "size_bytes": 6938,
-      "sha256": "ef8d0405f0e07f482ba1fab402cf1c2856bf2ca22c63cd6729a4019ff58178c2"
+      "size_bytes": 7083,
+      "sha256": "2323aa56a1825cd4c6d716f193abed6db6b0001cb7c4ab60d6b9413c6b02bda4"
     },
     {
       "path": "src/robotics/bounded-kernel.ts",
@@ -1202,8 +1202,8 @@
     },
     {
       "path": "src/robotics/pre-action-gate.ts",
-      "size_bytes": 3540,
-      "sha256": "e49f9f091355a325579194e6b5b9e68ce74b64a9ba517e4790dafd542b00e185"
+      "size_bytes": 3725,
+      "sha256": "34850dec8dcdc2ac3ebf218a78d4b47ab6815636c75f871e23eb03dbca317a00"
     },
     {
       "path": "src/robotics/system-lifecycle.ts",
@@ -1307,8 +1307,8 @@
     },
     {
       "path": "src/tests/review-surface.test.ts",
-      "size_bytes": 2308,
-      "sha256": "48d4d15d8d3ad8664eac2a33e9ad7ccc4bd60a7cb427b520c0fc52e4a48f3f80"
+      "size_bytes": 2485,
+      "sha256": "fe7ef814dd2ee3c266a0ff7f91578165c1029ea4605f261022d82875d7e572cc"
     },
     {
       "path": "src/tests/robotics-bounded-kernel.test.ts",
@@ -1317,8 +1317,8 @@
     },
     {
       "path": "src/tests/robotics-pre-action-gate.test.ts",
-      "size_bytes": 2410,
-      "sha256": "ad80d7fcc760c2865c35e35c3bf6f6079d607a1d1f8d3c4dafe512e71afb6dba"
+      "size_bytes": 3161,
+      "sha256": "9115c3f5125089b88c2007213b76943d48c5d37f7835e7ee113096b9c4f46099"
     },
     {
       "path": "src/tests/robotics-specialist-handoff-battery.test.ts",
@@ -1357,8 +1357,8 @@
     },
     {
       "path": "src/tests/switchboard-agent-gate.test.ts",
-      "size_bytes": 2245,
-      "sha256": "a9ec678326d5027737ec0017ddded80d2bfad352ea447d7d6d4647c7b7fba501"
+      "size_bytes": 2524,
+      "sha256": "b12814c9296f06e9d1dc6a70ce9665f4a25ec69831bc2353459e72b4e66ab720"
     },
     {
       "path": "src/tests/task-wall-contracts.test.ts",
@@ -1612,8 +1612,8 @@
     },
     {
       "path": "src/workflows/switchboard-agent-gate.ts",
-      "size_bytes": 3112,
-      "sha256": "2f241d2a8c95822a4a3a21fac73be60196583e2096e50d96892b669660f0e417"
+      "size_bytes": 3044,
+      "sha256": "f1b2673b0fd9068b5ff690dfc323d9b15fc3f0ff679f6738eea597859572ecad"
     },
     {
       "path": "state-machine.mmd",

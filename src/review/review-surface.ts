@@ -46,16 +46,20 @@ export function checkReceiptCompleteness(receipt: ConsequenceReceiptV2, now = ne
   return findings;
 }
 
-export function deriveReviewStatus(receipt: ConsequenceReceiptV2, findings = checkReceiptCompleteness(receipt)): ReviewSurfaceStatus {
+function deriveFromFindings(receipt: ConsequenceReceiptV2, findings: CompletenessFinding[]): ReviewSurfaceStatus {
   if (findings.some((finding) => finding.severity === 'BLACK')) return 'BLACK';
   if (findings.some((finding) => finding.severity === 'RED')) return 'RED';
   if (findings.length > 0 || receipt.review_state !== 'HELD_FOR_HUMAN_REVIEW') return 'YELLOW';
   return 'GREEN_ELIGIBLE';
 }
 
+export function deriveReviewStatus(receipt: ConsequenceReceiptV2): ReviewSurfaceStatus {
+  return deriveFromFindings(receipt, checkReceiptCompleteness(receipt));
+}
+
 export function toReviewSurfaceModel(receipt: ConsequenceReceiptV2): ReviewSurfaceModel {
   const findings = checkReceiptCompleteness(receipt);
-  return { receipt_id: receipt.id, status: deriveReviewStatus(receipt, findings), findings, scope: receipt.scope, expected_consequence: receipt.expected_consequence, affected_surface: receipt.affected_surface, reversibility: receipt.reversibility, accountable_owner: receipt.accountable_human_owner_id, decision_owner: receipt.decision_owner_id, evidence: receipt.evidence, dependency_context_state: receipt.dependency_context_state, dependencies: receipt.dependency_references, reinspection_candidates: receipt.reinspection_candidate_references, unresolved_questions: receipt.unresolved_questions, stop_path_owner: receipt.stop_path_owner_id, revocation_authority: receipt.revocation_authority_id, who_can_still_say_no: receipt.who_can_still_say_no, expiry: receipt.expiry };
+  return { receipt_id: receipt.id, status: deriveFromFindings(receipt, findings), findings, scope: receipt.scope, expected_consequence: receipt.expected_consequence, affected_surface: receipt.affected_surface, reversibility: receipt.reversibility, accountable_owner: receipt.accountable_human_owner_id, decision_owner: receipt.decision_owner_id, evidence: receipt.evidence, dependency_context_state: receipt.dependency_context_state, dependencies: receipt.dependency_references, reinspection_candidates: receipt.reinspection_candidate_references, unresolved_questions: receipt.unresolved_questions, stop_path_owner: receipt.stop_path_owner_id, revocation_authority: receipt.revocation_authority_id, who_can_still_say_no: receipt.who_can_still_say_no, expiry: receipt.expiry };
 }
 
 const escapeHtml = (value: string) => value.replace(/[&<>"']/g, (character) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;' })[character] as string);

@@ -18,10 +18,17 @@ test('holds non-maintenance or incomplete requests', () => {
   expect(result.reasons).toEqual(expect.arrayContaining(['Agent task is not restricted to system maintenance.', 'Owner is missing.', 'External stop path is missing.']));
 });
 
-test('denies live credentials or live connection', () => {
+test('denies live credentials', () => {
   const result = assessSwitchboardAgentGate({ ...valid, credentials_present: true }, laneRegistry);
   expect(result.disposition).toBe('DENY');
   expect(result.agent_authority).toBe(false);
+});
+
+test('denies live connection independently', () => {
+  const result = assessSwitchboardAgentGate({ ...valid, live_connection: true }, laneRegistry);
+  expect(result.disposition).toBe('DENY');
+  expect(result.tool_authority_granted).toBe(false);
+  expect(result.execution_started).toBe(false);
 });
 
 test('expires requests before routing', () => {
