@@ -66,7 +66,7 @@ def collect(repo, token, opener=urllib.request.urlopen):
                 data = [{"id": item.get("id"), "number": item.get("number"),
                          "updated_at": item.get("updated_at"), "created_at": item.get("created_at"),
                          "html_url": item.get("html_url"), "user": (item.get("user") or {}).get("login"),
-                         "kind": "pull_request" if item.get("pull_request") else key,
+                         "kind": "pull_request" if "pull_request" in item else key,
                          "state": item.get("state"),
                          "labels": [label["name"] for label in item.get("labels", [])
                                     if isinstance(label, dict) and isinstance(label.get("name"), str)]}
