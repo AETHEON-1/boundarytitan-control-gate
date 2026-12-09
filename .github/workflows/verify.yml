@@ -29,5 +29,7 @@ jobs:
         run: npm test -- --coverage=false
       - name: Run Python handoff tests
         run: npm run test:python
+      - name: Run interaction sensor fixture tests
+        run: python3 -m unittest discover -s tests -p 'test_interaction_sensor.py'
       - name: Verify repository state
         run: npm run verify:state
