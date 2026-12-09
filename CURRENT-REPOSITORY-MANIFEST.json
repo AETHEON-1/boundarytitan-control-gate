@@ -27,8 +27,8 @@
     },
     {
       "path": ".github/workflows/verify.yml",
-      "size_bytes": 825,
-      "sha256": "d091f207da5e57248e33d6f38f16d8025e715440de3b67d4a5740be6261d8035"
+      "size_bytes": 959,
+      "sha256": "8247eb9c04e357665eaf511403fef97fee07bfef82c181f32689a7ed69393306"
     },
     {
       "path": ".gitignore",
@@ -1102,8 +1102,8 @@
     },
     {
       "path": "scripts/interaction_sensor.py",
-      "size_bytes": 4039,
-      "sha256": "150e09c976013126779980525e7c921ce843add6540f658a086ffb1037a4f311"
+      "size_bytes": 5587,
+      "sha256": "03d2260851f00b6b0190fb1130b6f0c74d4931fd79f4cbc824dc5a5853f4df13"
     },
     {
       "path": "scripts/verify-repository-state.js",
@@ -1627,8 +1627,8 @@
     },
     {
       "path": "tests/test_interaction_sensor.py",
-      "size_bytes": 2094,
-      "sha256": "ddc1f1df4f65327fbc9b66ab76dd1931dab7b562f7cee9b3a472bd87a985fbc7"
+      "size_bytes": 3437,
+      "sha256": "bc57b66b5b224b1eedcbedc4f7c7d7d192cf92dd26efb70c5dfc41f074556a4a"
     },
     {
       "path": "trust-boundaries.mmd",

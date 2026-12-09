@@ -14,6 +14,27 @@ ENDPOINTS = {
     "forks": "/repos/{repo}/forks?per_page=100&sort=newest",
     "issues": "/repos/{repo}/issues?state=all&sort=updated&direction=desc&per_page=100",
 }
+def steward_queue(evidence, limit=10):
+    """Bounded metadata-only intake hints; neither classification nor authorization."""
+    records = evidence.get("issues")
+    if records is None:
+        return {"status": "INCOMPLETE", "items": [], "visible_open": 0,
+                "limitation": "Issue endpoint unavailable; no zero-activity inference."}
+    candidates = []
+    for item in records:
+        if item.get("state") != "open":
+            continue
+        candidates.append({
+            "number": item.get("number"), "kind": item.get("kind"),
+            "url": item.get("html_url"), "updated_at": item.get("updated_at"),
+            "labels": item.get("labels", []),
+            "routing_hint": "review" if item.get("kind") == "pull_request" else "intake",
+        })
+    return {"status": "PARTIAL_SNAPSHOT", "items": candidates[:limit],
+            "visible_open": len(candidates),
+            "omitted_from_queue": max(0, len(candidates) - limit),
+            "limitation": "First 100 updated issue/PR records only; metadata hints, not assessment or approval."}
+
 def collect(repo, token, opener=urllib.request.urlopen):
     if not token:
         raise ValueError("GH_TOKEN missing")
@@ -45,7 +66,10 @@ def collect(repo, token, opener=urllib.request.urlopen):
                 data = [{"id": item.get("id"), "number": item.get("number"),
                          "updated_at": item.get("updated_at"), "created_at": item.get("created_at"),
                          "html_url": item.get("html_url"), "user": (item.get("user") or {}).get("login"),
-                         "kind": "pull_request" if item.get("pull_request") else key}
+                         "kind": "pull_request" if "pull_request" in item else key,
+                         "state": item.get("state"),
+                         "labels": [label["name"] for label in item.get("labels", [])
+                                    if isinstance(label, dict) and isinstance(label.get("name"), str)]}
                         for item in payload]
             else:
                 raise ValueError("Unexpected response shape")
@@ -62,6 +86,7 @@ def collect(repo, token, opener=urllib.request.urlopen):
             })
         except (urllib.error.URLError, ValueError, TimeoutError) as exc:
             report["failures"].append({"endpoint": key, "error": str(exc)})
+    report["steward_queue"] = steward_queue(report["evidence"])
     return report
 
 def main():
@@ -69,7 +94,9 @@ def main():
     with open("interaction-report.json", "w", encoding="utf-8") as f:
         json.dump(report, f, indent=2, sort_keys=True)
     print(json.dumps({"collected_at": report["collected_at"], "successful": list(report["evidence"]),
-                      "failed": report["failures"]}, indent=2))
+                      "failed": report["failures"],
+                      "steward_queue_status": report["steward_queue"]["status"],
+                      "steward_visible_open": report["steward_queue"]["visible_open"]}, indent=2))
     return 1 if report["failures"] else 0
 
 if __name__ == "__main__":
