@@ -1102,8 +1102,8 @@
     },
     {
       "path": "scripts/interaction_sensor.py",
-      "size_bytes": 5589,
-      "sha256": "f105a79e8d9edc62dd704133a9e8c59dca81f8791f1d49ef45cc809d300522d0"
+      "size_bytes": 5587,
+      "sha256": "03d2260851f00b6b0190fb1130b6f0c74d4931fd79f4cbc824dc5a5853f4df13"
     },
     {
       "path": "scripts/verify-repository-state.js",
