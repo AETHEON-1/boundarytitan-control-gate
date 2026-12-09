@@ -27,8 +27,8 @@
     },
     {
       "path": ".github/workflows/verify.yml",
-      "size_bytes": 825,
-      "sha256": "d091f207da5e57248e33d6f38f16d8025e715440de3b67d4a5740be6261d8035"
+      "size_bytes": 959,
+      "sha256": "8247eb9c04e357665eaf511403fef97fee07bfef82c181f32689a7ed69393306"
     },
     {
       "path": ".gitignore",
