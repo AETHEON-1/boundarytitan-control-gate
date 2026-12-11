@@ -27,8 +27,8 @@
     },
     {
       "path": ".github/workflows/verify.yml",
-      "size_bytes": 1214,
-      "sha256": "289cf82cbaa28f776e41046b70bfb29a82fa7ff14d6e9d9455c627eee05a2a5b"
+      "size_bytes": 1614,
+      "sha256": "3f813589b2d63c76674b6325d40638a7600ce653f8665dfdfdb5b0fa789b7cfc"
     },
     {
       "path": ".gitignore",
@@ -477,8 +477,8 @@
     },
     {
       "path": "OPEN-WORKSHOP.md",
-      "size_bytes": 3164,
-      "sha256": "de5fafd65f0ca4a145d573dd708d438304612d4a55c464c67e351ae3a2b82a49"
+      "size_bytes": 4166,
+      "sha256": "9323647fc78ad694448caf2001e9df2334d16b21a96d2c0506d341b87d1d0cf9"
     },
     {
       "path": "PHASE1-SCHEMA-GAP-NOTES.md",
@@ -507,8 +507,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 4845,
-      "sha256": "51cd11fef297423038f536c3140595cef86791c41bdc6cc22387df2513716dcf"
+      "size_bytes": 5110,
+      "sha256": "a27158c969eb6bad99d7e0324f182435c647c104fa7fbe779682c9cd51b5d5c7"
     },
     {
       "path": "RELEASE_CANDIDATE_CHECKS.json",
@@ -987,13 +987,13 @@
     },
     {
       "path": "research-edition/RELEASE-CANDIDATE.md",
-      "size_bytes": 4265,
-      "sha256": "e770cf3f443fe5d0fc6110ca22ad7eeb322e026b396e976e7795ac0ad6a2329d"
+      "size_bytes": 5351,
+      "sha256": "785c656f8ca55405fe71a659ebf459665174c737b8d1c4ba380cd9761336bbb7"
     },
     {
       "path": "research-edition/REPRODUCE.md",
-      "size_bytes": 3029,
-      "sha256": "7bdbd14f8dec5ca0b6d3dfbf09e5ac02530ce2aebe6ca2a092cec68f1e306f05"
+      "size_bytes": 6094,
+      "sha256": "22ce54c3b02176164bf1d641a6e0de31879ed874cb435be121dca39b02d80c1d"
     },
     {
       "path": "research-edition/RIGHTS-REVIEW.md",

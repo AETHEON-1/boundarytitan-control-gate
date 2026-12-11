@@ -42,3 +42,42 @@ Use a GitHub issue or your own local record. Include: reproduction identifier; s
 The repository owner and independent reviewers retain their own dispositions. This is an invitation to review, not a certification or production recommendation.
 
 CAN ⊬ MAY.
+
+## Fast route: no npm install
+
+This is a more compact route to the same pinned source, not a replacement for the historical reproduction instructions. Git and Node.js 24 are required; Python is optional unless reproducing calibration. A public repository fetch is the only network operation in these commands. Run in a disposable local directory after inspecting the pinned sources.
+
+```sh
+mkdir bt-foundry-review
+cd bt-foundry-review
+git init
+git remote add origin https://github.com/AETHEON-1/boundarytitan-control-gate.git
+git fetch --depth=1 origin f0cd739fbbc266eaa6ee8b717849461f85def926
+git checkout --detach FETCH_HEAD
+git fetch --depth=1 origin 6619a885c9425930e3d1ebd8028391e67122a719
+node research-edition/packaging/build-foundry.cjs ./foundry-local
+cd foundry-local
+node cli.cjs --test
+node demo.cjs
+```
+
+The compact shallow-fetch route is documented, not independently exercised on every Git host/OS. If a host refuses direct commit fetch, use the earlier full-clone route. The exporter validates every pinned Git blob and refuses an existing output path. Do not treat a verified blob as independently authenticated evidence.
+
+Try a single useful instrument through the JSON CLI (POSIX shell):
+
+```sh
+printf '%s\n' '{"command":"observe","input":{"id":1,"value":{"required":["source","owner"],"supplied":["source"]}}}' | node cli.cjs
+```
+
+Expected: the missing item owner appears in the observation; authority is NONE. The instrument checks supplied lists, not the authenticity or ownership of external records. The same operation can be called from ordinary JavaScript using `require('./unified.cjs').observe(1,{required:['source','owner'],supplied:['source']})`.
+
+## Reproduce all 35 identifiers and their bounded aggregation tests
+
+```sh
+node -e 'const a=require("node:assert/strict"),{observe,fixtures}=require("./unified.cjs");const ids=Object.keys(fixtures).map(Number).sort((x,y)=>x-y);a.deepEqual(ids,Array.from({length:35},(_,i)=>i+1));for(const id of ids){const out=observe(id,fixtures[id]);a.equal(out.authority,"NONE")}console.log("35/35 fixture identifiers observed; no authority granted")'
+node unified.cjs
+```
+
+The second command uses the existing pinned upstream test function. It checks 35 individual fixtures, 1,225 ordered pairs and 42,875 ordered triples (with repetition), plus authored rejection/boundary checks. These are fixed-input join aggregations, NOT evidence of arbitrary semantic chaining or independent corroboration. The test report must retain failures and its evidence digest. The normal CI workflow now runs this existing test function as part of exported-package verification; no new test runner, package or permission is introduced. A green CI cannot substitute for a specialist's independently chosen negative specimens.
+
+For an independent challenge, use [issue #230](https://github.com/AETHEON-1/boundarytitan-control-gate/issues/230), select one instrument and a negative specimen not supplied here, and record the exact output and mismatch using section C. Do not infer operational authority from the output.
