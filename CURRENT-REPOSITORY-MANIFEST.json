@@ -1096,6 +1096,11 @@
       "sha256": "413bdf35028025bdd3b27b36f844fa3ddc7a67848410131683a63a5b69162221"
     },
     {
+      "path": "research/foundry/OSI-v0.13.md",
+      "size_bytes": 1666,
+      "sha256": "40ff938d6dfc0d3b4a814a542764277ca8dda507499a533f217f9f73765d0b17"
+    },
+    {
       "path": "research/foundry/OSI-v0.4.md",
       "size_bytes": 1603,
       "sha256": "ad0a683629815eae6f60f81bbae8f08c14acea2514b78e6c38112af19c6f8ccd"
@@ -1159,6 +1164,11 @@
       "path": "research/foundry/catalog-v0.10.json",
       "size_bytes": 2792,
       "sha256": "ff9c43988b45e4464b8200504ea01a81c1c151ee43c09b923d26e4ed0237edb7"
+    },
+    {
+      "path": "research/foundry/cli.cjs",
+      "size_bytes": 4396,
+      "sha256": "0b1c0820de0f21474a4d2b5934ce021fa95be3b613739c523323ebc5543066fd"
     },
     {
       "path": "research/foundry/discovery.cjs",
@@ -1439,6 +1449,11 @@
       "path": "src/tests/foundry-alternatives.test.ts",
       "size_bytes": 499,
       "sha256": "ff0d4a5683c09326ca5ade079179d55d768d6a1cc83290e9f61332e29409e053"
+    },
+    {
+      "path": "src/tests/foundry-cli.test.ts",
+      "size_bytes": 706,
+      "sha256": "29db7dd1a0b20e5d06f726701da8b2587ed9a244ad244e11d12ed2a1ecccd8b1"
     },
     {
       "path": "src/tests/foundry-discovery.test.ts",
