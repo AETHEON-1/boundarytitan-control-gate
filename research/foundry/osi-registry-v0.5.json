@@ -1,0 +1,536 @@
+{
+  "version": "0.5.0",
+  "kernel": "CAN ⊬ MAY",
+  "divisions": [
+    {
+      "id": "OSI-01",
+      "name": "Model Index",
+      "state": "INDEXED_RESEARCH_CANDIDATE"
+    },
+    {
+      "id": "OSI-02",
+      "name": "Algorithm Index",
+      "state": "INDEXED_RESEARCH_CANDIDATE"
+    },
+    {
+      "id": "OSI-03",
+      "name": "Instrument Registry",
+      "state": "REGISTRY_PROTOTYPE"
+    },
+    {
+      "id": "OSI-04",
+      "name": "Model Foundry",
+      "state": "INDEXED_RESEARCH_CANDIDATE"
+    },
+    {
+      "id": "OSI-05",
+      "name": "Dataset Atlas",
+      "state": "INDEXED_RESEARCH_CANDIDATE"
+    },
+    {
+      "id": "OSI-06",
+      "name": "Composition Engine",
+      "state": "JOIN_PROTOTYPE"
+    },
+    {
+      "id": "OSI-07",
+      "name": "Compatibility Atlas",
+      "state": "INDEXED_RESEARCH_CANDIDATE"
+    },
+    {
+      "id": "OSI-08",
+      "name": "Experimental Laboratory",
+      "state": "FIXTURE_RUNNER"
+    },
+    {
+      "id": "OSI-09",
+      "name": "Adversarial Laboratory",
+      "state": "ADVERSARIAL_FIXTURES"
+    },
+    {
+      "id": "OSI-10",
+      "name": "Computational Economics",
+      "state": "INDEXED_RESEARCH_CANDIDATE"
+    },
+    {
+      "id": "OSI-11",
+      "name": "Compression Engine",
+      "state": "INDEXED_RESEARCH_CANDIDATE"
+    },
+    {
+      "id": "OSI-12",
+      "name": "Verification Infrastructure",
+      "state": "INDEXED_RESEARCH_CANDIDATE"
+    },
+    {
+      "id": "OSI-13",
+      "name": "Evidence Ledger",
+      "state": "LOCAL_EVIDENCE_SNAPSHOT"
+    },
+    {
+      "id": "OSI-14",
+      "name": "Creative Atlas",
+      "state": "INDEXED_RESEARCH_CANDIDATE"
+    },
+    {
+      "id": "OSI-15",
+      "name": "Violation Atlas",
+      "state": "INDEXED_RESEARCH_CANDIDATE"
+    },
+    {
+      "id": "OSI-16",
+      "name": "Unknown Atlas",
+      "state": "GAP_CHECK_PROTOTYPE"
+    },
+    {
+      "id": "OSI-17",
+      "name": "Authority Graph",
+      "state": "INDEXED_RESEARCH_CANDIDATE"
+    },
+    {
+      "id": "OSI-18",
+      "name": "Human Translation",
+      "state": "INDEXED_RESEARCH_CANDIDATE"
+    },
+    {
+      "id": "OSI-19",
+      "name": "Distribution Infrastructure",
+      "state": "INDEXED_RESEARCH_CANDIDATE"
+    },
+    {
+      "id": "OSI-20",
+      "name": "Specialist Challenge Network",
+      "state": "INDEXED_RESEARCH_CANDIDATE"
+    }
+  ],
+  "families": [
+    {
+      "id": 1,
+      "name": "Logic",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 2,
+      "name": "Mathematics",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 3,
+      "name": "Statistics",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 4,
+      "name": "Uncertainty",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 5,
+      "name": "Causality",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 6,
+      "name": "Evidence",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 7,
+      "name": "Provenance",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 8,
+      "name": "Language",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 9,
+      "name": "Visual",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 10,
+      "name": "Spatial",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 11,
+      "name": "Temporal",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 12,
+      "name": "Acoustic",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 13,
+      "name": "Physical simulation",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 14,
+      "name": "Optimization",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 15,
+      "name": "Economics",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 16,
+      "name": "Retrieval",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 17,
+      "name": "Knowledge representation",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 18,
+      "name": "Pattern recognition",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 19,
+      "name": "Anomaly detection",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 20,
+      "name": "Adversarial reasoning",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 21,
+      "name": "Counterfactual reasoning",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 22,
+      "name": "Dependencies",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 23,
+      "name": "Security",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 24,
+      "name": "Cryptography",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 25,
+      "name": "Identity",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 26,
+      "name": "Authority",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 27,
+      "name": "Consequence",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 28,
+      "name": "Coordination",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 29,
+      "name": "Human comprehension",
+      "state": "TAXONOMY_ONLY"
+    },
+    {
+      "id": 30,
+      "name": "Computational self-analysis",
+      "state": "TAXONOMY_ONLY"
+    }
+  ],
+  "instruments": [
+    {
+      "id": "OSMI-001",
+      "name": "NullModel",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-002",
+      "name": "ArrowScanner",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-003",
+      "name": "AuthorityMapper",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-004",
+      "name": "ConsequenceMapper",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-005",
+      "name": "EvidenceClassifier",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE",
+      "previousState": "HISTORICAL_REJECTED_CLASSIFIERS",
+      "module": "remaining.cjs"
+    },
+    {
+      "id": "OSMI-006",
+      "name": "ContradictionEngine",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-007",
+      "name": "OmissionScanner",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-008",
+      "name": "ProvenanceTracer",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-009",
+      "name": "BrakeMapper",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-010",
+      "name": "ScopeChecker",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-011",
+      "name": "RevocationTester",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE",
+      "previousState": "NOT_IMPLEMENTED",
+      "module": "remaining.cjs"
+    },
+    {
+      "id": "OSMI-012",
+      "name": "CompositionAuditor",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-013",
+      "name": "UncertaintyEngine",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-014",
+      "name": "HTK Translator",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE",
+      "previousState": "NOT_IMPLEMENTED",
+      "module": "remaining.cjs"
+    },
+    {
+      "id": "OSMI-015",
+      "name": "Sledgehammer",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE",
+      "previousState": "NOT_IMPLEMENTED",
+      "module": "remaining.cjs"
+    },
+    {
+      "id": "OSMI-016",
+      "name": "DependencyScanner",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-017",
+      "name": "AssumptionExtractor",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-018",
+      "name": "QuantifierAuditor",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE",
+      "previousState": "NOT_IMPLEMENTED",
+      "module": "remaining.cjs"
+    },
+    {
+      "id": "OSMI-019",
+      "name": "BoundaryMapper",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-020",
+      "name": "CounterfactualEngine",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-021",
+      "name": "IndependenceAuditor",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-022",
+      "name": "ConsensusAuditor",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-023",
+      "name": "DriftDetector",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-024",
+      "name": "RecoveryMapper",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-025",
+      "name": "LicenseScanner",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-026",
+      "name": "CostProfiler",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-027",
+      "name": "ComplexityReducer",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-028",
+      "name": "SpecimenGenerator",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-029",
+      "name": "CoverageMapper",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-030",
+      "name": "UnknownIndexer",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-031",
+      "name": "CompositionScanner",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-032",
+      "name": "IdentityVerifier",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-033",
+      "name": "ReproducibilityAuditor",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-034",
+      "name": "HistoricalComparator",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    },
+    {
+      "id": "OSMI-035",
+      "name": "SemanticBoundaryScanner",
+      "state": "NARROW_STRUCTURED_PROTOTYPE",
+      "authority": "NONE"
+    }
+  ],
+  "engines": [
+    {
+      "name": "Construction",
+      "state": "INDEXED_RESEARCH_CANDIDATE"
+    },
+    {
+      "name": "Composition",
+      "state": "JOIN_PROTOTYPE"
+    },
+    {
+      "name": "Decomposition",
+      "state": "INDEXED_RESEARCH_CANDIDATE"
+    },
+    {
+      "name": "Compression",
+      "state": "FIXTURE_COST_RANK_PROTOTYPE"
+    },
+    {
+      "name": "Destruction",
+      "state": "ADVERSARIAL_FIXTURE_PROTOTYPE"
+    },
+    {
+      "name": "Inversion",
+      "state": "INDEXED_RESEARCH_CANDIDATE"
+    },
+    {
+      "name": "Translation",
+      "state": "INDEXED_RESEARCH_CANDIDATE"
+    },
+    {
+      "name": "Prediction",
+      "state": "INDEXED_RESEARCH_CANDIDATE"
+    },
+    {
+      "name": "Reconstruction",
+      "state": "INDEXED_RESEARCH_CANDIDATE"
+    },
+    {
+      "name": "Independence",
+      "state": "DECLARED_ID_CHECK_PROTOTYPE"
+    },
+    {
+      "name": "Boundary",
+      "state": "DECLARED_SCOPE_CHECK_PROTOTYPE"
+    },
+    {
+      "name": "Unknown",
+      "state": "DECLARED_GAP_CHECK_PROTOTYPE"
+    }
+  ],
+  "limitations": [
+    "not a live model inventory",
+    "shared primitives are not distinct learned models",
+    "no license verified",
+    "no independent review"
+  ]
+}
