@@ -982,13 +982,13 @@
     },
     {
       "path": "research-edition/REFERENCE-RECONCILIATION.md",
-      "size_bytes": 5332,
-      "sha256": "1d1447bbd17c6b62011e885a0992851c2b543b4d734f60f9b24d151bb4ecdc2b"
+      "size_bytes": 19112,
+      "sha256": "221ed66a4208dbad3197f775f026934e77ea2bb34f7225a369158bac8652670c"
     },
     {
       "path": "research-edition/RELEASE-CANDIDATE.md",
-      "size_bytes": 3325,
-      "sha256": "98845e1ec52f6bfbd3001816f47996f619bb625b57dc0211483169f778df996d"
+      "size_bytes": 4265,
+      "sha256": "e770cf3f443fe5d0fc6110ca22ad7eeb322e026b396e976e7795ac0ad6a2329d"
     },
     {
       "path": "research-edition/REPRODUCE.md",
