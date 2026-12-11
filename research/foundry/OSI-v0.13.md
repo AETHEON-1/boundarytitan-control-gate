@@ -7,3 +7,7 @@ New local CLI provides fixed JSON commands over existing instruments, aggregatio
 Example: echo '{"command":"observe","input":{"id":1,"value":{"required":["source"],"supplied":[]}}}' | node research/foundry/cli.cjs
 
 License decision, dependency audit issue #102, independent review and external model comparisons remain open. No release, merge or deployment. CAN ⊬ MAY.
+
+## Execution receipt
+
+CI run 48729264804 (head be8798ffc0269dc243bd941190e0c52b83af4815): 59/59 CLI checks, stdin integration passed, 44 Jest suites/120 tests, typecheck and Python handoff passed. Overall failed on three missing manifest entries (cli.cjs, foundry-cli.test.ts, OSI-v0.13.md). Preserve failure; repair manifest, not verifier. Historical aggregate 48534 overlapping checks. 24 dependency vulnerabilities still reported.
