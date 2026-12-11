@@ -9,3 +9,5 @@ Acceptance: current tree manifest and CI pass; verify package exporter and demo 
 Known limits: no independent title or field validation; no blanket license; research branch review holds unchanged; package source test run predates new export recipe; package execution needs actual checkout and is not claimed yet.
 
 CAN ⊬ MAY.
+
+Packaging correction: optional nonessential modules, including the NetworkX comparison, excluded from the zero-install bundle. Git blob header hashing uses an explicit NUL byte; mixed-license metadata retains both grants. Added read-only CI reproduction step; actual result remains separate from this document.

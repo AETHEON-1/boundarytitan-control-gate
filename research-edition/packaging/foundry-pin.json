@@ -13,10 +13,6 @@
       "blob": "1d2953b6b0fd4ed8f34d5783159e0b7c8e175d49"
     },
     {
-      "path": "research/foundry/bt-ingress-replay.cjs",
-      "blob": "40ed1288841ddaef79a2b13a5638bc96a425373e"
-    },
-    {
       "path": "research/foundry/calibration.py",
       "blob": "dd9a124699d07582b2fbf10b3c5ddf31e05b3bde"
     },
@@ -25,28 +21,12 @@
       "blob": "2164be6894a898e0835f5f474772085f1ca96873"
     },
     {
-      "path": "research/foundry/compare_graph.py",
-      "blob": "e96a2b7fac1aeac3bd90b6c82e355315bbdb1b72"
-    },
-    {
-      "path": "research/foundry/discovery.cjs",
-      "blob": "18c489a1b8d2991682a395ae41f9e36ab10fa6ec"
-    },
-    {
-      "path": "research/foundry/flow.py",
-      "blob": "eb4ab46b594ac6a4a7aff5f3262c24a198d05f7f"
-    },
-    {
       "path": "research/foundry/foundry-strict-ingress.cjs",
       "blob": "9aaa359bca30117224089efb8c6e5e2692e7c2f3"
     },
     {
       "path": "research/foundry/frontier.cjs",
       "blob": "60e129a4e15f55fcb15f78b1fd2329120bff85a9"
-    },
-    {
-      "path": "research/foundry/operations.cjs",
-      "blob": "399b4a70678f97cc979f3e7903637d2a0aa690fc"
     },
     {
       "path": "research/foundry/osi.cjs",
@@ -65,15 +45,19 @@
       "blob": "fe1ae0bee028377522a4bf6a2a36b27fec6758bd"
     },
     {
-      "path": "research/foundry/tranche2.py",
-      "blob": "5ab4dd2f2df9f9c0752f5bf2ce7dfb6b3f97a6a7"
-    },
-    {
       "path": "research/foundry/unified.cjs",
       "blob": "dc4b5549176e9d2c0eebc1db39ab67f0aa41097e"
     }
   ],
   "previous_ci_run": 48823375488,
-  "package_status": "recipe prepared; actual new bundle test not yet observed",
-  "authority": "NONE"
+  "package_status": "CI reproduction configured; result not asserted by source record",
+  "authority": "NONE",
+  "excluded_optional_files": [
+    "research/foundry/bt-ingress-replay.cjs",
+    "research/foundry/compare_graph.py",
+    "research/foundry/discovery.cjs",
+    "research/foundry/flow.py",
+    "research/foundry/operations.cjs",
+    "research/foundry/tranche2.py"
+  ]
 }

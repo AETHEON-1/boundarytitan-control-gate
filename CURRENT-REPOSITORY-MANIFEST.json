@@ -27,8 +27,8 @@
     },
     {
       "path": ".github/workflows/verify.yml",
-      "size_bytes": 825,
-      "sha256": "d091f207da5e57248e33d6f38f16d8025e715440de3b67d4a5740be6261d8035"
+      "size_bytes": 1214,
+      "sha256": "289cf82cbaa28f776e41046b70bfb29a82fa7ff14d6e9d9455c627eee05a2a5b"
     },
     {
       "path": ".gitignore",
@@ -967,8 +967,8 @@
     },
     {
       "path": "research-edition/FOUNDRY.md",
-      "size_bytes": 2305,
-      "sha256": "29274f820ecc0a8e55b950c3a3a6793fa77a2ab83d4586373198bd8851b2a0e6"
+      "size_bytes": 2706,
+      "sha256": "258f602f2e7fd3732001982e41e3a94312433199af2c7b7f75ea67d33947f063"
     },
     {
       "path": "research-edition/INDEX.md",
@@ -977,8 +977,8 @@
     },
     {
       "path": "research-edition/RELEASE-CANDIDATE.md",
-      "size_bytes": 1614,
-      "sha256": "c95313bd7dc68a63f4a5c9424d0a7505b4d6d7468af59d6f4240b00febc382d9"
+      "size_bytes": 1926,
+      "sha256": "1ad4c1e3a28d1680c55b50eb9dc2c6518858deb4e14114d7d926687ba698984c"
     },
     {
       "path": "research-edition/RIGHTS-REVIEW.md",
@@ -992,8 +992,8 @@
     },
     {
       "path": "research-edition/packaging/build-foundry.cjs",
-      "size_bytes": 2158,
-      "sha256": "059210f559c3e175dfb0f8d8a2bac7ca0e02755e44af74f781eabc96b88f1b48"
+      "size_bytes": 2174,
+      "sha256": "faccff77de723f9d3d70a1a68664eabae039e8afcce15e41ec517e5dd072fa9b"
     },
     {
       "path": "research-edition/packaging/demo.cjs",
@@ -1002,8 +1002,8 @@
     },
     {
       "path": "research-edition/packaging/foundry-pin.json",
-      "size_bytes": 2411,
-      "sha256": "33fe583e5db4d5fe2e3ed839e2bbb453fa6d455dd8f7d66875509ebf5f71b6a6"
+      "size_bytes": 1974,
+      "sha256": "7c25c540032ffdf46f5b2b736f7ce67d07b6d3d68952ae212788efbd77550580"
     },
     {
       "path": "research/candidates/2026-10-16-external-evidence/BT-OWKS-20261016-C3-C5-REVOCATION-GAP.json",

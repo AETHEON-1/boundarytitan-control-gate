@@ -31,3 +31,12 @@ jobs:
         run: npm run test:python
       - name: Verify repository state
         run: npm run verify:state
+      - name: Reproduce pinned Foundry package (synthetic only)
+        run: |
+          git fetch --no-tags origin 6619a885c9425930e3d1ebd8028391e67122a719
+          export_dir="$(mktemp -d)/foundry"
+          node research-edition/packaging/build-foundry.cjs "$export_dir"
+          cd "$export_dir"
+          node cli.cjs --test
+          node demo.cjs
+          python3 calibration.py
