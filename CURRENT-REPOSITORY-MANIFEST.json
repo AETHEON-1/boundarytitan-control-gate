@@ -1086,6 +1086,11 @@
       "sha256": "051cb9f5b3bb2a1da4d9f5f2b6adb6dfb2794fcc270a53e358138496a50ac935"
     },
     {
+      "path": "research/foundry/LICENSE",
+      "size_bytes": 1310,
+      "sha256": "eeb5a3b4c0dd5011ad300696b0dc928941b4e0114f80769c4040d93dcc2c073d"
+    },
+    {
       "path": "research/foundry/OSI-v0.10.md",
       "size_bytes": 1038,
       "sha256": "d584de9d41ca121ec393e8f22495629aa8bb555d5a32f56b0ddcd40a73f84db3"
@@ -1142,8 +1147,8 @@
     },
     {
       "path": "research/foundry/README.md",
-      "size_bytes": 2009,
-      "sha256": "31b3e301b23d998ca7f6d28cc5e7f65c6fe508a995d0b9be80e01ee5f09a2a2d"
+      "size_bytes": 4969,
+      "sha256": "612460ded996db37a969a21aa8f9d21143d91c70116fb2cf6866c563a1f3f390"
     },
     {
       "path": "research/foundry/SECOND-TRANCHE.md",

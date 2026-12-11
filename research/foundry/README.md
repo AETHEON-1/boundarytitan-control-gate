@@ -1,3 +1,44 @@
+# BoundaryTitan Foundry — start here
+
+35 computational instrument identifiers, local composition and a research CLI. These are experimental computational tools, not 35 independently trained models or certified controls.
+
+## Try it without installing npm packages
+
+Use Node.js 24 (the repository CI version). Review the code, then clone the public research branch:
+
+```sh
+git clone --branch research/foundry-calibration-v0.1 --single-branch https://github.com/AETHEON-1/boundarytitan-control-gate.git
+cd boundarytitan-control-gate
+node research/foundry/cli.cjs --test
+echo '{"command":"observe","input":{"id":1,"value":{"required":["source"],"supplied":[]}}}' | node research/foundry/cli.cjs
+```
+
+Expected: 59 authored CLI checks pass; the example reports the missing source and authority NONE. No API key, account, npm install or network request is needed for these CLI operations after checkout. Use synthetic data only. This is not a sandbox. Python 3.8+ standard-library calibration: `python research/foundry/calibration.py`.
+
+## Explore
+
+- [Unified instruments and example fixtures](unified.cjs)
+- [CLI and command contracts](cli.cjs)
+- [Open Source Index v0.14](OSI-v0.14.md)
+- [Dependency repair and remaining 19 moderate findings](DEPENDENCY-REPAIR-2026-12-11.md)
+- [Recorded successful CI for repaired parent](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/48730496100)
+- [Original calibration record and known classifier failure](#historical-calibration-record)
+- [Software license](LICENSE) — owner-approved MIT grant only for original Foundry software owned by the author; third-party code, data and research documentation are excluded from this grant and retain applicable terms.
+
+## The Dollar Test
+
+If this work helps solve a real problem, a voluntary $1 contribution is welcome. If not, keep your dollar. No payment required for licensed use or criticism. No verified payment destination is recorded here yet. Report useful results or failures through repository issues, including revision, command, synthetic input, observed outcome and limitations; never include credentials or confidential data. Payments are not endorsements or verification.
+
+## Evidence and boundaries
+
+The earlier Foundry head ddd4149903fe4d520d56796b148596d850132e91 had successful CI, as did its dependency-repair descendant a86302b472c40e08096eefaa7fa172dc32296f68. This documentation/license transition requires its own CI; no fresh runtime result or independent review is claimed. The dependency repair reduces reported entries from 24 to 19, not zero. The dependency-free CLI avoids installing the development stack; this is not a security guarantee. No runtime enforcement, deployment or independent certification is established.
+
+## Historical calibration record
+
+The original README is reproduced below unchanged as historical evidence. Its license-pending statements describe the original calibration, not the scoped grant above.
+
+---
+
 # BoundaryTitan Open Source Model Foundry — calibration v0.1
 
 Candidate development artifact; not an official release. CAN ⊬ MAY.
