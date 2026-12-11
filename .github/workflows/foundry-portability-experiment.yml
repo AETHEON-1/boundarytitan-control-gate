@@ -1,0 +1,65 @@
+name: bounded portability and native runner experiment
+on:
+  push:
+    branches: [research/foundry-calibration-v0.1]
+permissions:
+  contents: read
+jobs:
+  portable:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.22.1'
+      - name: Reconstruct exact tracked bytes without Git metadata
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/bt-export"
+          git archive --format=tar HEAD | tar -xf - -C "$RUNNER_TEMP/bt-export"
+          cd "$RUNNER_TEMP/bt-export"
+          node scripts/verify-repository-state.js --offline
+          node research/foundry/cli.cjs --test
+          node research/foundry/foundry-strict-ingress.cjs
+          node research/foundry/bt-ingress-replay.cjs
+  native-runner:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.22.1'
+      - name: Install isolated candidate dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/native-candidate"
+          cd "$RUNNER_TEMP/native-candidate"
+          npm init -y
+          npm install --save-exact --ignore-scripts typescript@5.9.3 expect@29.7.0 ajv@8.20.0 ajv-formats@3.0.1
+          npm ls --all --json > "$RUNNER_TEMP/native-tree.json"
+          node -e 'const p=require("./package-lock.json");console.log("NATIVE_LOCK "+JSON.stringify(p));console.log("NATIVE_PACKAGE_COUNT "+(Object.keys(p.packages).length-1))'
+          set +e
+          npm audit --json > "$RUNNER_TEMP/native-audit.json"
+          code=$?
+          set -e
+          echo "NATIVE_AUDIT_EXIT $code"
+          node -e 'const a=require(process.argv[1]);if(!a.metadata||!a.vulnerabilities)process.exit(2);console.log("NATIVE_AUDIT "+JSON.stringify(a))' "$RUNNER_TEMP/native-audit.json"
+      - name: Run unchanged test files with native runner
+        shell: bash
+        run: |
+          export NODE_PATH="$RUNNER_TEMP/native-candidate/node_modules"
+          node scripts/native-test-experiment.cjs 123
+      - name: Review inventory overlap screen
+        run: node scripts/review-overlap-screen.cjs

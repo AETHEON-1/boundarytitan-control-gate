@@ -21,6 +21,11 @@
       "sha256": "e6714156ceca913ca03c2235c80c76c735ebc9312279ad69ffb86457efd7670c"
     },
     {
+      "path": ".github/workflows/foundry-portability-experiment.yml",
+      "size_bytes": 2664,
+      "sha256": "cd3a6e64f178937d425b94ebd3e7c5b11c7e5ca1e6eba022ceafa42963a90dc0"
+    },
+    {
       "path": ".github/workflows/interaction-sensor.yml",
       "size_bytes": 1117,
       "sha256": "f859be9f8c74d04b4cd48ad36a6882f642681c3aa80dc1d2942ee731467be037"
@@ -1086,6 +1091,11 @@
       "sha256": "051cb9f5b3bb2a1da4d9f5f2b6adb6dfb2794fcc270a53e358138496a50ac935"
     },
     {
+      "path": "research/foundry/FIVE-LANE-DURABILITY-2026-12-11.md",
+      "size_bytes": 2054,
+      "sha256": "4b0a9351a7d713d5dc2e72b6471af71f389d10f83721f4a64ba0e1091e280c76"
+    },
+    {
       "path": "research/foundry/LICENSE",
       "size_bytes": 1310,
       "sha256": "eeb5a3b4c0dd5011ad300696b0dc928941b4e0114f80769c4040d93dcc2c073d"
@@ -1334,6 +1344,21 @@
       "path": "scripts/interaction_sensor.py",
       "size_bytes": 4039,
       "sha256": "150e09c976013126779980525e7c921ce843add6540f658a086ffb1037a4f311"
+    },
+    {
+      "path": "scripts/native-test-experiment.cjs",
+      "size_bytes": 1157,
+      "sha256": "adbadfde5173c2669333011a4d706821e51159fcfc128cb02f71ebc9568378b6"
+    },
+    {
+      "path": "scripts/native-test-hook.cjs",
+      "size_bytes": 1000,
+      "sha256": "f1d70146072980377f018f902dc6517bf888cb0dae08f2e78a565f26fbe2ecd1"
+    },
+    {
+      "path": "scripts/review-overlap-screen.cjs",
+      "size_bytes": 1642,
+      "sha256": "178c631d5eb2836bd289d88209e3cb53b157e0cb0c8f09ead9ae6c5636c3cf44"
     },
     {
       "path": "scripts/verify-repository-state.js",
