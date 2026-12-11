@@ -6,24 +6,9 @@
   "deployment_authority": false,
   "files": [
     {
-      "path": ".github/CODEOWNERS",
-      "size_bytes": 88,
-      "sha256": "c989251892698f69de8bb65a545877f302d5acb4d0e051752b5caebcdb8ad92b"
-    },
-    {
-      "path": ".github/ISSUE_TEMPLATE/cross-disciplinary-challenge.yml",
-      "size_bytes": 4592,
-      "sha256": "19d055fcb7a7d1db0d79e1d250e716d979015be714a5c563c8d2e3ec08f9eb10"
-    },
-    {
-      "path": ".github/dependabot.yml",
-      "size_bytes": 193,
-      "sha256": "e6714156ceca913ca03c2235c80c76c735ebc9312279ad69ffb86457efd7670c"
-    },
-    {
-      "path": ".github/workflows/interaction-sensor.yml",
-      "size_bytes": 1117,
-      "sha256": "f859be9f8c74d04b4cd48ad36a6882f642681c3aa80dc1d2942ee731467be037"
+      "path": ".gitignore",
+      "size_bytes": 68,
+      "sha256": "7b97761fd5ed4a32a0c6dc2c29804f087699e9f1baea2f0121f6464f299154f0"
     },
     {
       "path": ".github/workflows/verify.yml",
@@ -31,9 +16,24 @@
       "sha256": "d091f207da5e57248e33d6f38f16d8025e715440de3b67d4a5740be6261d8035"
     },
     {
-      "path": ".gitignore",
-      "size_bytes": 68,
-      "sha256": "7b97761fd5ed4a32a0c6dc2c29804f087699e9f1baea2f0121f6464f299154f0"
+      "path": ".github/workflows/interaction-sensor.yml",
+      "size_bytes": 1117,
+      "sha256": "f859be9f8c74d04b4cd48ad36a6882f642681c3aa80dc1d2942ee731467be037"
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "size_bytes": 193,
+      "sha256": "e6714156ceca913ca03c2235c80c76c735ebc9312279ad69ffb86457efd7670c"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/cross-disciplinary-challenge.yml",
+      "size_bytes": 4592,
+      "sha256": "19d055fcb7a7d1db0d79e1d250e716d979015be714a5c563c8d2e3ec08f9eb10"
+    },
+    {
+      "path": ".github/CODEOWNERS",
+      "size_bytes": 88,
+      "sha256": "c989251892698f69de8bb65a545877f302d5acb4d0e051752b5caebcdb8ad92b"
     },
     {
       "path": "00-CONTROL-SURFACE-SWEEP-STATUS.md",
@@ -1709,6 +1709,31 @@
       "path": "workshops/fr001/specialist-matrix.md",
       "size_bytes": 3544,
       "sha256": "04af76ac35aa8dae99fc58ded97fd6d0846278abc7fda8fdf6a7d30eb27d7ffe"
+    },
+    {
+      "path": "evidence/translation-boundary/README.md",
+      "size_bytes": 3354,
+      "sha256": "9f2c568e712c99f72cab5e4e6276c141efaf2a09b9c536d8a933bce10453a399"
+    },
+    {
+      "path": "src/tests/translation-boundary-authenticated.test.ts",
+      "size_bytes": 1996,
+      "sha256": "22ba1bae0f508a2989b2b530f7cbcbeef8b3ae46bac916cde2d7b2ca52b51b0a"
+    },
+    {
+      "path": "evidence/translation-boundary/bt_cross_language_audit.zip.br",
+      "size_bytes": 19270,
+      "sha256": "013a43cb3abbf330c79127ac623e8bc0ed8e9d27ee9b21e3191245e687d16c10"
+    },
+    {
+      "path": "challenges/BT-TRANSLATION-BOUNDARY-001.md",
+      "size_bytes": 3547,
+      "sha256": "c24f0916804fe55eb5442ddcbf7e12e1c1e4b6517b34c7cc4a1bc71a6aa091f4"
+    },
+    {
+      "path": "src/tests/translation-boundary.test.ts",
+      "size_bytes": 1801,
+      "sha256": "42d2098667b280d80a8cafcde00b1933e02cccfe24af28eaf945d9dd41ca4d92"
     }
   ]
 }
