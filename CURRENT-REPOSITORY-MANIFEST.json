@@ -507,8 +507,8 @@
     },
     {
       "path": "REPO-INDEX.md",
-      "size_bytes": 10265,
-      "sha256": "a26ac65213019bac6dd84ea31b45b98fbf04c843b3edf78534d76d8966b39e8d"
+      "size_bytes": 10605,
+      "sha256": "7fd066a27f80d32e52fc0695f349ed7e7a907db82963f5b53924736fd93291a3"
     },
     {
       "path": "REVIEW-SURFACE-BOUNDARY.md",
@@ -1159,6 +1159,16 @@
       "path": "research/foundry/REPOSITORY-RECONSTRUCTION-2026-12-11.md",
       "size_bytes": 1310,
       "sha256": "14777eb588e6bcc34428d3c1347c3a925998dd0991864bfb1ad0c4888763e3c1"
+    },
+    {
+      "path": "research/foundry/REVIEW-INVENTORY-2026-12-11.json",
+      "size_bytes": 57290,
+      "sha256": "6e56a63a980b3f1d7140c1ee9741309e641c54e0708abd6aa3ae61aa3d1b6263"
+    },
+    {
+      "path": "research/foundry/REVIEW-INVENTORY-2026-12-11.md",
+      "size_bytes": 1899,
+      "sha256": "c921499b6f3b39e5d6c90e8d147df951267fc6ab593dae262b877999ee8675a0"
     },
     {
       "path": "research/foundry/SECOND-TRANCHE.md",

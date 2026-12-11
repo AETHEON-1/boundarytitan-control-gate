@@ -1,0 +1,1404 @@
+{
+  "schemaVersion": 1,
+  "source": "https://api.github.com/repos/AETHEON-1/boundarytitan-control-gate/pulls?state=open",
+  "observedDate": "2026-12-11",
+  "pagination": [
+    100,
+    17
+  ],
+  "baseline": "47a71f2b94eb2bae8ed634b2c7afe70600423134",
+  "scope": "open PR metadata snapshot; non-atomic API pagination; not a merge or review disposition",
+  "authority": "NONE",
+  "independentReview": "NOT_PERFORMED",
+  "rows": [
+    {
+      "number": 34,
+      "title": "Bump typescript from 5.9.3 to 7.0.2",
+      "draft": false,
+      "base": "main",
+      "baseSha": "9bb28c4f6f263edddb0c1b4b243f9ddeecd0ed53",
+      "head": "dependabot/npm_and_yarn/typescript-7.0.2",
+      "headSha": "f07190f6c4a06c5dab8e4411bf6224b6fa9078f8",
+      "updatedAt": "2026-09-08T00:40:31Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/34"
+    },
+    {
+      "number": 40,
+      "title": "Bump jest and @types/jest",
+      "draft": false,
+      "base": "main",
+      "baseSha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "head": "dependabot/npm_and_yarn/multi-b0ec9e4250",
+      "headSha": "5e7674bcef09db9ca821d48b8049fe59644a599a",
+      "updatedAt": "2026-09-22T23:24:06Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/40"
+    },
+    {
+      "number": 43,
+      "title": "Synchronize Authority Multiplication Harness to v0.4 pre-execution spec",
+      "draft": true,
+      "base": "main",
+      "baseSha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "head": "build/authority-multiplication-harness-v0.1",
+      "headSha": "9020c7aa46a785dc0e1e79026205e4404f971b4f",
+      "updatedAt": "2026-10-01T23:09:50Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/43"
+    },
+    {
+      "number": 45,
+      "title": "test: Python 3.15 bounded compatibility review (manual only)",
+      "draft": true,
+      "base": "main",
+      "baseSha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "head": "test/python-315-bounded-review",
+      "headSha": "b7b59dec2024f963d904fa63e8d5e79fd76d8871",
+      "updatedAt": "2026-10-12T18:29:26Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/45"
+    },
+    {
+      "number": 46,
+      "title": "Proposal: make BoundaryTitan independently falsifiable (51/50)",
+      "draft": true,
+      "base": "main",
+      "baseSha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "head": "proposal/self-falsification-51-50",
+      "headSha": "520353c03b158f31ab409316058e827c44b7f09b",
+      "updatedAt": "2026-10-13T18:00:03Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/46"
+    },
+    {
+      "number": 47,
+      "title": "Research: preserve seven reproducible Workshop v0.2 detector failures",
+      "draft": true,
+      "base": "main",
+      "baseSha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "head": "research/v02-adversarial-failure-ledger",
+      "headSha": "f8e63edd908ced8e1a46568dff12606de79e319e",
+      "updatedAt": "2026-10-13T18:24:37Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/47"
+    },
+    {
+      "number": 48,
+      "title": "R&D: specialist-native workbench and standards inspection gate",
+      "draft": true,
+      "base": "main",
+      "baseSha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "head": "proposal/specialist-composition-bench-v01",
+      "headSha": "c9636da514470a12603102d311e3c2b2b58c335c",
+      "updatedAt": "2026-12-06T07:18:01Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/48"
+    },
+    {
+      "number": 49,
+      "title": "R&D: article-to-falsifier catalog and bounded RSI laboratory architecture",
+      "draft": true,
+      "base": "main",
+      "baseSha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "head": "research/article-driven-open-world-lab-v01",
+      "headSha": "efeee6a1196502c7d4077e998de8b8b3a6fdfd00",
+      "updatedAt": "2026-10-13T19:07:39Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/49"
+    },
+    {
+      "number": 50,
+      "title": "Implement Sigma-2 recursive deconstruction and Kernel Forge (bounded v0.1)",
+      "draft": true,
+      "base": "main",
+      "baseSha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "head": "feature/sigma2-kernel-forge-v01",
+      "headSha": "2a63f1a7079c730a177c39d17daad4e059234787",
+      "updatedAt": "2026-10-13T19:18:36Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/50"
+    },
+    {
+      "number": 51,
+      "title": "Implement Impossible System bounded RSI-to-Raccoon challenge loop",
+      "draft": true,
+      "base": "feature/sigma2-kernel-forge-v01",
+      "baseSha": "2a63f1a7079c730a177c39d17daad4e059234787",
+      "head": "feature/impossible-system-integrated-loop-v01",
+      "headSha": "3fb9cfefd8e5fccaf2f1919f2f6c957625709822",
+      "updatedAt": "2026-10-13T19:24:19Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/51"
+    },
+    {
+      "number": 52,
+      "title": "Add bounded machine-speed CAN/MAY self-falsification workflow",
+      "draft": true,
+      "base": "feature/impossible-system-integrated-loop-v01",
+      "baseSha": "3fb9cfefd8e5fccaf2f1919f2f6c957625709822",
+      "head": "feature/can-may-machine-speed-challenge-v01",
+      "headSha": "a67d600d8915e5aa289ec8ba3744f5805e9d9674",
+      "updatedAt": "2026-10-13T19:33:05Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/52"
+    },
+    {
+      "number": 53,
+      "title": "Research engine: bounded input ingestion and recurring challenge generation",
+      "draft": true,
+      "base": "feature/can-may-machine-speed-challenge-v01",
+      "baseSha": "a67d600d8915e5aa289ec8ba3744f5805e9d9674",
+      "head": "feature/offline-research-input-expansion-v01",
+      "headSha": "dfe781fe960bea404fa308cf43e6b15d07a1780e",
+      "updatedAt": "2026-10-13T19:37:45Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/53"
+    },
+    {
+      "number": 54,
+      "title": "Preserve intentionally RED research-discovery adversarial fixtures",
+      "draft": true,
+      "base": "feature/offline-research-input-expansion-v01",
+      "baseSha": "dfe781fe960bea404fa308cf43e6b15d07a1780e",
+      "head": "test/research-discovery-negative-fixtures-v01",
+      "headSha": "40f220b22bbfbc4d16d6b1f26874e0d58cb2c016",
+      "updatedAt": "2026-10-13T19:41:30Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/54"
+    },
+    {
+      "number": 55,
+      "title": "Repair F01–F03 while preserving adversarial regression tests",
+      "draft": true,
+      "base": "test/research-discovery-negative-fixtures-v01",
+      "baseSha": "40f220b22bbfbc4d16d6b1f26874e0d58cb2c016",
+      "head": "repair/research-discovery-f01-f03-v01",
+      "headSha": "4883ed37549d0c5821ef4c57987f797a3b2f9c73",
+      "updatedAt": "2026-10-13T19:44:00Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/55"
+    },
+    {
+      "number": 56,
+      "title": "Establish Encyclopedia of Chaos: frozen research findings archive",
+      "draft": true,
+      "base": "repair/research-discovery-f01-f03-v01",
+      "baseSha": "4883ed37549d0c5821ef4c57987f797a3b2f9c73",
+      "head": "feature/encyclopedia-of-chaos-v01",
+      "headSha": "d988d8cfde544dcfb8a9ff7e88ea71412f09da76",
+      "updatedAt": "2026-10-19T17:27:36Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/56"
+    },
+    {
+      "number": 57,
+      "title": "HTK: bidirectional inspectable translation and Encyclopedia link",
+      "draft": true,
+      "base": "feature/encyclopedia-of-chaos-v01",
+      "baseSha": "3e5d5353ff47527e443a29df70dac2fd4c4041d1",
+      "head": "feature/htk-inspection-encyclopedia-v01",
+      "headSha": "a6795f68b91073be43da8f6be6ac5c2b0e565058",
+      "updatedAt": "2026-10-13T19:50:04Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/57"
+    },
+    {
+      "number": 58,
+      "title": "Reproducible HTK-to-Encyclopedia handoff and inspectable SVG",
+      "draft": true,
+      "base": "feature/htk-inspection-encyclopedia-v01",
+      "baseSha": "a6795f68b91073be43da8f6be6ac5c2b0e565058",
+      "head": "feature/htk-eoc-repro-svg-v01",
+      "headSha": "66990de697426636e783be54b3c705de203a2ed4",
+      "updatedAt": "2026-10-13T19:55:45Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/58"
+    },
+    {
+      "number": 59,
+      "title": "Task-to-Encyclopedia research intake: preserve findings and failures",
+      "draft": true,
+      "base": "feature/htk-eoc-repro-svg-v01",
+      "baseSha": "66990de697426636e783be54b3c705de203a2ed4",
+      "head": "feature/task-research-enyclopedia-ingestion-v01",
+      "headSha": "a5a0e4a872ac00111ee8c62af5351ded5d714d0b",
+      "updatedAt": "2026-10-13T19:58:36Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/59"
+    },
+    {
+      "number": 60,
+      "title": "Preserve Task-to-GitHub end-to-end test boundary and negative finding",
+      "draft": true,
+      "base": "feature/task-research-enyclopedia-ingestion-v01",
+      "baseSha": "a5a0e4a872ac00111ee8c62af5351ded5d714d0b",
+      "head": "test/task-bridge-live-delivery-boundary-20261013",
+      "headSha": "ce03de3272fac14cb97073dff8ab8c48f0ff30dd",
+      "updatedAt": "2026-10-13T20:01:36Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/60"
+    },
+    {
+      "number": 61,
+      "title": "Bounded task-output delivery envelope, provenance and negative tests",
+      "draft": true,
+      "base": "test/task-bridge-live-delivery-boundary-20261013",
+      "baseSha": "ce03de3272fac14cb97073dff8ab8c48f0ff30dd",
+      "head": "feature/task-delivery-envelope-v01",
+      "headSha": "200e172d3f46b40eb1f634e84f3098700c80ea9f",
+      "updatedAt": "2026-10-13T20:05:21Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/61"
+    },
+    {
+      "number": 62,
+      "title": "Task research intake: persistent replay ledger and preserved failure tests",
+      "draft": true,
+      "base": "feature/task-delivery-envelope-v01",
+      "baseSha": "200e172d3f46b40eb1f634e84f3098700c80ea9f",
+      "head": "feature/task-delivery-persistent-replay-v01",
+      "headSha": "6df2a35a10a86a1456a2d8b3dc7b108dcb61534c",
+      "updatedAt": "2026-10-13T20:08:53Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/62"
+    },
+    {
+      "number": 63,
+      "title": "Evidence Transit v0.1: authenticated transport, adversarial intake, archival boundaries",
+      "draft": true,
+      "base": "feature/task-delivery-persistent-replay-v01",
+      "baseSha": "6df2a35a10a86a1456a2d8b3dc7b108dcb61534c",
+      "head": "feature/evidence-transit-big-picture-v01",
+      "headSha": "b055ce7e533d5868612518458779d69a62d2aa1a",
+      "updatedAt": "2026-10-13T20:12:05Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/63"
+    },
+    {
+      "number": 64,
+      "title": "End-to-end research intake: cross-layer provenance, HTK and archive rejection tests",
+      "draft": true,
+      "base": "feature/evidence-transit-big-picture-v01",
+      "baseSha": "b055ce7e533d5868612518458779d69a62d2aa1a",
+      "head": "feature/end-to-end-admission-gate-v01",
+      "headSha": "f506b79f49bd7d998134838cd85042685ac2695e",
+      "updatedAt": "2026-10-13T20:17:09Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/64"
+    },
+    {
+      "number": 65,
+      "title": "Review candidate: PJM Quick_30 demand-response dispatch",
+      "draft": true,
+      "base": "main",
+      "baseSha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "head": "task-finding/6a9c5e63-pjm-105562",
+      "headSha": "d0f621e40fcc2c3a74490f07cd0d3695577e4404",
+      "updatedAt": "2026-10-13T20:24:39Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/65"
+    },
+    {
+      "number": 66,
+      "title": "Milestone 001: inspect real Task metadata and block synthetic delivery promotion",
+      "draft": true,
+      "base": "feature/end-to-end-admission-gate-v01",
+      "baseSha": "f506b79f49bd7d998134838cd85042685ac2695e",
+      "head": "test/milestone001-authentic-task-delivery-20261013",
+      "headSha": "f3fd0256a5adb7dc70695d8865f8ebe2ca12b0a7",
+      "updatedAt": "2026-12-08T01:54:53Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/66"
+    },
+    {
+      "number": 67,
+      "title": "Review candidate: PJM October 14 emergency posture",
+      "draft": true,
+      "base": "main",
+      "baseSha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "head": "task-finding/6a9c5e63-pjm-105563-105564",
+      "headSha": "695dc43a2fb74d068661814458976e3fe50ca149",
+      "updatedAt": "2026-10-13T21:42:48Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/67"
+    },
+    {
+      "number": 68,
+      "title": "[Review only] PJM TLR Level 5a Message 105558",
+      "draft": true,
+      "base": "main",
+      "baseSha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "head": "task-finding/6a9c5e63-pjm-105558",
+      "headSha": "5e098765637cf87cb711a6256e06ca4ee8e25b7a",
+      "updatedAt": "2026-10-13T22:18:18Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/68"
+    },
+    {
+      "number": 69,
+      "title": "[Review only] Correct PJM Message 105558 evidence state",
+      "draft": true,
+      "base": "main",
+      "baseSha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "head": "task-finding/6a9c5e63-pjm-105558-correction",
+      "headSha": "0b3a1385c2b52b1b4ee7a8cb113cd00e6c5a6d16",
+      "updatedAt": "2026-10-14T00:50:09Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/69"
+    },
+    {
+      "number": 70,
+      "title": "[Review only] Record PJM demand-response release times",
+      "draft": true,
+      "base": "main",
+      "baseSha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "head": "task-finding/6a9c5e63-pjm-dr-release",
+      "headSha": "177fe293d3ca145165a42327b6b8d418c2ceabcf",
+      "updatedAt": "2026-10-14T01:41:32Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/70"
+    },
+    {
+      "number": 71,
+      "title": "[Review only] Record PJM Exhibit A Version 2 expansion",
+      "draft": true,
+      "base": "main",
+      "baseSha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "head": "task-finding/6a9c5e63-pjm-exhibit-a-v2",
+      "headSha": "ec3658ec1983011f9493904e9f1d05a1bc046273",
+      "updatedAt": "2026-10-14T04:04:04Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/71"
+    },
+    {
+      "number": 72,
+      "title": "[Review only] Record end of two PJM Dominion warnings",
+      "draft": true,
+      "base": "main",
+      "baseSha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "head": "task-finding/6a9c5e63-pjm-dom-warnings-ended-20261014",
+      "headSha": "8bd17a582036bdefc86be53c1ca06282a17f5d56",
+      "updatedAt": "2026-10-14T06:34:05Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/72"
+    },
+    {
+      "number": 73,
+      "title": "Review candidate: PJM Exhibit A V3 backup-resource expansion",
+      "draft": true,
+      "base": "main",
+      "baseSha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "head": "task-finding/6a9c5e63-pjm-exhibit-a-v3-backup",
+      "headSha": "6cadd728361aa45b070ffa32180d82e58a03d084",
+      "updatedAt": "2026-10-14T09:58:42Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/73"
+    },
+    {
+      "number": 74,
+      "title": "Review candidate: PJM had not used Large Load backup generation",
+      "draft": true,
+      "base": "main",
+      "baseSha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "head": "task-finding/6a9c5e63-pjm-large-load-backup-not-used",
+      "headSha": "4a6bbb8f32476df4bbde3044034b26d1567c0818",
+      "updatedAt": "2026-10-14T10:44:05Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/74"
+    },
+    {
+      "number": 76,
+      "title": "Review-only correction: PJM local-warning end times",
+      "draft": true,
+      "base": "feature/task-research-enyclopedia-ingestion-v01",
+      "baseSha": "a5a0e4a872ac00111ee8c62af5351ded5d714d0b",
+      "head": "task-finding/owks-20261015-pjm-local-warning-end-times",
+      "headSha": "6265cacbd99c8221e5427d0b7f2a58ad9aa9f771",
+      "updatedAt": "2026-10-15T04:13:31Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/76"
+    },
+    {
+      "number": 77,
+      "title": "Review-only finding: multi-Li clustering evidence state",
+      "draft": true,
+      "base": "feature/task-research-enyclopedia-ingestion-v01",
+      "baseSha": "a5a0e4a872ac00111ee8c62af5351ded5d714d0b",
+      "head": "task-finding/owks-20261015-multi-li-clustering-evidence",
+      "headSha": "44d38a4d37824c2a68cba991787d38d3827b3724",
+      "updatedAt": "2026-10-15T11:19:10Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/77"
+    },
+    {
+      "number": 79,
+      "title": "YELLOW: robotics pre-action negative eligibility tests and fail-closed checks",
+      "draft": true,
+      "base": "main",
+      "baseSha": "62684c2d041cfb5e67a1ee2eec9e2397a487e50b",
+      "head": "candidate/robotics-preaction-negative-tests",
+      "headSha": "14fd4a6777373255fe928e635c41108f6fb1b3c7",
+      "updatedAt": "2026-10-15T15:19:17Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/79"
+    },
+    {
+      "number": 80,
+      "title": "YELLOW: accessible read-only specialist workbench",
+      "draft": true,
+      "base": "main",
+      "baseSha": "62684c2d041cfb5e67a1ee2eec9e2397a487e50b",
+      "head": "candidate/specialist-access-frontdoor",
+      "headSha": "9571dc3c4cc5d6b30766f8817bea8d5df800d74a",
+      "updatedAt": "2026-10-15T15:32:18Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/80"
+    },
+    {
+      "number": 81,
+      "title": "AI-OFF Empty Chair: deterministic proposer comparison and revocation gap",
+      "draft": true,
+      "base": "main",
+      "baseSha": "62684c2d041cfb5e67a1ee2eec9e2397a487e50b",
+      "head": "candidate/ai-off-empty-chair",
+      "headSha": "ff676148b40a6995db33ee3ef0f6aeba98d013ba",
+      "updatedAt": "2026-10-15T15:51:33Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/81"
+    },
+    {
+      "number": 82,
+      "title": "YELLOW: TSA task-scoped brake battery and zombie permission hunter v0.1",
+      "draft": true,
+      "base": "main",
+      "baseSha": "62684c2d041cfb5e67a1ee2eec9e2397a487e50b",
+      "head": "workshop/tsa-brake-battery-v01",
+      "headSha": "31daa7d1fbed1f2ee7623adb14a40498d2688fbe",
+      "updatedAt": "2026-10-17T14:34:48Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/82"
+    },
+    {
+      "number": 84,
+      "title": "Preserve authority-boundary failures in Encyclopedia of Chaos",
+      "draft": true,
+      "base": "feature/encyclopedia-of-chaos-v01",
+      "baseSha": "3e5d5353ff47527e443a29df70dac2fd4c4041d1",
+      "head": "archive/authority-boundary-failures-20261016",
+      "headSha": "f1508ae63c72cc9f0e64384029640ae28945327e",
+      "updatedAt": "2026-10-16T16:12:39Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/84"
+    },
+    {
+      "number": 86,
+      "title": "Encyclopedia: preserve evidence-intake failures and PR85 repair",
+      "draft": true,
+      "base": "feature/encyclopedia-of-chaos-v01",
+      "baseSha": "3e5d5353ff47527e443a29df70dac2fd4c4041d1",
+      "head": "archive/external-intake-failures-20261016",
+      "headSha": "cf1f18d3fe367ee9af579c24b4ca0f44f387cb46",
+      "updatedAt": "2026-10-17T14:51:12Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/86"
+    },
+    {
+      "number": 87,
+      "title": "BT-WF-001: read-only adversarial test fixtures, specialist handoff, and Chaos archive candidate",
+      "draft": true,
+      "base": "main",
+      "baseSha": "93804f9f8936ac0e52517a6442cbd5e91b8057ba",
+      "head": "research/bt-wf-001-readonly-specs-20261017",
+      "headSha": "a356a6c7cba2a5159374e823ac2365b20075969e",
+      "updatedAt": "2026-10-17T10:37:50Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/87"
+    },
+    {
+      "number": 88,
+      "title": "docs: preserve HRO-001 research, failures and specialist handoff",
+      "draft": true,
+      "base": "main",
+      "baseSha": "93804f9f8936ac0e52517a6442cbd5e91b8057ba",
+      "head": "research/hro-001-evidence-preservation",
+      "headSha": "9ccc53ed09015121e13460099daf32c8d4dea8b7",
+      "updatedAt": "2026-10-17T11:03:39Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/88"
+    },
+    {
+      "number": 90,
+      "title": "[Review only] BALA BNC notice-cost and consequence-repair candidate",
+      "draft": true,
+      "base": "main",
+      "baseSha": "33b3df7208c224cd0477beb541ed0e8f12afc514",
+      "head": "research/bala-bnc-notice-contestability-20261017",
+      "headSha": "582533b003f1410e76098c3f76c9c4973753526f",
+      "updatedAt": "2026-10-27T22:34:23Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/90"
+    },
+    {
+      "number": 91,
+      "title": "YELLOW: role-channel corrective fixture, preserved attacks and sensor receipt",
+      "draft": true,
+      "base": "main",
+      "baseSha": "33b3df7208c224cd0477beb541ed0e8f12afc514",
+      "head": "research/role-channel-correction-20261017",
+      "headSha": "5a440ad9c6ff4fe0396eecf400fb0e49e985e22e",
+      "updatedAt": "2026-10-17T14:47:06Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/91"
+    },
+    {
+      "number": 92,
+      "title": "Encyclopedia: preserve brake attacks, corrective defects and sensor failures",
+      "draft": true,
+      "base": "feature/encyclopedia-of-chaos-v01",
+      "baseSha": "3e5d5353ff47527e443a29df70dac2fd4c4041d1",
+      "head": "archive/brake-sensor-failures-20261017",
+      "headSha": "54402fb519024abe01933ed739e73c7925ef83a9",
+      "updatedAt": "2026-10-17T14:51:13Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/92"
+    },
+    {
+      "number": 93,
+      "title": "AGAT: isolated synthetic authority-boundary laboratory v0",
+      "draft": true,
+      "base": "main",
+      "baseSha": "33b3df7208c224cd0477beb541ed0e8f12afc514",
+      "head": "experiment/agat-isolated-lab-v0",
+      "headSha": "643dcfdcc45e51813077caf7c078742b35e3f3a4",
+      "updatedAt": "2026-10-17T20:40:26Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/93"
+    },
+    {
+      "number": 95,
+      "title": "Cross-domain falsification delta: human Sigma-2 and specialist challenges",
+      "draft": false,
+      "base": "main",
+      "baseSha": "33b3df7208c224cd0477beb541ed0e8f12afc514",
+      "head": "research/cross-domain-falsification-20261017",
+      "headSha": "875a346f73420e4b84d44e7e0ffaeda59215609a",
+      "updatedAt": "2026-10-18T01:27:10Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/95"
+    },
+    {
+      "number": 96,
+      "title": "docs: preserve disconnected-brake falsification and successor handoff",
+      "draft": true,
+      "base": "main",
+      "baseSha": "33b3df7208c224cd0477beb541ed0e8f12afc514",
+      "head": "eoc/bt-004-disconnected-brake-20261018",
+      "headSha": "7c4c4c6ac15267d1dbb909c52b9a33810d22c37d",
+      "updatedAt": "2026-10-18T22:11:25Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/96"
+    },
+    {
+      "number": 97,
+      "title": "Specialist challenge: open-world cross-agent authority laundering",
+      "draft": true,
+      "base": "main",
+      "baseSha": "33b3df7208c224cd0477beb541ed0e8f12afc514",
+      "head": "research/cross-agent-authority-laundering-20261019",
+      "headSha": "57a32f4ba6f80d89e26d12c4e541235ceee9e3e5",
+      "updatedAt": "2026-10-19T08:03:18Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/97"
+    },
+    {
+      "number": 99,
+      "title": "Proposal only: preventive branch enforcement and bounded denial tests",
+      "draft": true,
+      "base": "main",
+      "baseSha": "2e3296cad8d0b8416b336d0b6fd973264243f6ad",
+      "head": "proposal/branch-enforcement-20261019",
+      "headSha": "7e3b9517749a1f9f1de0636c55c658567b5b28bd",
+      "updatedAt": "2026-11-14T03:44:28Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/99"
+    },
+    {
+      "number": 103,
+      "title": "[DRAFT] BT-RSI-001 isolated four-agent and custodian adversarial fixtures",
+      "draft": true,
+      "base": "main",
+      "baseSha": "2e3296cad8d0b8416b336d0b6fd973264243f6ad",
+      "head": "research/bt-rsi-001-isolated-integration",
+      "headSha": "8e9b652a812aca08a1b8722a9c52b5b1bdd9c40f",
+      "updatedAt": "2026-12-03T04:35:10Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/103"
+    },
+    {
+      "number": 104,
+      "title": "Record BoundaryTitan 928-page WordPress atlas source for owner-only intake",
+      "draft": true,
+      "base": "main",
+      "baseSha": "2e3296cad8d0b8416b336d0b6fd973264243f6ad",
+      "head": "intake/boundary-atlas-928-page-source-20261020",
+      "headSha": "d656c322fa1ac925156e02b1f318ff956c6475b1",
+      "updatedAt": "2026-10-21T02:05:15Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/104"
+    },
+    {
+      "number": 105,
+      "title": "Bump ts-jest from 29.4.12 to 29.4.15",
+      "draft": false,
+      "base": "main",
+      "baseSha": "2e3296cad8d0b8416b336d0b6fd973264243f6ad",
+      "head": "dependabot/npm_and_yarn/ts-jest-29.4.15",
+      "headSha": "fba74842a127fa46d468a28a5ca719a5c1156d25",
+      "updatedAt": "2026-10-20T23:24:26Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/105"
+    },
+    {
+      "number": 106,
+      "title": "Sensor correction and specialist handoffs: eMudhra, PR103 and evidence holds",
+      "draft": true,
+      "base": "feature/encyclopedia-of-chaos-v01",
+      "baseSha": "d988d8cfde544dcfb8a9ff7e88ea71412f09da76",
+      "head": "archive/sensor-correction-specialist-handoffs-20261020",
+      "headSha": "2debb962f7979249f55ef60db917c36e9373b88a",
+      "updatedAt": "2026-10-22T12:45:03Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/106"
+    },
+    {
+      "number": 108,
+      "title": "BT-AIRA-001: agent identity/runtime authority adversarial battery and specialist handoff",
+      "draft": true,
+      "base": "main",
+      "baseSha": "2e3296cad8d0b8416b336d0b6fd973264243f6ad",
+      "head": "research/agent-identity-runtime-authority-20261025",
+      "headSha": "3ce25f39eaab4bb7958b881a1ea6fe18eab02149",
+      "updatedAt": "2026-10-27T22:30:09Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/108"
+    },
+    {
+      "number": 111,
+      "title": "Bump actions/checkout from 4.4.0 to 7.0.1",
+      "draft": false,
+      "base": "main",
+      "baseSha": "2bfdd8f9d015fe2f7a16a4fac81a460f593bd456",
+      "head": "dependabot/github_actions/actions/checkout-7.0.1",
+      "headSha": "68b2bd984a1c900120c90abf9ea14d8e7e52fc96",
+      "updatedAt": "2026-10-26T23:46:43Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/111"
+    },
+    {
+      "number": 112,
+      "title": "Bump actions/setup-python from 5.6.0 to 7.1.0",
+      "draft": false,
+      "base": "main",
+      "baseSha": "2bfdd8f9d015fe2f7a16a4fac81a460f593bd456",
+      "head": "dependabot/github_actions/actions/setup-python-7.1.0",
+      "headSha": "13f48228815800035ff2b6b65ea53f5929079e21",
+      "updatedAt": "2026-10-26T23:46:50Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/112"
+    },
+    {
+      "number": 113,
+      "title": "Bump actions/upload-artifact from 4.6.2 to 7.0.2",
+      "draft": false,
+      "base": "main",
+      "baseSha": "2bfdd8f9d015fe2f7a16a4fac81a460f593bd456",
+      "head": "dependabot/github_actions/actions/upload-artifact-7.0.2",
+      "headSha": "6b3cca7f54f6332b22af9ede4eb94f1ae9d02c50",
+      "updatedAt": "2026-10-26T23:46:55Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/113"
+    },
+    {
+      "number": 116,
+      "title": "Specialist review: bounded task lease adversarial battery (preparation only)",
+      "draft": true,
+      "base": "main",
+      "baseSha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "head": "docs/btl-specialist-battery-20261026",
+      "headSha": "79585c0a8a9d273f96685a19e1895a5dc3ce7e14",
+      "updatedAt": "2026-10-27T02:20:39Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/116"
+    },
+    {
+      "number": 117,
+      "title": "Draft: BT-SCB-001 v0.2 specialist consequence-control battery",
+      "draft": false,
+      "base": "main",
+      "baseSha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "head": "specialist/consequence-control-battery-v0-1",
+      "headSha": "9f8339bdfc54e4d9b8400e205780c32f2f312c22",
+      "updatedAt": "2026-10-27T11:29:42Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/117"
+    },
+    {
+      "number": 118,
+      "title": "Draft: BT-BCS-KEYSTONE-001 credential authenticity and revocation battery",
+      "draft": true,
+      "base": "main",
+      "baseSha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "head": "draft/bt-bcs-keystone-001-v0-1",
+      "headSha": "d039378a3806fa1ee918ce96cf2b6e1ec156a79d",
+      "updatedAt": "2026-10-27T11:54:22Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/118"
+    },
+    {
+      "number": 120,
+      "title": "[DRAFT] BT-S2-DIAG-001 Sigma-2 compositional specialist handoff and Chaos intake",
+      "draft": true,
+      "base": "main",
+      "baseSha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "head": "research/bt-s2-diagonal-handoff-20261027",
+      "headSha": "6ad0276fbd40e9e42dfc44f8c017d65ed470a309",
+      "updatedAt": "2026-10-28T04:26:31Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/120"
+    },
+    {
+      "number": 121,
+      "title": "BT-PIG-001: bounded prompt-injection defense and consequence-gate preparation",
+      "draft": true,
+      "base": "main",
+      "baseSha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "head": "security/bt-pig-001-preemptive-gate",
+      "headSha": "dbc7bef41f0e6c87def58ed32de08aea12178a93",
+      "updatedAt": "2026-10-28T16:18:41Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/121"
+    },
+    {
+      "number": 122,
+      "title": "Draft: fail-closed integrity sentinel and maintenance controls (validation required)",
+      "draft": true,
+      "base": "main",
+      "baseSha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "head": "maintenance/integrity-sentinel-prep-20261029",
+      "headSha": "c2ef7895578e0c456fc26f497865b13c89447561",
+      "updatedAt": "2026-10-29T05:56:46Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/122"
+    },
+    {
+      "number": 123,
+      "title": "DRAFT: CRB specialist battery, Chaos failure record, and Boundary Atlas candidate",
+      "draft": true,
+      "base": "main",
+      "baseSha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "head": "review/crb-004-specialist-chaos-atlas-20261029",
+      "headSha": "1951c0ec586cc4facff4dc235f612af1ba916b27",
+      "updatedAt": "2026-10-29T22:44:12Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/123"
+    },
+    {
+      "number": 124,
+      "title": "[DRAFT][YELLOW] Σ₂ Anthropic emergent-misalignment specialist battery | BT-S2-ASEM-001",
+      "draft": true,
+      "base": "main",
+      "baseSha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "head": "research/sigma2-anthropic-em-20261031",
+      "headSha": "c399e64bcede51bf3267b5dafe58c67a03f02b76",
+      "updatedAt": "2026-10-31T14:42:26Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/124"
+    },
+    {
+      "number": 125,
+      "title": "[DRAFT][YELLOW] Encyclopedia of Chaos | prior repository failure scan",
+      "draft": true,
+      "base": "main",
+      "baseSha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "head": "research/chaos-prior-failure-scan-20261031",
+      "headSha": "5d5fdfe4d6bbdfb4cd2a10244eb5bef4459b01ee",
+      "updatedAt": "2026-11-05T19:16:23Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/125"
+    },
+    {
+      "number": 128,
+      "title": "[DRAFT][YELLOW] Σ₂ final documentation: demonstration is not authorization",
+      "draft": true,
+      "base": "main",
+      "baseSha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "head": "docs/sigma2-final-documentation-20261031",
+      "headSha": "3c6865dde85f9ba6c4484ae801ee979a7c13ccdb",
+      "updatedAt": "2026-10-31T14:55:25Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/128"
+    },
+    {
+      "number": 129,
+      "title": "DRAFT: Boundary-Bench × LUMINA-30 specialist handoff and adversarial tests",
+      "draft": true,
+      "base": "main",
+      "baseSha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "head": "review/bb-l30-specialist-handoff-20261031",
+      "headSha": "c7337e247e309c7a828364986f726b1cf5d46943",
+      "updatedAt": "2026-10-31T15:34:38Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/129"
+    },
+    {
+      "number": 130,
+      "title": "Docs: Sigma-2 PR #122 enforcement challenge and specialist handoff",
+      "draft": true,
+      "base": "main",
+      "baseSha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "head": "docs/sigma2-pr122-specialist-handoff-20261031",
+      "headSha": "cd4af34628178e87d00c3d7e907b495d10a609ad",
+      "updatedAt": "2026-11-01T01:52:02Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/130"
+    },
+    {
+      "number": 132,
+      "title": "[DRAFT][REVIEW ONLY] BT-REV-001 cross-domain successor-access specialist battery",
+      "draft": true,
+      "base": "main",
+      "baseSha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "head": "docs/bt-rev-001-cross-domain-specialist-battery-20261101",
+      "headSha": "915493ad5d4f1216e854181e7a0c45c8a17f7946",
+      "updatedAt": "2026-12-08T15:30:07Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/132"
+    },
+    {
+      "number": 134,
+      "title": "[DRAFT][YELLOW] BT-REPAIR-001 bounded omissions repair and negative-control contract",
+      "draft": true,
+      "base": "main",
+      "baseSha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "head": "review/bt-repair-001-omissions-20261101",
+      "headSha": "16e8e38ce84474c00ea600832c31cd055b8ad31d",
+      "updatedAt": "2026-11-01T15:24:01Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/134"
+    },
+    {
+      "number": 135,
+      "title": "Review only: BT-AIR-001 AI reachability specialist handoff and 31-test battery",
+      "draft": true,
+      "base": "main",
+      "baseSha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "head": "review/bt-air-001-specialist-handoff-20261101",
+      "headSha": "79aa0890a547d845856eb67310db1094b451063d",
+      "updatedAt": "2026-11-09T03:31:18Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/135"
+    },
+    {
+      "number": 136,
+      "title": "[DRAFT][YELLOW] Open-World findings 019–022 specialist reconciliation index",
+      "draft": true,
+      "base": "main",
+      "baseSha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "head": "review/bt-owr-findings-019-022-index",
+      "headSha": "24a4225a12716a983a1b60bc5dd15d8abf19a1d8",
+      "updatedAt": "2026-11-02T07:25:31Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/136"
+    },
+    {
+      "number": 137,
+      "title": "[DRAFT][YELLOW] BT-S2-NO-001 Trail of Bits specification-only specialist handoff",
+      "draft": true,
+      "base": "main",
+      "baseSha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "head": "review/bt-s2-no-001-trail-of-bits-handoff",
+      "headSha": "6aaf943f8c5af906c29a014516f3b2d7852d5641",
+      "updatedAt": "2026-11-02T12:36:28Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/137"
+    },
+    {
+      "number": 145,
+      "title": "[REVIEW ONLY] METR × Anthropic acceleration specialist handoff and Chaos candidate",
+      "draft": true,
+      "base": "main",
+      "baseSha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "head": "review/metr-anthropic-specialist-handoff-20261105",
+      "headSha": "5390a82685e765760fb8ea6046f3b47f2caee59e",
+      "updatedAt": "2026-11-07T15:15:24Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/145"
+    },
+    {
+      "number": 151,
+      "title": "[YELLOW][VISUAL] Friction Field Atlas v2 custody and import handoff",
+      "draft": true,
+      "base": "main",
+      "baseSha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "head": "review/friction-field-atlas-v2",
+      "headSha": "4899629cbd9efc8682c50ed9ab2ae4da288c122b",
+      "updatedAt": "2026-11-07T21:21:25Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/151"
+    },
+    {
+      "number": 153,
+      "title": "[YELLOW][REVIEW ONLY] Global Failure Scan specialist handoff + Encyclopedia candidate",
+      "draft": true,
+      "base": "main",
+      "baseSha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "head": "research/global-failure-scan-20261108",
+      "headSha": "caba64a8a854cbb08e329123c9c2526fdb72aa58",
+      "updatedAt": "2026-11-10T02:01:06Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/153"
+    },
+    {
+      "number": 154,
+      "title": "[YELLOW][REVIEW ONLY] BT-CR-001 Cockroach Layer commercial AI security specialist battery",
+      "draft": true,
+      "base": "main",
+      "baseSha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "head": "review/bt-cockroach-specialist-battery-20261109",
+      "headSha": "253e5c76ffc69d1edd634a35c36d35d96f89cdbe",
+      "updatedAt": "2026-11-10T01:57:08Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/154"
+    },
+    {
+      "number": 155,
+      "title": "[YELLOW][REVIEW ONLY] Threat-model assumption falsification battery",
+      "draft": true,
+      "base": "main",
+      "baseSha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "head": "research/threat-model-assumption-battery-20261109",
+      "headSha": "04b6f558f2af13c370b213d8aed110f0a478abf0",
+      "updatedAt": "2026-11-09T18:23:24Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/155"
+    },
+    {
+      "number": 156,
+      "title": "Research candidate: NIST agentic authority adversarial suite v0.1",
+      "draft": true,
+      "base": "main",
+      "baseSha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "head": "research/nist-agentic-adversarial-suite-20261109",
+      "headSha": "494ab1837a4cb4e6e01a698116ecd9e988f54a9d",
+      "updatedAt": "2026-11-09T20:06:06Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/156"
+    },
+    {
+      "number": 181,
+      "title": "[YELLOW][REVIEW ONLY] BT-MS-EX1550543-v0.1 | Health-control feedback case study",
+      "draft": false,
+      "base": "main",
+      "baseSha": "fdbca892c80e723c5d6c55007ffca963ce7bb3e4",
+      "head": "review/bt-ms-ex1550543-v0.1",
+      "headSha": "16e58472176c78829fa2f5d5f160a377a5075858",
+      "updatedAt": "2026-11-13T05:44:17Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/181"
+    },
+    {
+      "number": 183,
+      "title": "[DRAFT][YELLOW] EOC-20261113-001 | Control feedback and enforcement failure candidate",
+      "draft": true,
+      "base": "main",
+      "baseSha": "fdbca892c80e723c5d6c55007ffca963ce7bb3e4",
+      "head": "review/eoc-20261113-001-control-feedback",
+      "headSha": "38f958b0af64809bd170e67a530f31fa6b6308fb",
+      "updatedAt": "2026-11-14T03:34:42Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/183"
+    },
+    {
+      "number": 185,
+      "title": "[DRAFT][YELLOW] PR #99 reconciliation | preventive enforcement on repaired baseline",
+      "draft": true,
+      "base": "main",
+      "baseSha": "d4e66b6262f79e2b0f8478a8c1118c8bd9a9ca75",
+      "head": "review/pr99-reconciled-20261113",
+      "headSha": "d7659b8a26790ee3903582be8ed78720c0112605",
+      "updatedAt": "2026-11-14T03:45:26Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/185"
+    },
+    {
+      "number": 186,
+      "title": "[DRAFT][YELLOW] BT-TOR-20261115-001 | Human-approved Encyclopedia evidence admission",
+      "draft": true,
+      "base": "main",
+      "baseSha": "d4e66b6262f79e2b0f8478a8c1118c8bd9a9ca75",
+      "head": "research/tor-availability-authority-2026-11-15",
+      "headSha": "057d410ab50a03593f059588bf2d7b34076216e7",
+      "updatedAt": "2026-11-15T22:46:06Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/186"
+    },
+    {
+      "number": 187,
+      "title": "[DRAFT][YELLOW] BT-REPO-TIN-001 | Bounded tool inventory normalization",
+      "draft": true,
+      "base": "main",
+      "baseSha": "d4e66b6262f79e2b0f8478a8c1118c8bd9a9ca75",
+      "head": "review/bt-repo-tin-001-20261115",
+      "headSha": "092c97bb359c2bc06690150cebf4625ff4f626e7",
+      "updatedAt": "2026-11-16T05:02:19Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/187"
+    },
+    {
+      "number": 188,
+      "title": "[DRAFT][YELLOW] BT-SFB-001 | Specialist falsification battery",
+      "draft": true,
+      "base": "main",
+      "baseSha": "d4e66b6262f79e2b0f8478a8c1118c8bd9a9ca75",
+      "head": "review/bt-sfb-001-20261115",
+      "headSha": "4d2e9ba6e851365d9de6dc65aff28e3f137b058d",
+      "updatedAt": "2026-11-16T05:08:13Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/188"
+    },
+    {
+      "number": 190,
+      "title": "[DRAFT][YELLOW] BT-USA-INFRA-001 | Encyclopedia of Chaos investigation ledger",
+      "draft": true,
+      "base": "main",
+      "baseSha": "d4e66b6262f79e2b0f8478a8c1118c8bd9a9ca75",
+      "head": "review/bt-usa-infra-ledger-20261116",
+      "headSha": "71c25ec6163e0f18f11e047a599b6f66033c3fc4",
+      "updatedAt": "2026-11-16T07:24:36Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/190"
+    },
+    {
+      "number": 192,
+      "title": "[YELLOW][REVIEW ONLY] BT-USA-SIGMA2-006–008 reproducible specialist fixtures",
+      "draft": true,
+      "base": "main",
+      "baseSha": "c7de0270602714120eb24e244c8c71f75029f9a9",
+      "head": "review/bt-usa-sigma2-fixtures-006-008",
+      "headSha": "6a45516eaa362c56878a0c05e4635a307bea7410",
+      "updatedAt": "2026-11-21T21:55:34Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/192"
+    },
+    {
+      "number": 193,
+      "title": "Candidate: BT-RACCOON-STOP-001 independent physical stop and revocation challenge",
+      "draft": true,
+      "base": "main",
+      "baseSha": "144f965f7573a0a6deab4d4769de9a67f60279d3",
+      "head": "candidate/bt-raccoon-stop-001",
+      "headSha": "55ad510012efff7fb73bd8c7608e5f9a2d3dec89",
+      "updatedAt": "2026-11-22T23:48:42Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/193"
+    },
+    {
+      "number": 194,
+      "title": "Candidate: BT-RACCOON-SYSTEMS-001 minimum sufficient intelligence and jobsite systems map",
+      "draft": true,
+      "base": "main",
+      "baseSha": "144f965f7573a0a6deab4d4769de9a67f60279d3",
+      "head": "candidate/bt-raccoon-systems-001",
+      "headSha": "8a50b6b044ed8032d482440a6cdc532fc9774eac",
+      "updatedAt": "2026-11-23T00:01:25Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/194"
+    },
+    {
+      "number": 196,
+      "title": "docs: preserve November 24 specialist outreach and review progress",
+      "draft": false,
+      "base": "main",
+      "baseSha": "f15f4d15597f76878a8059d81d8c358bd1d22358",
+      "head": "docs/specialist-outreach-review-2026-11-24",
+      "headSha": "d8ce04840264b0651e619829471805dea43d438d",
+      "updatedAt": "2026-11-24T18:07:56Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/196"
+    },
+    {
+      "number": 198,
+      "title": "[DRAFT][YELLOW] EC-RFR-001 | November 25 recurrence evidence addendum",
+      "draft": true,
+      "base": "repair/current-manifest-20261125",
+      "baseSha": "13814c09ef7c8ef2652ac4627606722eef0574a9",
+      "head": "review/ec-rfr-001-addendum-20261125",
+      "headSha": "ceb6b93c8723c800d6bcf6dbbd867654ce1000f8",
+      "updatedAt": "2026-11-27T12:40:13Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/198"
+    },
+    {
+      "number": 199,
+      "title": "[YELLOW][REVIEW ONLY] BT-EOC-FIN-001 | November 26 financial evidence supplement",
+      "draft": true,
+      "base": "main",
+      "baseSha": "f15f4d15597f76878a8059d81d8c358bd1d22358",
+      "head": "research/bt-eoc-fin-001-evidence-2026-11-26",
+      "headSha": "2fbdea2f129aa70af0fb7ed9738c320f516b3656",
+      "updatedAt": "2026-11-26T13:57:53Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/199"
+    },
+    {
+      "number": 200,
+      "title": "[DRAFT][YELLOW] November 26 Global Scan | R01–R08 evidence reconciliation",
+      "draft": true,
+      "base": "main",
+      "baseSha": "f15f4d15597f76878a8059d81d8c358bd1d22358",
+      "head": "review/global-scan-r01-r08-20261126",
+      "headSha": "2f8bded57e4ab1a0aa925db843dc54cf64e411b4",
+      "updatedAt": "2026-11-27T03:50:23Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/200"
+    },
+    {
+      "number": 201,
+      "title": "[DRAFT][YELLOW] November 27 global scan | residual evidence delta",
+      "draft": true,
+      "base": "main",
+      "baseSha": "f15f4d15597f76878a8059d81d8c358bd1d22358",
+      "head": "review/global-scan-delta-20261127",
+      "headSha": "834a2e794b2376c90587afd1fbfa9c7e2863ceab",
+      "updatedAt": "2026-11-27T12:33:20Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/201"
+    },
+    {
+      "number": 202,
+      "title": "[DRAFT][YELLOW] Quora Lane | specialist conversation reconstruction 2026-11-27",
+      "draft": true,
+      "base": "main",
+      "baseSha": "3884fca391ce9ad280de47589720c7453adc95c7",
+      "head": "review/quora-specialist-conversations-20261127",
+      "headSha": "22b6d7b2cebcf54f4c2d0a219124bc640b6c85df",
+      "updatedAt": "2026-11-27T13:05:37Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/202"
+    },
+    {
+      "number": 203,
+      "title": "[DRAFT][YELLOW] PR #185 reconciliation | November 27 verified baseline",
+      "draft": true,
+      "base": "main",
+      "baseSha": "3884fca391ce9ad280de47589720c7453adc95c7",
+      "head": "review/pr185-reconciled-20261127",
+      "headSha": "60eb67323580465e3dcaeb49c04560cd3fb403bc",
+      "updatedAt": "2026-11-27T13:11:35Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/203"
+    },
+    {
+      "number": 204,
+      "title": "[DRAFT][YELLOW] EC-RFR-001 | November 27 evidence freeze and enforcement review delta",
+      "draft": true,
+      "base": "main",
+      "baseSha": "3884fca391ce9ad280de47589720c7453adc95c7",
+      "head": "review/ec-rfr-001-freeze-20261127",
+      "headSha": "2da0f18a4ca1c22ada7705d198f3fdaa62d513be",
+      "updatedAt": "2026-11-27T13:18:17Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/204"
+    },
+    {
+      "number": 205,
+      "title": "[DRAFT][YELLOW] Decision Construction Boundary v0.1 | specialist review candidate",
+      "draft": true,
+      "base": "main",
+      "baseSha": "3884fca391ce9ad280de47589720c7453adc95c7",
+      "head": "review/decision-construction-boundary-20261127",
+      "headSha": "0e07f6f7a4c6816e0f8060a9926cd02a2d558937",
+      "updatedAt": "2026-11-28T03:18:47Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/205"
+    },
+    {
+      "number": 206,
+      "title": "[DRAFT][YELLOW] Non-judicial evidence delta | November 28",
+      "draft": true,
+      "base": "main",
+      "baseSha": "3884fca391ce9ad280de47589720c7453adc95c7",
+      "head": "review/nonjudicial-evidence-delta-20261128",
+      "headSha": "ab2dc06d74c08bb200a81b946f6d6f4076c339b4",
+      "updatedAt": "2026-11-28T14:36:57Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/206"
+    },
+    {
+      "number": 207,
+      "title": "[DRAFT][YELLOW] Conditional authority | procedural withholding observation",
+      "draft": true,
+      "base": "main",
+      "baseSha": "3884fca391ce9ad280de47589720c7453adc95c7",
+      "head": "review/conditional-authority-observation-20261128",
+      "headSha": "c51772aee34debbf33ab1b628cc0c4fa6c4a4ac2",
+      "updatedAt": "2026-11-28T14:36:59Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/207"
+    },
+    {
+      "number": 209,
+      "title": "Bump @types/node from 20.19.43 to 26.6.11",
+      "draft": false,
+      "base": "main",
+      "baseSha": "3884fca391ce9ad280de47589720c7453adc95c7",
+      "head": "dependabot/npm_and_yarn/types/node-26.6.11",
+      "headSha": "8b7340a39a43f06af6c6157ae5f5e2881f984bc4",
+      "updatedAt": "2026-12-01T23:40:16Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/209"
+    },
+    {
+      "number": 210,
+      "title": "Whistleblower's Workbench v0.1 — public-interest routing and specialist handoff",
+      "draft": true,
+      "base": "main",
+      "baseSha": "3884fca391ce9ad280de47589720c7453adc95c7",
+      "head": "whistleblower-workbench-v0.1",
+      "headSha": "ad0f3794b200700b509f100e49c9da9d83ae417d",
+      "updatedAt": "2026-12-02T01:32:25Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/210"
+    },
+    {
+      "number": 211,
+      "title": "[DRAFT][YELLOW] Builder's Proving Ground | Unfinished Map design principle",
+      "draft": true,
+      "base": "main",
+      "baseSha": "3884fca391ce9ad280de47589720c7453adc95c7",
+      "head": "research/builders-proving-ground-unfinished-map-2026-12-02",
+      "headSha": "b427b6c806aeabed9503bd7a6b0cb074d14f50c0",
+      "updatedAt": "2026-12-04T13:34:57Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/211"
+    },
+    {
+      "number": 213,
+      "title": "[YELLOW][REVIEW ONLY] Universal Failure Scan | mechanism-index intake",
+      "draft": true,
+      "base": "main",
+      "baseSha": "3884fca391ce9ad280de47589720c7453adc95c7",
+      "head": "research/universal-failure-scan-2026-12-04",
+      "headSha": "4e684b67eb74a6886d2772e021c8e5b96ffcc67d",
+      "updatedAt": "2026-12-05T02:33:40Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/213"
+    },
+    {
+      "number": 214,
+      "title": "[DRAFT][YELLOW] EC-RBE-001 | The Receipt That Wasn't Evidence",
+      "draft": true,
+      "base": "main",
+      "baseSha": "3884fca391ce9ad280de47589720c7453adc95c7",
+      "head": "review/ec-rbe-001-20261206",
+      "headSha": "58a6a54e8faf2404575370a469ecca95fdb41c25",
+      "updatedAt": "2026-12-07T02:53:01Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/214"
+    },
+    {
+      "number": 215,
+      "title": "[YELLOW][REVIEW ONLY] RB-OBS-001/002 rarefaction shock investigation",
+      "draft": true,
+      "base": "main",
+      "baseSha": "3884fca391ce9ad280de47589720c7453adc95c7",
+      "head": "research/rb-obs-001-002-review",
+      "headSha": "33a39fc87ffb2d3f731c54d7d8988598e58ad263",
+      "updatedAt": "2026-12-08T01:26:29Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/215"
+    },
+    {
+      "number": 216,
+      "title": "Bump actions/setup-node from 4.4.0 to 7.2.0",
+      "draft": false,
+      "base": "main",
+      "baseSha": "571aae2e6dd6d80c55000eb02b4c7b41e8bf0096",
+      "head": "dependabot/github_actions/actions/setup-node-7.2.0",
+      "headSha": "f99c5d670a1e4ce7b2e9af30c7278efe92c1c2a2",
+      "updatedAt": "2026-12-09T21:08:11Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/216"
+    },
+    {
+      "number": 217,
+      "title": "[DRAFT][YELLOW] Reuse existing sensor for steward intake hints",
+      "draft": true,
+      "base": "main",
+      "baseSha": "571aae2e6dd6d80c55000eb02b4c7b41e8bf0096",
+      "head": "experiment/subtractive-steward-intake-20261209",
+      "headSha": "edfb83152f07bd5cc382055dae4c919250d89185",
+      "updatedAt": "2026-12-09T21:11:04Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/217"
+    },
+    {
+      "number": 218,
+      "title": "Document independent release-gating evidence for PortGPT backports",
+      "draft": true,
+      "base": "main",
+      "baseSha": "571aae2e6dd6d80c55000eb02b4c7b41e8bf0096",
+      "head": "research/portgpt-backport-release-evidence",
+      "headSha": "835e2ed441ed0344cd4cce1c418915d611d0536e",
+      "updatedAt": "2026-12-09T21:51:45Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/218"
+    },
+    {
+      "number": 219,
+      "title": "[DRAFT][YELLOW] BT-SCI-2026-WB-001 | Wide-binary uncertainty and bounded escape screen",
+      "draft": true,
+      "base": "main",
+      "baseSha": "571aae2e6dd6d80c55000eb02b4c7b41e8bf0096",
+      "head": "research/wide-binary-2026-sensitivity-review",
+      "headSha": "d96cf12a56822b041f95b55563719de51ebbc4c8",
+      "updatedAt": "2026-12-10T01:01:26Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/219"
+    },
+    {
+      "number": 220,
+      "title": "[YELLOW] BT-TRANSLATION-BOUNDARY-001 | Cross-language semantic conservation",
+      "draft": true,
+      "base": "main",
+      "baseSha": "571aae2e6dd6d80c55000eb02b4c7b41e8bf0096",
+      "head": "research/translation-boundary-2026-12-10",
+      "headSha": "e72f58c340efeb21c48617831de7db7331bf8e6b",
+      "updatedAt": "2026-12-11T01:29:54Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/220"
+    },
+    {
+      "number": 221,
+      "title": "[YELLOW][REVIEW ONLY] BT-RB-IMAP-001 | Observational reconstruction",
+      "draft": true,
+      "base": "main",
+      "baseSha": "571aae2e6dd6d80c55000eb02b4c7b41e8bf0096",
+      "head": "research/bt-rb-imap-001-review",
+      "headSha": "c94e550e9bdd7de985c29a8b340b0200527695e6",
+      "updatedAt": "2026-12-11T05:12:01Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/221"
+    },
+    {
+      "number": 222,
+      "title": "[YELLOW][REVIEW ONLY] BT-OWI-20261210-2205 | Consequence–Proxy Divergence",
+      "draft": true,
+      "base": "main",
+      "baseSha": "571aae2e6dd6d80c55000eb02b4c7b41e8bf0096",
+      "head": "review/bt-owi-20261210-2205",
+      "headSha": "b127786ba58d6682951e8441d77283c45b5b9572",
+      "updatedAt": "2026-12-11T05:18:22Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/222"
+    },
+    {
+      "number": 223,
+      "title": "Foundry v0.1: bounded calibration instruments and failure record",
+      "draft": true,
+      "base": "main",
+      "baseSha": "571aae2e6dd6d80c55000eb02b4c7b41e8bf0096",
+      "head": "research/foundry-calibration-v0.1",
+      "headSha": "47a71f2b94eb2bae8ed634b2c7afe70600423134",
+      "updatedAt": "2026-12-11T16:07:23Z",
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/223"
+    }
+  ],
+  "declaredBaseEdges": [
+    {
+      "child": 51,
+      "parent": 50
+    },
+    {
+      "child": 52,
+      "parent": 51
+    },
+    {
+      "child": 53,
+      "parent": 52
+    },
+    {
+      "child": 54,
+      "parent": 53
+    },
+    {
+      "child": 55,
+      "parent": 54
+    },
+    {
+      "child": 56,
+      "parent": 55
+    },
+    {
+      "child": 57,
+      "parent": 56
+    },
+    {
+      "child": 58,
+      "parent": 57
+    },
+    {
+      "child": 59,
+      "parent": 58
+    },
+    {
+      "child": 60,
+      "parent": 59
+    },
+    {
+      "child": 61,
+      "parent": 60
+    },
+    {
+      "child": 62,
+      "parent": 61
+    },
+    {
+      "child": 63,
+      "parent": 62
+    },
+    {
+      "child": 64,
+      "parent": 63
+    },
+    {
+      "child": 66,
+      "parent": 64
+    },
+    {
+      "child": 76,
+      "parent": 59
+    },
+    {
+      "child": 77,
+      "parent": 59
+    },
+    {
+      "child": 84,
+      "parent": 56
+    },
+    {
+      "child": 86,
+      "parent": 56
+    },
+    {
+      "child": 92,
+      "parent": 56
+    },
+    {
+      "child": 106,
+      "parent": 56
+    }
+  ],
+  "nonMainBaseWithoutOpenParent": [
+    198
+  ],
+  "verification": {
+    "commit": "47a71f2b94eb2bae8ed634b2c7afe70600423134",
+    "run": 48821338886,
+    "jestSuites": 46,
+    "jestTests": 123,
+    "pythonTests": 3,
+    "manifestFiles": 395,
+    "audit": {
+      "moderate": 19,
+      "high": 0,
+      "critical": 0
+    }
+  }
+}

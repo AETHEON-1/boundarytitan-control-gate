@@ -5,7 +5,11 @@
 **Version:** `0.1.0-phase1`
 **Primary boundary:** machine output prepares evidence and routes review; it does not authorize, certify, approve deployment, or close its own review.
 
-## Current verification
+## Revision-specific verification
+
+The verification counts below are historical index evidence, not a live status claim. For the December 11 Foundry draft observation and open-review inventory see [Repository review inventory](research/foundry/REVIEW-INVENTORY-2026-12-11.md). The linked record identifies its exact revision and scope.
+
+## Historical verification
 
 - TypeScript typecheck: PASS.
 - Robotics kernel and specialist handoff battery: 8/8 tests PASS.
