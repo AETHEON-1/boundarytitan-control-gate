@@ -1,0 +1,426 @@
+{
+  "version": "0.11.0",
+  "scope": "navigation seeds from general knowledge; not newly retrieved or verified upstream evidence; no license or fitness claim",
+  "families": [
+    {
+      "id": 1,
+      "family": "Logic",
+      "candidates": [
+        {
+          "name": "Z3",
+          "url": "https://github.com/Z3Prover/z3",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "family": "Mathematics",
+      "candidates": [
+        {
+          "name": "SymPy",
+          "url": "https://github.com/sympy/sympy",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "family": "Statistics",
+      "candidates": [
+        {
+          "name": "SciPy",
+          "url": "https://github.com/scipy/scipy",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "family": "Uncertainty",
+      "candidates": [
+        {
+          "name": "PyMC",
+          "url": "https://github.com/pymc-devs/pymc",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "family": "Causality",
+      "candidates": [
+        {
+          "name": "DoWhy",
+          "url": "https://github.com/py-why/dowhy",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "family": "Evidence",
+      "candidates": [
+        {
+          "name": "scikit-learn",
+          "url": "https://github.com/scikit-learn/scikit-learn",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "family": "Provenance",
+      "candidates": [
+        {
+          "name": "OpenLineage",
+          "url": "https://github.com/OpenLineage/OpenLineage",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "family": "Language",
+      "candidates": [
+        {
+          "name": "SmolLM2",
+          "url": "https://huggingface.co/HuggingFaceTB/SmolLM2-135M",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "family": "Visual",
+      "candidates": [
+        {
+          "name": "OpenCV",
+          "url": "https://github.com/opencv/opencv",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "family": "Spatial",
+      "candidates": [
+        {
+          "name": "PostGIS",
+          "url": "https://github.com/postgis/postgis",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "family": "Temporal",
+      "candidates": [
+        {
+          "name": "sktime",
+          "url": "https://github.com/sktime/sktime",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "family": "Acoustic",
+      "candidates": [
+        {
+          "name": "librosa",
+          "url": "https://github.com/librosa/librosa",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "family": "Physical simulation",
+      "candidates": [
+        {
+          "name": "MuJoCo",
+          "url": "https://github.com/google-deepmind/mujoco",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "family": "Optimization",
+      "candidates": [
+        {
+          "name": "OR-Tools",
+          "url": "https://github.com/google/or-tools",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "family": "Economics",
+      "candidates": [
+        {
+          "name": "OpenTelemetry",
+          "url": "https://github.com/open-telemetry/opentelemetry-specification",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "family": "Retrieval",
+      "candidates": [
+        {
+          "name": "FAISS",
+          "url": "https://github.com/facebookresearch/faiss",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "family": "Knowledge representation",
+      "candidates": [
+        {
+          "name": "RDFLib",
+          "url": "https://github.com/RDFLib/rdflib",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "family": "Pattern recognition",
+      "candidates": [
+        {
+          "name": "scikit-learn",
+          "url": "https://github.com/scikit-learn/scikit-learn",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "family": "Anomaly detection",
+      "candidates": [
+        {
+          "name": "PyOD",
+          "url": "https://github.com/yzhao062/pyod",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "family": "Adversarial reasoning",
+      "candidates": [
+        {
+          "name": "Hypothesis",
+          "url": "https://github.com/HypothesisWorks/hypothesis",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "family": "Counterfactual reasoning",
+      "candidates": [
+        {
+          "name": "DoWhy",
+          "url": "https://github.com/py-why/dowhy",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "family": "Dependencies",
+      "candidates": [
+        {
+          "name": "NetworkX",
+          "url": "https://github.com/networkx/networkx",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "family": "Security",
+      "candidates": [
+        {
+          "name": "OSV-Scanner",
+          "url": "https://github.com/google/osv-scanner",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "family": "Cryptography",
+      "candidates": [
+        {
+          "name": "libsodium",
+          "url": "https://github.com/jedisct1/libsodium",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "family": "Identity",
+      "candidates": [
+        {
+          "name": "SPIRE",
+          "url": "https://github.com/spiffe/spire",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "family": "Authority",
+      "candidates": [
+        {
+          "name": "Open Policy Agent",
+          "url": "https://github.com/open-policy-agent/opa",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "family": "Consequence",
+      "candidates": [
+        {
+          "name": "NetworkX",
+          "url": "https://github.com/networkx/networkx",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "family": "Coordination",
+      "candidates": [
+        {
+          "name": "Ray",
+          "url": "https://github.com/ray-project/ray",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "family": "Human comprehension",
+      "candidates": [
+        {
+          "name": "textstat",
+          "url": "https://github.com/textstat/textstat",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "family": "Computational self-analysis",
+      "candidates": [
+        {
+          "name": "OpenTelemetry",
+          "url": "https://github.com/open-telemetry/opentelemetry-specification",
+          "status": "RETRIEVAL_REQUIRED",
+          "version": null,
+          "license": null,
+          "integration": "NOT_TESTED"
+        }
+      ]
+    }
+  ]
+}

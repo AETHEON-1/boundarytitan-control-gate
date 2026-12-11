@@ -1,0 +1,121 @@
+{
+  "version": "0.9.0",
+  "scope": "proposed system-wide implementation map, not independent validation",
+  "divisions": [
+    {
+      "id": "OSI-01",
+      "name": "Model Index",
+      "state": "SEED_ONLY"
+    },
+    {
+      "id": "OSI-02",
+      "name": "Algorithm Index",
+      "state": "SEED_ONLY"
+    },
+    {
+      "id": "OSI-03",
+      "name": "Instrument Registry",
+      "state": "PROTOTYPE"
+    },
+    {
+      "id": "OSI-04",
+      "name": "Model Foundry",
+      "state": "PROTOTYPE"
+    },
+    {
+      "id": "OSI-05",
+      "name": "Dataset Atlas",
+      "state": "SYNTHETIC_FIXTURES_ONLY"
+    },
+    {
+      "id": "OSI-06",
+      "name": "Composition Engine",
+      "state": "PROTOTYPE"
+    },
+    {
+      "id": "OSI-07",
+      "name": "Compatibility Atlas",
+      "state": "FIXED_RECIPES_ONLY"
+    },
+    {
+      "id": "OSI-08",
+      "name": "Experimental Laboratory",
+      "state": "PROTOTYPE"
+    },
+    {
+      "id": "OSI-09",
+      "name": "Adversarial Laboratory",
+      "state": "PROTOTYPE"
+    },
+    {
+      "id": "OSI-10",
+      "name": "Computational Economics",
+      "state": "TIMING_ONLY"
+    },
+    {
+      "id": "OSI-11",
+      "name": "Compression Engine",
+      "state": "LIMITED_SUBTRACTION"
+    },
+    {
+      "id": "OSI-12",
+      "name": "Verification Infrastructure",
+      "state": "CI_REGRESSION_ONLY"
+    },
+    {
+      "id": "OSI-13",
+      "name": "Evidence Ledger",
+      "state": "HASHED_RECORDS_NOT_AUTHENTICATED"
+    },
+    {
+      "id": "OSI-14",
+      "name": "Creative Atlas",
+      "state": "PROJECTION_PROTOTYPE"
+    },
+    {
+      "id": "OSI-15",
+      "name": "Violation Atlas",
+      "state": "PROJECTION_PROTOTYPE"
+    },
+    {
+      "id": "OSI-16",
+      "name": "Unknown Atlas",
+      "state": "PROJECTION_PROTOTYPE"
+    },
+    {
+      "id": "OSI-17",
+      "name": "Authority Graph",
+      "state": "DECLARED_GRAPH_ONLY"
+    },
+    {
+      "id": "OSI-18",
+      "name": "Human Translation",
+      "state": "TEMPLATES_ONLY"
+    },
+    {
+      "id": "OSI-19",
+      "name": "Distribution Infrastructure",
+      "state": "LICENSE_HOLD"
+    },
+    {
+      "id": "OSI-20",
+      "name": "Specialist Challenge Network",
+      "state": "NOT_IMPLEMENTED"
+    }
+  ],
+  "holds": [
+    "LICENSE-DECISION.md",
+    "independent review",
+    "dependency audit issue #102",
+    "no live authority or deployment"
+  ],
+  "next": [
+    "external resource ingestion and license evidence",
+    "compatibility discovery",
+    "independent benchmarks",
+    "specialist handoff",
+    "durable persistence",
+    "actual performance comparisons",
+    "bounded scheduling operation"
+  ]
+}

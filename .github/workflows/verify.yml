@@ -23,6 +23,14 @@ jobs:
           cache: npm
       - name: Install dependencies
         run: npm ci
+      - name: Record dependency audit
+        shell: bash
+        run: |
+          set +e
+          npm audit --json > "$RUNNER_TEMP/dependency-audit.json"
+          code=$?
+          echo "AUDIT_EXIT $code"
+          node -e 'const fs=require("fs");const a=JSON.parse(fs.readFileSync(process.argv[1],"utf8"));if(!a.metadata||!a.vulnerabilities)process.exit(2);console.log("AUDIT_INSTALLED "+JSON.stringify(a));' "$RUNNER_TEMP/dependency-audit.json" || exit 2
       - name: Typecheck
         run: npm run typecheck
       - name: Run Jest

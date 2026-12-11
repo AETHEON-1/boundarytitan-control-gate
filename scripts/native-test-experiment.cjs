@@ -1,0 +1,12 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process');
+const root=path.resolve(__dirname,'..');
+const m=JSON.parse(fs.readFileSync(path.join(root,'CURRENT-REPOSITORY-MANIFEST.json'),'utf8'));
+const files=m.files.filter(x=>x.path.endsWith('.test.ts')).map(x=>x.path);
+const expected=Number(process.argv[2]||123);
+const run=cp.spawnSync(process.execPath,['--test','--test-reporter=tap','--test-concurrency=1','--require',path.join(__dirname,'native-test-hook.cjs'),...files],{cwd:root,encoding:'utf8',maxBuffer:16*1024*1024,timeout:180000});
+process.stdout.write(run.stdout||'');process.stderr.write(run.stderr||'');
+const count=k=>Number((run.stdout||'').match(new RegExp('^# '+k+' (\\d+)$','m'))?.[1]??-1);
+const receipt={files:files.length,tests:count('tests'),pass:count('pass'),fail:count('fail'),cancelled:count('cancelled'),skip:count('skipped'),todo:count('todo'),exit:run.status,expected,authority:'NONE',independentReview:'NOT_PERFORMED'};
+console.log('NATIVE_EXPERIMENT '+JSON.stringify(receipt));
+if(run.error||run.status!==0||receipt.tests!==expected||receipt.pass!==expected||receipt.fail!==0||receipt.cancelled!==0||receipt.skip!==0||receipt.todo!==0)process.exitCode=1;

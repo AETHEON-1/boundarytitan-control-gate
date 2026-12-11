@@ -15,12 +15,28 @@ function readJson(filePath) {
   return JSON.parse(fs.readFileSync(filePath, 'utf8'));
 }
 
+const args = process.argv.slice(2);
+const offline = args.includes('--offline');
+
+function archiveFiles(dir = root, prefix = '') {
+  const files = [];
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const relative = prefix + entry.name;
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) files.push(...archiveFiles(full, relative + '/'));
+    else if (entry.isFile()) files.push(relative);
+    else throw new Error('unsupported archive entry: ' + relative);
+  }
+  return files;
+}
+
 function repositoryFiles() {
+  if (offline) return archiveFiles().sort();
   const output = childProcess.execFileSync(
     'git', ['ls-files', '-z', '--cached', '--others', '--exclude-standard'],
     { cwd: root }
   );
-  return output.toString('utf8').split('\0').filter(Boolean);
+  return [...new Set(output.toString('utf8').split('\0').filter(Boolean))].sort();
 }
 
 function digest(filePath) {
@@ -32,9 +48,13 @@ function currentEntries() {
     .filter((file) => file !== currentManifestName)
     .map((file) => {
       const filePath = path.join(root, file);
+      const stat = fs.lstatSync(filePath);
+      if (!stat.isFile() || fs.realpathSync(filePath) !== filePath) {
+        throw new Error('non-regular or redirected file: ' + file);
+      }
       return {
         path: file,
-        size_bytes: fs.statSync(filePath).size,
+        size_bytes: stat.size,
         sha256: digest(filePath),
       };
     });
@@ -49,7 +69,26 @@ function writeCurrentManifest() {
     deployment_authority: false,
     files: currentEntries(),
   };
-  fs.writeFileSync(currentManifestPath, `${JSON.stringify(manifest, null, 2)}\n`, 'utf8');
+  // Same-directory atomic replacement. Preserve the old ledger on pre-rename failure.
+  if (fs.existsSync(currentManifestPath) && !fs.lstatSync(currentManifestPath).isFile()) {
+    throw new Error('manifest target is not a regular file');
+  }
+  const temp = currentManifestPath + '.tmp-' + crypto.randomBytes(12).toString('hex');
+  let fd;
+  let created = false;
+  try {
+    fd = fs.openSync(temp, 'wx', 0o644);
+    created = true;
+    fs.writeFileSync(fd, JSON.stringify(manifest, null, 2) + '\n', 'utf8');
+    fs.fsyncSync(fd);
+    fs.closeSync(fd);
+    fd = undefined;
+    fs.renameSync(temp, currentManifestPath);
+    created = false;
+  } finally {
+    if (fd !== undefined) fs.closeSync(fd);
+    if (created) fs.unlinkSync(temp);
+  }
 }
 
 function verifyCurrentManifest(errors) {
@@ -58,13 +97,42 @@ function verifyCurrentManifest(errors) {
     return;
   }
 
-  const manifest = readJson(currentManifestPath);
+  const raw = fs.readFileSync(currentManifestPath, 'utf8');
+  const manifest = JSON.parse(raw);
+  if (raw !== JSON.stringify(manifest, null, 2) + '\n') {
+    errors.push('current manifest is not in generator format (possible ambiguous JSON members)');
+    return;
+  }
   if (manifest.machine_certification !== false || manifest.deployment_authority !== false) {
     errors.push(`${currentManifestName} must not claim certification or deployment authority`);
   }
 
   const expected = currentEntries();
-  const actual = manifest.files || [];
+  if (!Array.isArray(manifest.files)) {
+    errors.push('manifest files must be an array');
+    return;
+  }
+  const actual = [];
+  const seen = new Set();
+  for (const entry of manifest.files) {
+    if (!entry || typeof entry !== 'object' || Array.isArray(entry) ||
+        Object.keys(entry).sort().join(',') !== 'path,sha256,size_bytes' ||
+        typeof entry.path !== 'string' || !entry.path ||
+        entry.path.includes('\\') || entry.path.includes('\0') ||
+        entry.path.split('/').some(part => !part || part === '.' || part === '..') ||
+        /^[A-Za-z]:/.test(entry.path) ||
+        !Number.isSafeInteger(entry.size_bytes) || entry.size_bytes < 0 ||
+        typeof entry.sha256 !== 'string' || !/^[a-f0-9]{64}$/.test(entry.sha256)) {
+      errors.push('malformed manifest entry');
+      continue;
+    }
+    if (seen.has(entry.path)) {
+      errors.push('duplicate manifest path: ' + entry.path);
+      continue;
+    }
+    seen.add(entry.path);
+    actual.push(entry);
+  }
   const expectedByPath = new Map(expected.map((entry) => [entry.path, entry]));
   const actualByPath = new Map(actual.map((entry) => [entry.path, entry]));
 
@@ -116,11 +184,15 @@ function verifyStateMetadata(errors) {
 }
 
 const errors = [];
-if (process.argv.includes('--write')) {
-  writeCurrentManifest();
+try {
+  if (args.some(arg => !['--write', '--offline'].includes(arg)) ||
+      (offline && args.includes('--write'))) throw new Error('invalid verifier arguments; offline mode is read-only');
+  verifyStateMetadata(errors);
+  if (args.includes('--write') && errors.length === 0) writeCurrentManifest();
+  verifyCurrentManifest(errors);
+} catch (error) {
+  errors.push(String(error));
 }
-verifyStateMetadata(errors);
-verifyCurrentManifest(errors);
 
 if (errors.length) {
   console.error('Repository state verification FAILED');

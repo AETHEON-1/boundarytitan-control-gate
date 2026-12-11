@@ -1,0 +1,37 @@
+{
+  "status": "SEED_CANDIDATES_NOT_VERIFIED_THIS_TURN",
+  "entries": [
+    {
+      "name": "Z3",
+      "url": "https://github.com/Z3Prover/z3",
+      "functionality": "formal constraints",
+      "version": null,
+      "license": "REQUIRES_VERIFICATION",
+      "integration": "NOT_TESTED"
+    },
+    {
+      "name": "Open Policy Agent",
+      "url": "https://github.com/open-policy-agent/opa",
+      "functionality": "policy evaluation",
+      "version": null,
+      "license": "REQUIRES_VERIFICATION",
+      "integration": "NOT_TESTED"
+    },
+    {
+      "name": "scikit-learn",
+      "url": "https://github.com/scikit-learn/scikit-learn",
+      "functionality": "statistical learning",
+      "version": null,
+      "license": "REQUIRES_VERIFICATION",
+      "integration": "NOT_TESTED"
+    },
+    {
+      "name": "NIST ACTS",
+      "url": "https://github.com/usnistgov/combinatorial-testing-tools",
+      "functionality": "interaction coverage",
+      "version": null,
+      "license": "REQUIRES_VERIFICATION",
+      "integration": "NOT_TESTED"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "version": "0.10.0",
+  "observedDate": "2026-12-11",
+  "scope": "upstream source observations; not pinned releases or legal clearance",
+  "entries": [
+    {
+      "name": "Z3",
+      "source": "https://github.com/Z3Prover/z3",
+      "declaredLicense": "MIT",
+      "role": "formal constraints",
+      "comparators": [
+        6,
+        18
+      ],
+      "pinnedVersion": null,
+      "artifactDigest": null,
+      "dependencyReview": "NOT_PERFORMED",
+      "integration": "NOT_TESTED",
+      "redistributionDisposition": "NOT_GRANTED_BY_INDEX"
+    },
+    {
+      "name": "OPA",
+      "source": "https://github.com/open-policy-agent/opa/blob/main/LICENSE",
+      "declaredLicense": "Apache-2.0",
+      "role": "policy comparison",
+      "comparators": [
+        3,
+        10,
+        11
+      ],
+      "pinnedVersion": null,
+      "artifactDigest": null,
+      "dependencyReview": "NOT_PERFORMED",
+      "integration": "NOT_TESTED",
+      "redistributionDisposition": "NOT_GRANTED_BY_INDEX"
+    },
+    {
+      "name": "scikit-learn",
+      "source": "https://github.com/scikit-learn/scikit-learn/blob/main/COPYING",
+      "declaredLicense": "BSD-3-Clause",
+      "role": "statistical baseline",
+      "comparators": [
+        5
+      ],
+      "pinnedVersion": null,
+      "artifactDigest": null,
+      "dependencyReview": "NOT_PERFORMED",
+      "integration": "NOT_TESTED",
+      "redistributionDisposition": "NOT_GRANTED_BY_INDEX"
+    },
+    {
+      "name": "ONNX",
+      "source": "https://github.com/onnx/onnx/blob/main/LICENSE",
+      "declaredLicense": "Apache-2.0",
+      "role": "interoperability",
+      "comparators": [],
+      "pinnedVersion": null,
+      "artifactDigest": null,
+      "dependencyReview": "NOT_PERFORMED",
+      "integration": "NOT_TESTED",
+      "redistributionDisposition": "NOT_GRANTED_BY_INDEX"
+    },
+    {
+      "name": "Hypothesis",
+      "source": "https://github.com/HypothesisWorks/hypothesis/blob/master/LICENSE.txt",
+      "declaredLicense": "MPL-2.0; inspect additional terms",
+      "role": "property-based testing",
+      "comparators": [
+        15,
+        28
+      ],
+      "pinnedVersion": null,
+      "artifactDigest": null,
+      "dependencyReview": "NOT_PERFORMED",
+      "integration": "NOT_TESTED",
+      "redistributionDisposition": "NOT_GRANTED_BY_INDEX"
+    },
+    {
+      "name": "SmolLM2-135M",
+      "source": "https://huggingface.co/HuggingFaceTB/SmolLM2-135M",
+      "declaredLicense": "Apache-2.0 model-card declaration",
+      "role": "compact generative baseline",
+      "comparators": [
+        5,
+        14
+      ],
+      "pinnedVersion": null,
+      "artifactDigest": null,
+      "dependencyReview": "NOT_PERFORMED",
+      "integration": "NOT_TESTED",
+      "redistributionDisposition": "NOT_GRANTED_BY_INDEX"
+    }
+  ]
+}

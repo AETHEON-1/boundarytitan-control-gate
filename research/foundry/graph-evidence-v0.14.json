@@ -1,0 +1,15 @@
+{
+  "version": "0.14.0",
+  "networkx": "3.6.1",
+  "python": "3.13.5",
+  "node": "v22.16.0",
+  "graphs": 4096,
+  "cases": 16384,
+  "passed": 16384,
+  "failures": [],
+  "reference_seconds_includes_generation": 0.12556716400013102,
+  "candidate_seconds_includes_serialization_and_process": 0.2333849179999561,
+  "timing_comparable": false,
+  "independent_review": "NOT_PERFORMED",
+  "scope": "all labeled loop-free directed graphs on four nodes, all roots; copied valid-input reachability core only; not repository dispatcher or authority enforcement"
+}

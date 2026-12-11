@@ -1,0 +1,10 @@
+# Five-lane durability experiment — 2026-12-11
+Parent a94ce8487a8fc549bc09f02bff6a9f749e21fda4; baseline CI 48821788756 passed. Candidate only; independent review and all holds remain.
+
+1. Native runner experiment: original 46 test files, original expect 29.7.0 assertions, pinned TypeScript/Ajv direct versions, Node test runner. No repository dependency changes. Candidate installs in runner temp directory, logs complete lock and audit, expects 123 tests and zero failures/skips/todos. TypeScript transpilation is not typechecking; baseline CI retains typecheck. Count agreement alone is not semantic parity; inspect unsupported globals, test titles, setup, timeouts, assertion behavior and mutation controls before promotion. Candidate transitive resolution is volatile until frozen. A failing experiment must remain recorded.
+2. PR screen: 117 recorded rows, 6786 pair comparisons, branch-base relationships, exact title identifiers and token similarity. This is a triage screen, not semantic deduplication. Review diffs and evidence before any disposition. PR #198 is stacked on merged #197; preserve its original base and holds until reconciliation. No automatic closure or merge.
+3. Portability: clean git archive on Ubuntu, Windows and macOS; read-only manifest and Foundry authored checks without npm installation. Tests are not network sandboxing or independent verification.
+4. External custody: independent custodian must obtain exact commit/archive and ledger SHA-256 through a separate channel, verify before executing, preserve original archive and report reproduction environment, failures and observed hashes. GitHub CI is not independent custody; no custodian acceptance established. Never put keys in the archive.
+5. Specialist disposition: each held PR remains with named legitimate owner or UNKNOWN; external reviewer must record precise claim, evidence, contrary evidence, limits, disposition, consequence owner and stop path. Machine screening cannot sign the decision. No outreach or reviewer acceptance claimed.
+
+CAN ⊬ MAY.
