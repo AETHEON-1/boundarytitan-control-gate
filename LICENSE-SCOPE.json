@@ -1,9 +1,9 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "decision_date": "2026-12-11",
   "base_commit": "571aae2e6dd6d80c55000eb02b4c7b41e8bf0096",
   "scope_status": "active_on_owner_authorized_main_merge_only",
-  "activation": "Owner expressly requested activation on main on 2026-12-11; grants effective only when this revision is integrated into main, only to the extent of rights held. See LICENSING.md.",
+  "activation": "Owner-directed cleared-scope integration on main; initial activation verified at 41e2ea797026dee06ad28057b99e14f3f5ec1b5b. Additional exact files in this revision activate only upon authorized integration into main, to extent rights held.",
   "candidate_apache_2_0": [
     "audit-event.schema.json",
     "consequence-receipt.schema.json",
@@ -103,7 +103,15 @@
   "active_apache_2_0": [
     "src/can-may/universal-kernel.ts",
     "src/types/can-may-kernel-contracts.ts",
-    "src/types/temporal.ts"
+    "src/types/temporal.ts",
+    "audit-event.schema.json",
+    "consequence-receipt.schema.json",
+    "control-event-record.schema.json",
+    "evaluation-record.schema.json",
+    "operational-guidance.schema.json",
+    "owner-role.schema.json",
+    "src/index.ts",
+    "src/types/core-contracts.ts"
   ],
   "active_cc_by_4_0": [
     "04-GLOSSARY.md",
@@ -112,7 +120,20 @@
     "08-STATE-MODEL.md",
     "control-sequence.mmd",
     "state-machine.mmd",
-    "trust-boundaries.mmd"
+    "trust-boundaries.mmd",
+    "09-RULE-CATALOG.md",
+    "10-MODULE-CATALOG.md",
+    "11-DATA-MODEL.md",
+    "12-CONSEQUENCE-RECEIPT-SPEC.md",
+    "13-PERMISSION-MODEL.md",
+    "14-USER-WORKFLOWS-AND-UI.md",
+    "15-API-SPECIFICATION.md",
+    "17-TEST-STRATEGY.md",
+    "CONVERSE-EXHAUSTION-WORKFLOW-v0.1.md",
+    "FIFTY-ONE-FIFTY-WORKFLOW-v0.1.md",
+    "INVERSE-EXHAUSTION-WORKFLOW-v0.1.md",
+    "OMISSIONS-PASS-WORKFLOW-v0.1.md",
+    "SLEDGEHAMMER-WORKFLOW-v0.1.md"
   ],
   "active_new_authored_software": [
     "research-edition/packaging/build-foundry.cjs",
@@ -198,16 +219,222 @@
       "observed_last_and_only_path_commit": "2f143bfb8d152253a3155e1cefd78fc5ff8a897b",
       "observed_author": "AETHEON-1",
       "screen": "full text inspected; no explicit third-party notice or copied excerpt identified; not independent title determination"
+    },
+    {
+      "path": "audit-event.schema.json",
+      "license": "Apache-2.0",
+      "sha256": "d49b8bf63cbcaefd1a07ea1b0d993ca2fa77e6c5d9c6bb5e54d94668c47a1a00",
+      "observed_path_commits": [
+        "2f143bfb8d152253a3155e1cefd78fc5ff8a897b"
+      ],
+      "observed_author": "AETHEON-1",
+      "screen": "full text and returned path history inspected; no apparent copied passage or conflicting notice; external standard identifiers/references not relicensed; not independent title determination"
+    },
+    {
+      "path": "consequence-receipt.schema.json",
+      "license": "Apache-2.0",
+      "sha256": "e71aacb1b140b1303cec51cfb815f5a75bfaa52c15a43b858253029a9bcc04bd",
+      "observed_path_commits": [
+        "2f143bfb8d152253a3155e1cefd78fc5ff8a897b"
+      ],
+      "observed_author": "AETHEON-1",
+      "screen": "full text and returned path history inspected; no apparent copied passage or conflicting notice; external standard identifiers/references not relicensed; not independent title determination"
+    },
+    {
+      "path": "control-event-record.schema.json",
+      "license": "Apache-2.0",
+      "sha256": "4207bf26d6cce11631f84d26230a5193dad17836e0e14aff99ecb841b0157222",
+      "observed_path_commits": [
+        "f9502fa868fee66cb1164c8738ffa85f8c27ca81"
+      ],
+      "observed_author": "AETHEON-1",
+      "screen": "full text and returned path history inspected; no apparent copied passage or conflicting notice; external standard identifiers/references not relicensed; not independent title determination"
+    },
+    {
+      "path": "evaluation-record.schema.json",
+      "license": "Apache-2.0",
+      "sha256": "4cc299f1b268eb47fe5b32af428321859317a877688bf5d728b3ec3bdb533ba3",
+      "observed_path_commits": [
+        "f9502fa868fee66cb1164c8738ffa85f8c27ca81"
+      ],
+      "observed_author": "AETHEON-1",
+      "screen": "full text and returned path history inspected; no apparent copied passage or conflicting notice; external standard identifiers/references not relicensed; not independent title determination"
+    },
+    {
+      "path": "operational-guidance.schema.json",
+      "license": "Apache-2.0",
+      "sha256": "b4f6a568e78d219deb42514fb516b710eab54bcfacae47f88874cf65b9388201",
+      "observed_path_commits": [
+        "aca3e90a8031270ee5200ecdd4ee5a3f1ed7bd4d"
+      ],
+      "observed_author": "AETHEON-1",
+      "screen": "full text and returned path history inspected; no apparent copied passage or conflicting notice; external standard identifiers/references not relicensed; not independent title determination"
+    },
+    {
+      "path": "owner-role.schema.json",
+      "license": "Apache-2.0",
+      "sha256": "8e576c689a0dab9c0375949c25c73426c7923e5e6996ca2190de46f05a740d68",
+      "observed_path_commits": [
+        "2f143bfb8d152253a3155e1cefd78fc5ff8a897b"
+      ],
+      "observed_author": "AETHEON-1",
+      "screen": "full text and returned path history inspected; no apparent copied passage or conflicting notice; external standard identifiers/references not relicensed; not independent title determination"
+    },
+    {
+      "path": "src/index.ts",
+      "license": "Apache-2.0",
+      "sha256": "404ea65e1d965b39f10fc9a59c88c655428f95cde1a9c08c89e59be462475668",
+      "observed_path_commits": [
+        "f9502fa868fee66cb1164c8738ffa85f8c27ca81",
+        "9bb28c4f6f263edddb0c1b4b243f9ddeecd0ed53"
+      ],
+      "observed_author": "AETHEON-1",
+      "screen": "full text and returned path history inspected; no apparent copied passage or conflicting notice; external standard identifiers/references not relicensed; not independent title determination"
+    },
+    {
+      "path": "src/types/core-contracts.ts",
+      "license": "Apache-2.0",
+      "sha256": "d1f223cec8b315990da56a58d3dd59b4a81d297fbf214a0bb04011157dce4570",
+      "observed_path_commits": [
+        "97a97aa921b7ca16df3f8ba10dfcefc5be4edaa7"
+      ],
+      "observed_author": "AETHEON-1",
+      "screen": "full text and returned path history inspected; no apparent copied passage or conflicting notice; external standard identifiers/references not relicensed; not independent title determination"
+    },
+    {
+      "path": "09-RULE-CATALOG.md",
+      "license": "CC-BY-4.0",
+      "sha256": "a4d0b47ca9dd1b3443acb2f546806f685175952ceb18e82cace14418be8677fd",
+      "observed_path_commits": [
+        "2f143bfb8d152253a3155e1cefd78fc5ff8a897b"
+      ],
+      "observed_author": "AETHEON-1",
+      "screen": "full text and returned path history inspected; no apparent copied passage or conflicting notice; external standard identifiers/references not relicensed; not independent title determination"
+    },
+    {
+      "path": "10-MODULE-CATALOG.md",
+      "license": "CC-BY-4.0",
+      "sha256": "e81b24c886ba287148a5caeaa11531cbbe0f4b4b9ea95e90ef58c150e05c099e",
+      "observed_path_commits": [
+        "2f143bfb8d152253a3155e1cefd78fc5ff8a897b"
+      ],
+      "observed_author": "AETHEON-1",
+      "screen": "full text and returned path history inspected; no apparent copied passage or conflicting notice; external standard identifiers/references not relicensed; not independent title determination"
+    },
+    {
+      "path": "11-DATA-MODEL.md",
+      "license": "CC-BY-4.0",
+      "sha256": "cafa123f6aa4da79f7bc8286a3031bf7d038b5921c272d38163fe4159063b41d",
+      "observed_path_commits": [
+        "2f143bfb8d152253a3155e1cefd78fc5ff8a897b"
+      ],
+      "observed_author": "AETHEON-1",
+      "screen": "full text and returned path history inspected; no apparent copied passage or conflicting notice; external standard identifiers/references not relicensed; not independent title determination"
+    },
+    {
+      "path": "12-CONSEQUENCE-RECEIPT-SPEC.md",
+      "license": "CC-BY-4.0",
+      "sha256": "4febf720162727a4e7e647c62cf50030c3a904b7b2e241d4bcf247b66675d5b4",
+      "observed_path_commits": [
+        "2f143bfb8d152253a3155e1cefd78fc5ff8a897b"
+      ],
+      "observed_author": "AETHEON-1",
+      "screen": "full text and returned path history inspected; no apparent copied passage or conflicting notice; external standard identifiers/references not relicensed; not independent title determination"
+    },
+    {
+      "path": "13-PERMISSION-MODEL.md",
+      "license": "CC-BY-4.0",
+      "sha256": "9197ca942013981f4d8eac53a312b14ea5d2fe9fcdca701c351a52ae851f7bd1",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f",
+        "2f143bfb8d152253a3155e1cefd78fc5ff8a897b"
+      ],
+      "observed_author": "AETHEON-1",
+      "screen": "full text and returned path history inspected; no apparent copied passage or conflicting notice; external standard identifiers/references not relicensed; not independent title determination"
+    },
+    {
+      "path": "14-USER-WORKFLOWS-AND-UI.md",
+      "license": "CC-BY-4.0",
+      "sha256": "012a658c5f07736da256ee1a83c09372ab5896fc0e35eb5c3843ccdc74181a57",
+      "observed_path_commits": [
+        "2f143bfb8d152253a3155e1cefd78fc5ff8a897b"
+      ],
+      "observed_author": "AETHEON-1",
+      "screen": "full text and returned path history inspected; no apparent copied passage or conflicting notice; external standard identifiers/references not relicensed; not independent title determination"
+    },
+    {
+      "path": "15-API-SPECIFICATION.md",
+      "license": "CC-BY-4.0",
+      "sha256": "4e1d8ec0cfe21bb44686719e073bc41d332e35f1b2bb7948f97a1b9b56ec8833",
+      "observed_path_commits": [
+        "2f143bfb8d152253a3155e1cefd78fc5ff8a897b"
+      ],
+      "observed_author": "AETHEON-1",
+      "screen": "full text and returned path history inspected; no apparent copied passage or conflicting notice; external standard identifiers/references not relicensed; not independent title determination"
+    },
+    {
+      "path": "17-TEST-STRATEGY.md",
+      "license": "CC-BY-4.0",
+      "sha256": "182e148a291bd866d23945a7c42643db20c9931152061ff2115e8d4c1031b4a2",
+      "observed_path_commits": [
+        "ad96566909076f0171e0bd5ff12a7b566c46bf7e",
+        "2f143bfb8d152253a3155e1cefd78fc5ff8a897b"
+      ],
+      "observed_author": "AETHEON-1",
+      "screen": "full text and returned path history inspected; no apparent copied passage or conflicting notice; external standard identifiers/references not relicensed; not independent title determination"
+    },
+    {
+      "path": "CONVERSE-EXHAUSTION-WORKFLOW-v0.1.md",
+      "license": "CC-BY-4.0",
+      "sha256": "780978b0ffc53a3fe834f3220e7111f317a872a09e8d7e84e669170416eb0a52",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "screen": "full text and returned path history inspected; no apparent copied passage or conflicting notice; external standard identifiers/references not relicensed; not independent title determination"
+    },
+    {
+      "path": "FIFTY-ONE-FIFTY-WORKFLOW-v0.1.md",
+      "license": "CC-BY-4.0",
+      "sha256": "c1c6c7f2cd5be0e115afdf9a35897bf6af5a67c14842e370087f7225104f6368",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "screen": "full text and returned path history inspected; no apparent copied passage or conflicting notice; external standard identifiers/references not relicensed; not independent title determination"
+    },
+    {
+      "path": "INVERSE-EXHAUSTION-WORKFLOW-v0.1.md",
+      "license": "CC-BY-4.0",
+      "sha256": "4bef7ce97914baba2996f1bd70738ae231579c964b77a720dd3d58546f80f1c2",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "screen": "full text and returned path history inspected; no apparent copied passage or conflicting notice; external standard identifiers/references not relicensed; not independent title determination"
+    },
+    {
+      "path": "OMISSIONS-PASS-WORKFLOW-v0.1.md",
+      "license": "CC-BY-4.0",
+      "sha256": "eca2130737e9231db562439a0c954d360aa1c5566249228e96780b817f26d1bb",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "screen": "full text and returned path history inspected; no apparent copied passage or conflicting notice; external standard identifiers/references not relicensed; not independent title determination"
+    },
+    {
+      "path": "SLEDGEHAMMER-WORKFLOW-v0.1.md",
+      "license": "CC-BY-4.0",
+      "sha256": "3dfcf19ca029e2bfa79a4e68f5c77f5663e023f034026bb5a3699ed7e3732870",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "screen": "full text and returned path history inspected; no apparent copied passage or conflicting notice; external standard identifiers/references not relicensed; not independent title determination"
     }
   ],
   "pending_existing_candidates": [
-    "audit-event.schema.json",
-    "consequence-receipt.schema.json",
-    "control-event-record.schema.json",
-    "evaluation-record.schema.json",
-    "operational-guidance.schema.json",
-    "owner-role.schema.json",
-    "src/index.ts",
     "src/maintenance/zombie-permission-hunter-batch.ts",
     "src/maintenance/zombie-permission-hunter.ts",
     "src/review/review-surface.ts",
@@ -223,7 +450,6 @@
     "src/types/constraint-precedes-capability-contracts.ts",
     "src/types/control-event-record.ts",
     "src/types/converse-exhaustion-contracts.ts",
-    "src/types/core-contracts.ts",
     "src/types/delegation-revocation-record.ts",
     "src/types/dependency-reinspection-contracts.ts",
     "src/types/end-to-end-transparency-contracts.ts",
@@ -258,20 +484,7 @@
     "src/workflows/omissions-pass.ts",
     "src/workflows/sigma-one-optimization.ts",
     "src/workflows/sigma-two-diagonal.ts",
-    "src/workflows/switchboard-agent-gate.ts",
-    "09-RULE-CATALOG.md",
-    "10-MODULE-CATALOG.md",
-    "11-DATA-MODEL.md",
-    "12-CONSEQUENCE-RECEIPT-SPEC.md",
-    "13-PERMISSION-MODEL.md",
-    "14-USER-WORKFLOWS-AND-UI.md",
-    "15-API-SPECIFICATION.md",
-    "17-TEST-STRATEGY.md",
-    "CONVERSE-EXHAUSTION-WORKFLOW-v0.1.md",
-    "FIFTY-ONE-FIFTY-WORKFLOW-v0.1.md",
-    "INVERSE-EXHAUSTION-WORKFLOW-v0.1.md",
-    "OMISSIONS-PASS-WORKFLOW-v0.1.md",
-    "SLEDGEHAMMER-WORKFLOW-v0.1.md"
+    "src/workflows/switchboard-agent-gate.ts"
   ],
   "rights_review": "bounded machine-assisted text and repository provenance screen; no independent legal title verification",
   "existing_foundry_license": {
@@ -280,5 +493,16 @@
     "revision": "6619a885c9425930e3d1ebd8028391e67122a719",
     "path": "research/foundry/LICENSE",
     "status": "preserved; not replaced"
-  }
+  },
+  "new_authored_software_hashes": [
+    {
+      "path": "research-edition/packaging/build-foundry.cjs",
+      "sha256": "faccff77de723f9d3d70a1a68664eabae039e8afcce15e41ec517e5dd072fa9b"
+    },
+    {
+      "path": "research-edition/packaging/demo.cjs",
+      "sha256": "dc2153a4b61583a15176223cc17b2af5d5ac42eedefd32a875e2253ee67d8af5"
+    }
+  ],
+  "prior_activation_commit": "41e2ea797026dee06ad28057b99e14f3f5ec1b5b"
 }

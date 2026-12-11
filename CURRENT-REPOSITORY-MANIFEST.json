@@ -422,13 +422,13 @@
     },
     {
       "path": "LICENSE-DECISION.md",
-      "size_bytes": 1801,
-      "sha256": "b904cf0b36b744b351305f62bc5a0792da73b3c06d79fb16016fa15efd645e51"
+      "size_bytes": 2324,
+      "sha256": "8bdf46ded9d0304170502fc7805d5a72e0d626cfe9de352af0b13d9d83d68510"
     },
     {
       "path": "LICENSE-SCOPE.json",
-      "size_bytes": 12569,
-      "sha256": "1e335134bdc029ab2ebde40779dcc9749db7bf99d75e7bb1cf3036f29fd7c556"
+      "size_bytes": 23923,
+      "sha256": "1e6393abcafe5a4f56c9aebbeb67fc44f7b22ac34abdfa599aa94786d6add07a"
     },
     {
       "path": "LICENSES/Apache-2.0.txt",
@@ -442,8 +442,8 @@
     },
     {
       "path": "LICENSING.md",
-      "size_bytes": 1920,
-      "sha256": "007f04bc9ac9f022b8b4c529a9ab5a4181df6dfbc58c498cc74872b1ff139ac5"
+      "size_bytes": 2788,
+      "sha256": "8cf8c895c6c598117756a2ec3cf64ea141ec8afd79df26fdcaf1aab725914edf"
     },
     {
       "path": "LOCKED-CANDIDATE-BASELINE-v0.1.md",
@@ -477,8 +477,8 @@
     },
     {
       "path": "OPEN-WORKSHOP.md",
-      "size_bytes": 2870,
-      "sha256": "5d8836ca837c8e439ff2330369cf1f96c3ca3bfd9785e4c027d8cb7a0d1f60e5"
+      "size_bytes": 3164,
+      "sha256": "de5fafd65f0ca4a145d573dd708d438304612d4a55c464c67e351ae3a2b82a49"
     },
     {
       "path": "PHASE1-SCHEMA-GAP-NOTES.md",
@@ -507,8 +507,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 4378,
-      "sha256": "bfd1a3227178846d6b23afb789ccc648fe534ef2970f9486fdfb4a63890607f5"
+      "size_bytes": 4845,
+      "sha256": "51cd11fef297423038f536c3140595cef86791c41bdc6cc22387df2513716dcf"
     },
     {
       "path": "RELEASE_CANDIDATE_CHECKS.json",
@@ -967,8 +967,8 @@
     },
     {
       "path": "research-edition/FOUNDRY.md",
-      "size_bytes": 2706,
-      "sha256": "258f602f2e7fd3732001982e41e3a94312433199af2c7b7f75ea67d33947f063"
+      "size_bytes": 3349,
+      "sha256": "861645c2b6647f6d00ae39cfa18c1c6dfa6aba8f4f4095bb8c4fb3a5ad5006cd"
     },
     {
       "path": "research-edition/INDEX.md",
@@ -977,13 +977,18 @@
     },
     {
       "path": "research-edition/RELEASE-CANDIDATE.md",
-      "size_bytes": 1926,
-      "sha256": "1ad4c1e3a28d1680c55b50eb9dc2c6518858deb4e14114d7d926687ba698984c"
+      "size_bytes": 2762,
+      "sha256": "05cfcc2fee0ec4e5172daf4f16a393422a01eb92ce205349282ec148ddeff3f4"
+    },
+    {
+      "path": "research-edition/REPRODUCE.md",
+      "size_bytes": 3029,
+      "sha256": "7bdbd14f8dec5ca0b6d3dfbf09e5ac02530ce2aebe6ca2a092cec68f1e306f05"
     },
     {
       "path": "research-edition/RIGHTS-REVIEW.md",
-      "size_bytes": 1315,
-      "sha256": "ee1eb9fb3cf9b87f57550fd7b3a156f023ed5cd75957bed484e0bfc8cdfd1974"
+      "size_bytes": 2300,
+      "sha256": "1f125e24c5e4f7222109ea5060b8ce4adfc9ee09e9a875b7f1b097c30634fec1"
     },
     {
       "path": "research-edition/packaging/DEMO-LICENSE.txt",

@@ -24,3 +24,7 @@ Approved direction: Apache-2.0 for original software; CC-BY-4.0 for original kno
 ## 2026-12-11 activation instruction and bounded scope
 
 Owner explicitly directed: “Activate the cleared licensing scope on main.” Ten historical files were screened, with full text and visible path history; two new original utility scripts are separately listed. Activate only this exact scope upon integration; 71 other historical candidates remain held. Existing Foundry MIT grant preserved. Independent legal title review not performed. See LICENSING.md, LICENSE-SCOPE.json and research-edition/RIGHTS-REVIEW.md.
+
+## Continued bounded review (2026-12-11)
+
+Owner requested execution of remaining useful actions after confirming placement. Initial grant and main CI verified. Additional scope prepared: eight software/schema and thirteen documentation paths, original rights only, exact SHA-256 and observed histories in LICENSE-SCOPE.json. Fifty remain pending. This record does not claim independent legal review, title verification or authorization for official release/deployment. Preserve existing MIT grant and previous activation.

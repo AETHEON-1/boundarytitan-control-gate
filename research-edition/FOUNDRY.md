@@ -22,3 +22,7 @@ Use JSON on stdin with `node cli.cjs`. Example: `echo '{"command":"observe","inp
 Source and file pins: [foundry-pin.json](packaging/foundry-pin.json). License for new demo: Apache-2.0 (DEMO-LICENSE.txt). Original source terms: bundled LICENSE (MIT scope). Independent review not performed.
 
 The minimal package contains only the CLI dependency closure and historical standalone calibration. Optional comparison (NetworkX dependency), discovery, operations, replay and additional Python experiments remain in the research branch. CI now explicitly reproduces the local export and exercises it using synthetic data. No additional token permissions, production credentials or release workflow.
+
+## Verified package and next-person handoff
+
+Main run [48849589384](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/48849589384) completed successfully at 41e2ea797026dee06ad28057b99e14f3f5ec1b5b, including pinned package reproduction. The earlier pre-merge run recorded 8/8 demo checks. These are authored fixtures, not independent evidence. For a minimal clone, use the pinned research-edition baseline and the [reproduction instructions](REPRODUCE.md). All 35 identifiers can be exercised using exported synthetic fixtures without a new dependency. See the handoff for the exact command and evidence reporting format.
