@@ -1,0 +1,13 @@
+# The Impossible System | Research Edition 0.1.0-rc.1
+
+Prepared 2026-12-11. Candidate research distribution only, not an official GitHub release, tag, deployment or universal certification. Core source baseline 571aae2e6dd6d80c55000eb02b4c7b41e8bf0096; Foundry source 6619a885c9425930e3d1ebd8028391e67122a719. The integration commit must be recorded from GitHub once admitted; this document does not invent a future hash.
+
+Contents: scoped licenses and rights ledger, unified branch/open-PR index, canonical baseline navigation, reproducible Foundry export recipe, demonstrations, original upstream failure records. No external evidence is relicensed. Existing research candidates remain in their branches. Package source is pinned, not automatically imported into main. Preserve historical RC1 release hashes unchanged.
+
+Acceptance: current tree manifest and CI pass; verify package exporter and demo against exact pinned source; reconcile any discrepancy, report current rights scope and limitations; preserve known dependency findings (prior Foundry 19 moderate, not a fresh audit); obtain external reproduction and explicit owner release disposition. No deployment or publication claim follows from local verification. Proposed version is independent of the historical architecture RC1 version. The user requested preparation, not publishing an official release.
+
+Known limits: no independent title or field validation; no blanket license; research branch review holds unchanged; package source test run predates new export recipe; package execution needs actual checkout and is not claimed yet.
+
+CAN ⊬ MAY.
+
+Packaging correction: optional nonessential modules, including the NetworkX comparison, excluded from the zero-install bundle. Git blob header hashing uses an explicit NUL byte; mixed-license metadata retains both grants. Added read-only CI reproduction step; actual result remains separate from this document.

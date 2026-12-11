@@ -1,0 +1,14 @@
+# BoundaryTitan | Open Workshop licensing
+
+Owner approval: 2026-12-11. Activation: upon owner-authorized integration of this revision into main. The exact grants are restricted to the listed file paths and original material in [LICENSE-SCOPE.json](LICENSE-SCOPE.json), at the recorded revisions, to the extent the owner holds the rights. No new grant is made by the review branch alone.
+
+- Apache-2.0: original listed software, including the new packaging and demo scripts. [Terms](LICENSES/Apache-2.0.txt).
+- CC BY 4.0: original listed documentation and diagrams. [Terms](LICENSES/CC-BY-4.0.txt).
+- Existing Foundry MIT grant preserved at pinned research commit 6619a885c9425930e3d1ebd8028391e67122a719; do not replace or revoke earlier grants. Third-party portions and research documentation are excluded from that grant as specified there.
+- Everything not explicitly admitted remains outside these grants; in particular third-party evidence, quotations, dependencies, model weights, datasets, branding, and unreviewed files/branches. No claim to third-party rights; retain applicable notices.
+
+Attribution: BoundaryTitan / The Carpenter of Impossible Systems, https://github.com/AETHEON-1/boundarytitan-control-gate, exact revision, applicable license and changes. No endorsement, safety certification or runtime authority follows from reuse. The standard licenses are not modified. No blanket grant on future files.
+
+The initial screen inspected full text of ten historical files and their path histories, which each showed one owner-account authored commit. No obvious third-party material was identified; this is not independent proof of ownership or patent clearance. The remaining 71 historical candidates await individual review. Owner authorization applies only to rights actually held. A subsequent rights conflict must be recorded and routed; prior valid grants remain subject to their terms.
+
+CAN ⊬ MAY.

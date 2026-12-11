@@ -27,8 +27,8 @@
     },
     {
       "path": ".github/workflows/verify.yml",
-      "size_bytes": 825,
-      "sha256": "d091f207da5e57248e33d6f38f16d8025e715440de3b67d4a5740be6261d8035"
+      "size_bytes": 1214,
+      "sha256": "289cf82cbaa28f776e41046b70bfb29a82fa7ff14d6e9d9455c627eee05a2a5b"
     },
     {
       "path": ".gitignore",
@@ -317,8 +317,8 @@
     },
     {
       "path": "CONTRIBUTING.md",
-      "size_bytes": 545,
-      "sha256": "b7482252a61abf7f5ed751df99f9a8f537dacbdd8c63dd8a2e61a0f28fa0147c"
+      "size_bytes": 1312,
+      "sha256": "11243d32c05ca71688cc5f2c15d264a3c0eae0f759ee7e2a620c832132a5c602"
     },
     {
       "path": "CONVERSE-EXHAUSTION-WORKFLOW-v0.1.md",
@@ -422,8 +422,28 @@
     },
     {
       "path": "LICENSE-DECISION.md",
-      "size_bytes": 568,
-      "sha256": "a5e41f803922f7d4874588a08969514760e52b7ec6d578a84b6a2c518c097743"
+      "size_bytes": 1801,
+      "sha256": "b904cf0b36b744b351305f62bc5a0792da73b3c06d79fb16016fa15efd645e51"
+    },
+    {
+      "path": "LICENSE-SCOPE.json",
+      "size_bytes": 12569,
+      "sha256": "1e335134bdc029ab2ebde40779dcc9749db7bf99d75e7bb1cf3036f29fd7c556"
+    },
+    {
+      "path": "LICENSES/Apache-2.0.txt",
+      "size_bytes": 10280,
+      "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+    },
+    {
+      "path": "LICENSES/CC-BY-4.0.txt",
+      "size_bytes": 17023,
+      "sha256": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744"
+    },
+    {
+      "path": "LICENSING.md",
+      "size_bytes": 1920,
+      "sha256": "007f04bc9ac9f022b8b4c529a9ab5a4181df6dfbc58c498cc74872b1ff139ac5"
     },
     {
       "path": "LOCKED-CANDIDATE-BASELINE-v0.1.md",
@@ -456,6 +476,11 @@
       "sha256": "ec5cec09c000d945bf86e909ae7d90d118d120a70bf9b419d9874b938eeb0718"
     },
     {
+      "path": "OPEN-WORKSHOP.md",
+      "size_bytes": 2870,
+      "sha256": "5d8836ca837c8e439ff2330369cf1f96c3ca3bfd9785e4c027d8cb7a0d1f60e5"
+    },
+    {
       "path": "PHASE1-SCHEMA-GAP-NOTES.md",
       "size_bytes": 492,
       "sha256": "9e2d22c20d6a09cf9f1e228a503ba462cd6229abb2fbb7b557276527aeea87cf"
@@ -482,8 +507,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 3808,
-      "sha256": "b7d5f5d59b62beb22336a2b617891b114d47fc78b54e174a6fe96e0dcacde90a"
+      "size_bytes": 4378,
+      "sha256": "bfd1a3227178846d6b23afb789ccc648fe534ef2970f9486fdfb4a63890607f5"
     },
     {
       "path": "RELEASE_CANDIDATE_CHECKS.json",
@@ -936,6 +961,51 @@
       "sha256": "54c31876ae9307c534192f736562d975a1b33245cb4af20417b02fec9658b50e"
     },
     {
+      "path": "research-edition/BRANCH-INDEX.json",
+      "size_bytes": 109218,
+      "sha256": "1dd25342e82cf4d0352f1c7056f74d937bd37ee34f1e57c5ce574260cb40ee5f"
+    },
+    {
+      "path": "research-edition/FOUNDRY.md",
+      "size_bytes": 2706,
+      "sha256": "258f602f2e7fd3732001982e41e3a94312433199af2c7b7f75ea67d33947f063"
+    },
+    {
+      "path": "research-edition/INDEX.md",
+      "size_bytes": 64814,
+      "sha256": "7fb596eb9465910702454d64b6517c1c25183cb33abd9313c2725950ae481d3c"
+    },
+    {
+      "path": "research-edition/RELEASE-CANDIDATE.md",
+      "size_bytes": 1926,
+      "sha256": "1ad4c1e3a28d1680c55b50eb9dc2c6518858deb4e14114d7d926687ba698984c"
+    },
+    {
+      "path": "research-edition/RIGHTS-REVIEW.md",
+      "size_bytes": 1315,
+      "sha256": "ee1eb9fb3cf9b87f57550fd7b3a156f023ed5cd75957bed484e0bfc8cdfd1974"
+    },
+    {
+      "path": "research-edition/packaging/DEMO-LICENSE.txt",
+      "size_bytes": 10280,
+      "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+    },
+    {
+      "path": "research-edition/packaging/build-foundry.cjs",
+      "size_bytes": 2174,
+      "sha256": "faccff77de723f9d3d70a1a68664eabae039e8afcce15e41ec517e5dd072fa9b"
+    },
+    {
+      "path": "research-edition/packaging/demo.cjs",
+      "size_bytes": 1999,
+      "sha256": "dc2153a4b61583a15176223cc17b2af5d5ac42eedefd32a875e2253ee67d8af5"
+    },
+    {
+      "path": "research-edition/packaging/foundry-pin.json",
+      "size_bytes": 1974,
+      "sha256": "7c25c540032ffdf46f5b2b736f7ce67d07b6d3d68952ae212788efbd77550580"
+    },
+    {
       "path": "research/candidates/2026-10-16-external-evidence/BT-OWKS-20261016-C3-C5-REVOCATION-GAP.json",
       "size_bytes": 2124,
       "sha256": "5afceae5834d854c4a2927dd27e5a2a290dff662fe53a72d1d46c8ad672b1961"
@@ -1094,6 +1164,11 @@
       "path": "research/repository-integrity/2026-11-17-rb-rfr-001-test-contract.md",
       "size_bytes": 2839,
       "sha256": "70b7cc1c1384cad4465155e685875c077d2a59fd4a68ab3d5249f35611190961"
+    },
+    {
+      "path": "research/repository-integrity/2026-12-11-open-workshop-licensing-decision.md",
+      "size_bytes": 1396,
+      "sha256": "7468d50a60538dc897a299f94f8ec43186bf143cee4ead79d1ba662cb8578e16"
     },
     {
       "path": "research/repository-integrity/MANIFEST-FAILURE-REPAIR-20261019.md",
