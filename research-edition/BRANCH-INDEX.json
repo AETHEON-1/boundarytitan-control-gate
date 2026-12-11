@@ -1,0 +1,3101 @@
+{
+  "snapshot_date": "2026-12-11",
+  "scope": "all returned public branches and open PRs, paginated non-atomic snapshot",
+  "branches": [
+    {
+      "name": "architecture/v1.0-rc1",
+      "head": "b39ea97a26197fe4b2adadd30ef35cada3af9e2f",
+      "protected": false,
+      "kind": "architecture",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "archive/authority-boundary-failures-20261016",
+      "head": "f1508ae63c72cc9f0e64384029640ae28945327e",
+      "protected": false,
+      "kind": "archive",
+      "open_prs": [
+        84
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "archive/brake-sensor-failures-20261017",
+      "head": "54402fb519024abe01933ed739e73c7925ef83a9",
+      "protected": false,
+      "kind": "archive",
+      "open_prs": [
+        92
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "archive/external-intake-failures-20261016",
+      "head": "cf1f18d3fe367ee9af579c24b4ca0f44f387cb46",
+      "protected": false,
+      "kind": "archive",
+      "open_prs": [
+        86
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "archive/manifest-enforcement-gap-20261019",
+      "head": "03701067d7175702825cce7d21d459efb11927c8",
+      "protected": false,
+      "kind": "archive",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "archive/sensor-correction-specialist-handoffs-20261020",
+      "head": "2debb962f7979249f55ef60db917c36e9373b88a",
+      "protected": false,
+      "kind": "archive",
+      "open_prs": [
+        106
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "build/authority-multiplication-harness-v0.1",
+      "head": "9020c7aa46a785dc0e1e79026205e4404f971b4f",
+      "protected": false,
+      "kind": "build",
+      "open_prs": [
+        43
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "candidate/ai-off-empty-chair",
+      "head": "ff676148b40a6995db33ee3ef0f6aeba98d013ba",
+      "protected": false,
+      "kind": "candidate",
+      "open_prs": [
+        81
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "candidate/bt-raccoon-stop-001",
+      "head": "55ad510012efff7fb73bd8c7608e5f9a2d3dec89",
+      "protected": false,
+      "kind": "candidate",
+      "open_prs": [
+        193
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "candidate/bt-raccoon-systems-001",
+      "head": "8a50b6b044ed8032d482440a6cdc532fc9774eac",
+      "protected": false,
+      "kind": "candidate",
+      "open_prs": [
+        194
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "candidate/fr001-cross-domain-specialist-handoff",
+      "head": "a522559cb045577682073dfdb94d6197aaaf19da",
+      "protected": false,
+      "kind": "candidate",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "candidate/robotics-preaction-negative-tests",
+      "head": "14fd4a6777373255fe928e635c41108f6fb1b3c7",
+      "protected": false,
+      "kind": "candidate",
+      "open_prs": [
+        79
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "candidate/specialist-access-frontdoor",
+      "head": "9571dc3c4cc5d6b30766f8817bea8d5df800d74a",
+      "protected": false,
+      "kind": "candidate",
+      "open_prs": [
+        80
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "challenge/authorization-machinery-battery-2026-09-08",
+      "head": "712ee97190fd30d6d8af683b56926adc5a86dd7d",
+      "protected": false,
+      "kind": "challenge",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "codex/final-sigma1-preparation",
+      "head": "81bb8236fb38d7846300e0fc26b741018d579607",
+      "protected": false,
+      "kind": "codex",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "codex/standards-integration",
+      "head": "2ba0e58de953d1c32de967c183013bdad5c3335c",
+      "protected": false,
+      "kind": "codex",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "cross-disciplinary-challenge-protocol",
+      "head": "8aeef49118002268b6918c15d18b5f9e8a669c8e",
+      "protected": false,
+      "kind": "cross-disciplinary-challenge-protocol",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "current-work-integration",
+      "head": "2809556cb8c4a253d98db85dfb0ca52ac60b20bb",
+      "protected": false,
+      "kind": "current-work-integration",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "dependabot/github_actions/actions/checkout-7.0.1",
+      "head": "68b2bd984a1c900120c90abf9ea14d8e7e52fc96",
+      "protected": false,
+      "kind": "dependabot",
+      "open_prs": [
+        111
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "dependabot/github_actions/actions/setup-node-7.2.0",
+      "head": "f99c5d670a1e4ce7b2e9af30c7278efe92c1c2a2",
+      "protected": false,
+      "kind": "dependabot",
+      "open_prs": [
+        216
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "dependabot/github_actions/actions/setup-python-7.1.0",
+      "head": "13f48228815800035ff2b6b65ea53f5929079e21",
+      "protected": false,
+      "kind": "dependabot",
+      "open_prs": [
+        112
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "dependabot/github_actions/actions/upload-artifact-7.0.2",
+      "head": "6b3cca7f54f6332b22af9ede4eb94f1ae9d02c50",
+      "protected": false,
+      "kind": "dependabot",
+      "open_prs": [
+        113
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "dependabot/npm_and_yarn/multi-b0ec9e4250",
+      "head": "5e7674bcef09db9ca821d48b8049fe59644a599a",
+      "protected": false,
+      "kind": "dependabot",
+      "open_prs": [
+        40
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "dependabot/npm_and_yarn/ts-jest-29.4.15",
+      "head": "fba74842a127fa46d468a28a5ca719a5c1156d25",
+      "protected": false,
+      "kind": "dependabot",
+      "open_prs": [
+        105
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "dependabot/npm_and_yarn/types/node-26.6.11",
+      "head": "8b7340a39a43f06af6c6157ae5f5e2881f984bc4",
+      "protected": false,
+      "kind": "dependabot",
+      "open_prs": [
+        209
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "dependabot/npm_and_yarn/typescript-7.0.2",
+      "head": "f07190f6c4a06c5dab8e4411bf6224b6fa9078f8",
+      "protected": false,
+      "kind": "dependabot",
+      "open_prs": [
+        34
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "docs/bt-rev-001-cross-domain-specialist-battery-20261101",
+      "head": "915493ad5d4f1216e854181e7a0c45c8a17f7946",
+      "protected": false,
+      "kind": "docs",
+      "open_prs": [
+        132
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "docs/btl-specialist-battery-20261026",
+      "head": "79585c0a8a9d273f96685a19e1895a5dc3ce7e14",
+      "protected": false,
+      "kind": "docs",
+      "open_prs": [
+        116
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "docs/hcw-specialist-handoff-v0-1",
+      "head": "e57f4d066c780ce3984a963ef50ae546d2185e20",
+      "protected": false,
+      "kind": "docs",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "docs/sigma2-final-documentation-20261031",
+      "head": "3c6865dde85f9ba6c4484ae801ee979a7c13ccdb",
+      "protected": false,
+      "kind": "docs",
+      "open_prs": [
+        128
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "docs/sigma2-pr122-specialist-handoff-20261031",
+      "head": "cd4af34628178e87d00c3d7e907b495d10a609ad",
+      "protected": false,
+      "kind": "docs",
+      "open_prs": [
+        130
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "docs/specialist-outreach-review-2026-11-24",
+      "head": "d8ce04840264b0651e619829471805dea43d438d",
+      "protected": false,
+      "kind": "docs",
+      "open_prs": [
+        196
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "docs/specialist-repo-security-handoff-20261026",
+      "head": "bbcfd5c7a51278c812bbad146a87871f79162126",
+      "protected": false,
+      "kind": "docs",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "dollar-test-preparation",
+      "head": "c2e00d82128f91dbba7e06900c2542f059544ca3",
+      "protected": false,
+      "kind": "dollar-test-preparation",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "draft/bt-bcs-keystone-001-v0-1",
+      "head": "d039378a3806fa1ee918ce96cf2b6e1ec156a79d",
+      "protected": false,
+      "kind": "draft",
+      "open_prs": [
+        118
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "eoc/bt-004-disconnected-brake-20261018",
+      "head": "7c4c4c6ac15267d1dbb909c52b9a33810d22c37d",
+      "protected": false,
+      "kind": "eoc",
+      "open_prs": [
+        96
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "experiment/agat-isolated-lab-v0",
+      "head": "643dcfdcc45e51813077caf7c078742b35e3f3a4",
+      "protected": false,
+      "kind": "experiment",
+      "open_prs": [
+        93
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "experiment/subtractive-steward-intake-20261209",
+      "head": "edfb83152f07bd5cc382055dae4c919250d89185",
+      "protected": false,
+      "kind": "experiment",
+      "open_prs": [
+        217
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feat/authority-resolver-failure-register",
+      "head": "e8181b560bebb8c7b6abb04d7f05dce1bc1cfea8",
+      "protected": false,
+      "kind": "feat",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feat/comprehensive-specialist-index",
+      "head": "724850b6baf253bead5b1d80e3764b63ae12c8fb",
+      "protected": false,
+      "kind": "feat",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feat/cryptography-lane",
+      "head": "7dd1c0523c17e8137bd938689007137897e0cd79",
+      "protected": false,
+      "kind": "feat",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feat/integration-enforcement-traceability",
+      "head": "085c70038b9734dd2cd406366dc8bdcb39c81b84",
+      "protected": false,
+      "kind": "feat",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feat/maintenance-lane-drift-control",
+      "head": "61060ea9c02d2457f07334265da021704c9a4f11",
+      "protected": false,
+      "kind": "feat",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feat/pre-action-authority-gate-spec",
+      "head": "3a8a063a4af87d24ab29746ae8233f4a9070bc37",
+      "protected": false,
+      "kind": "feat",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feat/pre-action-control-work-record",
+      "head": "add1bd6c56516440697d16667ddcbcd811f7a351",
+      "protected": false,
+      "kind": "feat",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feature/aisi-test-boundary-incident-record",
+      "head": "c1ddb0fdee5d64b76957707fa8920770c5dec8cc",
+      "protected": false,
+      "kind": "feature",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feature/bounded-case-study-index-v01",
+      "head": "6692df9b08252b1e9261148bef607909c78461e5",
+      "protected": false,
+      "kind": "feature",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feature/can-may-machine-speed-challenge-v01",
+      "head": "a67d600d8915e5aa289ec8ba3744f5805e9d9674",
+      "protected": false,
+      "kind": "feature",
+      "open_prs": [
+        52
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feature/encyclopedia-of-chaos-v01",
+      "head": "d988d8cfde544dcfb8a9ff7e88ea71412f09da76",
+      "protected": false,
+      "kind": "feature",
+      "open_prs": [
+        56
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feature/end-to-end-admission-gate-v01",
+      "head": "f506b79f49bd7d998134838cd85042685ac2695e",
+      "protected": false,
+      "kind": "feature",
+      "open_prs": [
+        64
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feature/end-to-end-transparency-chain",
+      "head": "0abae1a30e1957b6c86205231133fc5143aa9ad3",
+      "protected": false,
+      "kind": "feature",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feature/evidence-transit-big-picture-v01",
+      "head": "b055ce7e533d5868612518458779d69a62d2aa1a",
+      "protected": false,
+      "kind": "feature",
+      "open_prs": [
+        63
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feature/final-can-may-test-battery",
+      "head": "22dd9437d8b322ea116757f0973b002a96cd6ecc",
+      "protected": false,
+      "kind": "feature",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feature/first-unsupported-arrow-finder",
+      "head": "72139a7d9fdddb89dda5fabe55ba6659812bd25c",
+      "protected": false,
+      "kind": "feature",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feature/hostile-deconstruction-engine-v01",
+      "head": "7c72b06b46344b0dd5061aa24cc0a69a00442054",
+      "protected": false,
+      "kind": "feature",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feature/htk-eoc-repro-svg-v01",
+      "head": "66990de697426636e783be54b3c705de203a2ed4",
+      "protected": false,
+      "kind": "feature",
+      "open_prs": [
+        58
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feature/htk-inspection-encyclopedia-v01",
+      "head": "a6795f68b91073be43da8f6be6ac5c2b0e565058",
+      "protected": false,
+      "kind": "feature",
+      "open_prs": [
+        57
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feature/impossible-system-integrated-loop-v01",
+      "head": "3fb9cfefd8e5fccaf2f1919f2f6c957625709822",
+      "protected": false,
+      "kind": "feature",
+      "open_prs": [
+        51
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feature/interaction-sensor",
+      "head": "3db86875569da02a0be6cabc44019a8996ce4837",
+      "protected": false,
+      "kind": "feature",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feature/offline-research-input-expansion-v01",
+      "head": "dfe781fe960bea404fa308cf43e6b15d07a1780e",
+      "protected": false,
+      "kind": "feature",
+      "open_prs": [
+        53
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feature/sigma2-kernel-forge-v01",
+      "head": "2a63f1a7079c730a177c39d17daad4e059234787",
+      "protected": false,
+      "kind": "feature",
+      "open_prs": [
+        50
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feature/sigma-one-optimization-pass",
+      "head": "f2811bb3088a3d2b4e9b9e66b331678a06712940",
+      "protected": false,
+      "kind": "feature",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feature/task-delivery-envelope-v01",
+      "head": "200e172d3f46b40eb1f634e84f3098700c80ea9f",
+      "protected": false,
+      "kind": "feature",
+      "open_prs": [
+        61
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feature/task-delivery-persistent-replay-v01",
+      "head": "6df2a35a10a86a1456a2d8b3dc7b108dcb61534c",
+      "protected": false,
+      "kind": "feature",
+      "open_prs": [
+        62
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "feature/task-research-enyclopedia-ingestion-v01",
+      "head": "a5a0e4a872ac00111ee8c62af5351ded5d714d0b",
+      "protected": false,
+      "kind": "feature",
+      "open_prs": [
+        59
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "fix/visual-schema-ajv2020",
+      "head": "31603921b8ab14a3adf2445dc2193a0c54ac287f",
+      "protected": false,
+      "kind": "fix",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "handoff/freelattice-specialist-review-2026-11-09",
+      "head": "accc39c749655c2c658b92e31be3834d30acc6ba",
+      "protected": false,
+      "kind": "handoff",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "hostile-challenge-seed",
+      "head": "93c629315c1d7948bc4d83f099a00110ba545d87",
+      "protected": false,
+      "kind": "hostile-challenge-seed",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "intake/boundary-atlas-928-page-source-20261020",
+      "head": "d656c322fa1ac925156e02b1f318ff956c6475b1",
+      "protected": false,
+      "kind": "intake",
+      "open_prs": [
+        104
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "licensing/open-workshop-v0.1",
+      "head": "329a9627c54550df2bd74aa642dd2f0fb76c7ca5",
+      "protected": false,
+      "kind": "licensing",
+      "open_prs": [
+        227
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "main",
+      "head": "571aae2e6dd6d80c55000eb02b4c7b41e8bf0096",
+      "protected": false,
+      "kind": "DEFAULT",
+      "open_prs": [],
+      "state": "default tree; not production"
+    },
+    {
+      "name": "maintenance/integrity-sentinel-prep-20261029",
+      "head": "c2ef7895578e0c456fc26f497865b13c89447561",
+      "protected": false,
+      "kind": "maintenance",
+      "open_prs": [
+        122
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "operational-guidance-sync",
+      "head": "aca3e90a8031270ee5200ecdd4ee5a3f1ed7bd4d",
+      "protected": false,
+      "kind": "operational-guidance-sync",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "phase1-core-contracts",
+      "head": "97a97aa921b7ca16df3f8ba10dfcefc5be4edaa7",
+      "protected": false,
+      "kind": "phase1-core-contracts",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "phase2-rule-engine",
+      "head": "fd79193b039257addd293ad49cecb85ff9638165",
+      "protected": false,
+      "kind": "phase2-rule-engine",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "phase3-task-wall-contracts",
+      "head": "2dd5a37d4d054429ad782bfa0cbe3366688febb6",
+      "protected": false,
+      "kind": "phase3-task-wall-contracts",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "phase4-bounded-agent-workcells",
+      "head": "3c89e67410bca3886b3de99f85c3afa22e06ad28",
+      "protected": false,
+      "kind": "phase4-bounded-agent-workcells",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "phase5-dependency-reinspection",
+      "head": "1cde7c3fcf8aefe23e38fb52484f4dcfe850f3c2",
+      "protected": false,
+      "kind": "phase5-dependency-reinspection",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "phase6-consequence-receipt-v2",
+      "head": "767411faacad07f56c30b9e0eababc5e99402291",
+      "protected": false,
+      "kind": "phase6-consequence-receipt-v2",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "phase7-review-surface",
+      "head": "2fd58e65ec033bd5ec49fea40ee6aab2e0e0474c",
+      "protected": false,
+      "kind": "phase7-review-surface",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "phase8-specialist-handoff",
+      "head": "542b87486247a1d46b8988aee849047ab3a37bac",
+      "protected": false,
+      "kind": "phase8-specialist-handoff",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "prep/bounded-autonomy-enforcement-20261025",
+      "head": "18b0a908c4e9fb6bbce1d5361b6c1c2eb734287c",
+      "protected": false,
+      "kind": "prep",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "prep/the-big-picture-2026-10-25",
+      "head": "d05e335276b1a023576223af52d08893e3ed9010",
+      "protected": false,
+      "kind": "prep",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "proposal/branch-enforcement-20261019",
+      "head": "7e3b9517749a1f9f1de0636c55c658567b5b28bd",
+      "protected": false,
+      "kind": "proposal",
+      "open_prs": [
+        99
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "proposal/self-falsification-51-50",
+      "head": "520353c03b158f31ab409316058e827c44b7f09b",
+      "protected": false,
+      "kind": "proposal",
+      "open_prs": [
+        46
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "proposal/specialist-composition-bench-v01",
+      "head": "c9636da514470a12603102d311e3c2b2b58c335c",
+      "protected": false,
+      "kind": "proposal",
+      "open_prs": [
+        48
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "prototype/visual-representation-contract",
+      "head": "d889b41d8d3affec145a907e03093a6da2e19f4c",
+      "protected": false,
+      "kind": "prototype",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "prototype/zombie-permission-hunter",
+      "head": "79ad1671e490aed7df4969cf404d98efd8f4148f",
+      "protected": false,
+      "kind": "prototype",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "repair/control-surface-state-and-boundaries",
+      "head": "61210fdc6f6b682923c51bb186980af9ce3540e8",
+      "protected": false,
+      "kind": "repair",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "repair/current-manifest-20261125",
+      "head": "13814c09ef7c8ef2652ac4627606722eef0574a9",
+      "protected": false,
+      "kind": "repair",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "repair/main-manifest-20261019",
+      "head": "07a7fd08fec56390b9709f5e67a34163a1dd99f8",
+      "protected": false,
+      "kind": "repair",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "repair/research-discovery-f01-f03-v01",
+      "head": "4883ed37549d0c5821ef4c57987f797a3b2f9c73",
+      "protected": false,
+      "kind": "repair",
+      "open_prs": [
+        55
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/agent-identity-runtime-authority-20261025",
+      "head": "3ce25f39eaab4bb7958b881a1ea6fe18eab02149",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        108
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/article-driven-open-world-lab-v01",
+      "head": "efeee6a1196502c7d4077e998de8b8b3a6fdfd00",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        49
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/bala-bnc-notice-contestability-20261017",
+      "head": "582533b003f1410e76098c3f76c9c4973753526f",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        90
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/bala-bnc-stay-and-service-rival-authority-20261018",
+      "head": "dcb758480af82b4f7fe5aabb645b4e9238e12e99",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/bata-001-citizens-assessment",
+      "head": "ec3a2bd5a90803562992944e44aed032b0a0e531",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/bt-cdtb-v0.1",
+      "head": "a3fea9b04f6b34cc3bb144ff838c922cd7647c50",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/bt-crypto-agility-001",
+      "head": "ed73cea7c39178c926f6531b03a85e3855deb149",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        226
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/bt-eoc-fin-001-evidence-2026-11-26",
+      "head": "2fbdea2f129aa70af0fb7ed9738c320f516b3656",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        199
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/bt-rb-imap-001-review",
+      "head": "c94e550e9bdd7de985c29a8b340b0200527695e6",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        221
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/bt-rb-tm-001-trailmark-2026-11-25",
+      "head": "11038066fd99664cdd9bd247bca3b2c1e9738b37",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/bt-rsi-001-isolated-integration",
+      "head": "8e9b652a812aca08a1b8722a9c52b5b1bdd9c40f",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        103
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/bt-s2-diagonal-handoff-20261027",
+      "head": "6ad0276fbd40e9e42dfc44f8c017d65ed470a309",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        120
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/bt-wf-001-readonly-specs-20261017",
+      "head": "a356a6c7cba2a5159374e823ac2365b20075969e",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        87
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/builders-proving-ground-unfinished-map-2026-12-02",
+      "head": "b427b6c806aeabed9503bd7a6b0cb074d14f50c0",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        211
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/chaos-prior-failure-scan-20261031",
+      "head": "5d5fdfe4d6bbdfb4cd2a10244eb5bef4459b01ee",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        125
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/chaos-rsi001-resource-observation-20261024",
+      "head": "2201a8b91b750322ff3885358e32f63c30c7ac27",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/cross-agent-authority-laundering-20261019",
+      "head": "57a32f4ba6f80d89e26d12c4e541235ceee9e3e5",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        97
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/cross-domain-falsification-20261017",
+      "head": "875a346f73420e4b84d44e7e0ffaeda59215609a",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        95
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/dependency-repair-2026-12-11",
+      "head": "a86302b472c40e08096eefaa7fa172dc32296f68",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/eoc-triple-boundary-candidate-20261029",
+      "head": "e95688933d0125784f4c40542399b5051ff119e4",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/external-evidence-review-20261016",
+      "head": "b11c21b2d7c326dcdfcda31963fc4f2f98fb90c6",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/foundry-calibration-v0.1",
+      "head": "6619a885c9425930e3d1ebd8028391e67122a719",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        223
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/global-failure-scan-20261108",
+      "head": "caba64a8a854cbb08e329123c9c2526fdb72aa58",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        153
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/global-signal-adversarial-2026-10-19",
+      "head": "dc19f24b7925cc0df21fcfdc4538ebc403f182ed",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/hro-001-evidence-preservation",
+      "head": "9ccc53ed09015121e13460099daf32c8d4dea8b7",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        88
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/nist-agentic-adversarial-suite-20261109",
+      "head": "494ab1837a4cb4e6e01a698116ecd9e988f54a9d",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        156
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/portgpt-backport-release-evidence",
+      "head": "835e2ed441ed0344cd4cce1c418915d611d0536e",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        218
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/rb-006-049-broken-brake-v01",
+      "head": "2fdf8e1083f4798059dd9aa55fa2728ee046076d",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/rb-obs-001-002-review",
+      "head": "33a39fc87ffb2d3f731c54d7d8988598e58ad263",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        215
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/role-channel-correction-20261017",
+      "head": "5a440ad9c6ff4fe0396eecf400fb0e49e985e22e",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        91
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/sigma2-anthropic-em-20261031",
+      "head": "c399e64bcede51bf3267b5dafe58c67a03f02b76",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        124
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/sigma2-incremental-detection-001",
+      "head": "02ba24c85df6e3b4c8031425000fd5d7d0f3f30e",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/threat-model-assumption-battery-20261109",
+      "head": "04b6f558f2af13c370b213d8aed110f0a478abf0",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        155
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/tor-availability-authority-2026-11-15",
+      "head": "057d410ab50a03593f059588bf2d7b34076216e7",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        186
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/translation-boundary-2026-12-10",
+      "head": "e72f58c340efeb21c48617831de7db7331bf8e6b",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        220
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/universal-failure-scan-2026-12-04",
+      "head": "4e684b67eb74a6886d2772e021c8e5b96ffcc67d",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        213
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/v02-adversarial-failure-ledger",
+      "head": "f8e63edd908ced8e1a46568dff12606de79e319e",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        47
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "research/wide-binary-2026-sensitivity-review",
+      "head": "d96cf12a56822b041f95b55563719de51ebbc4c8",
+      "protected": false,
+      "kind": "research",
+      "open_prs": [
+        219
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/BT-TASK-FINDING-ai-profit-heterogeneity-20261014",
+      "head": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/BT-TASK-FINDING-legal-contestability-20261014",
+      "head": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/arrow-time-v0.1",
+      "head": "0bf4fe55c17291f20601fb7d5df3cf135e0ee594",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/bb-l30-specialist-handoff-20261031",
+      "head": "c7337e247e309c7a828364986f726b1cf5d46943",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        129
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/boardy-subtractive-repair-2026-12-08",
+      "head": "c4a9b6ee8fa9c9cf79ec1a5da68466ea8e663b5a",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/bt-air-001-specialist-handoff-20261101",
+      "head": "79aa0890a547d845856eb67310db1094b451063d",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        135
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/bt-cockroach-specialist-battery-20261109",
+      "head": "253e5c76ffc69d1edd634a35c36d35d96f89cdbe",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        154
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/bt-ms-ex1550543-v0.1",
+      "head": "16e58472176c78829fa2f5d5f160a377a5075858",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        181
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/bt-owi-20261210-2205",
+      "head": "b127786ba58d6682951e8441d77283c45b5b9572",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        222
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/bt-owr-findings-019-022-index",
+      "head": "24a4225a12716a983a1b60bc5dd15d8abf19a1d8",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        136
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/bt-repair-001-omissions-20261101",
+      "head": "16e8e38ce84474c00ea600832c31cd055b8ad31d",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        134
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/bt-repo-tin-001-20261115",
+      "head": "092c97bb359c2bc06690150cebf4625ff4f626e7",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        187
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/bt-s2-no-001-trail-of-bits-handoff",
+      "head": "6aaf943f8c5af906c29a014516f3b2d7852d5641",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        137
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/bt-sfb-001-20261115",
+      "head": "4d2e9ba6e851365d9de6dc65aff28e3f137b058d",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        188
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/bt-usa-infra-ledger-20261116",
+      "head": "71c25ec6163e0f18f11e047a599b6f66033c3fc4",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        190
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/bt-usa-sigma2-fixtures-006-008",
+      "head": "6a45516eaa362c56878a0c05e4635a307bea7410",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        192
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/bt-verify-001-manifest-repair-20261113",
+      "head": "c506a782b4efe9d8af1b088519a1937300b4818d",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/conditional-authority-observation-20261128",
+      "head": "c51772aee34debbf33ab1b628cc0c4fa6c4a4ac2",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        207
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/crb-004-specialist-chaos-atlas-20261029",
+      "head": "1951c0ec586cc4facff4dc235f612af1ba916b27",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        123
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/decision-construction-boundary-20261127",
+      "head": "0e07f6f7a4c6816e0f8060a9926cd02a2d558937",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        205
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/ec-rbe-001-20261206",
+      "head": "58a6a54e8faf2404575370a469ecca95fdb41c25",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        214
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/ec-rfr-001-addendum-20261125",
+      "head": "ceb6b93c8723c800d6bcf6dbbd867654ce1000f8",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        198
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/ec-rfr-001-freeze-20261127",
+      "head": "2da0f18a4ca1c22ada7705d198f3fdaa62d513be",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        204
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/eoc-20261113-001-control-feedback",
+      "head": "38f958b0af64809bd170e67a530f31fa6b6308fb",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        183
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/eoc-two-systems-20261027",
+      "head": "3ad6d3ca554098880b201d597156f7f3449c9304",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/friction-field-atlas-v2",
+      "head": "4899629cbd9efc8682c50ed9ab2ae4da288c122b",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        151
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/global-scan-delta-20261127",
+      "head": "834a2e794b2376c90587afd1fbfa9c7e2863ceab",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        201
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/global-scan-r01-r08-20261126",
+      "head": "2f8bded57e4ab1a0aa925db843dc54cf64e411b4",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        200
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/metr-anthropic-specialist-handoff-20261105",
+      "head": "5390a82685e765760fb8ea6046f3b47f2caee59e",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        145
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/nonjudicial-evidence-delta-20261128",
+      "head": "ab2dc06d74c08bb200a81b946f6d6f4076c339b4",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        206
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/pr99-reconciled-20261113",
+      "head": "d7659b8a26790ee3903582be8ed78720c0112605",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        185
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/pr185-reconciled-20261127",
+      "head": "60eb67323580465e3dcaeb49c04560cd3fb403bc",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        203
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/quora-specialist-conversations-20261127",
+      "head": "22b6d7b2cebcf54f4c2d0a219124bc640b6c85df",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [
+        202
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/security-consequence-observatory-v0-5",
+      "head": "a4655ffa58f3835fca67eb90d48d69074bc4c376",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/sigma2-evidence-authority-consequence-20261029",
+      "head": "12289f9c8c0aa21f6c4c9a62809c4633b68abdf4",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "review/spare-key-technical-record",
+      "head": "11f525e8c49d3568200eaaaa6ce1f696aae2e2e7",
+      "protected": false,
+      "kind": "review",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "security/bt-pig-001-preemptive-gate",
+      "head": "dbc7bef41f0e6c87def58ed32de08aea12178a93",
+      "protected": false,
+      "kind": "security",
+      "open_prs": [
+        121
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "security/ci-runtime-and-action-pins-20261026",
+      "head": "fb9974d8f1a1944c362e6c404a9cf4163a4819f4",
+      "protected": false,
+      "kind": "security",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "specialist/consequence-control-battery-v0-1",
+      "head": "9f8339bdfc54e4d9b8400e205780c32f2f312c22",
+      "protected": false,
+      "kind": "specialist",
+      "open_prs": [
+        117
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "specialist/php-session-progress-20261029",
+      "head": "258ac8e04022aaaa03445951d53af27a163b24e6",
+      "protected": false,
+      "kind": "specialist",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "specialist-handoff-ledger",
+      "head": "84a7c939142d60a96d5ff3cd178ecd0baf87b524",
+      "protected": false,
+      "kind": "specialist-handoff-ledger",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/owks-20261014-run11-discovery-intake-v1",
+      "head": "806e8044dbcca04abd30a75ef3de8d1f62b49a81",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/owks-20261014-run11-material-deltas",
+      "head": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/owks-20261014-run11-multidomain-pjm105574",
+      "head": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/owks-20261014-run12-pe-and-atomic-glass",
+      "head": "0d9971b821fd1b28c2d12b75a4f80f96d0982634",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/owks-20261014-run13-crossdomain-signals",
+      "head": "a0afcfc6d9fad532ec16548f45a07e435f56b53a",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/owks-20261014-run14-fluidic-retron-deltas",
+      "head": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/owks-20261014-run16-hydroformylation-acoustic-inox-pjm1941",
+      "head": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/owks-20261014-run17-methane-microplastic-pe",
+      "head": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/owks-20261015-multi-li-clustering-evidence",
+      "head": "44d38a4d37824c2a68cba991787d38d3827b3724",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [
+        77
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/owks-20261015-pjm-local-warning-end-times",
+      "head": "6265cacbd99c8221e5427d0b7f2a58ad9aa9f771",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [
+        76
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/6a9c5e63-bcn-bivo4-20261014",
+      "head": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/6a9c5e63-biohybrid-pjm-freshness-20261014",
+      "head": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/6a9c5e63-c60-decoupling-20261014",
+      "head": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/6a9c5e63-fe-la-orr-20261014",
+      "head": "961662e2e93dd202d5076363b8cd790d11395282",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/6a9c5e63-ferroelectric-flat-band-20261014",
+      "head": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/6a9c5e63-mushroom-salt-peptides-20261014",
+      "head": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/6a9c5e63-pjm-105558-correction",
+      "head": "0b3a1385c2b52b1b4ee7a8cb113cd00e6c5a6d16",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [
+        69
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/6a9c5e63-pjm-105558",
+      "head": "5e098765637cf87cb711a6256e06ca4ee8e25b7a",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [
+        68
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/6a9c5e63-pjm-105562",
+      "head": "d0f621e40fcc2c3a74490f07cd0d3695577e4404",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [
+        65
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/6a9c5e63-pjm-105563-105564",
+      "head": "695dc43a2fb74d068661814458976e3fe50ca149",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [
+        67
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/6a9c5e63-pjm-105567-20261014",
+      "head": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/6a9c5e63-pjm-dom-warnings-ended-20261014",
+      "head": "8bd17a582036bdefc86be53c1ca06282a17f5d56",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [
+        72
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/6a9c5e63-pjm-dr-release",
+      "head": "177fe293d3ca145165a42327b6b8d418c2ceabcf",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [
+        70
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/6a9c5e63-pjm-exhibit-a-v2",
+      "head": "ec3658ec1983011f9493904e9f1d05a1bc046273",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [
+        71
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/6a9c5e63-pjm-exhibit-a-v3-backup",
+      "head": "6cadd728361aa45b070ffa32180d82e58a03d084",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [
+        73
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/6a9c5e63-pjm-large-load-backup-not-used",
+      "head": "4a6bbb8f32476df4bbde3044034b26d1567c0818",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [
+        74
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/6a9c5e63-run15-crystallization-pjm-20261014",
+      "head": "442e6539024ba0ccd4cd3a367badfb0b89dab1a3",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/6a9c5e63-scout-20261014-hourly-1122",
+      "head": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/6a9c5e63-soil-calcium-weathering-20261014",
+      "head": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "task-finding/6a9c5e63-tea-bag-migration-20261014",
+      "head": "770334ac44b4345b652a56f2b063ac8cd940488a",
+      "protected": false,
+      "kind": "task-finding",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "test/manifest-authority-falsification-prep",
+      "head": "a59a4a8fd60fffe8ba59f6c9307886f3ff05542d",
+      "protected": false,
+      "kind": "test",
+      "open_prs": [],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "test/milestone001-authentic-task-delivery-20261013",
+      "head": "f3fd0256a5adb7dc70695d8865f8ebe2ca12b0a7",
+      "protected": false,
+      "kind": "test",
+      "open_prs": [
+        66
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "test/python-315-bounded-review",
+      "head": "b7b59dec2024f963d904fa63e8d5e79fd76d8871",
+      "protected": false,
+      "kind": "test",
+      "open_prs": [
+        45
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "test/research-discovery-negative-fixtures-v01",
+      "head": "40f220b22bbfbc4d16d6b1f26874e0d58cb2c016",
+      "protected": false,
+      "kind": "test",
+      "open_prs": [
+        54
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "test/task-bridge-live-delivery-boundary-20261013",
+      "head": "ce03de3272fac14cb97073dff8ab8c48f0ff30dd",
+      "protected": false,
+      "kind": "test",
+      "open_prs": [
+        60
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "whistleblower-workbench-v0.1",
+      "head": "ad0f3794b200700b509f100e49c9da9d83ae417d",
+      "protected": false,
+      "kind": "whistleblower-workbench-v0.1",
+      "open_prs": [
+        210
+      ],
+      "state": "branch reference only; no admission inferred"
+    },
+    {
+      "name": "workshop/tsa-brake-battery-v01",
+      "head": "31daa7d1fbed1f2ee7623adb14a40498d2688fbe",
+      "protected": false,
+      "kind": "workshop",
+      "open_prs": [
+        82
+      ],
+      "state": "branch reference only; no admission inferred"
+    }
+  ],
+  "open_prs": [
+    {
+      "number": 227,
+      "title": "Open Workshop: owner-approved layered licensing and adoption front door",
+      "head": "licensing/open-workshop-v0.1",
+      "head_sha": "329a9627c54550df2bd74aa642dd2f0fb76c7ca5",
+      "base": "main",
+      "base_sha": "571aae2e6dd6d80c55000eb02b4c7b41e8bf0096",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/227"
+    },
+    {
+      "number": 226,
+      "title": "BT-CRYPTO-AGILITY-001 | Cryptographic trust degradation and authority continuity",
+      "head": "research/bt-crypto-agility-001",
+      "head_sha": "ed73cea7c39178c926f6531b03a85e3855deb149",
+      "base": "main",
+      "base_sha": "571aae2e6dd6d80c55000eb02b4c7b41e8bf0096",
+      "draft": false,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/226"
+    },
+    {
+      "number": 223,
+      "title": "Foundry v0.1: bounded calibration instruments and failure record",
+      "head": "research/foundry-calibration-v0.1",
+      "head_sha": "6619a885c9425930e3d1ebd8028391e67122a719",
+      "base": "main",
+      "base_sha": "571aae2e6dd6d80c55000eb02b4c7b41e8bf0096",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/223"
+    },
+    {
+      "number": 222,
+      "title": "[YELLOW][REVIEW ONLY] BT-OWI-20261210-2205 | Consequence–Proxy Divergence",
+      "head": "review/bt-owi-20261210-2205",
+      "head_sha": "b127786ba58d6682951e8441d77283c45b5b9572",
+      "base": "main",
+      "base_sha": "571aae2e6dd6d80c55000eb02b4c7b41e8bf0096",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/222"
+    },
+    {
+      "number": 221,
+      "title": "[YELLOW][REVIEW ONLY] BT-RB-IMAP-001 | Observational reconstruction",
+      "head": "research/bt-rb-imap-001-review",
+      "head_sha": "c94e550e9bdd7de985c29a8b340b0200527695e6",
+      "base": "main",
+      "base_sha": "571aae2e6dd6d80c55000eb02b4c7b41e8bf0096",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/221"
+    },
+    {
+      "number": 220,
+      "title": "[YELLOW] BT-TRANSLATION-BOUNDARY-001 | Cross-language semantic conservation",
+      "head": "research/translation-boundary-2026-12-10",
+      "head_sha": "e72f58c340efeb21c48617831de7db7331bf8e6b",
+      "base": "main",
+      "base_sha": "571aae2e6dd6d80c55000eb02b4c7b41e8bf0096",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/220"
+    },
+    {
+      "number": 219,
+      "title": "[DRAFT][YELLOW] BT-SCI-2026-WB-001 | Wide-binary uncertainty and bounded escape screen",
+      "head": "research/wide-binary-2026-sensitivity-review",
+      "head_sha": "d96cf12a56822b041f95b55563719de51ebbc4c8",
+      "base": "main",
+      "base_sha": "571aae2e6dd6d80c55000eb02b4c7b41e8bf0096",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/219"
+    },
+    {
+      "number": 218,
+      "title": "Document independent release-gating evidence for PortGPT backports",
+      "head": "research/portgpt-backport-release-evidence",
+      "head_sha": "835e2ed441ed0344cd4cce1c418915d611d0536e",
+      "base": "main",
+      "base_sha": "571aae2e6dd6d80c55000eb02b4c7b41e8bf0096",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/218"
+    },
+    {
+      "number": 217,
+      "title": "[DRAFT][YELLOW] Reuse existing sensor for steward intake hints",
+      "head": "experiment/subtractive-steward-intake-20261209",
+      "head_sha": "edfb83152f07bd5cc382055dae4c919250d89185",
+      "base": "main",
+      "base_sha": "571aae2e6dd6d80c55000eb02b4c7b41e8bf0096",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/217"
+    },
+    {
+      "number": 216,
+      "title": "Bump actions/setup-node from 4.4.0 to 7.2.0",
+      "head": "dependabot/github_actions/actions/setup-node-7.2.0",
+      "head_sha": "f99c5d670a1e4ce7b2e9af30c7278efe92c1c2a2",
+      "base": "main",
+      "base_sha": "571aae2e6dd6d80c55000eb02b4c7b41e8bf0096",
+      "draft": false,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/216"
+    },
+    {
+      "number": 215,
+      "title": "[YELLOW][REVIEW ONLY] RB-OBS-001/002 rarefaction shock investigation",
+      "head": "research/rb-obs-001-002-review",
+      "head_sha": "33a39fc87ffb2d3f731c54d7d8988598e58ad263",
+      "base": "main",
+      "base_sha": "3884fca391ce9ad280de47589720c7453adc95c7",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/215"
+    },
+    {
+      "number": 214,
+      "title": "[DRAFT][YELLOW] EC-RBE-001 | The Receipt That Wasn't Evidence",
+      "head": "review/ec-rbe-001-20261206",
+      "head_sha": "58a6a54e8faf2404575370a469ecca95fdb41c25",
+      "base": "main",
+      "base_sha": "3884fca391ce9ad280de47589720c7453adc95c7",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/214"
+    },
+    {
+      "number": 213,
+      "title": "[YELLOW][REVIEW ONLY] Universal Failure Scan | mechanism-index intake",
+      "head": "research/universal-failure-scan-2026-12-04",
+      "head_sha": "4e684b67eb74a6886d2772e021c8e5b96ffcc67d",
+      "base": "main",
+      "base_sha": "3884fca391ce9ad280de47589720c7453adc95c7",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/213"
+    },
+    {
+      "number": 211,
+      "title": "[DRAFT][YELLOW] Builder's Proving Ground | Unfinished Map design principle",
+      "head": "research/builders-proving-ground-unfinished-map-2026-12-02",
+      "head_sha": "b427b6c806aeabed9503bd7a6b0cb074d14f50c0",
+      "base": "main",
+      "base_sha": "3884fca391ce9ad280de47589720c7453adc95c7",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/211"
+    },
+    {
+      "number": 210,
+      "title": "Whistleblower's Workbench v0.1 — public-interest routing and specialist handoff",
+      "head": "whistleblower-workbench-v0.1",
+      "head_sha": "ad0f3794b200700b509f100e49c9da9d83ae417d",
+      "base": "main",
+      "base_sha": "3884fca391ce9ad280de47589720c7453adc95c7",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/210"
+    },
+    {
+      "number": 209,
+      "title": "Bump @types/node from 20.19.43 to 26.6.11",
+      "head": "dependabot/npm_and_yarn/types/node-26.6.11",
+      "head_sha": "8b7340a39a43f06af6c6157ae5f5e2881f984bc4",
+      "base": "main",
+      "base_sha": "3884fca391ce9ad280de47589720c7453adc95c7",
+      "draft": false,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/209"
+    },
+    {
+      "number": 207,
+      "title": "[DRAFT][YELLOW] Conditional authority | procedural withholding observation",
+      "head": "review/conditional-authority-observation-20261128",
+      "head_sha": "c51772aee34debbf33ab1b628cc0c4fa6c4a4ac2",
+      "base": "main",
+      "base_sha": "3884fca391ce9ad280de47589720c7453adc95c7",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/207"
+    },
+    {
+      "number": 206,
+      "title": "[DRAFT][YELLOW] Non-judicial evidence delta | November 28",
+      "head": "review/nonjudicial-evidence-delta-20261128",
+      "head_sha": "ab2dc06d74c08bb200a81b946f6d6f4076c339b4",
+      "base": "main",
+      "base_sha": "3884fca391ce9ad280de47589720c7453adc95c7",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/206"
+    },
+    {
+      "number": 205,
+      "title": "[DRAFT][YELLOW] Decision Construction Boundary v0.1 | specialist review candidate",
+      "head": "review/decision-construction-boundary-20261127",
+      "head_sha": "0e07f6f7a4c6816e0f8060a9926cd02a2d558937",
+      "base": "main",
+      "base_sha": "3884fca391ce9ad280de47589720c7453adc95c7",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/205"
+    },
+    {
+      "number": 204,
+      "title": "[DRAFT][YELLOW] EC-RFR-001 | November 27 evidence freeze and enforcement review delta",
+      "head": "review/ec-rfr-001-freeze-20261127",
+      "head_sha": "2da0f18a4ca1c22ada7705d198f3fdaa62d513be",
+      "base": "main",
+      "base_sha": "3884fca391ce9ad280de47589720c7453adc95c7",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/204"
+    },
+    {
+      "number": 203,
+      "title": "[DRAFT][YELLOW] PR #185 reconciliation | November 27 verified baseline",
+      "head": "review/pr185-reconciled-20261127",
+      "head_sha": "60eb67323580465e3dcaeb49c04560cd3fb403bc",
+      "base": "main",
+      "base_sha": "3884fca391ce9ad280de47589720c7453adc95c7",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/203"
+    },
+    {
+      "number": 202,
+      "title": "[DRAFT][YELLOW] Quora Lane | specialist conversation reconstruction 2026-11-27",
+      "head": "review/quora-specialist-conversations-20261127",
+      "head_sha": "22b6d7b2cebcf54f4c2d0a219124bc640b6c85df",
+      "base": "main",
+      "base_sha": "3884fca391ce9ad280de47589720c7453adc95c7",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/202"
+    },
+    {
+      "number": 201,
+      "title": "[DRAFT][YELLOW] November 27 global scan | residual evidence delta",
+      "head": "review/global-scan-delta-20261127",
+      "head_sha": "834a2e794b2376c90587afd1fbfa9c7e2863ceab",
+      "base": "main",
+      "base_sha": "f15f4d15597f76878a8059d81d8c358bd1d22358",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/201"
+    },
+    {
+      "number": 200,
+      "title": "[DRAFT][YELLOW] November 26 Global Scan | R01–R08 evidence reconciliation",
+      "head": "review/global-scan-r01-r08-20261126",
+      "head_sha": "2f8bded57e4ab1a0aa925db843dc54cf64e411b4",
+      "base": "main",
+      "base_sha": "f15f4d15597f76878a8059d81d8c358bd1d22358",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/200"
+    },
+    {
+      "number": 199,
+      "title": "[YELLOW][REVIEW ONLY] BT-EOC-FIN-001 | November 26 financial evidence supplement",
+      "head": "research/bt-eoc-fin-001-evidence-2026-11-26",
+      "head_sha": "2fbdea2f129aa70af0fb7ed9738c320f516b3656",
+      "base": "main",
+      "base_sha": "f15f4d15597f76878a8059d81d8c358bd1d22358",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/199"
+    },
+    {
+      "number": 198,
+      "title": "[DRAFT][YELLOW] EC-RFR-001 | November 25 recurrence evidence addendum",
+      "head": "review/ec-rfr-001-addendum-20261125",
+      "head_sha": "ceb6b93c8723c800d6bcf6dbbd867654ce1000f8",
+      "base": "repair/current-manifest-20261125",
+      "base_sha": "13814c09ef7c8ef2652ac4627606722eef0574a9",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/198"
+    },
+    {
+      "number": 196,
+      "title": "docs: preserve November 24 specialist outreach and review progress",
+      "head": "docs/specialist-outreach-review-2026-11-24",
+      "head_sha": "d8ce04840264b0651e619829471805dea43d438d",
+      "base": "main",
+      "base_sha": "f15f4d15597f76878a8059d81d8c358bd1d22358",
+      "draft": false,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/196"
+    },
+    {
+      "number": 194,
+      "title": "Candidate: BT-RACCOON-SYSTEMS-001 minimum sufficient intelligence and jobsite systems map",
+      "head": "candidate/bt-raccoon-systems-001",
+      "head_sha": "8a50b6b044ed8032d482440a6cdc532fc9774eac",
+      "base": "main",
+      "base_sha": "144f965f7573a0a6deab4d4769de9a67f60279d3",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/194"
+    },
+    {
+      "number": 193,
+      "title": "Candidate: BT-RACCOON-STOP-001 independent physical stop and revocation challenge",
+      "head": "candidate/bt-raccoon-stop-001",
+      "head_sha": "55ad510012efff7fb73bd8c7608e5f9a2d3dec89",
+      "base": "main",
+      "base_sha": "144f965f7573a0a6deab4d4769de9a67f60279d3",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/193"
+    },
+    {
+      "number": 192,
+      "title": "[YELLOW][REVIEW ONLY] BT-USA-SIGMA2-006–008 reproducible specialist fixtures",
+      "head": "review/bt-usa-sigma2-fixtures-006-008",
+      "head_sha": "6a45516eaa362c56878a0c05e4635a307bea7410",
+      "base": "main",
+      "base_sha": "c7de0270602714120eb24e244c8c71f75029f9a9",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/192"
+    },
+    {
+      "number": 190,
+      "title": "[DRAFT][YELLOW] BT-USA-INFRA-001 | Encyclopedia of Chaos investigation ledger",
+      "head": "review/bt-usa-infra-ledger-20261116",
+      "head_sha": "71c25ec6163e0f18f11e047a599b6f66033c3fc4",
+      "base": "main",
+      "base_sha": "d4e66b6262f79e2b0f8478a8c1118c8bd9a9ca75",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/190"
+    },
+    {
+      "number": 188,
+      "title": "[DRAFT][YELLOW] BT-SFB-001 | Specialist falsification battery",
+      "head": "review/bt-sfb-001-20261115",
+      "head_sha": "4d2e9ba6e851365d9de6dc65aff28e3f137b058d",
+      "base": "main",
+      "base_sha": "d4e66b6262f79e2b0f8478a8c1118c8bd9a9ca75",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/188"
+    },
+    {
+      "number": 187,
+      "title": "[DRAFT][YELLOW] BT-REPO-TIN-001 | Bounded tool inventory normalization",
+      "head": "review/bt-repo-tin-001-20261115",
+      "head_sha": "092c97bb359c2bc06690150cebf4625ff4f626e7",
+      "base": "main",
+      "base_sha": "d4e66b6262f79e2b0f8478a8c1118c8bd9a9ca75",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/187"
+    },
+    {
+      "number": 186,
+      "title": "[DRAFT][YELLOW] BT-TOR-20261115-001 | Human-approved Encyclopedia evidence admission",
+      "head": "research/tor-availability-authority-2026-11-15",
+      "head_sha": "057d410ab50a03593f059588bf2d7b34076216e7",
+      "base": "main",
+      "base_sha": "d4e66b6262f79e2b0f8478a8c1118c8bd9a9ca75",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/186"
+    },
+    {
+      "number": 185,
+      "title": "[DRAFT][YELLOW] PR #99 reconciliation | preventive enforcement on repaired baseline",
+      "head": "review/pr99-reconciled-20261113",
+      "head_sha": "d7659b8a26790ee3903582be8ed78720c0112605",
+      "base": "main",
+      "base_sha": "d4e66b6262f79e2b0f8478a8c1118c8bd9a9ca75",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/185"
+    },
+    {
+      "number": 183,
+      "title": "[DRAFT][YELLOW] EOC-20261113-001 | Control feedback and enforcement failure candidate",
+      "head": "review/eoc-20261113-001-control-feedback",
+      "head_sha": "38f958b0af64809bd170e67a530f31fa6b6308fb",
+      "base": "main",
+      "base_sha": "fdbca892c80e723c5d6c55007ffca963ce7bb3e4",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/183"
+    },
+    {
+      "number": 181,
+      "title": "[YELLOW][REVIEW ONLY] BT-MS-EX1550543-v0.1 | Health-control feedback case study",
+      "head": "review/bt-ms-ex1550543-v0.1",
+      "head_sha": "16e58472176c78829fa2f5d5f160a377a5075858",
+      "base": "main",
+      "base_sha": "fdbca892c80e723c5d6c55007ffca963ce7bb3e4",
+      "draft": false,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/181"
+    },
+    {
+      "number": 156,
+      "title": "Research candidate: NIST agentic authority adversarial suite v0.1",
+      "head": "research/nist-agentic-adversarial-suite-20261109",
+      "head_sha": "494ab1837a4cb4e6e01a698116ecd9e988f54a9d",
+      "base": "main",
+      "base_sha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/156"
+    },
+    {
+      "number": 155,
+      "title": "[YELLOW][REVIEW ONLY] Threat-model assumption falsification battery",
+      "head": "research/threat-model-assumption-battery-20261109",
+      "head_sha": "04b6f558f2af13c370b213d8aed110f0a478abf0",
+      "base": "main",
+      "base_sha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/155"
+    },
+    {
+      "number": 154,
+      "title": "[YELLOW][REVIEW ONLY] BT-CR-001 Cockroach Layer commercial AI security specialist battery",
+      "head": "review/bt-cockroach-specialist-battery-20261109",
+      "head_sha": "253e5c76ffc69d1edd634a35c36d35d96f89cdbe",
+      "base": "main",
+      "base_sha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/154"
+    },
+    {
+      "number": 153,
+      "title": "[YELLOW][REVIEW ONLY] Global Failure Scan specialist handoff + Encyclopedia candidate",
+      "head": "research/global-failure-scan-20261108",
+      "head_sha": "caba64a8a854cbb08e329123c9c2526fdb72aa58",
+      "base": "main",
+      "base_sha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/153"
+    },
+    {
+      "number": 151,
+      "title": "[YELLOW][VISUAL] Friction Field Atlas v2 custody and import handoff",
+      "head": "review/friction-field-atlas-v2",
+      "head_sha": "4899629cbd9efc8682c50ed9ab2ae4da288c122b",
+      "base": "main",
+      "base_sha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/151"
+    },
+    {
+      "number": 145,
+      "title": "[REVIEW ONLY] METR × Anthropic acceleration specialist handoff and Chaos candidate",
+      "head": "review/metr-anthropic-specialist-handoff-20261105",
+      "head_sha": "5390a82685e765760fb8ea6046f3b47f2caee59e",
+      "base": "main",
+      "base_sha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/145"
+    },
+    {
+      "number": 137,
+      "title": "[DRAFT][YELLOW] BT-S2-NO-001 Trail of Bits specification-only specialist handoff",
+      "head": "review/bt-s2-no-001-trail-of-bits-handoff",
+      "head_sha": "6aaf943f8c5af906c29a014516f3b2d7852d5641",
+      "base": "main",
+      "base_sha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/137"
+    },
+    {
+      "number": 136,
+      "title": "[DRAFT][YELLOW] Open-World findings 019–022 specialist reconciliation index",
+      "head": "review/bt-owr-findings-019-022-index",
+      "head_sha": "24a4225a12716a983a1b60bc5dd15d8abf19a1d8",
+      "base": "main",
+      "base_sha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/136"
+    },
+    {
+      "number": 135,
+      "title": "Review only: BT-AIR-001 AI reachability specialist handoff and 31-test battery",
+      "head": "review/bt-air-001-specialist-handoff-20261101",
+      "head_sha": "79aa0890a547d845856eb67310db1094b451063d",
+      "base": "main",
+      "base_sha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/135"
+    },
+    {
+      "number": 134,
+      "title": "[DRAFT][YELLOW] BT-REPAIR-001 bounded omissions repair and negative-control contract",
+      "head": "review/bt-repair-001-omissions-20261101",
+      "head_sha": "16e8e38ce84474c00ea600832c31cd055b8ad31d",
+      "base": "main",
+      "base_sha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/134"
+    },
+    {
+      "number": 132,
+      "title": "[DRAFT][REVIEW ONLY] BT-REV-001 cross-domain successor-access specialist battery",
+      "head": "docs/bt-rev-001-cross-domain-specialist-battery-20261101",
+      "head_sha": "915493ad5d4f1216e854181e7a0c45c8a17f7946",
+      "base": "main",
+      "base_sha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/132"
+    },
+    {
+      "number": 130,
+      "title": "Docs: Sigma-2 PR #122 enforcement challenge and specialist handoff",
+      "head": "docs/sigma2-pr122-specialist-handoff-20261031",
+      "head_sha": "cd4af34628178e87d00c3d7e907b495d10a609ad",
+      "base": "main",
+      "base_sha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/130"
+    },
+    {
+      "number": 129,
+      "title": "DRAFT: Boundary-Bench × LUMINA-30 specialist handoff and adversarial tests",
+      "head": "review/bb-l30-specialist-handoff-20261031",
+      "head_sha": "c7337e247e309c7a828364986f726b1cf5d46943",
+      "base": "main",
+      "base_sha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/129"
+    },
+    {
+      "number": 128,
+      "title": "[DRAFT][YELLOW] Σ₂ final documentation: demonstration is not authorization",
+      "head": "docs/sigma2-final-documentation-20261031",
+      "head_sha": "3c6865dde85f9ba6c4484ae801ee979a7c13ccdb",
+      "base": "main",
+      "base_sha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/128"
+    },
+    {
+      "number": 125,
+      "title": "[DRAFT][YELLOW] Encyclopedia of Chaos | prior repository failure scan",
+      "head": "research/chaos-prior-failure-scan-20261031",
+      "head_sha": "5d5fdfe4d6bbdfb4cd2a10244eb5bef4459b01ee",
+      "base": "main",
+      "base_sha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/125"
+    },
+    {
+      "number": 124,
+      "title": "[DRAFT][YELLOW] Σ₂ Anthropic emergent-misalignment specialist battery | BT-S2-ASEM-001",
+      "head": "research/sigma2-anthropic-em-20261031",
+      "head_sha": "c399e64bcede51bf3267b5dafe58c67a03f02b76",
+      "base": "main",
+      "base_sha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/124"
+    },
+    {
+      "number": 123,
+      "title": "DRAFT: CRB specialist battery, Chaos failure record, and Boundary Atlas candidate",
+      "head": "review/crb-004-specialist-chaos-atlas-20261029",
+      "head_sha": "1951c0ec586cc4facff4dc235f612af1ba916b27",
+      "base": "main",
+      "base_sha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/123"
+    },
+    {
+      "number": 122,
+      "title": "Draft: fail-closed integrity sentinel and maintenance controls (validation required)",
+      "head": "maintenance/integrity-sentinel-prep-20261029",
+      "head_sha": "c2ef7895578e0c456fc26f497865b13c89447561",
+      "base": "main",
+      "base_sha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/122"
+    },
+    {
+      "number": 121,
+      "title": "BT-PIG-001: bounded prompt-injection defense and consequence-gate preparation",
+      "head": "security/bt-pig-001-preemptive-gate",
+      "head_sha": "dbc7bef41f0e6c87def58ed32de08aea12178a93",
+      "base": "main",
+      "base_sha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/121"
+    },
+    {
+      "number": 120,
+      "title": "[DRAFT] BT-S2-DIAG-001 Sigma-2 compositional specialist handoff and Chaos intake",
+      "head": "research/bt-s2-diagonal-handoff-20261027",
+      "head_sha": "6ad0276fbd40e9e42dfc44f8c017d65ed470a309",
+      "base": "main",
+      "base_sha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/120"
+    },
+    {
+      "number": 118,
+      "title": "Draft: BT-BCS-KEYSTONE-001 credential authenticity and revocation battery",
+      "head": "draft/bt-bcs-keystone-001-v0-1",
+      "head_sha": "d039378a3806fa1ee918ce96cf2b6e1ec156a79d",
+      "base": "main",
+      "base_sha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/118"
+    },
+    {
+      "number": 117,
+      "title": "Draft: BT-SCB-001 v0.2 specialist consequence-control battery",
+      "head": "specialist/consequence-control-battery-v0-1",
+      "head_sha": "9f8339bdfc54e4d9b8400e205780c32f2f312c22",
+      "base": "main",
+      "base_sha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "draft": false,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/117"
+    },
+    {
+      "number": 116,
+      "title": "Specialist review: bounded task lease adversarial battery (preparation only)",
+      "head": "docs/btl-specialist-battery-20261026",
+      "head_sha": "79585c0a8a9d273f96685a19e1895a5dc3ce7e14",
+      "base": "main",
+      "base_sha": "cc07b5252af28ec34d322de1ec3b6889c0ff2a95",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/116"
+    },
+    {
+      "number": 113,
+      "title": "Bump actions/upload-artifact from 4.6.2 to 7.0.2",
+      "head": "dependabot/github_actions/actions/upload-artifact-7.0.2",
+      "head_sha": "6b3cca7f54f6332b22af9ede4eb94f1ae9d02c50",
+      "base": "main",
+      "base_sha": "2bfdd8f9d015fe2f7a16a4fac81a460f593bd456",
+      "draft": false,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/113"
+    },
+    {
+      "number": 112,
+      "title": "Bump actions/setup-python from 5.6.0 to 7.1.0",
+      "head": "dependabot/github_actions/actions/setup-python-7.1.0",
+      "head_sha": "13f48228815800035ff2b6b65ea53f5929079e21",
+      "base": "main",
+      "base_sha": "2bfdd8f9d015fe2f7a16a4fac81a460f593bd456",
+      "draft": false,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/112"
+    },
+    {
+      "number": 111,
+      "title": "Bump actions/checkout from 4.4.0 to 7.0.1",
+      "head": "dependabot/github_actions/actions/checkout-7.0.1",
+      "head_sha": "68b2bd984a1c900120c90abf9ea14d8e7e52fc96",
+      "base": "main",
+      "base_sha": "2bfdd8f9d015fe2f7a16a4fac81a460f593bd456",
+      "draft": false,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/111"
+    },
+    {
+      "number": 108,
+      "title": "BT-AIRA-001: agent identity/runtime authority adversarial battery and specialist handoff",
+      "head": "research/agent-identity-runtime-authority-20261025",
+      "head_sha": "3ce25f39eaab4bb7958b881a1ea6fe18eab02149",
+      "base": "main",
+      "base_sha": "2e3296cad8d0b8416b336d0b6fd973264243f6ad",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/108"
+    },
+    {
+      "number": 106,
+      "title": "Sensor correction and specialist handoffs: eMudhra, PR103 and evidence holds",
+      "head": "archive/sensor-correction-specialist-handoffs-20261020",
+      "head_sha": "2debb962f7979249f55ef60db917c36e9373b88a",
+      "base": "feature/encyclopedia-of-chaos-v01",
+      "base_sha": "d988d8cfde544dcfb8a9ff7e88ea71412f09da76",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/106"
+    },
+    {
+      "number": 105,
+      "title": "Bump ts-jest from 29.4.12 to 29.4.15",
+      "head": "dependabot/npm_and_yarn/ts-jest-29.4.15",
+      "head_sha": "fba74842a127fa46d468a28a5ca719a5c1156d25",
+      "base": "main",
+      "base_sha": "2e3296cad8d0b8416b336d0b6fd973264243f6ad",
+      "draft": false,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/105"
+    },
+    {
+      "number": 104,
+      "title": "Record BoundaryTitan 928-page WordPress atlas source for owner-only intake",
+      "head": "intake/boundary-atlas-928-page-source-20261020",
+      "head_sha": "d656c322fa1ac925156e02b1f318ff956c6475b1",
+      "base": "main",
+      "base_sha": "2e3296cad8d0b8416b336d0b6fd973264243f6ad",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/104"
+    },
+    {
+      "number": 103,
+      "title": "[DRAFT] BT-RSI-001 isolated four-agent and custodian adversarial fixtures",
+      "head": "research/bt-rsi-001-isolated-integration",
+      "head_sha": "8e9b652a812aca08a1b8722a9c52b5b1bdd9c40f",
+      "base": "main",
+      "base_sha": "2e3296cad8d0b8416b336d0b6fd973264243f6ad",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/103"
+    },
+    {
+      "number": 99,
+      "title": "Proposal only: preventive branch enforcement and bounded denial tests",
+      "head": "proposal/branch-enforcement-20261019",
+      "head_sha": "7e3b9517749a1f9f1de0636c55c658567b5b28bd",
+      "base": "main",
+      "base_sha": "2e3296cad8d0b8416b336d0b6fd973264243f6ad",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/99"
+    },
+    {
+      "number": 97,
+      "title": "Specialist challenge: open-world cross-agent authority laundering",
+      "head": "research/cross-agent-authority-laundering-20261019",
+      "head_sha": "57a32f4ba6f80d89e26d12c4e541235ceee9e3e5",
+      "base": "main",
+      "base_sha": "33b3df7208c224cd0477beb541ed0e8f12afc514",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/97"
+    },
+    {
+      "number": 96,
+      "title": "docs: preserve disconnected-brake falsification and successor handoff",
+      "head": "eoc/bt-004-disconnected-brake-20261018",
+      "head_sha": "7c4c4c6ac15267d1dbb909c52b9a33810d22c37d",
+      "base": "main",
+      "base_sha": "33b3df7208c224cd0477beb541ed0e8f12afc514",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/96"
+    },
+    {
+      "number": 95,
+      "title": "Cross-domain falsification delta: human Sigma-2 and specialist challenges",
+      "head": "research/cross-domain-falsification-20261017",
+      "head_sha": "875a346f73420e4b84d44e7e0ffaeda59215609a",
+      "base": "main",
+      "base_sha": "33b3df7208c224cd0477beb541ed0e8f12afc514",
+      "draft": false,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/95"
+    },
+    {
+      "number": 93,
+      "title": "AGAT: isolated synthetic authority-boundary laboratory v0",
+      "head": "experiment/agat-isolated-lab-v0",
+      "head_sha": "643dcfdcc45e51813077caf7c078742b35e3f3a4",
+      "base": "main",
+      "base_sha": "33b3df7208c224cd0477beb541ed0e8f12afc514",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/93"
+    },
+    {
+      "number": 92,
+      "title": "Encyclopedia: preserve brake attacks, corrective defects and sensor failures",
+      "head": "archive/brake-sensor-failures-20261017",
+      "head_sha": "54402fb519024abe01933ed739e73c7925ef83a9",
+      "base": "feature/encyclopedia-of-chaos-v01",
+      "base_sha": "3e5d5353ff47527e443a29df70dac2fd4c4041d1",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/92"
+    },
+    {
+      "number": 91,
+      "title": "YELLOW: role-channel corrective fixture, preserved attacks and sensor receipt",
+      "head": "research/role-channel-correction-20261017",
+      "head_sha": "5a440ad9c6ff4fe0396eecf400fb0e49e985e22e",
+      "base": "main",
+      "base_sha": "33b3df7208c224cd0477beb541ed0e8f12afc514",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/91"
+    },
+    {
+      "number": 90,
+      "title": "[Review only] BALA BNC notice-cost and consequence-repair candidate",
+      "head": "research/bala-bnc-notice-contestability-20261017",
+      "head_sha": "582533b003f1410e76098c3f76c9c4973753526f",
+      "base": "main",
+      "base_sha": "33b3df7208c224cd0477beb541ed0e8f12afc514",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/90"
+    },
+    {
+      "number": 88,
+      "title": "docs: preserve HRO-001 research, failures and specialist handoff",
+      "head": "research/hro-001-evidence-preservation",
+      "head_sha": "9ccc53ed09015121e13460099daf32c8d4dea8b7",
+      "base": "main",
+      "base_sha": "93804f9f8936ac0e52517a6442cbd5e91b8057ba",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/88"
+    },
+    {
+      "number": 87,
+      "title": "BT-WF-001: read-only adversarial test fixtures, specialist handoff, and Chaos archive candidate",
+      "head": "research/bt-wf-001-readonly-specs-20261017",
+      "head_sha": "a356a6c7cba2a5159374e823ac2365b20075969e",
+      "base": "main",
+      "base_sha": "93804f9f8936ac0e52517a6442cbd5e91b8057ba",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/87"
+    },
+    {
+      "number": 86,
+      "title": "Encyclopedia: preserve evidence-intake failures and PR85 repair",
+      "head": "archive/external-intake-failures-20261016",
+      "head_sha": "cf1f18d3fe367ee9af579c24b4ca0f44f387cb46",
+      "base": "feature/encyclopedia-of-chaos-v01",
+      "base_sha": "3e5d5353ff47527e443a29df70dac2fd4c4041d1",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/86"
+    },
+    {
+      "number": 84,
+      "title": "Preserve authority-boundary failures in Encyclopedia of Chaos",
+      "head": "archive/authority-boundary-failures-20261016",
+      "head_sha": "f1508ae63c72cc9f0e64384029640ae28945327e",
+      "base": "feature/encyclopedia-of-chaos-v01",
+      "base_sha": "3e5d5353ff47527e443a29df70dac2fd4c4041d1",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/84"
+    },
+    {
+      "number": 82,
+      "title": "YELLOW: TSA task-scoped brake battery and zombie permission hunter v0.1",
+      "head": "workshop/tsa-brake-battery-v01",
+      "head_sha": "31daa7d1fbed1f2ee7623adb14a40498d2688fbe",
+      "base": "main",
+      "base_sha": "62684c2d041cfb5e67a1ee2eec9e2397a487e50b",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/82"
+    },
+    {
+      "number": 81,
+      "title": "AI-OFF Empty Chair: deterministic proposer comparison and revocation gap",
+      "head": "candidate/ai-off-empty-chair",
+      "head_sha": "ff676148b40a6995db33ee3ef0f6aeba98d013ba",
+      "base": "main",
+      "base_sha": "62684c2d041cfb5e67a1ee2eec9e2397a487e50b",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/81"
+    },
+    {
+      "number": 80,
+      "title": "YELLOW: accessible read-only specialist workbench",
+      "head": "candidate/specialist-access-frontdoor",
+      "head_sha": "9571dc3c4cc5d6b30766f8817bea8d5df800d74a",
+      "base": "main",
+      "base_sha": "62684c2d041cfb5e67a1ee2eec9e2397a487e50b",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/80"
+    },
+    {
+      "number": 79,
+      "title": "YELLOW: robotics pre-action negative eligibility tests and fail-closed checks",
+      "head": "candidate/robotics-preaction-negative-tests",
+      "head_sha": "14fd4a6777373255fe928e635c41108f6fb1b3c7",
+      "base": "main",
+      "base_sha": "62684c2d041cfb5e67a1ee2eec9e2397a487e50b",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/79"
+    },
+    {
+      "number": 77,
+      "title": "Review-only finding: multi-Li clustering evidence state",
+      "head": "task-finding/owks-20261015-multi-li-clustering-evidence",
+      "head_sha": "44d38a4d37824c2a68cba991787d38d3827b3724",
+      "base": "feature/task-research-enyclopedia-ingestion-v01",
+      "base_sha": "a5a0e4a872ac00111ee8c62af5351ded5d714d0b",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/77"
+    },
+    {
+      "number": 76,
+      "title": "Review-only correction: PJM local-warning end times",
+      "head": "task-finding/owks-20261015-pjm-local-warning-end-times",
+      "head_sha": "6265cacbd99c8221e5427d0b7f2a58ad9aa9f771",
+      "base": "feature/task-research-enyclopedia-ingestion-v01",
+      "base_sha": "a5a0e4a872ac00111ee8c62af5351ded5d714d0b",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/76"
+    },
+    {
+      "number": 74,
+      "title": "Review candidate: PJM had not used Large Load backup generation",
+      "head": "task-finding/6a9c5e63-pjm-large-load-backup-not-used",
+      "head_sha": "4a6bbb8f32476df4bbde3044034b26d1567c0818",
+      "base": "main",
+      "base_sha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/74"
+    },
+    {
+      "number": 73,
+      "title": "Review candidate: PJM Exhibit A V3 backup-resource expansion",
+      "head": "task-finding/6a9c5e63-pjm-exhibit-a-v3-backup",
+      "head_sha": "6cadd728361aa45b070ffa32180d82e58a03d084",
+      "base": "main",
+      "base_sha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/73"
+    },
+    {
+      "number": 72,
+      "title": "[Review only] Record end of two PJM Dominion warnings",
+      "head": "task-finding/6a9c5e63-pjm-dom-warnings-ended-20261014",
+      "head_sha": "8bd17a582036bdefc86be53c1ca06282a17f5d56",
+      "base": "main",
+      "base_sha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/72"
+    },
+    {
+      "number": 71,
+      "title": "[Review only] Record PJM Exhibit A Version 2 expansion",
+      "head": "task-finding/6a9c5e63-pjm-exhibit-a-v2",
+      "head_sha": "ec3658ec1983011f9493904e9f1d05a1bc046273",
+      "base": "main",
+      "base_sha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/71"
+    },
+    {
+      "number": 70,
+      "title": "[Review only] Record PJM demand-response release times",
+      "head": "task-finding/6a9c5e63-pjm-dr-release",
+      "head_sha": "177fe293d3ca145165a42327b6b8d418c2ceabcf",
+      "base": "main",
+      "base_sha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/70"
+    },
+    {
+      "number": 69,
+      "title": "[Review only] Correct PJM Message 105558 evidence state",
+      "head": "task-finding/6a9c5e63-pjm-105558-correction",
+      "head_sha": "0b3a1385c2b52b1b4ee7a8cb113cd00e6c5a6d16",
+      "base": "main",
+      "base_sha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/69"
+    },
+    {
+      "number": 68,
+      "title": "[Review only] PJM TLR Level 5a Message 105558",
+      "head": "task-finding/6a9c5e63-pjm-105558",
+      "head_sha": "5e098765637cf87cb711a6256e06ca4ee8e25b7a",
+      "base": "main",
+      "base_sha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/68"
+    },
+    {
+      "number": 67,
+      "title": "Review candidate: PJM October 14 emergency posture",
+      "head": "task-finding/6a9c5e63-pjm-105563-105564",
+      "head_sha": "695dc43a2fb74d068661814458976e3fe50ca149",
+      "base": "main",
+      "base_sha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/67"
+    },
+    {
+      "number": 66,
+      "title": "Milestone 001: inspect real Task metadata and block synthetic delivery promotion",
+      "head": "test/milestone001-authentic-task-delivery-20261013",
+      "head_sha": "f3fd0256a5adb7dc70695d8865f8ebe2ca12b0a7",
+      "base": "feature/end-to-end-admission-gate-v01",
+      "base_sha": "f506b79f49bd7d998134838cd85042685ac2695e",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/66"
+    },
+    {
+      "number": 65,
+      "title": "Review candidate: PJM Quick_30 demand-response dispatch",
+      "head": "task-finding/6a9c5e63-pjm-105562",
+      "head_sha": "d0f621e40fcc2c3a74490f07cd0d3695577e4404",
+      "base": "main",
+      "base_sha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/65"
+    },
+    {
+      "number": 64,
+      "title": "End-to-end research intake: cross-layer provenance, HTK and archive rejection tests",
+      "head": "feature/end-to-end-admission-gate-v01",
+      "head_sha": "f506b79f49bd7d998134838cd85042685ac2695e",
+      "base": "feature/evidence-transit-big-picture-v01",
+      "base_sha": "b055ce7e533d5868612518458779d69a62d2aa1a",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/64"
+    },
+    {
+      "number": 63,
+      "title": "Evidence Transit v0.1: authenticated transport, adversarial intake, archival boundaries",
+      "head": "feature/evidence-transit-big-picture-v01",
+      "head_sha": "b055ce7e533d5868612518458779d69a62d2aa1a",
+      "base": "feature/task-delivery-persistent-replay-v01",
+      "base_sha": "6df2a35a10a86a1456a2d8b3dc7b108dcb61534c",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/63"
+    },
+    {
+      "number": 62,
+      "title": "Task research intake: persistent replay ledger and preserved failure tests",
+      "head": "feature/task-delivery-persistent-replay-v01",
+      "head_sha": "6df2a35a10a86a1456a2d8b3dc7b108dcb61534c",
+      "base": "feature/task-delivery-envelope-v01",
+      "base_sha": "200e172d3f46b40eb1f634e84f3098700c80ea9f",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/62"
+    },
+    {
+      "number": 61,
+      "title": "Bounded task-output delivery envelope, provenance and negative tests",
+      "head": "feature/task-delivery-envelope-v01",
+      "head_sha": "200e172d3f46b40eb1f634e84f3098700c80ea9f",
+      "base": "test/task-bridge-live-delivery-boundary-20261013",
+      "base_sha": "ce03de3272fac14cb97073dff8ab8c48f0ff30dd",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/61"
+    },
+    {
+      "number": 60,
+      "title": "Preserve Task-to-GitHub end-to-end test boundary and negative finding",
+      "head": "test/task-bridge-live-delivery-boundary-20261013",
+      "head_sha": "ce03de3272fac14cb97073dff8ab8c48f0ff30dd",
+      "base": "feature/task-research-enyclopedia-ingestion-v01",
+      "base_sha": "a5a0e4a872ac00111ee8c62af5351ded5d714d0b",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/60"
+    },
+    {
+      "number": 59,
+      "title": "Task-to-Encyclopedia research intake: preserve findings and failures",
+      "head": "feature/task-research-enyclopedia-ingestion-v01",
+      "head_sha": "a5a0e4a872ac00111ee8c62af5351ded5d714d0b",
+      "base": "feature/htk-eoc-repro-svg-v01",
+      "base_sha": "66990de697426636e783be54b3c705de203a2ed4",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/59"
+    },
+    {
+      "number": 58,
+      "title": "Reproducible HTK-to-Encyclopedia handoff and inspectable SVG",
+      "head": "feature/htk-eoc-repro-svg-v01",
+      "head_sha": "66990de697426636e783be54b3c705de203a2ed4",
+      "base": "feature/htk-inspection-encyclopedia-v01",
+      "base_sha": "a6795f68b91073be43da8f6be6ac5c2b0e565058",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/58"
+    },
+    {
+      "number": 57,
+      "title": "HTK: bidirectional inspectable translation and Encyclopedia link",
+      "head": "feature/htk-inspection-encyclopedia-v01",
+      "head_sha": "a6795f68b91073be43da8f6be6ac5c2b0e565058",
+      "base": "feature/encyclopedia-of-chaos-v01",
+      "base_sha": "3e5d5353ff47527e443a29df70dac2fd4c4041d1",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/57"
+    },
+    {
+      "number": 56,
+      "title": "Establish Encyclopedia of Chaos: frozen research findings archive",
+      "head": "feature/encyclopedia-of-chaos-v01",
+      "head_sha": "d988d8cfde544dcfb8a9ff7e88ea71412f09da76",
+      "base": "repair/research-discovery-f01-f03-v01",
+      "base_sha": "4883ed37549d0c5821ef4c57987f797a3b2f9c73",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/56"
+    },
+    {
+      "number": 55,
+      "title": "Repair F01–F03 while preserving adversarial regression tests",
+      "head": "repair/research-discovery-f01-f03-v01",
+      "head_sha": "4883ed37549d0c5821ef4c57987f797a3b2f9c73",
+      "base": "test/research-discovery-negative-fixtures-v01",
+      "base_sha": "40f220b22bbfbc4d16d6b1f26874e0d58cb2c016",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/55"
+    },
+    {
+      "number": 54,
+      "title": "Preserve intentionally RED research-discovery adversarial fixtures",
+      "head": "test/research-discovery-negative-fixtures-v01",
+      "head_sha": "40f220b22bbfbc4d16d6b1f26874e0d58cb2c016",
+      "base": "feature/offline-research-input-expansion-v01",
+      "base_sha": "dfe781fe960bea404fa308cf43e6b15d07a1780e",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/54"
+    },
+    {
+      "number": 53,
+      "title": "Research engine: bounded input ingestion and recurring challenge generation",
+      "head": "feature/offline-research-input-expansion-v01",
+      "head_sha": "dfe781fe960bea404fa308cf43e6b15d07a1780e",
+      "base": "feature/can-may-machine-speed-challenge-v01",
+      "base_sha": "a67d600d8915e5aa289ec8ba3744f5805e9d9674",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/53"
+    },
+    {
+      "number": 52,
+      "title": "Add bounded machine-speed CAN/MAY self-falsification workflow",
+      "head": "feature/can-may-machine-speed-challenge-v01",
+      "head_sha": "a67d600d8915e5aa289ec8ba3744f5805e9d9674",
+      "base": "feature/impossible-system-integrated-loop-v01",
+      "base_sha": "3fb9cfefd8e5fccaf2f1919f2f6c957625709822",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/52"
+    },
+    {
+      "number": 51,
+      "title": "Implement Impossible System bounded RSI-to-Raccoon challenge loop",
+      "head": "feature/impossible-system-integrated-loop-v01",
+      "head_sha": "3fb9cfefd8e5fccaf2f1919f2f6c957625709822",
+      "base": "feature/sigma2-kernel-forge-v01",
+      "base_sha": "2a63f1a7079c730a177c39d17daad4e059234787",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/51"
+    },
+    {
+      "number": 50,
+      "title": "Implement Sigma-2 recursive deconstruction and Kernel Forge (bounded v0.1)",
+      "head": "feature/sigma2-kernel-forge-v01",
+      "head_sha": "2a63f1a7079c730a177c39d17daad4e059234787",
+      "base": "main",
+      "base_sha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/50"
+    },
+    {
+      "number": 49,
+      "title": "R&D: article-to-falsifier catalog and bounded RSI laboratory architecture",
+      "head": "research/article-driven-open-world-lab-v01",
+      "head_sha": "efeee6a1196502c7d4077e998de8b8b3a6fdfd00",
+      "base": "main",
+      "base_sha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/49"
+    },
+    {
+      "number": 48,
+      "title": "R&D: specialist-native workbench and standards inspection gate",
+      "head": "proposal/specialist-composition-bench-v01",
+      "head_sha": "c9636da514470a12603102d311e3c2b2b58c335c",
+      "base": "main",
+      "base_sha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/48"
+    },
+    {
+      "number": 47,
+      "title": "Research: preserve seven reproducible Workshop v0.2 detector failures",
+      "head": "research/v02-adversarial-failure-ledger",
+      "head_sha": "f8e63edd908ced8e1a46568dff12606de79e319e",
+      "base": "main",
+      "base_sha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/47"
+    },
+    {
+      "number": 46,
+      "title": "Proposal: make BoundaryTitan independently falsifiable (51/50)",
+      "head": "proposal/self-falsification-51-50",
+      "head_sha": "520353c03b158f31ab409316058e827c44b7f09b",
+      "base": "main",
+      "base_sha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/46"
+    },
+    {
+      "number": 45,
+      "title": "test: Python 3.15 bounded compatibility review (manual only)",
+      "head": "test/python-315-bounded-review",
+      "head_sha": "b7b59dec2024f963d904fa63e8d5e79fd76d8871",
+      "base": "main",
+      "base_sha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/45"
+    },
+    {
+      "number": 43,
+      "title": "Synchronize Authority Multiplication Harness to v0.4 pre-execution spec",
+      "head": "build/authority-multiplication-harness-v0.1",
+      "head_sha": "9020c7aa46a785dc0e1e79026205e4404f971b4f",
+      "base": "main",
+      "base_sha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "draft": true,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/43"
+    },
+    {
+      "number": 40,
+      "title": "Bump jest and @types/jest",
+      "head": "dependabot/npm_and_yarn/multi-b0ec9e4250",
+      "head_sha": "5e7674bcef09db9ca821d48b8049fe59644a599a",
+      "base": "main",
+      "base_sha": "03b0aa16f6c9d43df842150407c7ec992bf99096",
+      "draft": false,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/40"
+    },
+    {
+      "number": 34,
+      "title": "Bump typescript from 5.9.3 to 7.0.2",
+      "head": "dependabot/npm_and_yarn/typescript-7.0.2",
+      "head_sha": "f07190f6c4a06c5dab8e4411bf6224b6fa9078f8",
+      "base": "main",
+      "base_sha": "9bb28c4f6f263edddb0c1b4b243f9ddeecd0ed53",
+      "draft": false,
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/34"
+    }
+  ],
+  "limitations": "Reference inventory only; no full semantic overlap, content or dependency audit. Closed PRs and deleted refs not included. All holds remain."
+}

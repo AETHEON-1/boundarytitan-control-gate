@@ -33,10 +33,13 @@ Tests establish only their tested conditions. No current result is asserted here
 
 ## Next adoption milestones
 
-1. Review exact licensing candidates and rights exceptions; record rights disposition per file.
-2. Activate cleared licensing scope on main with owner authorization; publish a versioned research distribution separately.
+1. Inspect the bounded initial rights screen in research-edition/RIGHTS-REVIEW.md; unresolved scope remains held.
+2. Activate the screened scope on main under the owner's explicit instruction; official research release remains separate.
 3. Reconcile all branches into a searchable index by maturity and lineage, not by indiscriminate merge.
 4. Package individually verified instruments with reproducible examples and isolated composition tests.
 5. Invite external reproduction and preserve contradictions, failures and unknowns.
 
 No change to frozen doctrine, existing review holds, credentials, workflow permissions or deployment authority.
+
+
+See [Research Edition index](research-edition/INDEX.md) and [dependency-free Foundry package recipe](research-edition/FOUNDRY.md). The Foundry source remains in its research branch.

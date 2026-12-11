@@ -88,3 +88,8 @@ explicitly historical rather than current authorization.
 - [Owner-approved licensing direction, scope and exclusions](LICENSING.md)
 
 This staged addition does not alter the historical RC1 state, frozen doctrine or deployment boundary.
+
+
+## Research Edition 0.1.0 preparation
+
+[Unified branch and review index](research-edition/INDEX.md) · [Reproducible Foundry packaging](research-edition/FOUNDRY.md) · [Release candidate](research-edition/RELEASE-CANDIDATE.md). No production deployment or blanket research admission.
