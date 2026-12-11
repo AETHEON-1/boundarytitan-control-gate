@@ -1081,6 +1081,11 @@
       "sha256": "3735cf61dd6bb128d4b99e6c5b55b2c24e47e44fdc1d62a4a6ad1c11366d981f"
     },
     {
+      "path": "research/foundry/OSI-v0.4.md",
+      "size_bytes": 1603,
+      "sha256": "ad0a683629815eae6f60f81bbae8f08c14acea2514b78e6c38112af19c6f8ccd"
+    },
+    {
       "path": "research/foundry/README.md",
       "size_bytes": 2009,
       "sha256": "31b3e301b23d998ca7f6d28cc5e7f65c6fe508a995d0b9be80e01ee5f09a2a2d"
@@ -1094,6 +1099,26 @@
       "path": "research/foundry/calibration.py",
       "size_bytes": 5189,
       "sha256": "a20c3726c2a60748126735dcd6cbf921f9e77af166e715f8f9a0708057ee7144"
+    },
+    {
+      "path": "research/foundry/flow.py",
+      "size_bytes": 4575,
+      "sha256": "e86142d497410558630e28c5ceafc3c86fd367391de37d0bea94098252287fc5"
+    },
+    {
+      "path": "research/foundry/osi-evidence.json",
+      "size_bytes": 56186,
+      "sha256": "e03027af8714292ab53f1f9451be5efeedc07521cbc1feed153820a61ca0afb7"
+    },
+    {
+      "path": "research/foundry/osi-registry.json",
+      "size_bytes": 11252,
+      "sha256": "ca50d6ead12eee9da3f9b9d19028fdfa98173ec043f4f947e516ede50afc91de"
+    },
+    {
+      "path": "research/foundry/osi.cjs",
+      "size_bytes": 10667,
+      "sha256": "27406f731434ce7ec6fc6d01efb355234f40cc78166f3f0de7e51de247166c82"
     },
     {
       "path": "research/foundry/tranche2.py",
