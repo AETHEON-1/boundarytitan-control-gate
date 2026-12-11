@@ -1196,6 +1196,11 @@
       "sha256": "ae8dfed4c64aa77d0d19bdba5a94b89cd4fe787f9d6d8e58a69a214c845daf80"
     },
     {
+      "path": "research/sigma2/2026-11-28-nonjudicial-evidence-delta.md",
+      "size_bytes": 13276,
+      "sha256": "ca2dd326241822a5a10aa0bc6d380b93f135fba081146c605acd78cacdf85ac7"
+    },
+    {
       "path": "scripts/interaction_sensor.py",
       "size_bytes": 4039,
       "sha256": "150e09c976013126779980525e7c921ce843add6540f658a086ffb1037a4f311"
