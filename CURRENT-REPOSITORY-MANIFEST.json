@@ -1106,6 +1106,11 @@
       "sha256": "1a2f6042d14694c6911f891082a9e089d8b4b8da48fcbd8a3ef29e903b4e17b5"
     },
     {
+      "path": "research/foundry/OSI-v0.9.md",
+      "size_bytes": 1127,
+      "sha256": "9039b1bb3a15f69b36a66854b2979bcb48fd0a5e2a599f3b5425907d1cb705cd"
+    },
+    {
       "path": "research/foundry/README.md",
       "size_bytes": 2009,
       "sha256": "31b3e301b23d998ca7f6d28cc5e7f65c6fe508a995d0b9be80e01ee5f09a2a2d"
@@ -1134,6 +1139,11 @@
       "path": "research/foundry/flow.py",
       "size_bytes": 4575,
       "sha256": "e86142d497410558630e28c5ceafc3c86fd367391de37d0bea94098252287fc5"
+    },
+    {
+      "path": "research/foundry/infrastructure-map-v0.9.json",
+      "size_bytes": 2621,
+      "sha256": "1358a8f50f503270b362fd2078cfdb39c4769ba2eb509531cd7a3ba5fba1fbff"
     },
     {
       "path": "research/foundry/osi-evidence.json",
@@ -1169,6 +1179,11 @@
       "path": "research/foundry/remaining.cjs",
       "size_bytes": 4400,
       "sha256": "eab57129964a1a874d0473d65f2a8981299cc80516570324aafa11bc33ab7b01"
+    },
+    {
+      "path": "research/foundry/scheduler.cjs",
+      "size_bytes": 5682,
+      "sha256": "d7a06e4ab527dedc7f37ed74061ab876139fea6df6b106a7b80ef6c6e366e958"
     },
     {
       "path": "research/foundry/tranche2.py",
@@ -1389,6 +1404,11 @@
       "path": "src/tests/foundry-recipes.test.ts",
       "size_bytes": 520,
       "sha256": "f1fe96c7e93278384c1b2bf8d2284a8478f994ed07c951cc60103ef00f47995a"
+    },
+    {
+      "path": "src/tests/foundry-scheduler.test.ts",
+      "size_bytes": 524,
+      "sha256": "7442f70604db14d033b5e78fa2926e7d57b04cf76e4d4b46c0eeb3f3aeb9d91e"
     },
     {
       "path": "src/tests/foundry-unified.test.ts",
