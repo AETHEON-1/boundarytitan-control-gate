@@ -27,8 +27,8 @@
     },
     {
       "path": ".github/workflows/verify.yml",
-      "size_bytes": 2002,
-      "sha256": "e031304100ed6c7af822701530b35f311589fbea1d95f47544db6d3ecaa8d55f"
+      "size_bytes": 1285,
+      "sha256": "a776c58ec862de13e7ddc3d5f0b1f64821eb51bb375f12c6227da0d841e54fcc"
     },
     {
       "path": ".gitignore",
@@ -922,8 +922,8 @@
     },
     {
       "path": "package-lock.json",
-      "size_bytes": 141504,
-      "sha256": "377bf3bc80d081c2c21ef1f6f4848c02ba0afe1f8a1e345f9fc9e993244a1d56"
+      "size_bytes": 141507,
+      "sha256": "08cc3397399828500e33f28a89d46e3ed394682327de87a119a56bfa2cf1fa97"
     },
     {
       "path": "package.json",
@@ -1081,6 +1081,11 @@
       "sha256": "3735cf61dd6bb128d4b99e6c5b55b2c24e47e44fdc1d62a4a6ad1c11366d981f"
     },
     {
+      "path": "research/foundry/DEPENDENCY-REPAIR-2026-12-11.md",
+      "size_bytes": 1304,
+      "sha256": "051cb9f5b3bb2a1da4d9f5f2b6adb6dfb2794fcc270a53e358138496a50ac935"
+    },
+    {
       "path": "research/foundry/OSI-v0.10.md",
       "size_bytes": 1038,
       "sha256": "d584de9d41ca121ec393e8f22495629aa8bb555d5a32f56b0ddcd40a73f84db3"
@@ -1179,6 +1184,11 @@
       "path": "research/foundry/compare_graph.py",
       "size_bytes": 2271,
       "sha256": "93edc2106db9431b930c4e67168cdeb5ea002ca540f3ce6d8f21671c5a3db27d"
+    },
+    {
+      "path": "research/foundry/dependency-audit-2026-12-11.json",
+      "size_bytes": 47928,
+      "sha256": "ae95ade754507f825a641dca0ede5d56e84a82b7dce3d88fbbadd5f7bc253a15"
     },
     {
       "path": "research/foundry/discovery.cjs",
