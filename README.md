@@ -1,5 +1,7 @@
 # BoundaryTitan Control Gate
 
+**New to this repository?** [Start at the Open Workshop](OPEN-WORKSHOP.md). Choose a practical instrument, a research question, or an independent reproduction task. The historical RC1 architecture record follows; it is not the current release or deployment state.
+
 Architecture Specification v1.0 — Release Candidate 1
 
 Status: HUMAN-APPROVED ARCHITECTURE BASELINE — RELEASE CANDIDATE — NOT YET PUBLISHED  

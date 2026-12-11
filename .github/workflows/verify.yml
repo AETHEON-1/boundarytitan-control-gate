@@ -40,3 +40,5 @@ jobs:
           node cli.cjs --test
           node demo.cjs
           python3 calibration.py
+          node -e 'const a=require("node:assert/strict"),{observe,fixtures}=require("./unified.cjs");const ids=Object.keys(fixtures).map(Number).sort((x,y)=>x-y);a.deepEqual(ids,Array.from({length:35},(_,i)=>i+1));for(const id of ids){const out=observe(id,fixtures[id]);a.equal(out.authority,"NONE")}console.log("35/35 fixture identifiers observed; no authority granted")'
+          node unified.cjs

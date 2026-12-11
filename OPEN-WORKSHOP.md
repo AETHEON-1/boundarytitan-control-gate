@@ -2,6 +2,17 @@
 
 Status: public research prototype, not a production system or certification. This entry point is an adoption preparation artifact, not a release.
 
+## Fastest useful route
+
+| If you want to… | Use this |
+|---|---|
+| Try a computational instrument without npm dependencies | [Foundry reproduction guide](research-edition/REPRODUCE.md#fast-route-no-npm-install) |
+| Challenge the actual research | [Independent reproduction request #230](https://github.com/AETHEON-1/boundarytitan-control-gate/issues/230) |
+| Compare related research without enabling it | [Consolidated review route](research-edition/REFERENCE-RECONCILIATION.md) |
+| Understand reuse permissions | [Exact license scope](LICENSE-SCOPE.json) |
+
+Current verified baseline: f0cd739fbbc266eaa6ee8b717849461f85def926; [main CI 48853140483](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/48853140483) passed with 19 moderate reported dependency entries and no high/critical entries. The Foundry subset requires no additional npm packages. The full TypeScript test suite still uses Jest. These are separate paths; do not install the full project just to try Foundry.
+
 ## Choose your path
 
 | Goal | Start here |
