@@ -344,3 +344,8 @@ Snapshot 2026-12-11: 208 branches and 119 open PRs (106 drafts). Complete return
 | [#34 Bump typescript from 5.9.3 to 7.0.2](https://github.com/AETHEON-1/boundarytitan-control-gate/pull/34) | main | OPEN |
 
 Titles and names are discovery metadata, not adjudication. Semantic duplication and dependencies require targeted review. Preserve the recorded head/base hashes and prior failures.
+
+
+## Subsequent reference reconciliation
+
+[Reference reconciliation and reviewer queue](REFERENCE-RECONCILIATION.md) | [machine-readable snapshot](REFERENCE-RECONCILIATION.json). At the newer observed baseline d8acd2cc63a3ff25d2f9ca0c53dd6e4efd677315: 209 branch refs, 195 distinct tips, 118 open PRs, 22 non-main declared base edges. Earlier index is preserved as a historical snapshot; no branch removal or semantic closure inferred.

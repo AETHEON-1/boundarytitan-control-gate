@@ -28,3 +28,7 @@ Owner explicitly directed: “Activate the cleared licensing scope on main.” T
 ## Continued bounded review (2026-12-11)
 
 Owner requested execution of remaining useful actions after confirming placement. Initial grant and main CI verified. Additional scope prepared: eight software/schema and thirteen documentation paths, original rights only, exact SHA-256 and observed histories in LICENSE-SCOPE.json. Fifty remain pending. This record does not claim independent legal review, title verification or authorization for official release/deployment. Preserve existing MIT grant and previous activation.
+
+## Third batch (2026-12-11)
+
+Under the prior owner instruction to activate cleared scope and continued request to execute useful work, 50 remaining software paths were retrieved and screened; all returned visible histories are attributed to AETHEON-1. Exact records in LICENSE-SCOPE.json. No conflicting explicit notice identified; no independent legal title clearance. Activation is conditional on authorized main integration. Zero outstanding paths in the original 81-file screening inventory, not zero outstanding rights issues or all repository paths cleared. No official release or deployment authorized.
