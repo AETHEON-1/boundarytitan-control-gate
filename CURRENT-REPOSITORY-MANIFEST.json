@@ -22,8 +22,8 @@
     },
     {
       "path": ".github/workflows/foundry-portability-experiment.yml",
-      "size_bytes": 2664,
-      "sha256": "cd3a6e64f178937d425b94ebd3e7c5b11c7e5ca1e6eba022ceafa42963a90dc0"
+      "size_bytes": 2679,
+      "sha256": "44c61dcb98d20dd7f2dedccb574f9544db691a7c3514be6051b0584e330fd4d1"
     },
     {
       "path": ".github/workflows/interaction-sensor.yml",
@@ -1156,6 +1156,11 @@
       "sha256": "9039b1bb3a15f69b36a66854b2979bcb48fd0a5e2a599f3b5425907d1cb705cd"
     },
     {
+      "path": "research/foundry/PORTABILITY-FAILURE-2026-12-11.md",
+      "size_bytes": 1154,
+      "sha256": "f884f5099ca319cddf230582299171c86b664c2fc0a5bc9ba3db7c947eef50c1"
+    },
+    {
       "path": "research/foundry/README.md",
       "size_bytes": 4969,
       "sha256": "612460ded996db37a969a21aa8f9d21143d91c70116fb2cf6866c563a1f3f390"
@@ -1266,6 +1271,21 @@
       "sha256": "1358a8f50f503270b362fd2078cfdb39c4769ba2eb509531cd7a3ba5fba1fbff"
     },
     {
+      "path": "research/foundry/native-test-candidate/INITIAL-AUDIT.json",
+      "size_bytes": 360,
+      "sha256": "5222f9d97c768a194db05c26e20bd04ddd5725e71e5dbf4af05c42d58ddbff29"
+    },
+    {
+      "path": "research/foundry/native-test-candidate/package-lock.json",
+      "size_bytes": 21241,
+      "sha256": "53d94b5d4f7de6af84293678f71ff0ff5e853cce7fade6013212f2e28e5986e1"
+    },
+    {
+      "path": "research/foundry/native-test-candidate/package.json",
+      "size_bytes": 198,
+      "sha256": "855d3dc25925d0055e97c9279d1bef80fc87abb680614fe66a864d93b91c2081"
+    },
+    {
       "path": "research/foundry/operations.cjs",
       "size_bytes": 4570,
       "sha256": "f44bcd727efa5052908e1836d406a9988fc2ad9a8b112f85696fe731465f9248"
@@ -1347,8 +1367,8 @@
     },
     {
       "path": "scripts/native-test-experiment.cjs",
-      "size_bytes": 1157,
-      "sha256": "adbadfde5173c2669333011a4d706821e51159fcfc128cb02f71ebc9568378b6"
+      "size_bytes": 1231,
+      "sha256": "9fc6c808edf0bc6e24ccd77fa7d2c86c46c85f6329cafd0258c6a513936c57bd"
     },
     {
       "path": "scripts/native-test-hook.cjs",

@@ -24,8 +24,8 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/bt-export"
-          git archive --format=tar HEAD | tar -xf - -C "$RUNNER_TEMP/bt-export"
           cd "$RUNNER_TEMP/bt-export"
+          git -C "$GITHUB_WORKSPACE" archive --format=tar HEAD | tar -xf -
           node scripts/verify-repository-state.js --offline
           node research/foundry/cli.cjs --test
           node research/foundry/foundry-strict-ingress.cjs
@@ -45,9 +45,9 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/native-candidate"
+          cp research/foundry/native-test-candidate/package*.json "$RUNNER_TEMP/native-candidate/"
           cd "$RUNNER_TEMP/native-candidate"
-          npm init -y
-          npm install --save-exact --ignore-scripts typescript@5.9.3 expect@29.7.0 ajv@8.20.0 ajv-formats@3.0.1
+          npm ci --ignore-scripts
           npm ls --all --json > "$RUNNER_TEMP/native-tree.json"
           node -e 'const p=require("./package-lock.json");console.log("NATIVE_LOCK "+JSON.stringify(p));console.log("NATIVE_PACKAGE_COUNT "+(Object.keys(p.packages).length-1))'
           set +e
@@ -62,4 +62,5 @@ jobs:
           export NODE_PATH="$RUNNER_TEMP/native-candidate/node_modules"
           node scripts/native-test-experiment.cjs 123
       - name: Review inventory overlap screen
+        if: always()
         run: node scripts/review-overlap-screen.cjs
