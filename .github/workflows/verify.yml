@@ -26,6 +26,7 @@ jobs:
       - name: Capture dependency audit and non-forced repair candidate
         shell: bash
         run: |
+          set +e
           set -u
           work="$(mktemp -d)"
           trap 'rm -rf "$work"' EXIT
