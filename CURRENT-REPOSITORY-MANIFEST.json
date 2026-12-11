@@ -1156,9 +1156,19 @@
       "sha256": "a5f3163e49c3bf70305ca5326175f20005c4d448b3845f514777897843992986"
     },
     {
+      "path": "research/foundry/STRICT-INGRESS-2026-12-11.md",
+      "size_bytes": 1238,
+      "sha256": "0ce130a404da0a75793922597b2d4a412142ddf7ed892c421bd0c8cd9280af28"
+    },
+    {
       "path": "research/foundry/alternatives.cjs",
       "size_bytes": 2110,
       "sha256": "b88a49f9e3bb62bea0ff2332966f6693961fe581dcd9555c6dde306ad21ce726"
+    },
+    {
+      "path": "research/foundry/bt-ingress-replay.cjs",
+      "size_bytes": 838,
+      "sha256": "fc06eae3d54259257d841b3d266458c3123e1375df7004aeedceacd62a94744f"
     },
     {
       "path": "research/foundry/calibration.py",
@@ -1182,8 +1192,8 @@
     },
     {
       "path": "research/foundry/cli.cjs",
-      "size_bytes": 4396,
-      "sha256": "0b1c0820de0f21474a4d2b5934ce021fa95be3b613739c523323ebc5543066fd"
+      "size_bytes": 4443,
+      "sha256": "568ef0d9740c402846a3c784743dd78cff81ca9a108faf6baa9229c76ce68272"
     },
     {
       "path": "research/foundry/compare_graph.py",
@@ -1204,6 +1214,11 @@
       "path": "research/foundry/flow.py",
       "size_bytes": 4575,
       "sha256": "e86142d497410558630e28c5ceafc3c86fd367391de37d0bea94098252287fc5"
+    },
+    {
+      "path": "research/foundry/foundry-strict-ingress.cjs",
+      "size_bytes": 2388,
+      "sha256": "d5475b7ee850cdb9e2c1fab7dbae8fc0a2fea6ba4560749da224d0f0ddcaf53c"
     },
     {
       "path": "research/foundry/frontier.cjs",
@@ -1482,8 +1497,8 @@
     },
     {
       "path": "src/tests/foundry-cli.test.ts",
-      "size_bytes": 706,
-      "sha256": "29db7dd1a0b20e5d06f726701da8b2587ed9a244ad244e11d12ed2a1ecccd8b1"
+      "size_bytes": 1607,
+      "sha256": "9bce0d496e3690f7871e51a5f9f0077fe56357a4020345297ca4db9860f4473d"
     },
     {
       "path": "src/tests/foundry-discovery.test.ts",

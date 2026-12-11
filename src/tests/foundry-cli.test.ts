@@ -9,3 +9,14 @@ test('Foundry CLI and candidate adaptive routing',()=>{
  expect(result.authority).toBe('NONE');
  expect(result.detail).toEqual(['source']);
 },65000);
+
+test('Strict ingress rejects ambiguity before dispatch',()=>{
+ const p=resolve(__dirname,'../../research/foundry/cli.cjs');
+ const adapter=resolve(__dirname,'../../research/foundry/foundry-strict-ingress.cjs');
+ const replay=resolve(__dirname,'../../research/foundry/bt-ingress-replay.cjs');
+ expect(JSON.parse(execFileSync(process.execPath,[adapter],{encoding:'utf8'}))).toMatchObject({passed:14,total:14,authority:'NONE'});
+ expect(JSON.parse(execFileSync(process.execPath,[replay],{encoding:'utf8'}))).toMatchObject({generated:10000,matched:10000,authority:'NONE'});
+ for(const input of ['{"command":"authorize","command":"observe","input":null}','{"command":"observe","input":{"id":1,"value":{"required":[],"\\u0072equired":[],"supplied":[]}}}',Buffer.from([0x22,0xff,0x22])]){
+  expect(()=>execFileSync(process.execPath,[p],{input,stdio:['pipe','pipe','pipe'],timeout:10000})).toThrow();
+ }
+});

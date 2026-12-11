@@ -1,5 +1,6 @@
 'use strict';
 const fs=require('node:fs');
+const {parseIngress}=require('./foundry-strict-ingress.cjs');
 const {observe,flow,validate}=require('./unified.cjs');
 const {execute}=require('./recipes.cjs');
 const {advance,atlas}=require('./scheduler.cjs');
@@ -54,7 +55,7 @@ if(require.main===module){
  need(process.argv.length===2,'use JSON on stdin or --test');
  const buf=Buffer.alloc(131073);let n=0;while(n<buf.length){const k=fs.readSync(0,buf,n,buf.length-n,null);if(!k)break;n+=k}
  need(n<=131072,'input byte limit');
- console.log(JSON.stringify(dispatch(JSON.parse(buf.subarray(0,n).toString('utf8'))),null,2));
+ console.log(JSON.stringify(dispatch(parseIngress(buf.subarray(0,n))),null,2));
  }
  }catch(e){console.error(JSON.stringify({error:String(e),authority:'NONE'}));process.exitCode=1}
 }
