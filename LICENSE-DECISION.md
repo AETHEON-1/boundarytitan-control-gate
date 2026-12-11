@@ -12,3 +12,11 @@ Before publication, the human owner should choose one of the following:
 4. Separate licenses for documentation, schemas, diagrams, and future source code.
 
 The machine may compare license options. It may not select or grant a license on behalf of the owner.
+
+---
+
+## 2026-12-11 owner decision (append-only)
+
+Owner response to the proposed layered licensing and adoption plan: “Approved. Build accordingly”.
+
+Approved direction: Apache-2.0 for original software; CC-BY-4.0 for original knowledge, research and diagrams; separate review for models and third-party rights; reserve branding rights. Prior pending record above is historical. This implementation prepares a scoped grant and adoption entry point; the exact initial file candidates and activation boundary are in LICENSE-SCOPE.json and LICENSING.md. No independent legal or authorship clearance is claimed. No release, deployment or blanket relicensing of branches is approved or performed by this record.

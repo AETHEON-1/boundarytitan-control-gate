@@ -317,8 +317,8 @@
     },
     {
       "path": "CONTRIBUTING.md",
-      "size_bytes": 545,
-      "sha256": "b7482252a61abf7f5ed751df99f9a8f537dacbdd8c63dd8a2e61a0f28fa0147c"
+      "size_bytes": 1101,
+      "sha256": "bfe7ad295ee9017cd16c191355af0724a1c1a16be9ec55f72f4f153820b67df2"
     },
     {
       "path": "CONVERSE-EXHAUSTION-WORKFLOW-v0.1.md",
@@ -422,8 +422,28 @@
     },
     {
       "path": "LICENSE-DECISION.md",
-      "size_bytes": 568,
-      "sha256": "a5e41f803922f7d4874588a08969514760e52b7ec6d578a84b6a2c518c097743"
+      "size_bytes": 1279,
+      "sha256": "c89709f77f8ca40ac9783ffa10f7f53dec012a24794b026a8544b3f8e1dd8423"
+    },
+    {
+      "path": "LICENSE-SCOPE.json",
+      "size_bytes": 4229,
+      "sha256": "51207764279cfedad8c82fd14db47a5ab6e63cc71e3b1cc26e421d44a4305d0f"
+    },
+    {
+      "path": "LICENSES/Apache-2.0.txt",
+      "size_bytes": 10280,
+      "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+    },
+    {
+      "path": "LICENSES/CC-BY-4.0.txt",
+      "size_bytes": 17023,
+      "sha256": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744"
+    },
+    {
+      "path": "LICENSING.md",
+      "size_bytes": 2655,
+      "sha256": "da2070cd5b779782e1f0f30e50736e8135c243cf9a4e5ab5a02695e55de468a6"
     },
     {
       "path": "LOCKED-CANDIDATE-BASELINE-v0.1.md",
@@ -456,6 +476,11 @@
       "sha256": "ec5cec09c000d945bf86e909ae7d90d118d120a70bf9b419d9874b938eeb0718"
     },
     {
+      "path": "OPEN-WORKSHOP.md",
+      "size_bytes": 2669,
+      "sha256": "128163f4497e705584547ed1579c7f9217e56de699475bce0c9ec07d4ffedbad"
+    },
+    {
       "path": "PHASE1-SCHEMA-GAP-NOTES.md",
       "size_bytes": 492,
       "sha256": "9e2d22c20d6a09cf9f1e228a503ba462cd6229abb2fbb7b557276527aeea87cf"
@@ -482,8 +507,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 3808,
-      "sha256": "b7d5f5d59b62beb22336a2b617891b114d47fc78b54e174a6fe96e0dcacde90a"
+      "size_bytes": 4092,
+      "sha256": "8de8432b49aaddeb1a916dd6b983479c24b5d078b928ba6b2abbef17b23d8020"
     },
     {
       "path": "RELEASE_CANDIDATE_CHECKS.json",
@@ -1094,6 +1119,11 @@
       "path": "research/repository-integrity/2026-11-17-rb-rfr-001-test-contract.md",
       "size_bytes": 2839,
       "sha256": "70b7cc1c1384cad4465155e685875c077d2a59fd4a68ab3d5249f35611190961"
+    },
+    {
+      "path": "research/repository-integrity/2026-12-11-open-workshop-licensing-decision.md",
+      "size_bytes": 1396,
+      "sha256": "7468d50a60538dc897a299f94f8ec43186bf143cee4ead79d1ba662cb8578e16"
     },
     {
       "path": "research/repository-integrity/MANIFEST-FAILURE-REPAIR-20261019.md",

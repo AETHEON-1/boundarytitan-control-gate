@@ -80,3 +80,11 @@ Typecheck and local tests are structural evidence only. They do not establish le
 Run the read-only repository-state check with `npm run verify:state`. It checks
 the current tracked-tree ledger and confirms that the RC1 release artifacts are
 explicitly historical rather than current authorization.
+
+
+## Open Workshop adoption entry point (2026-12-11)
+
+- [Start here: research workshop](OPEN-WORKSHOP.md)
+- [Owner-approved licensing direction, scope and exclusions](LICENSING.md)
+
+This staged addition does not alter the historical RC1 state, frozen doctrine or deployment boundary.

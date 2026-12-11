@@ -1,0 +1,42 @@
+# Start here | The Impossible System research workshop
+
+Status: public research prototype, not a production system or certification. This entry point is an adoption preparation artifact, not a release.
+
+## Choose your path
+
+| Goal | Start here |
+|---|---|
+| Understand the architecture | [README](README.md), [constitution](01-PROJECT-CONSTITUTION.md), [repository index](REPO-INDEX.md) |
+| Reproduce local tests | [package scripts](package.json), [test strategy](17-TEST-STRATEGY.md) |
+| Integrate read-only instruments | [TypeScript entry point](src/index.ts), [build catalog](BUILD-CATALOG.md) |
+| Challenge a claim | [specialist entry point](SPECIALIST-OUTREACH-README.md), [challenges](challenges/README.md) |
+| Inspect preserved failures | [Encyclopedia of Chaos](encyclopedia-of-chaos/), [research](research/) |
+| Inspect physical authority boundaries | [robotics kernel](ROBOTICS-BOUNDED-KERNEL-v0.1.md), [workshop](workshops/fr001/README.md) |
+| Reuse or redistribute | [Licensing scope and exclusions](LICENSING.md) |
+| Inspect ongoing research | [Pull requests](https://github.com/AETHEON-1/boundarytitan-control-gate/pulls), [branches](https://github.com/AETHEON-1/boundarytitan-control-gate/branches) |
+
+## Local verification (no deployment)
+
+Use an isolated checkout without production credentials. Inspect code and dependencies before executing. Node.js 24.22.1 is the current CI configuration at the source baseline; Python 3 is needed for the handoff tests. The current npm package remains private.
+
+```sh
+git clone https://github.com/AETHEON-1/boundarytitan-control-gate.git
+cd boundarytitan-control-gate
+npm ci
+npm run typecheck
+npm test -- --coverage=false
+npm run test:python
+npm run verify:state
+```
+
+Tests establish only their tested conditions. No current result is asserted here. Foundry research and other unmerged candidates remain branch-specific; discover them without treating them as admitted, installed or production-ready. Do not merge archives or draft research indiscriminately.
+
+## Next adoption milestones
+
+1. Review exact licensing candidates and rights exceptions; record rights disposition per file.
+2. Activate cleared licensing scope on main with owner authorization; publish a versioned research distribution separately.
+3. Reconcile all branches into a searchable index by maturity and lineage, not by indiscriminate merge.
+4. Package individually verified instruments with reproducible examples and isolated composition tests.
+5. Invite external reproduction and preserve contradictions, failures and unknowns.
+
+No change to frozen doctrine, existing review holds, credentials, workflow permissions or deployment authority.
