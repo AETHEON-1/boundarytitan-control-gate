@@ -23,6 +23,25 @@ jobs:
           cache: npm
       - name: Install dependencies
         run: npm ci
+      - name: Capture dependency audit and non-forced repair candidate
+        shell: bash
+        run: |
+          set -u
+          work="$(mktemp -d)"
+          trap 'rm -rf "$work"' EXIT
+          cp package.json package-lock.json "$work/"
+          cd "$work"
+          echo "AUDIT_RUNTIME $(node --version) $(npm --version)"
+          npm audit --json > before.json
+          echo "AUDIT_BEFORE_EXIT $?"
+          node -e 'const x=require("./before.json"); console.log("AUDIT_BEFORE "+JSON.stringify(x))'
+          npm audit fix --package-lock-only --ignore-scripts --json > repair.json
+          echo "AUDIT_REPAIR_EXIT $?"
+          node -e 'const x=require("./repair.json"); console.log("AUDIT_REPAIR "+JSON.stringify(x))'
+          npm audit --json > after.json
+          echo "AUDIT_AFTER_EXIT $?"
+          node -e 'const x=require("./after.json"); console.log("AUDIT_AFTER "+JSON.stringify(x))'
+          node -e 'const fs=require("fs"); for(const name of ["package.json","package-lock.json"]){const s=fs.readFileSync(name,"utf8");const b=Buffer.from(s).toString("base64");for(let i=0;i<b.length;i+=4000)console.log("CANDIDATE "+name+" "+i+" "+b.slice(i,i+4000))}'
       - name: Typecheck
         run: npm run typecheck
       - name: Run Jest
