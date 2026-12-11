@@ -1086,6 +1086,11 @@
       "sha256": "ad0a683629815eae6f60f81bbae8f08c14acea2514b78e6c38112af19c6f8ccd"
     },
     {
+      "path": "research/foundry/OSI-v0.5.md",
+      "size_bytes": 908,
+      "sha256": "e1d11e282321002126769d2a12a0a8d67c56fc6a4eb83dd926e3fc80be2ad4a1"
+    },
+    {
       "path": "research/foundry/README.md",
       "size_bytes": 2009,
       "sha256": "31b3e301b23d998ca7f6d28cc5e7f65c6fe508a995d0b9be80e01ee5f09a2a2d"
@@ -1101,6 +1106,11 @@
       "sha256": "a20c3726c2a60748126735dcd6cbf921f9e77af166e715f8f9a0708057ee7144"
     },
     {
+      "path": "research/foundry/catalog-seed.json",
+      "size_bytes": 1057,
+      "sha256": "d6efa36bb8adc317a0478d0979b32ddf19fb2b165a50710266d689c499bf7f2d"
+    },
+    {
       "path": "research/foundry/flow.py",
       "size_bytes": 4575,
       "sha256": "e86142d497410558630e28c5ceafc3c86fd367391de37d0bea94098252287fc5"
@@ -1111,6 +1121,11 @@
       "sha256": "e03027af8714292ab53f1f9451be5efeedc07521cbc1feed153820a61ca0afb7"
     },
     {
+      "path": "research/foundry/osi-registry-v0.5.json",
+      "size_bytes": 11687,
+      "sha256": "963c76800d4baa7cfc6329a647af6a94750f9cdf2be2fe9ded244475eb0cdf84"
+    },
+    {
       "path": "research/foundry/osi-registry.json",
       "size_bytes": 11252,
       "sha256": "ca50d6ead12eee9da3f9b9d19028fdfa98173ec043f4f947e516ede50afc91de"
@@ -1119,6 +1134,16 @@
       "path": "research/foundry/osi.cjs",
       "size_bytes": 10667,
       "sha256": "27406f731434ce7ec6fc6d01efb355234f40cc78166f3f0de7e51de247166c82"
+    },
+    {
+      "path": "research/foundry/remaining-evidence.json",
+      "size_bytes": 30420,
+      "sha256": "b6e997ab88b05427ceea9e90ce6b6b8e5fde39aa77b187a381929d75f2438174"
+    },
+    {
+      "path": "research/foundry/remaining.cjs",
+      "size_bytes": 4400,
+      "sha256": "eab57129964a1a874d0473d65f2a8981299cc80516570324aafa11bc33ab7b01"
     },
     {
       "path": "research/foundry/tranche2.py",
