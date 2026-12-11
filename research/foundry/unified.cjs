@@ -17,7 +17,7 @@ function validate(root){
     need(Object.getOwnPropertySymbols(x).length===0,'symbols forbidden');
     const descriptors=Object.getOwnPropertyDescriptors(x);
     const keys=Object.keys(descriptors);
-    if(Array.isArray(x))need(x.length<=256&&keys.length===x.length+1,'sparse or oversized array');
+    if(Array.isArray(x))need(x.length<=256&&keys.length===x.length+1&&Array.from({length:x.length},(_,i)=>String(i)).every(k=>Object.prototype.hasOwnProperty.call(descriptors,k)),'sparse, named or oversized array');
     for(const k of keys){if(Array.isArray(x)&&k==='length')continue;
       need(k.length<=256&&!['__proto__','constructor','prototype'].includes(k),'reserved key');
       const p=descriptors[k];need('value' in p&&p.enumerable,'accessor or hidden field');walk(p.value,d+1);
@@ -59,6 +59,7 @@ function run(){
  check('boundary','large',()=>reject(()=>validate('x'.repeat(4097))));
  check('boundary','cycle',()=>{const x={};x.x=x;return reject(()=>validate(x))});
  check('boundary','accessor',()=>reject(()=>validate(Object.defineProperty({},'x',{enumerable:true,get(){throw Error('getter')}}))));
+ check('boundary','sparse-named',()=>{const a=new Array(1);a.extra=1;return reject(()=>validate(a))});
  check('boundary','forward',()=>reject(()=>flow([leaf,{id:'out',op:'join',refs:['missing']}])));
  check('boundary','authority',()=>reject(()=>flow([leaf,{id:'out',op:'authorize',refs:['a']}])));
  const groups=[[1,7,12,13,17,29,30],[3,4,8,16,24],[21,22],[23,32,33,35]];
