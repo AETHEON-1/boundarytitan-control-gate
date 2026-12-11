@@ -1096,6 +1096,11 @@
       "sha256": "497c04135306ffde32c414eda719be9e71e567152d9a4c037597c85913535ef3"
     },
     {
+      "path": "research/foundry/OSI-v0.7.md",
+      "size_bytes": 1397,
+      "sha256": "ccd8fc1503a862da834dbcf7aa8f5ed1aae1173dfda753fc70143d57a5fa1939"
+    },
+    {
       "path": "research/foundry/README.md",
       "size_bytes": 2009,
       "sha256": "31b3e301b23d998ca7f6d28cc5e7f65c6fe508a995d0b9be80e01ee5f09a2a2d"
@@ -1139,6 +1144,11 @@
       "path": "research/foundry/osi.cjs",
       "size_bytes": 10667,
       "sha256": "27406f731434ce7ec6fc6d01efb355234f40cc78166f3f0de7e51de247166c82"
+    },
+    {
+      "path": "research/foundry/recipes.cjs",
+      "size_bytes": 5754,
+      "sha256": "ce8cd72256ca7e42c684677b3f6026a838af1dff7bf497f8b65670ec825699ce"
     },
     {
       "path": "research/foundry/remaining-evidence.json",
@@ -1359,6 +1369,11 @@
       "path": "src/tests/fixture-classification.test.ts",
       "size_bytes": 777,
       "sha256": "37ef64e3b33f6cbb2b308160df08b9bab432a25ca9292e04755565f863b9908d"
+    },
+    {
+      "path": "src/tests/foundry-recipes.test.ts",
+      "size_bytes": 520,
+      "sha256": "f1fe96c7e93278384c1b2bf8d2284a8478f994ed07c951cc60103ef00f47995a"
     },
     {
       "path": "src/tests/foundry-unified.test.ts",
