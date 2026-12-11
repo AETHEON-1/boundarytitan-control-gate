@@ -1091,6 +1091,11 @@
       "sha256": "b7c2265d1665fe7598a01261a1b5366bceaacc79069708c59ae906f7c6e1b339"
     },
     {
+      "path": "research/foundry/OSI-v0.12.md",
+      "size_bytes": 843,
+      "sha256": "413bdf35028025bdd3b27b36f844fa3ddc7a67848410131683a63a5b69162221"
+    },
+    {
       "path": "research/foundry/OSI-v0.4.md",
       "size_bytes": 1603,
       "sha256": "ad0a683629815eae6f60f81bbae8f08c14acea2514b78e6c38112af19c6f8ccd"
@@ -1129,6 +1134,11 @@
       "path": "research/foundry/SECOND-TRANCHE.md",
       "size_bytes": 1871,
       "sha256": "a5f3163e49c3bf70305ca5326175f20005c4d448b3845f514777897843992986"
+    },
+    {
+      "path": "research/foundry/alternatives.cjs",
+      "size_bytes": 2110,
+      "sha256": "b88a49f9e3bb62bea0ff2332966f6693961fe581dcd9555c6dde306ad21ce726"
     },
     {
       "path": "research/foundry/calibration.py",
@@ -1424,6 +1434,11 @@
       "path": "src/tests/fixture-classification.test.ts",
       "size_bytes": 777,
       "sha256": "37ef64e3b33f6cbb2b308160df08b9bab432a25ca9292e04755565f863b9908d"
+    },
+    {
+      "path": "src/tests/foundry-alternatives.test.ts",
+      "size_bytes": 499,
+      "sha256": "ff0d4a5683c09326ca5ade079179d55d768d6a1cc83290e9f61332e29409e053"
     },
     {
       "path": "src/tests/foundry-discovery.test.ts",
