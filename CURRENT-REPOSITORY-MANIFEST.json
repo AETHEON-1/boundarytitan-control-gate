@@ -1151,6 +1151,11 @@
       "sha256": "612460ded996db37a969a21aa8f9d21143d91c70116fb2cf6866c563a1f3f390"
     },
     {
+      "path": "research/foundry/REPOSITORY-RECONSTRUCTION-2026-12-11.md",
+      "size_bytes": 1310,
+      "sha256": "14777eb588e6bcc34428d3c1347c3a925998dd0991864bfb1ad0c4888763e3c1"
+    },
+    {
       "path": "research/foundry/SECOND-TRANCHE.md",
       "size_bytes": 1871,
       "sha256": "a5f3163e49c3bf70305ca5326175f20005c4d448b3845f514777897843992986"
@@ -1317,8 +1322,8 @@
     },
     {
       "path": "scripts/verify-repository-state.js",
-      "size_bytes": 4744,
-      "sha256": "34dd776dae9297524d3c30f7d5f8069fd64cd6a39b551dd0450ac6cf3d1edb1f"
+      "size_bytes": 6695,
+      "sha256": "3d0aa9a01f9e57ff122c595a6f1f79255b49fe20218cdfa570ba94c3f429c948"
     },
     {
       "path": "source-manifest.csv",
@@ -1554,6 +1559,11 @@
       "path": "src/tests/omissions-pass-workflow.test.ts",
       "size_bytes": 1893,
       "sha256": "de0dcf1e96037f8699f7b12cd3a9f59cc90069050c070a2298b1bb70bd5bcb19"
+    },
+    {
+      "path": "src/tests/repository-reconstruction.test.ts",
+      "size_bytes": 2019,
+      "sha256": "e271f1a90781f3193cd8d616aa2f632e454cc5161d925412a80bb3726645d1b5"
     },
     {
       "path": "src/tests/review-surface.test.ts",
