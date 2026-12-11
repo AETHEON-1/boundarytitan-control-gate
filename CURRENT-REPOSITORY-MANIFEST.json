@@ -947,8 +947,8 @@
     },
     {
       "path": "package-lock.json",
-      "size_bytes": 141504,
-      "sha256": "377bf3bc80d081c2c21ef1f6f4848c02ba0afe1f8a1e345f9fc9e993244a1d56"
+      "size_bytes": 141507,
+      "sha256": "08cc3397399828500e33f28a89d46e3ed394682327de87a119a56bfa2cf1fa97"
     },
     {
       "path": "package.json",
@@ -1179,6 +1179,11 @@
       "path": "research/repository-integrity/2026-11-17-rb-rfr-001-test-contract.md",
       "size_bytes": 2839,
       "sha256": "70b7cc1c1384cad4465155e685875c077d2a59fd4a68ab3d5249f35611190961"
+    },
+    {
+      "path": "research/repository-integrity/2026-12-11-main-dependency-backport.md",
+      "size_bytes": 1942,
+      "sha256": "54b69feb745a97734efcf8b34c5ebf5a73ee1b6d95b26840b7941146ad50824e"
     },
     {
       "path": "research/repository-integrity/2026-12-11-open-workshop-licensing-decision.md",
