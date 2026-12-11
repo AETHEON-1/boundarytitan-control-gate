@@ -1,9 +1,9 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "decision_date": "2026-12-11",
   "base_commit": "571aae2e6dd6d80c55000eb02b4c7b41e8bf0096",
   "scope_status": "active_on_owner_authorized_main_merge_only",
-  "activation": "Owner-directed cleared-scope integration on main; initial activation verified at 41e2ea797026dee06ad28057b99e14f3f5ec1b5b. Additional exact files in this revision activate only upon authorized integration into main, to extent rights held.",
+  "activation": "Owner-directed scoped grant on main; prior grants preserved. Additional 50 exact software paths activate only on authorized integration of this revision into main, and only for rights actually held.",
   "candidate_apache_2_0": [
     "audit-event.schema.json",
     "consequence-receipt.schema.json",
@@ -111,7 +111,57 @@
     "operational-guidance.schema.json",
     "owner-role.schema.json",
     "src/index.ts",
-    "src/types/core-contracts.ts"
+    "src/types/core-contracts.ts",
+    "src/maintenance/zombie-permission-hunter-batch.ts",
+    "src/maintenance/zombie-permission-hunter.ts",
+    "src/review/review-surface.ts",
+    "src/robotics/bounded-kernel.ts",
+    "src/robotics/pre-action-gate.ts",
+    "src/robotics/system-lifecycle.ts",
+    "src/types/action-authority-evidence-packet.ts",
+    "src/types/bounded-agent-workcell-contracts.ts",
+    "src/types/bounded-case-study-contracts.ts",
+    "src/types/can-may-domain-registry.ts",
+    "src/types/chaos-engine-contracts.ts",
+    "src/types/consequence-receipt-v2-contracts.ts",
+    "src/types/constraint-precedes-capability-contracts.ts",
+    "src/types/control-event-record.ts",
+    "src/types/converse-exhaustion-contracts.ts",
+    "src/types/delegation-revocation-record.ts",
+    "src/types/dependency-reinspection-contracts.ts",
+    "src/types/end-to-end-transparency-contracts.ts",
+    "src/types/evaluation-record.ts",
+    "src/types/fifty-one-fifty-contracts.ts",
+    "src/types/hostile-deconstruction-contracts.ts",
+    "src/types/inert-contracts.ts",
+    "src/types/inquisition-engine-contracts.ts",
+    "src/types/inverse-exhaustion-contracts.ts",
+    "src/types/lane-contracts.ts",
+    "src/types/mediation-coverage-record.ts",
+    "src/types/omissions-pass-contracts.ts",
+    "src/types/robotics-bounded-kernel-contracts.ts",
+    "src/types/robotics-pre-action-contracts.ts",
+    "src/types/robotics-system-authority-lifecycle-contracts.ts",
+    "src/types/sigma-one-optimization-contracts.ts",
+    "src/types/sigma-two-diagonal-contracts.ts",
+    "src/types/specialist-handoff-contracts.ts",
+    "src/types/switchboard-agent-gate-contracts.ts",
+    "src/types/task-wall-contracts.ts",
+    "src/types/zombie-permission-hunter-contracts.ts",
+    "src/workflows/bounded-case-study.ts",
+    "src/workflows/chaos-engine.ts",
+    "src/workflows/constraint-precedes-capability.ts",
+    "src/workflows/converse-exhaustion.ts",
+    "src/workflows/end-to-end-transparency.ts",
+    "src/workflows/fifty-one-fifty.ts",
+    "src/workflows/hostile-deconstruction.ts",
+    "src/workflows/inquisition-engine.ts",
+    "src/workflows/inverse-exhaustion.ts",
+    "src/workflows/lane-router.ts",
+    "src/workflows/omissions-pass.ts",
+    "src/workflows/sigma-one-optimization.ts",
+    "src/workflows/sigma-two-diagonal.ts",
+    "src/workflows/switchboard-agent-gate.ts"
   ],
   "active_cc_by_4_0": [
     "04-GLOSSARY.md",
@@ -432,61 +482,720 @@
       ],
       "observed_author": "AETHEON-1",
       "screen": "full text and returned path history inspected; no apparent copied passage or conflicting notice; external standard identifiers/references not relicensed; not independent title determination"
+    },
+    {
+      "path": "src/maintenance/zombie-permission-hunter-batch.ts",
+      "license": "Apache-2.0",
+      "sha256": "20cf071c08299f22091a902e8e834a2eded0294c122c4ac8619e960d068d932c",
+      "git_blob": "f4fffb2e1bc16fd8ff0484f7724f5a1ceeffd941",
+      "observed_path_commits": [
+        "1fb05922bb15b64e50279d848b83272345bcf043"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "complete text directly inspected; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/maintenance/zombie-permission-hunter.ts",
+      "license": "Apache-2.0",
+      "sha256": "db01721ae3612889705c223609016854a4d0470b1288f42b059fa2699da4fc50",
+      "git_blob": "b80e340cb514e23d88b7e5422d5aeac95d652bd0",
+      "observed_path_commits": [
+        "fcabb097d2e64e1f19507228e3bc6dbfd06b6a49",
+        "80cf5fa8564650c67cd17525956899305b555063"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "complete text directly inspected; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/review/review-surface.ts",
+      "license": "Apache-2.0",
+      "sha256": "ef8d0405f0e07f482ba1fab402cf1c2856bf2ca22c63cd6729a4019ff58178c2",
+      "git_blob": "c86f1f414cc4e2b538966ea0ed3b2e79facf02a8",
+      "observed_path_commits": [
+        "9bb28c4f6f263edddb0c1b4b243f9ddeecd0ed53",
+        "06e05d418b393adc52b4771b2380721cdfcdd6bc",
+        "2fd58e65ec033bd5ec49fea40ee6aab2e0e0474c"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "complete text directly inspected; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/robotics/bounded-kernel.ts",
+      "license": "Apache-2.0",
+      "sha256": "93ef8ee7e079e46f08d4c7328058f483f732971525554568c0934c9c88d394ca",
+      "git_blob": "929c7f7486ca72736e3399a147e61375ebb092d5",
+      "observed_path_commits": [
+        "9bb28c4f6f263edddb0c1b4b243f9ddeecd0ed53",
+        "06e05d418b393adc52b4771b2380721cdfcdd6bc",
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "complete text directly inspected; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/robotics/pre-action-gate.ts",
+      "license": "Apache-2.0",
+      "sha256": "e49f9f091355a325579194e6b5b9e68ce74b64a9ba517e4790dafd542b00e185",
+      "git_blob": "373a8f6adf0f1f4b17a94bb2662b943da46b9c68",
+      "observed_path_commits": [
+        "104b6e1b44622e86f33e7be4c4f3d8f87f481265"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/robotics/system-lifecycle.ts",
+      "license": "Apache-2.0",
+      "sha256": "c0392b51d778c523bafce88cecc5af4df823eae4bd0f6a9770a73051db6225fd",
+      "git_blob": "c93734fc610b4b3c4411fd365a4b8cca62b24d5f",
+      "observed_path_commits": [
+        "073b007e1a9a30bb2eaf7645745b080df0570514"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/action-authority-evidence-packet.ts",
+      "license": "Apache-2.0",
+      "sha256": "330d1df28a442e25c76ca701d85826f43a6b56bee1b88357089f6d6a7d6ad844",
+      "git_blob": "27b5639173ad7f514d39395181cd93017744c540",
+      "observed_path_commits": [
+        "4a5a7c7458631585c428434336619d51211325a5"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/bounded-agent-workcell-contracts.ts",
+      "license": "Apache-2.0",
+      "sha256": "1983259f4088d095125589a1a732ef70558c46a88bc7e8f4b4688233541add71",
+      "git_blob": "82bb3dfeeb6bade95e73445117b994ec4598eb6a",
+      "observed_path_commits": [
+        "3c89e67410bca3886b3de99f85c3afa22e06ad28"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/bounded-case-study-contracts.ts",
+      "license": "Apache-2.0",
+      "sha256": "d3da5bb105ba14a02c92eb678595ff74982d29d07bce4b03ae4d4ffd50ccee27",
+      "git_blob": "94b21645299657b252d8967d722ba04de55bc89e",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/can-may-domain-registry.ts",
+      "license": "Apache-2.0",
+      "sha256": "6c24bbf310058e7356e36deac9106e9cbb4a53e24d9aba71ee9a0cbcf82ed5ba",
+      "git_blob": "159f799748320d8b2059c2d9b480e79f1f7d64ff",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/chaos-engine-contracts.ts",
+      "license": "Apache-2.0",
+      "sha256": "f64fadf483233d9b6cfcf4a1fda57557bd182e3d7cb6647236cdf08c39b57383",
+      "git_blob": "40cee600fb528df794fb4b344b01386ec4bf4421",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/consequence-receipt-v2-contracts.ts",
+      "license": "Apache-2.0",
+      "sha256": "24dadf5a6d9362d236fb11ca6af7688c5e517c5324c4bf5c566dc9526f227fff",
+      "git_blob": "e618080c5dc6c66fb47c2e00724e85f6e45eb714",
+      "observed_path_commits": [
+        "2fd58e65ec033bd5ec49fea40ee6aab2e0e0474c",
+        "767411faacad07f56c30b9e0eababc5e99402291"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/constraint-precedes-capability-contracts.ts",
+      "license": "Apache-2.0",
+      "sha256": "927fb79ccd525ed787792545309de64fb8c8fc01b19f67df204b6eb7bd00695a",
+      "git_blob": "e5566f0aca42b4de8db4c494a0a5b642cfca886b",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/control-event-record.ts",
+      "license": "Apache-2.0",
+      "sha256": "d165a86af29538a65089790a78c4bd469985c3925eb2bdb63951201976887486",
+      "git_blob": "79699d0944b06d1d9631cf723304b76f1679cf05",
+      "observed_path_commits": [
+        "f9502fa868fee66cb1164c8738ffa85f8c27ca81"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/converse-exhaustion-contracts.ts",
+      "license": "Apache-2.0",
+      "sha256": "a08ca46794efb06f79068f55d1877223c0833e193875a07e939d86d9b5927603",
+      "git_blob": "a2e471aa1db5b1076a79751aec1510d9a135f7ca",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/delegation-revocation-record.ts",
+      "license": "Apache-2.0",
+      "sha256": "627dbbec114f90639404da7d04d011222bcc123d42dc5b9d88c973aefe167235",
+      "git_blob": "b2e62d4877d5f758f3fad0f982e9c9426228fdc4",
+      "observed_path_commits": [
+        "6ea533e63dcf15e8fff6e3ff0378bd1a34504168"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/dependency-reinspection-contracts.ts",
+      "license": "Apache-2.0",
+      "sha256": "ad427387fd5da4f6c89072806a7295e73276f4f3ea7880ff56b673faa40357dc",
+      "git_blob": "9673c532e0cd646af5e90d3a6e50243286b3e43e",
+      "observed_path_commits": [
+        "1cde7c3fcf8aefe23e38fb52484f4dcfe850f3c2"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/end-to-end-transparency-contracts.ts",
+      "license": "Apache-2.0",
+      "sha256": "03d13310b63c86fc2a1fb47f9d10c999e7e6a343e4ec3cd945f70edfde9c2066",
+      "git_blob": "b625b23341d0412f3049f3fab800055775de9625",
+      "observed_path_commits": [
+        "728e474e6ce78f0f27d0381f7846bd5e75bb3d10"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/evaluation-record.ts",
+      "license": "Apache-2.0",
+      "sha256": "1a70addd83b6b84ebfafb8bee3958f7e1d18b63516edb6e14b5ecac72f744d22",
+      "git_blob": "d564fb7b274735e908406bb7a91e8b37224069cd",
+      "observed_path_commits": [
+        "f9502fa868fee66cb1164c8738ffa85f8c27ca81"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/fifty-one-fifty-contracts.ts",
+      "license": "Apache-2.0",
+      "sha256": "730748501190e4018e0511bc6c11c113fcfbde282587a3b0173cabd0c7aadd8f",
+      "git_blob": "21da004a09ba1f4e14c4186c247ce12f1099ee11",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/hostile-deconstruction-contracts.ts",
+      "license": "Apache-2.0",
+      "sha256": "233e34bfcf2d9db9ec6f7ff14556b4279bc71333bfae5021f76da3a2af555b95",
+      "git_blob": "60e2d3f172f940bd751ccc1c4097438289bf55af",
+      "observed_path_commits": [
+        "000f8394db49f266e434ff01449271417b66fb08"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/inert-contracts.ts",
+      "license": "Apache-2.0",
+      "sha256": "a7659abdc8594c94c5ff306e2174eeb17b023925c7c3143a35523b384d27c123",
+      "git_blob": "802975244f422f26bd1b81d1e4ba7b44623888ff",
+      "observed_path_commits": [
+        "97a97aa921b7ca16df3f8ba10dfcefc5be4edaa7"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/inquisition-engine-contracts.ts",
+      "license": "Apache-2.0",
+      "sha256": "3ac8cca996828816ad2202cf35dcbe132371705b25613eebb30f23d267855379",
+      "git_blob": "4f12bc4c7c5fda515366332c71317800138d74b0",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/inverse-exhaustion-contracts.ts",
+      "license": "Apache-2.0",
+      "sha256": "a10b7df9bb682c3e032f6fe2cb3f18d57868addd76bf39d111c7866cb77d4804",
+      "git_blob": "99c724ad6c9fd8249a59038da16b6e2018b0e5b6",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/lane-contracts.ts",
+      "license": "Apache-2.0",
+      "sha256": "c25ff44949295a2f0768fed45eb49e75536d5abf2b7986f241bd3f3a7a26b27e",
+      "git_blob": "01e0fc996954073478656674eda3e9d5b8defe0a",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/mediation-coverage-record.ts",
+      "license": "Apache-2.0",
+      "sha256": "041c8150149e0a5ec35d6a0219d3452bde8bd8361bd8903aa58c29d0b54797fc",
+      "git_blob": "682bfe7e5f24cafc3e144276af8ca7078744f089",
+      "observed_path_commits": [
+        "40837777eee4784cebdd1296322cdd73eb5d7089"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/omissions-pass-contracts.ts",
+      "license": "Apache-2.0",
+      "sha256": "c63c002554480cd036a0405a6e4ac1b93d96c83e4d43e272cf2d67cb55631401",
+      "git_blob": "b2dd8d06531f9872b5b57f3923d942966c3e2057",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/robotics-bounded-kernel-contracts.ts",
+      "license": "Apache-2.0",
+      "sha256": "71713a978f5fc84d4073c6ff39b15462a1df918f1bbaeedad8d645a7c40a2a10",
+      "git_blob": "28a744e4298fff23420427dca6cc80a7dabb4f74",
+      "observed_path_commits": [
+        "06e05d418b393adc52b4771b2380721cdfcdd6bc",
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/robotics-pre-action-contracts.ts",
+      "license": "Apache-2.0",
+      "sha256": "57e1e28658adf5a7d581a03328580b0f8cc5b7c63c392e682a63dacfcfc143c6",
+      "git_blob": "dbe6303de9fba6bd25c90c2bf7bb0590a80067e0",
+      "observed_path_commits": [
+        "f292c1cb30e261e4756ff7b63e87bd5556f5db64"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/robotics-system-authority-lifecycle-contracts.ts",
+      "license": "Apache-2.0",
+      "sha256": "96e5e32d3e71d447bd6f954b5c0ad922a11c7baf0423b905153e873ae93ccb93",
+      "git_blob": "c99967fbf6a0a9a77f34a434e9c3d3622937c89d",
+      "observed_path_commits": [
+        "8f37698f23773fdc5fe6fc62a9bd1c741988cde1"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/sigma-one-optimization-contracts.ts",
+      "license": "Apache-2.0",
+      "sha256": "ef3a17c40a2e76d2f3cbfa17b206a71d4ac4da82ec3c99cfc984ad17e79513f1",
+      "git_blob": "5f87dccf4ad31b8d06bf7a0ad45df957e1478cbb",
+      "observed_path_commits": [
+        "f5935c2f2cac1d803516c68983aa5b20e69cf14a"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/sigma-two-diagonal-contracts.ts",
+      "license": "Apache-2.0",
+      "sha256": "52b4697d7d321a3e8b7f1580ed746f5b020af171dbf5fb40228f9f8df29b2847",
+      "git_blob": "a97acc41c9f47f9c22124db7a810f5afffedb22c",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/specialist-handoff-contracts.ts",
+      "license": "Apache-2.0",
+      "sha256": "5e4aaa3a574a9ace6c4dc81819a537e5119dd4e65cd239f87eb5be0695e77df3",
+      "git_blob": "76e8a744bf67e9ba48f2d1ec38dffd9e45cc8016",
+      "observed_path_commits": [
+        "9a87ae4ec0a47ae3d4defcc5faa62ad0618d183a"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/switchboard-agent-gate-contracts.ts",
+      "license": "Apache-2.0",
+      "sha256": "6d7895e39dc52ab4af5c6b252686e80aeb81c0034d0bd6d3a5b7bac991db6601",
+      "git_blob": "be119dbee49dac4d88c85f82b2f30d3a98b94e67",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/task-wall-contracts.ts",
+      "license": "Apache-2.0",
+      "sha256": "45c94ca8a431c8666dc231b1f15409bb4ab583f98267c2261fca72bc5b3620a5",
+      "git_blob": "b642d7536c1786a7d74b901a4504e0e1613fde22",
+      "observed_path_commits": [
+        "2dd5a37d4d054429ad782bfa0cbe3366688febb6"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/types/zombie-permission-hunter-contracts.ts",
+      "license": "Apache-2.0",
+      "sha256": "fbd04982e6aa7fcd4ba9aad7d217e6edf696d36038befbe4ef412d36309d9040",
+      "git_blob": "cce751945c74b6abd31e4e6b38708a27b8cd6acb",
+      "observed_path_commits": [
+        "49d45bbc80312fd2e8fce45b5b31db2689d7946f",
+        "7a9784c352b9ed07f3a4271d7e46cf314bbf6f61"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/workflows/bounded-case-study.ts",
+      "license": "Apache-2.0",
+      "sha256": "0c9a4d84f33ea2ddc669420b4320b2f79a6ae944338f3fcf353bf174988d0123",
+      "git_blob": "00a06e54652ea781b0571b7ab4f1d492496c969e",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/workflows/chaos-engine.ts",
+      "license": "Apache-2.0",
+      "sha256": "5b50df00335f42153a1842efd6f1dd46c2b13402c4566280a8e5ed9adbb957f3",
+      "git_blob": "cf0b71a7ebe805ebedb59893af91bf6a4ca05b68",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/workflows/constraint-precedes-capability.ts",
+      "license": "Apache-2.0",
+      "sha256": "902e0912e4825370e8525647a6633c435c0262203b0568e9e2c2047d81488b2c",
+      "git_blob": "4e54fc292312b1d2b0b4d85160b9220b1462a510",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/workflows/converse-exhaustion.ts",
+      "license": "Apache-2.0",
+      "sha256": "1121528eaecdf2559564d3df3df322584f80cc1717b52666e92cb9f2e3c7bb85",
+      "git_blob": "723a55aa6463114bde425430b9c6d8b87ecc0809",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/workflows/end-to-end-transparency.ts",
+      "license": "Apache-2.0",
+      "sha256": "d5305f73fe349dac9c263ef7940796d2b5b628fb8ce01842f0634056e658271c",
+      "git_blob": "f354b971406253920311280a47a4a03f7069e599",
+      "observed_path_commits": [
+        "728e474e6ce78f0f27d0381f7846bd5e75bb3d10"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/workflows/fifty-one-fifty.ts",
+      "license": "Apache-2.0",
+      "sha256": "ae0f20fb453dc0d05643997717a88b118322f62cc1b7a1518c9cc08112ac2448",
+      "git_blob": "1f4da2aa1430975c1ec9db4a00b7c88b8e6182af",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/workflows/hostile-deconstruction.ts",
+      "license": "Apache-2.0",
+      "sha256": "52a91eea28781aa48ed52c257b509ed5de662d48699728fcda3cc4021317bcdd",
+      "git_blob": "aa26b947948d670076df8085aee19b7b09b6f9ac",
+      "observed_path_commits": [
+        "000f8394db49f266e434ff01449271417b66fb08"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/workflows/inquisition-engine.ts",
+      "license": "Apache-2.0",
+      "sha256": "74222f7a67e3de4d9c7867ff13f0520a2b746ae6ba2335cb1af2a05cedf65e0e",
+      "git_blob": "aee66533472ffb1c3a914707e30fd726b7c343b0",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/workflows/inverse-exhaustion.ts",
+      "license": "Apache-2.0",
+      "sha256": "a01ebde3c31e0feb9be2739d632d7316928771ee0df20859ee44e4b667eca2ae",
+      "git_blob": "3a428759b139e0b5ea3bc8bfa0e8e0c7410f266c",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/workflows/lane-router.ts",
+      "license": "Apache-2.0",
+      "sha256": "022d9258f34cc04d87f94a223ccc898226266aa9e2c71a0d5a496dbd48557632",
+      "git_blob": "1e0d074085e84f2ce02e4822f3d0523dbb240df3",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/workflows/omissions-pass.ts",
+      "license": "Apache-2.0",
+      "sha256": "53a4a39fc8a5aaf7375cf2b3df7a19d1bba1a2565ce3bd7ce38cade8a0d942e9",
+      "git_blob": "26b9f38711ef6b91eec7d3f84bcde69f73ae2d66",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/workflows/sigma-one-optimization.ts",
+      "license": "Apache-2.0",
+      "sha256": "2d53c32516eee06aef839310488a8085c9432d0219cadaddd64bd30f1e2217b1",
+      "git_blob": "771503c7687cb6897e27400a68cea341a82a18d5",
+      "observed_path_commits": [
+        "f5935c2f2cac1d803516c68983aa5b20e69cf14a"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/workflows/sigma-two-diagonal.ts",
+      "license": "Apache-2.0",
+      "sha256": "0282cadafc4fdd4bb6fd8d2dcf0785f371b049306a207e32af5e8fa409c9e173",
+      "git_blob": "fcc3b77405efdb2c9d1d2b057b5b389f54d73b79",
+      "observed_path_commits": [
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
+    },
+    {
+      "path": "src/workflows/switchboard-agent-gate.ts",
+      "license": "Apache-2.0",
+      "sha256": "2f241d2a8c95822a4a3a21fac73be60196583e2096e50d96892b669660f0e417",
+      "git_blob": "bba731e30e10514ffdf2753baf75b05a0a778acc",
+      "observed_path_commits": [
+        "9bb28c4f6f263edddb0c1b4b243f9ddeecd0ed53",
+        "06e05d418b393adc52b4771b2380721cdfcdd6bc",
+        "79ad1671e490aed7df4969cf404d98efd8f4148f"
+      ],
+      "observed_author": "AETHEON-1",
+      "history_page_complete": true,
+      "screen": "source retrieved; automated marker scan plus excerpt/import review; visible path history",
+      "explicit_conflicting_notice_found": false,
+      "independent_title_verification": "NOT_PERFORMED"
     }
   ],
-  "pending_existing_candidates": [
-    "src/maintenance/zombie-permission-hunter-batch.ts",
-    "src/maintenance/zombie-permission-hunter.ts",
-    "src/review/review-surface.ts",
-    "src/robotics/bounded-kernel.ts",
-    "src/robotics/pre-action-gate.ts",
-    "src/robotics/system-lifecycle.ts",
-    "src/types/action-authority-evidence-packet.ts",
-    "src/types/bounded-agent-workcell-contracts.ts",
-    "src/types/bounded-case-study-contracts.ts",
-    "src/types/can-may-domain-registry.ts",
-    "src/types/chaos-engine-contracts.ts",
-    "src/types/consequence-receipt-v2-contracts.ts",
-    "src/types/constraint-precedes-capability-contracts.ts",
-    "src/types/control-event-record.ts",
-    "src/types/converse-exhaustion-contracts.ts",
-    "src/types/delegation-revocation-record.ts",
-    "src/types/dependency-reinspection-contracts.ts",
-    "src/types/end-to-end-transparency-contracts.ts",
-    "src/types/evaluation-record.ts",
-    "src/types/fifty-one-fifty-contracts.ts",
-    "src/types/hostile-deconstruction-contracts.ts",
-    "src/types/inert-contracts.ts",
-    "src/types/inquisition-engine-contracts.ts",
-    "src/types/inverse-exhaustion-contracts.ts",
-    "src/types/lane-contracts.ts",
-    "src/types/mediation-coverage-record.ts",
-    "src/types/omissions-pass-contracts.ts",
-    "src/types/robotics-bounded-kernel-contracts.ts",
-    "src/types/robotics-pre-action-contracts.ts",
-    "src/types/robotics-system-authority-lifecycle-contracts.ts",
-    "src/types/sigma-one-optimization-contracts.ts",
-    "src/types/sigma-two-diagonal-contracts.ts",
-    "src/types/specialist-handoff-contracts.ts",
-    "src/types/switchboard-agent-gate-contracts.ts",
-    "src/types/task-wall-contracts.ts",
-    "src/types/zombie-permission-hunter-contracts.ts",
-    "src/workflows/bounded-case-study.ts",
-    "src/workflows/chaos-engine.ts",
-    "src/workflows/constraint-precedes-capability.ts",
-    "src/workflows/converse-exhaustion.ts",
-    "src/workflows/end-to-end-transparency.ts",
-    "src/workflows/fifty-one-fifty.ts",
-    "src/workflows/hostile-deconstruction.ts",
-    "src/workflows/inquisition-engine.ts",
-    "src/workflows/inverse-exhaustion.ts",
-    "src/workflows/lane-router.ts",
-    "src/workflows/omissions-pass.ts",
-    "src/workflows/sigma-one-optimization.ts",
-    "src/workflows/sigma-two-diagonal.ts",
-    "src/workflows/switchboard-agent-gate.ts"
-  ],
-  "rights_review": "bounded machine-assisted text and repository provenance screen; no independent legal title verification",
+  "pending_existing_candidates": [],
+  "rights_review": "81 initial historical candidates received bounded repository provenance screening; 50 final paths included automated full-source marker scan plus excerpt/import review, four directly inspected in full; not independent legal title or patent verification",
   "existing_foundry_license": {
     "license": "MIT",
     "scope": "owner-held original Foundry software",
@@ -504,5 +1213,5 @@
       "sha256": "dc2153a4b61583a15176223cc17b2af5d5ac42eedefd32a875e2253ee67d8af5"
     }
   ],
-  "prior_activation_commit": "41e2ea797026dee06ad28057b99e14f3f5ec1b5b"
+  "prior_activation_commit": "d8acd2cc63a3ff25d2f9ca0c53dd6e4efd677315"
 }

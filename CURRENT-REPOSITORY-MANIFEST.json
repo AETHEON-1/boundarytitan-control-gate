@@ -422,13 +422,13 @@
     },
     {
       "path": "LICENSE-DECISION.md",
-      "size_bytes": 2324,
-      "sha256": "8bdf46ded9d0304170502fc7805d5a72e0d626cfe9de352af0b13d9d83d68510"
+      "size_bytes": 2935,
+      "sha256": "f098f89be23bd1804651dc2835d338c2019b682809ab61b5c883344dcac07912"
     },
     {
       "path": "LICENSE-SCOPE.json",
-      "size_bytes": 23923,
-      "sha256": "1e6393abcafe5a4f56c9aebbeb67fc44f7b22ac34abdfa599aa94786d6add07a"
+      "size_bytes": 55857,
+      "sha256": "a942d0500aa1369e5a54c3a11168c31e2a425a09a92c1332ace96b006ecfe015"
     },
     {
       "path": "LICENSES/Apache-2.0.txt",
@@ -442,8 +442,8 @@
     },
     {
       "path": "LICENSING.md",
-      "size_bytes": 2788,
-      "sha256": "8cf8c895c6c598117756a2ec3cf64ea141ec8afd79df26fdcaf1aab725914edf"
+      "size_bytes": 3796,
+      "sha256": "37d54d7d351173dc6b645d21be5e4ea4d873be978411c99589f63b0bbb55935e"
     },
     {
       "path": "LOCKED-CANDIDATE-BASELINE-v0.1.md",
@@ -972,13 +972,23 @@
     },
     {
       "path": "research-edition/INDEX.md",
-      "size_bytes": 64814,
-      "sha256": "7fb596eb9465910702454d64b6517c1c25183cb33abd9313c2725950ae481d3c"
+      "size_bytes": 65250,
+      "sha256": "2f9688796d347aff4da2ba6e19c370c046919695bdbe3ee46ea2b71f36cb8d31"
+    },
+    {
+      "path": "research-edition/REFERENCE-RECONCILIATION.json",
+      "size_bytes": 82916,
+      "sha256": "f119a329ec0e6e24e7912253233d43a5b2341f2c897eb5a4c4f15cbddd645de1"
+    },
+    {
+      "path": "research-edition/REFERENCE-RECONCILIATION.md",
+      "size_bytes": 5332,
+      "sha256": "1d1447bbd17c6b62011e885a0992851c2b543b4d734f60f9b24d151bb4ecdc2b"
     },
     {
       "path": "research-edition/RELEASE-CANDIDATE.md",
-      "size_bytes": 2762,
-      "sha256": "05cfcc2fee0ec4e5172daf4f16a393422a01eb92ce205349282ec148ddeff3f4"
+      "size_bytes": 3325,
+      "sha256": "98845e1ec52f6bfbd3001816f47996f619bb625b57dc0211483169f778df996d"
     },
     {
       "path": "research-edition/REPRODUCE.md",
@@ -987,8 +997,8 @@
     },
     {
       "path": "research-edition/RIGHTS-REVIEW.md",
-      "size_bytes": 2300,
-      "sha256": "1f125e24c5e4f7222109ea5060b8ce4adfc9ee09e9a875b7f1b097c30634fec1"
+      "size_bytes": 3426,
+      "sha256": "be0f212c1d3f22366978250f2df35e1bc75a580a499a4d26bc83794c44ad6a44"
     },
     {
       "path": "research-edition/packaging/DEMO-LICENSE.txt",
