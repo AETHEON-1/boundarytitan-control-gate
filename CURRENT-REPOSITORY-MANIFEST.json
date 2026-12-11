@@ -1091,6 +1091,11 @@
       "sha256": "e1d11e282321002126769d2a12a0a8d67c56fc6a4eb83dd926e3fc80be2ad4a1"
     },
     {
+      "path": "research/foundry/OSI-v0.6.md",
+      "size_bytes": 1881,
+      "sha256": "497c04135306ffde32c414eda719be9e71e567152d9a4c037597c85913535ef3"
+    },
+    {
       "path": "research/foundry/README.md",
       "size_bytes": 2009,
       "sha256": "31b3e301b23d998ca7f6d28cc5e7f65c6fe508a995d0b9be80e01ee5f09a2a2d"
@@ -1149,6 +1154,11 @@
       "path": "research/foundry/tranche2.py",
       "size_bytes": 4088,
       "sha256": "aeda3398a2506344dfac098b797c54eebded8e396a4c4c802bcd773e1c345ca5"
+    },
+    {
+      "path": "research/foundry/unified.cjs",
+      "size_bytes": 7672,
+      "sha256": "143cda7f8f5d1419a693d3bd9f61042e89057e4b6c351269e87f31934bc613a7"
     },
     {
       "path": "research/quora-lane/RESPONSE-RECONCILIATION-v0.1.md",
@@ -1349,6 +1359,11 @@
       "path": "src/tests/fixture-classification.test.ts",
       "size_bytes": 777,
       "sha256": "37ef64e3b33f6cbb2b308160df08b9bab432a25ca9292e04755565f863b9908d"
+    },
+    {
+      "path": "src/tests/foundry-unified.test.ts",
+      "size_bytes": 832,
+      "sha256": "8b7cc1f108236bed49e8e5a9dba2529b16dd513363e684e08beeec3d63e83a9d"
     },
     {
       "path": "src/tests/hostile-deconstruction.test.ts",
