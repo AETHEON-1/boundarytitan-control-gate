@@ -22,8 +22,8 @@
     },
     {
       "path": ".github/workflows/foundry-portability-experiment.yml",
-      "size_bytes": 2679,
-      "sha256": "44c61dcb98d20dd7f2dedccb574f9544db691a7c3514be6051b0584e330fd4d1"
+      "size_bytes": 2291,
+      "sha256": "d1d0d40c749e5db73076f6570c0f1103b4f05ecf35bd0b7a4bf41e2a6ebee2b2"
     },
     {
       "path": ".github/workflows/interaction-sensor.yml",
@@ -1161,6 +1161,11 @@
       "sha256": "f884f5099ca319cddf230582299171c86b664c2fc0a5bc9ba3db7c947eef50c1"
     },
     {
+      "path": "research/foundry/PORTABILITY-TRIAGE-2026-12-11.md",
+      "size_bytes": 1355,
+      "sha256": "2719e4cb673945e1f4a86bb67bcdcd654514f727fa45ec27030e3fc7eb17a254"
+    },
+    {
       "path": "research/foundry/README.md",
       "size_bytes": 4969,
       "sha256": "612460ded996db37a969a21aa8f9d21143d91c70116fb2cf6866c563a1f3f390"
@@ -1374,6 +1379,11 @@
       "path": "scripts/native-test-hook.cjs",
       "size_bytes": 1000,
       "sha256": "f1d70146072980377f018f902dc6517bf888cb0dae08f2e78a565f26fbe2ecd1"
+    },
+    {
+      "path": "scripts/reconstruct-git-blobs.cjs",
+      "size_bytes": 1448,
+      "sha256": "ec1157a59f856e3b2dd101d2b86f1414d05b8fdb6b74f2233a25d1f9e0b4f1ea"
     },
     {
       "path": "scripts/review-overlap-screen.cjs",

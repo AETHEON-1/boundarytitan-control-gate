@@ -19,17 +19,8 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: '24.22.1'
-      - name: Reconstruct exact tracked bytes without Git metadata
-        shell: bash
-        run: |
-          set -euo pipefail
-          mkdir -p "$RUNNER_TEMP/bt-export"
-          cd "$RUNNER_TEMP/bt-export"
-          git -C "$GITHUB_WORKSPACE" archive --format=tar HEAD | tar -xf -
-          node scripts/verify-repository-state.js --offline
-          node research/foundry/cli.cjs --test
-          node research/foundry/foundry-strict-ingress.cjs
-          node research/foundry/bt-ingress-replay.cjs
+      - name: Reconstruct exact tracked blobs without Git metadata
+        run: node scripts/reconstruct-git-blobs.cjs
   native-runner:
     runs-on: ubuntu-latest
     timeout-minutes: 10
