@@ -1081,6 +1081,11 @@
       "sha256": "3735cf61dd6bb128d4b99e6c5b55b2c24e47e44fdc1d62a4a6ad1c11366d981f"
     },
     {
+      "path": "research/foundry/OSI-v0.10.md",
+      "size_bytes": 1038,
+      "sha256": "d584de9d41ca121ec393e8f22495629aa8bb555d5a32f56b0ddcd40a73f84db3"
+    },
+    {
       "path": "research/foundry/OSI-v0.4.md",
       "size_bytes": 1603,
       "sha256": "ad0a683629815eae6f60f81bbae8f08c14acea2514b78e6c38112af19c6f8ccd"
@@ -1131,6 +1136,11 @@
       "sha256": "d6efa36bb8adc317a0478d0979b32ddf19fb2b165a50710266d689c499bf7f2d"
     },
     {
+      "path": "research/foundry/catalog-v0.10.json",
+      "size_bytes": 2792,
+      "sha256": "ff9c43988b45e4464b8200504ea01a81c1c151ee43c09b923d26e4ed0237edb7"
+    },
+    {
       "path": "research/foundry/discovery.cjs",
       "size_bytes": 5115,
       "sha256": "5d4d84dde83d22c68a84bf5b0df4bcf0253ee23d82ac257a90471e501ee69dfc"
@@ -1139,6 +1149,11 @@
       "path": "research/foundry/flow.py",
       "size_bytes": 4575,
       "sha256": "e86142d497410558630e28c5ceafc3c86fd367391de37d0bea94098252287fc5"
+    },
+    {
+      "path": "research/foundry/frontier.cjs",
+      "size_bytes": 4534,
+      "sha256": "1a48c72c8074b26d0968d1fad9bc11e0d03f6fc62f9dda958a0f7e4b021d66f1"
     },
     {
       "path": "research/foundry/infrastructure-map-v0.9.json",
@@ -1399,6 +1414,11 @@
       "path": "src/tests/foundry-discovery.test.ts",
       "size_bytes": 539,
       "sha256": "e00a7c18a501ce8e0afc9d68c552f01654b5b0207c2939d41ee44a5d498e87b5"
+    },
+    {
+      "path": "src/tests/foundry-frontier.test.ts",
+      "size_bytes": 555,
+      "sha256": "43ebfc85c54ee179b5c38948b321e985dfaf93961bf5dc296e0e8824b69f65d3"
     },
     {
       "path": "src/tests/foundry-recipes.test.ts",
