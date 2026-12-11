@@ -93,3 +93,8 @@ This staged addition does not alter the historical RC1 state, frozen doctrine or
 ## Research Edition 0.1.0 preparation
 
 [Unified branch and review index](research-edition/INDEX.md) · [Reproducible Foundry packaging](research-edition/FOUNDRY.md) · [Release candidate](research-edition/RELEASE-CANDIDATE.md). No production deployment or blanket research admission.
+
+
+## Start using the research edition
+
+The Open Workshop preparation was integrated at 41e2ea797026dee06ad28057b99e14f3f5ec1b5b. [Reproduce the tested Foundry distribution](research-edition/REPRODUCE.md) · [Check licensing scope](LICENSE-SCOPE.json) · [Browse all indexed research branches](research-edition/INDEX.md). The original RC1 wording above describes historical package state, not this later main integration. No official release or deployment is implied.

@@ -12,3 +12,7 @@ Attribution: BoundaryTitan / The Carpenter of Impossible Systems, https://github
 The initial screen inspected full text of ten historical files and their path histories, which each showed one owner-account authored commit. No obvious third-party material was identified; this is not independent proof of ownership or patent clearance. The remaining 71 historical candidates await individual review. Owner authorization applies only to rights actually held. A subsequent rights conflict must be recorded and routed; prior valid grants remain subject to their terms.
 
 CAN ⊬ MAY.
+
+## Scope expansion v0.3.0
+
+The initial grant became effective on main at 41e2ea797026dee06ad28057b99e14f3f5ec1b5b. This proposed second batch adds eight software/schema files and thirteen documents, effective only on authorized main integration. All 21 complete file texts and returned path histories were inspected; commit attribution is not independent proof of title. After integration the scope lists 11 existing Apache-2.0 files, 20 existing CC BY 4.0 files and two Apache-2.0 utility scripts. Fifty remaining historical candidates stay excluded. A license for an index or schema does not license referenced dependencies, specifications, or unlisted implementations. No earlier grant is revoked. See LICENSE-SCOPE.json and research-edition/RIGHTS-REVIEW.md. The whole repository and the TypeScript barrel export must not be advertised as wholly Apache-licensed.

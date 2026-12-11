@@ -11,3 +11,7 @@ Known limits: no independent title or field validation; no blanket license; rese
 CAN ⊬ MAY.
 
 Packaging correction: optional nonessential modules, including the NetworkX comparison, excluded from the zero-install bundle. Git blob header hashing uses an explicit NUL byte; mixed-license metadata retains both grants. Added read-only CI reproduction step; actual result remains separate from this document.
+
+## Subsequent verification receipt (supersedes earlier pending execution statements)
+
+PR #227 merged at 41e2ea797026dee06ad28057b99e14f3f5ec1b5b, exact tree bed876b9e0c6b386dede36ed0de2b4401d15e94f. Pre-merge run 48849420580 and post-merge run 48849589384 completed successfully; post-merge step results include typecheck, Jest, Python, current-tree verification and pinned Foundry reproduction. Pre-merge logs recorded 36 suites / 112 Jest tests, 3 Python handoff tests, 356 verified manifest entries, 11 exported files and 8/8 new demonstrations. Historical classifier failure remains; independent review not performed. See [reproduction handoff](REPRODUCE.md) and [main CI](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/48849589384). Candidate remains preparation only; no official release/tag or deployment.

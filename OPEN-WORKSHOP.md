@@ -43,3 +43,8 @@ No change to frozen doctrine, existing review holds, credentials, workflow permi
 
 
 See [Research Edition index](research-edition/INDEX.md) and [dependency-free Foundry package recipe](research-edition/FOUNDRY.md). The Foundry source remains in its research branch.
+
+
+## Next-person route
+
+For a first practical run, use [the pinned Foundry reproduction guide](research-edition/REPRODUCE.md). The baseline's post-merge CI has passed. For licensing, use the exact scope register rather than assume all material is reusable. Research review holds remain intact.
