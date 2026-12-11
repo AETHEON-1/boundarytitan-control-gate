@@ -1151,6 +1151,11 @@
       "sha256": "612460ded996db37a969a21aa8f9d21143d91c70116fb2cf6866c563a1f3f390"
     },
     {
+      "path": "research/foundry/REPOSITORY-DURABILITY-2026-12-11.md",
+      "size_bytes": 1318,
+      "sha256": "5678c39d2d8234512049b261d835e2036b46ee7a19c88e552433fd127ebab1e3"
+    },
+    {
       "path": "research/foundry/REPOSITORY-RECONSTRUCTION-2026-12-11.md",
       "size_bytes": 1310,
       "sha256": "14777eb588e6bcc34428d3c1347c3a925998dd0991864bfb1ad0c4888763e3c1"
@@ -1322,8 +1327,8 @@
     },
     {
       "path": "scripts/verify-repository-state.js",
-      "size_bytes": 6695,
-      "sha256": "3d0aa9a01f9e57ff122c595a6f1f79255b49fe20218cdfa570ba94c3f429c948"
+      "size_bytes": 7585,
+      "sha256": "363ea16b4d6d61b011dcabd3112933f7d964e3841cba1ae3ea3395db08896112"
     },
     {
       "path": "source-manifest.csv",
@@ -1531,6 +1536,11 @@
       "sha256": "7442f70604db14d033b5e78fa2926e7d57b04cf76e4d4b46c0eeb3f3aeb9d91e"
     },
     {
+      "path": "src/tests/foundry-standalone-reconstruction.test.ts",
+      "size_bytes": 1560,
+      "sha256": "36cb3bfe70263d0c4eea0d077b1be392d454c92b2ed29b93922609b20b5f2964"
+    },
+    {
       "path": "src/tests/foundry-unified.test.ts",
       "size_bytes": 832,
       "sha256": "8b7cc1f108236bed49e8e5a9dba2529b16dd513363e684e08beeec3d63e83a9d"
@@ -1562,8 +1572,8 @@
     },
     {
       "path": "src/tests/repository-reconstruction.test.ts",
-      "size_bytes": 2019,
-      "sha256": "e271f1a90781f3193cd8d616aa2f632e454cc5161d925412a80bb3726645d1b5"
+      "size_bytes": 3060,
+      "sha256": "65c1a5c70c112fdc9254340155dbd9c56f9e669abc2aec58eaa117344e94e7af"
     },
     {
       "path": "src/tests/review-surface.test.ts",

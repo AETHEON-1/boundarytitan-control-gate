@@ -17,9 +17,11 @@ test('Clean reconstruction without Git metadata; negative controls',()=>{
   const m=JSON.parse(raw);
   expect(run()).toContain('verification passed');
   const bad=()=>expect(()=>run()).toThrow();
-  writeFileSync(ledger,JSON.stringify({...m,files:[...m.files,m.files[0]]}));bad();
-  writeFileSync(ledger,JSON.stringify({...m,files:[...m.files,{path:'../escape',size_bytes:0,sha256:'0'.repeat(64)}]}));bad();
-  writeFileSync(ledger,JSON.stringify({...m,files:{}}));bad();
+  writeFileSync(ledger,JSON.stringify({...m,files:[...m.files,m.files[0]]},null,2)+'\n');bad();
+  writeFileSync(ledger,JSON.stringify({...m,files:[...m.files,{path:'../escape',size_bytes:0,sha256:'0'.repeat(64)}]},null,2)+'\n');bad();
+  writeFileSync(ledger,JSON.stringify({...m,files:{}},null,2)+'\n');bad();
+  writeFileSync(ledger,raw.replace('"machine_certification": false','"machine_certification": true,\n  "machine_certification": false'));bad();
+  writeFileSync(ledger,raw.replace('"machine_certification": false','"machine_certification": true,\n  "\\u006dachine_certification": false'));bad();
   writeFileSync(ledger,raw);
   expect(()=>run('--write')).toThrow();
   const payload=join(out,'README.md');
@@ -32,5 +34,17 @@ test('Clean reconstruction without Git metadata; negative controls',()=>{
   writeFileSync(payload,before);
   expect(run()).toContain('verification passed');
   expect(readFileSync(ledger,'utf8')).toBe(raw);
+  // A local Git index is needed only for the writer, not the archive verifier.
+  execFileSync('git',['init','-q'],{cwd:out});
+  execFileSync('git',['add','-f','.'],{cwd:out});
+  const write=()=>execFileSync(process.execPath,[join(out,'scripts/verify-repository-state.js'),'--write'],{cwd:out,encoding:'utf8',stdio:['ignore','pipe','pipe'],timeout:30000});
+  expect(write()).toContain('verification passed');
+  expect(readFileSync(ledger,'utf8')).toBe(raw);
+  const historical=join(out,'RELEASE_CANDIDATE_CHECKS.json');
+  const prior=readFileSync(historical);
+  writeFileSync(historical,'{}');
+  expect(()=>write()).toThrow();
+  expect(readFileSync(ledger,'utf8')).toBe(raw);
+  writeFileSync(historical,prior);
  }finally{rmSync(out,{recursive:true,force:true});}
 },90000);

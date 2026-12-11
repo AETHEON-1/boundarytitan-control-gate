@@ -69,7 +69,26 @@ function writeCurrentManifest() {
     deployment_authority: false,
     files: currentEntries(),
   };
-  fs.writeFileSync(currentManifestPath, `${JSON.stringify(manifest, null, 2)}\n`, 'utf8');
+  // Same-directory atomic replacement. Preserve the old ledger on pre-rename failure.
+  if (fs.existsSync(currentManifestPath) && !fs.lstatSync(currentManifestPath).isFile()) {
+    throw new Error('manifest target is not a regular file');
+  }
+  const temp = currentManifestPath + '.tmp-' + crypto.randomBytes(12).toString('hex');
+  let fd;
+  let created = false;
+  try {
+    fd = fs.openSync(temp, 'wx', 0o644);
+    created = true;
+    fs.writeFileSync(fd, JSON.stringify(manifest, null, 2) + '\n', 'utf8');
+    fs.fsyncSync(fd);
+    fs.closeSync(fd);
+    fd = undefined;
+    fs.renameSync(temp, currentManifestPath);
+    created = false;
+  } finally {
+    if (fd !== undefined) fs.closeSync(fd);
+    if (created) fs.unlinkSync(temp);
+  }
 }
 
 function verifyCurrentManifest(errors) {
@@ -78,7 +97,12 @@ function verifyCurrentManifest(errors) {
     return;
   }
 
-  const manifest = readJson(currentManifestPath);
+  const raw = fs.readFileSync(currentManifestPath, 'utf8');
+  const manifest = JSON.parse(raw);
+  if (raw !== JSON.stringify(manifest, null, 2) + '\n') {
+    errors.push('current manifest is not in generator format (possible ambiguous JSON members)');
+    return;
+  }
   if (manifest.machine_certification !== false || manifest.deployment_authority !== false) {
     errors.push(`${currentManifestName} must not claim certification or deployment authority`);
   }
@@ -163,8 +187,8 @@ const errors = [];
 try {
   if (args.some(arg => !['--write', '--offline'].includes(arg)) ||
       (offline && args.includes('--write'))) throw new Error('invalid verifier arguments; offline mode is read-only');
-  if (args.includes('--write')) writeCurrentManifest();
   verifyStateMetadata(errors);
+  if (args.includes('--write') && errors.length === 0) writeCurrentManifest();
   verifyCurrentManifest(errors);
 } catch (error) {
   errors.push(String(error));
