@@ -1101,6 +1101,11 @@
       "sha256": "40ff938d6dfc0d3b4a814a542764277ca8dda507499a533f217f9f73765d0b17"
     },
     {
+      "path": "research/foundry/OSI-v0.14.md",
+      "size_bytes": 1178,
+      "sha256": "fc076f3e44cf2f6f4e98c959c646cd261745099309681f15fbd6c3402c4fcd68"
+    },
+    {
       "path": "research/foundry/OSI-v0.4.md",
       "size_bytes": 1603,
       "sha256": "ad0a683629815eae6f60f81bbae8f08c14acea2514b78e6c38112af19c6f8ccd"
@@ -1171,6 +1176,11 @@
       "sha256": "0b1c0820de0f21474a4d2b5934ce021fa95be3b613739c523323ebc5543066fd"
     },
     {
+      "path": "research/foundry/compare_graph.py",
+      "size_bytes": 2271,
+      "sha256": "93edc2106db9431b930c4e67168cdeb5ea002ca540f3ce6d8f21671c5a3db27d"
+    },
+    {
       "path": "research/foundry/discovery.cjs",
       "size_bytes": 5115,
       "sha256": "5d4d84dde83d22c68a84bf5b0df4bcf0253ee23d82ac257a90471e501ee69dfc"
@@ -1184,6 +1194,11 @@
       "path": "research/foundry/frontier.cjs",
       "size_bytes": 4534,
       "sha256": "1a48c72c8074b26d0968d1fad9bc11e0d03f6fc62f9dda958a0f7e4b021d66f1"
+    },
+    {
+      "path": "research/foundry/graph-evidence-v0.14.json",
+      "size_bytes": 551,
+      "sha256": "e8b3258cc01428c6f0d99d3beb78fa00b66a3755b9728414e06de12efac0453c"
     },
     {
       "path": "research/foundry/infrastructure-map-v0.9.json",
