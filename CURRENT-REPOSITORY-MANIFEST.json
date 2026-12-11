@@ -1086,6 +1086,11 @@
       "sha256": "d584de9d41ca121ec393e8f22495629aa8bb555d5a32f56b0ddcd40a73f84db3"
     },
     {
+      "path": "research/foundry/OSI-v0.11.md",
+      "size_bytes": 1317,
+      "sha256": "b7c2265d1665fe7598a01261a1b5366bceaacc79069708c59ae906f7c6e1b339"
+    },
+    {
       "path": "research/foundry/OSI-v0.4.md",
       "size_bytes": 1603,
       "sha256": "ad0a683629815eae6f60f81bbae8f08c14acea2514b78e6c38112af19c6f8ccd"
@@ -1131,6 +1136,11 @@
       "sha256": "a20c3726c2a60748126735dcd6cbf921f9e77af166e715f8f9a0708057ee7144"
     },
     {
+      "path": "research/foundry/catalog-families-v0.11.json",
+      "size_bytes": 10182,
+      "sha256": "59b90156f4bc1bf20fc08287c6d87c49856e537947983c98939b4ad1103029c2"
+    },
+    {
       "path": "research/foundry/catalog-seed.json",
       "size_bytes": 1057,
       "sha256": "d6efa36bb8adc317a0478d0979b32ddf19fb2b165a50710266d689c499bf7f2d"
@@ -1159,6 +1169,11 @@
       "path": "research/foundry/infrastructure-map-v0.9.json",
       "size_bytes": 2621,
       "sha256": "1358a8f50f503270b362fd2078cfdb39c4769ba2eb509531cd7a3ba5fba1fbff"
+    },
+    {
+      "path": "research/foundry/operations.cjs",
+      "size_bytes": 4570,
+      "sha256": "f44bcd727efa5052908e1836d406a9988fc2ad9a8b112f85696fe731465f9248"
     },
     {
       "path": "research/foundry/osi-evidence.json",
@@ -1419,6 +1434,11 @@
       "path": "src/tests/foundry-frontier.test.ts",
       "size_bytes": 555,
       "sha256": "43ebfc85c54ee179b5c38948b321e985dfaf93961bf5dc296e0e8824b69f65d3"
+    },
+    {
+      "path": "src/tests/foundry-operations.test.ts",
+      "size_bytes": 426,
+      "sha256": "ac641c726cf3987ba6527f2a66f89ffd3aa71d0a75aac89e782cf0f58b96b3bb"
     },
     {
       "path": "src/tests/foundry-recipes.test.ts",
