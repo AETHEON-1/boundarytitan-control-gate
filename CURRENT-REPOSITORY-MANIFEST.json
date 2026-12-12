@@ -741,6 +741,11 @@
       "sha256": "508382ad873cc537a4d7173ed41efc3367eddd5b68078efcf44c8412de873d0d"
     },
     {
+      "path": "challenges/SPECIALIST-DISCOVERY-RESEARCH-CONTINUITY-v0.1.md",
+      "size_bytes": 8719,
+      "sha256": "12ecab7da154e0cf62c265d13b30ea622029d396fb6e76892a0e30f942f927a1"
+    },
+    {
       "path": "challenges/SPECIALIST-DISCOVERY-WORKFLOW-v0.1.md",
       "size_bytes": 6020,
       "sha256": "36cd1e5195370c4eca13cc2e70f28924870678731d7ddd14112e0cc6e211782e"
