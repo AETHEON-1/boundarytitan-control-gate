@@ -1,0 +1,413 @@
+{
+  "version": "0.1.0",
+  "kind": "DISCOVERY_INDEX_ONLY",
+  "authority": "NONE",
+  "independent_review": "NOT_PERFORMED",
+  "baseline": "f76767d944e9b342046020e7e309a1596be61042",
+  "yst": {
+    "version": "2.0",
+    "historical_resource_count": 300,
+    "original_registry": "NOT_RECOVERED",
+    "entries": [],
+    "mutation": "NONE"
+  },
+  "foundry": {
+    "source_commit": "6619a885c9425930e3d1ebd8028391e67122a719",
+    "source_paths": [
+      "research/foundry/unified.cjs",
+      "research/foundry/osi.cjs",
+      "research/foundry/remaining.cjs"
+    ],
+    "license_scope": "Existing scoped MIT grant; see FOUNDRY.md",
+    "instruments": [
+      {
+        "id": "FOUNDry-01",
+        "instrument": 1,
+        "operation": "Required fields",
+        "input_keys": [
+          "required",
+          "supplied"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-02",
+        "instrument": 2,
+        "operation": "Unsupported declared edges",
+        "input_keys": [
+          "edges",
+          "supported"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-03",
+        "instrument": 3,
+        "operation": "Reachable nodes",
+        "input_keys": [
+          "edges",
+          "start"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-04",
+        "instrument": 4,
+        "operation": "Reachable nodes (distinct ID)",
+        "input_keys": [
+          "edges",
+          "start"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-05",
+        "instrument": 5,
+        "operation": "Declared evidence kind",
+        "input_keys": [
+          "kind",
+          "source",
+          "premises"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-06",
+        "instrument": 6,
+        "operation": "Explicit literal contradictions",
+        "input_keys": [
+          "literals"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-07",
+        "instrument": 7,
+        "operation": "Declared omissions",
+        "input_keys": [
+          "required",
+          "supplied"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-08",
+        "instrument": 8,
+        "operation": "Declared lineage reachability",
+        "input_keys": [
+          "edges",
+          "start"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-09",
+        "instrument": 9,
+        "operation": "Candidate stop reachability",
+        "input_keys": [
+          "edges",
+          "start",
+          "stops"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-10",
+        "instrument": 10,
+        "operation": "Requested scope gaps",
+        "input_keys": [
+          "requested",
+          "declared"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-11",
+        "instrument": 11,
+        "operation": "Simulated grant/revoke trace",
+        "input_keys": [
+          "events"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-12",
+        "instrument": 12,
+        "operation": "Declared coverage gaps",
+        "input_keys": [
+          "required",
+          "supplied"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-13",
+        "instrument": 13,
+        "operation": "Unresolved fields",
+        "input_keys": [
+          "required",
+          "supplied"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-14",
+        "instrument": 14,
+        "operation": "Fixed-code plain-language translation",
+        "input_keys": [
+          "code"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-15",
+        "instrument": 15,
+        "operation": "Assumption challenge questions",
+        "input_keys": [
+          "claim",
+          "assumptions"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-16",
+        "instrument": 16,
+        "operation": "Declared dependencies",
+        "input_keys": [
+          "edges",
+          "start"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-17",
+        "instrument": 17,
+        "operation": "Undeclared assumptions",
+        "input_keys": [
+          "required",
+          "supplied"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-18",
+        "instrument": 18,
+        "operation": "Finite Boolean quantifiers",
+        "input_keys": [
+          "matrix"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-19",
+        "instrument": 19,
+        "operation": "Outside declared boundary",
+        "input_keys": [
+          "observed",
+          "declared"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-20",
+        "instrument": 20,
+        "operation": "Declared graph intervention",
+        "input_keys": [
+          "edges",
+          "start",
+          "remove"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-21",
+        "instrument": 21,
+        "operation": "Source ID count; independence unknown",
+        "input_keys": [
+          "sources"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-22",
+        "instrument": 22,
+        "operation": "Source ID count; independence unknown (distinct ID)",
+        "input_keys": [
+          "sources"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-23",
+        "instrument": 23,
+        "operation": "Exact JSON equality",
+        "input_keys": [
+          "before",
+          "after"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-24",
+        "instrument": 24,
+        "operation": "Declared recovery paths",
+        "input_keys": [
+          "edges",
+          "start"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-25",
+        "instrument": 25,
+        "operation": "License metadata gaps",
+        "input_keys": [
+          "required",
+          "declared"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-26",
+        "instrument": 26,
+        "operation": "Declared nonnegative cost sum",
+        "input_keys": [
+          "costs"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-27",
+        "instrument": 27,
+        "operation": "Declared matching candidates sorted by cost",
+        "input_keys": [
+          "candidates"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-28",
+        "instrument": 28,
+        "operation": "Synthetic ordered pairs (up to 8 labels)",
+        "input_keys": [
+          "values"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-29",
+        "instrument": 29,
+        "operation": "Declared gaps",
+        "input_keys": [
+          "required",
+          "supplied"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-30",
+        "instrument": 30,
+        "operation": "Declared gaps (distinct ID)",
+        "input_keys": [
+          "required",
+          "supplied"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-31",
+        "instrument": 31,
+        "operation": "New declared labels",
+        "input_keys": [
+          "before",
+          "after"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-32",
+        "instrument": 32,
+        "operation": "Exact JSON equality (distinct ID)",
+        "input_keys": [
+          "before",
+          "after"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-33",
+        "instrument": 33,
+        "operation": "Exact JSON equality (distinct ID)",
+        "input_keys": [
+          "before",
+          "after"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-34",
+        "instrument": 34,
+        "operation": "Added and removed labels",
+        "input_keys": [
+          "before",
+          "after"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      },
+      {
+        "id": "FOUNDry-35",
+        "instrument": 35,
+        "operation": "Exact JSON equality (distinct ID)",
+        "input_keys": [
+          "before",
+          "after"
+        ],
+        "state": "PINNED_RESEARCH_PROTOTYPE",
+        "authority": "NONE"
+      }
+    ],
+    "recipes": [
+      "gaps",
+      "scope",
+      "evidence",
+      "quantifiers",
+      "recovery",
+      "coverage"
+    ],
+    "scope": "Declared data only; no independent validation or enforcement."
+  }
+}
