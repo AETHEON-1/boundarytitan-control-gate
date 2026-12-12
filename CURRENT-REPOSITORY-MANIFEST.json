@@ -916,6 +916,11 @@
       "sha256": "5ebf58e8612fdd39bf1c5558fba7217ce04e9d23ccaba6fc27a1e7da52f37edb"
     },
     {
+      "path": "encyclopedia-of-chaos/reality-benchmarks/2026-12-12-global-consequence-crosswalk-v0.1.md",
+      "size_bytes": 15227,
+      "sha256": "bd612c75110cd61ecd0bc4b1b9ac4441d077cceedf021b7a084d4b099a2dd53a"
+    },
+    {
       "path": "encyclopedia-of-chaos/reality-benchmarks/RB-001-51-50-failures-contradictions-v0.1.md",
       "size_bytes": 4281,
       "sha256": "863e6656f3a08a21d804a5f457fa4ebefc312dd0c1daa485ee20dd328f7b9acf"
@@ -1144,6 +1149,111 @@
       "path": "research/candidates/2026-11-24-global-update-specialist-routing-v0.1.md",
       "size_bytes": 7448,
       "sha256": "28352476bf95209ede145a657954c0a1a5ef7518446ec5de9ce2a465e9c0e669"
+    },
+    {
+      "path": "research/candidates/2026-12-12-last-effective-no/MANIFEST-RECONCILIATION.md",
+      "size_bytes": 1467,
+      "sha256": "d733c3865ceae987dfbdccc87c983665e8e5e9874f7babe7e75608818577995d"
+    },
+    {
+      "path": "research/candidates/2026-12-12-last-effective-no/PLACEMENT-RECEIPT.md",
+      "size_bytes": 5559,
+      "sha256": "ce7eb3716b4a082a9f99d264fddaf6fa9176959f83b8168aa4957a7197b1e8e1"
+    },
+    {
+      "path": "research/candidates/2026-12-12-last-effective-no/README.md",
+      "size_bytes": 12518,
+      "sha256": "21c3b802fbdf289b6f87682503ea57b725740a84d2152a935c149edff53103c6"
+    },
+    {
+      "path": "research/candidates/2026-12-12-last-effective-no/SHA256SUMS.txt",
+      "size_bytes": 2753,
+      "sha256": "cb53c5e42d8d178c212bc7d46523e93a6b3963f0066c496ac3350dc66e66e361"
+    },
+    {
+      "path": "research/candidates/2026-12-12-last-effective-no/evidence/bt-composition-battery/README.md",
+      "size_bytes": 2410,
+      "sha256": "d5635686c2aa4cfc37f31b54f2a38126a2e3c25d9dd56007c57731087621bb14"
+    },
+    {
+      "path": "research/candidates/2026-12-12-last-effective-no/evidence/bt-composition-battery/battery.py",
+      "size_bytes": 6929,
+      "sha256": "0dce60abd7eb346dfc242466292d631dfb16ee732f3b1044316d63f3e9f2e31e"
+    },
+    {
+      "path": "research/candidates/2026-12-12-last-effective-no/evidence/bt-joint-lab/README.md",
+      "size_bytes": 4262,
+      "sha256": "b5409077152f13f6f0731f56c443678fbbe269ceafc553bf44bf5762d3fc35a5"
+    },
+    {
+      "path": "research/candidates/2026-12-12-last-effective-no/evidence/bt-joint-lab/lab.py",
+      "size_bytes": 7323,
+      "sha256": "2c9b1d4bf47917fb2195dbfbecfb9867ac19b87499d11c0afebad115866bbe1f"
+    },
+    {
+      "path": "research/candidates/2026-12-12-last-effective-no/evidence/bt-joint-lab/receipt.json",
+      "size_bytes": 11203,
+      "sha256": "aabd7f862f588b8693ef933c04dd98145d3a65865881f6d213fd40da7a139ae0"
+    },
+    {
+      "path": "research/candidates/2026-12-12-last-effective-no/evidence/bt-physics-sandbox/README.md",
+      "size_bytes": 2678,
+      "sha256": "ae0c1ee1e7ffe2faa1411e6e31d1f84ba72af1c05bc15e62cf44bedc29635deb"
+    },
+    {
+      "path": "research/candidates/2026-12-12-last-effective-no/evidence/bt-physics-sandbox/run.txt",
+      "size_bytes": 6017,
+      "sha256": "f21db7d444bf88070e33119fdb691ed5dc4bd919c4b1ebf76621959d1aaf8ac3"
+    },
+    {
+      "path": "research/candidates/2026-12-12-last-effective-no/evidence/bt-physics-sandbox/sandbox.py",
+      "size_bytes": 9418,
+      "sha256": "c31cb643442e1215b89a5211b6c335b0664d0afd80a7de293f24c0909dc23683"
+    },
+    {
+      "path": "research/candidates/2026-12-12-last-effective-no/evidence/bt-stop-reserve/README.md",
+      "size_bytes": 3482,
+      "sha256": "cee5039cb65b1bb7492f67d35d02d3196b1d7d1ec842c36d4b577200b298398d"
+    },
+    {
+      "path": "research/candidates/2026-12-12-last-effective-no/evidence/bt-thermal-lab/README.md",
+      "size_bytes": 3091,
+      "sha256": "f1563248f5309b7775cf6662dc640f40fa21f5a96c35db56aa0916913165ce1d"
+    },
+    {
+      "path": "research/candidates/2026-12-12-last-effective-no/evidence/bt-thermal-lab/receipt.json",
+      "size_bytes": 36836,
+      "sha256": "44791220b060a0fd888c4d59f5b238807663ef0e95e41f1b0eb35d4bddd46cff"
+    },
+    {
+      "path": "research/candidates/2026-12-12-last-effective-no/evidence/bt-thermal-lab/run.txt",
+      "size_bytes": 8684,
+      "sha256": "87646a6b599544a9285118d8dcbe674c2333d781cbd2e2fdc54e591a79ce7ee1"
+    },
+    {
+      "path": "research/candidates/2026-12-12-last-effective-no/evidence/bt-thermal-lab/thermal.py",
+      "size_bytes": 5440,
+      "sha256": "9f8c954af69fa7e7fb83db777891c646ef10f178b55390eb56c708cfd96b49ee"
+    },
+    {
+      "path": "research/candidates/2026-12-12-last-effective-no/evidence/living-ledger-battery/battery.py",
+      "size_bytes": 5069,
+      "sha256": "6bd5973bd664bb83486bc45cea19a428c8025d7a8e4dde2855602fcb728fe3f9"
+    },
+    {
+      "path": "research/candidates/2026-12-12-last-effective-no/evidence/living-ledger-battery/receipt.json",
+      "size_bytes": 18667,
+      "sha256": "2f3fa3cb91cebc06177a1287f45bc2a944b88fd3b3e88cdc4d41edca095a4361"
+    },
+    {
+      "path": "research/candidates/2026-12-12-last-effective-no/repo-crosswalk.tsv",
+      "size_bytes": 2934,
+      "sha256": "b5765452ab6eb299c3170eee7af89a18eb20d6b0f6b641221f1deba77e846f4e"
+    },
+    {
+      "path": "research/candidates/2026-12-12-last-effective-no/source-verification.json",
+      "size_bytes": 2167,
+      "sha256": "194b0f16cc073a37c6fa3e088f480533146b971f038a49d0528f9c494452af41"
     },
     {
       "path": "research/candidates/NSA-NSANET-OUTAGE-BT-HC-004-EVIDENCE-MAP-2026-11-20.md",
