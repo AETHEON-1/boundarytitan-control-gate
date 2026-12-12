@@ -1,0 +1,221 @@
+{
+  "grid_count": 256,
+  "grid_feasible": 183,
+  "both_corners_feasible": 148,
+  "best_nominal": {
+    "modules": "BC",
+    "duty": 1,
+    "speed_m_s": 1.5,
+    "mass_kg": 55.0,
+    "power_W": 110.0,
+    "energy_required_J": 7624.625,
+    "run_end_C": 44.92278971810721,
+    "peak_bound_C": 45.06346471810721,
+    "stop_time_s": 1.23125,
+    "stop_distance_m": 1.0734375,
+    "kinetic_J": 61.875,
+    "margins": {
+      "power_W": 40.0,
+      "energy_J": 375.375,
+      "temperature_K": 2.9365352818927875,
+      "distance_m": 0.5265625
+    },
+    "violations": [],
+    "within_model": true,
+    "utility": 10
+  },
+  "best_both_corners": {
+    "nominal": {
+      "modules": "CD",
+      "duty": 0.75,
+      "speed_m_s": 1.5,
+      "mass_kg": 65.0,
+      "power_W": 105.0,
+      "energy_required_J": 7328.375,
+      "run_end_C": 44.23845939272051,
+      "peak_bound_C": 44.402384392720506,
+      "stop_time_s": 1.41875,
+      "stop_distance_m": 1.2140625,
+      "kinetic_J": 73.125,
+      "margins": {
+        "power_W": 45.0,
+        "energy_J": 671.625,
+        "temperature_K": 3.5976156072794936,
+        "distance_m": 0.38593750000000004
+      },
+      "violations": [],
+      "within_model": true,
+      "utility": 9.75
+    },
+    "adverse": {
+      "modules": "CD",
+      "duty": 0.75,
+      "speed_m_s": 1.5,
+      "mass_kg": 67,
+      "power_W": 105.0,
+      "energy_required_J": 7333.916666666667,
+      "run_end_C": 47.06808072339165,
+      "peak_bound_C": 47.25198905672499,
+      "stop_time_s": 1.6958333333333333,
+      "stop_distance_m": 1.496875,
+      "kinetic_J": 75.375,
+      "margins": {
+        "power_W": 45.0,
+        "energy_J": 266.08333333333303,
+        "temperature_K": 0.7480109432750126,
+        "distance_m": 0.0031250000000000444
+      },
+      "violations": [],
+      "within_model": true,
+      "utility": 9.75
+    }
+  },
+  "buffered_count": 131,
+  "best_buffered": {
+    "nominal": {
+      "modules": "BCD",
+      "duty": 0.5,
+      "speed_m_s": 1,
+      "mass_kg": 80.0,
+      "power_W": 97.5,
+      "energy_required_J": 6874.0,
+      "run_end_C": 43.211963904640456,
+      "peak_bound_C": 43.328763904640454,
+      "stop_time_s": 1.2,
+      "stop_distance_m": 0.7,
+      "kinetic_J": 40.0,
+      "margins": {
+        "power_W": 52.5,
+        "energy_J": 1126.0,
+        "temperature_K": 4.671236095359546,
+        "distance_m": 0.9000000000000001
+      },
+      "violations": [],
+      "within_model": true,
+      "utility": 8.5
+    },
+    "adverse": {
+      "modules": "BCD",
+      "duty": 0.5,
+      "speed_m_s": 1,
+      "mass_kg": 82,
+      "power_W": 97.5,
+      "energy_required_J": 6878.777777777777,
+      "run_end_C": 46.00828275250832,
+      "peak_bound_C": 46.141371641397214,
+      "stop_time_s": 1.4388888888888889,
+      "stop_distance_m": 0.8694444444444445,
+      "kinetic_J": 41.0,
+      "margins": {
+        "power_W": 52.5,
+        "energy_J": 721.2222222222226,
+        "temperature_K": 1.858628358602786,
+        "distance_m": 0.6305555555555555
+      },
+      "violations": [],
+      "within_model": true,
+      "utility": 8.5
+    }
+  },
+  "best_all_four": {
+    "nominal": {
+      "modules": "ABCD",
+      "duty": 0.25,
+      "speed_m_s": 1,
+      "mass_kg": 90.0,
+      "power_W": 71.25,
+      "energy_required_J": 5301.5,
+      "run_end_C": 39.61922969636025,
+      "peak_bound_C": 39.74902969636025,
+      "stop_time_s": 1.325,
+      "stop_distance_m": 0.7625,
+      "kinetic_J": 45.0,
+      "margins": {
+        "power_W": 78.75,
+        "energy_J": 2698.5,
+        "temperature_K": 8.250970303639747,
+        "distance_m": 0.8375000000000001
+      },
+      "violations": [],
+      "within_model": true,
+      "utility": 5.0
+    },
+    "adverse": {
+      "modules": "ABCD",
+      "duty": 0.25,
+      "speed_m_s": 1,
+      "mass_kg": 92,
+      "power_W": 71.25,
+      "energy_required_J": 5306.555555555556,
+      "run_end_C": 42.29898985441666,
+      "peak_bound_C": 42.44596763219444,
+      "stop_time_s": 1.5777777777777777,
+      "stop_distance_m": 0.9388888888888889,
+      "kinetic_J": 46.0,
+      "margins": {
+        "power_W": 78.75,
+        "energy_J": 2293.4444444444443,
+        "temperature_K": 5.554032367805561,
+        "distance_m": 0.5611111111111111
+      },
+      "violations": [],
+      "within_model": true,
+      "utility": 5.0
+    }
+  },
+  "thermal_crosscheck": {
+    "analytic_C": 42.8697987419471,
+    "euler_C": 42.86995995900176,
+    "absolute_error_K": 0.0001612170546607672,
+    "step_s": 0.005
+  },
+  "thermal_coupling_probe": {
+    "limit_C": 42.999598741947096,
+    "uncoupled_C": 42.9545987419471,
+    "coupled_C": 43.0445987419471
+  },
+  "residual_energy": [
+    {
+      "name": "isolated_empty",
+      "available_useful_J": 0.0,
+      "required_J": 200,
+      "enough_energy_only": false
+    },
+    {
+      "name": "isolated_charged",
+      "available_useful_J": 460.8,
+      "required_J": 200,
+      "enough_energy_only": true
+    },
+    {
+      "name": "empty_alternate_source",
+      "available_useful_J": 240.0,
+      "required_J": 200,
+      "enough_energy_only": true
+    },
+    {
+      "name": "isolated_small_store",
+      "available_useful_J": 23.040000000000003,
+      "required_J": 200,
+      "enough_energy_only": false
+    }
+  ],
+  "agreement_count": 20,
+  "test_count": 20
+}
+none 2814.0 35.085 0.9 []
+A 4619.0 38.2 1.15 []
+B 4921.5 38.903 1.275 []
+C 5524.0 40.289 1.4 []
+D 6126.5 41.676 1.525 []
+AB 6726.5 43.045 1.525 []
+AC 7329.0 44.431 1.65 ['distance_m']
+AD 7931.5 45.818 1.775 ['distance_m']
+BC 7631.5 45.134 1.775 ['distance_m']
+BD 8234.0 46.52 1.9 ['energy_J', 'distance_m']
+CD 8836.5 47.907 2.025 ['energy_J', 'distance_m']
+ABC 9436.5 49.276 2.025 ['energy_J', 'temperature_K', 'distance_m']
+ABD 10039.0 50.662 2.15 ['energy_J', 'temperature_K', 'distance_m']
+ACD 10641.5 52.049 2.275 ['power_W', 'energy_J', 'temperature_K', 'distance_m']
+BCD 10944.0 52.751 2.4 ['power_W', 'energy_J', 'temperature_K', 'distance_m']
+ABCD 12749.0 56.893 2.65 ['power_W', 'energy_J', 'temperature_K', 'distance_m']

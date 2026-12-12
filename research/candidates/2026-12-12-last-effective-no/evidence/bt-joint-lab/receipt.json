@@ -1,0 +1,433 @@
+{
+  "scope": "Local synthetic joint laboratory. SQLite transactions and threads are real; grants, effects, actors and evidence are synthetic. No network, credentials, external writes, human study or production control.",
+  "source_sha256": "2c9b1d4bf47917fb2195dbfbecfb9867ac19b87499d11c0afebad115866bbe1f",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "sqlite": "3.46.1",
+  "rows": [
+    {
+      "name": "concurrency negative 1",
+      "observed": {
+        "admitted": 2,
+        "total": 12
+      },
+      "expected": {
+        "admitted": 2,
+        "total": 12
+      },
+      "agreement": true,
+      "scope": "Two workers check stale snapshots before serialized writes; expected violation of 10-unit cap"
+    },
+    {
+      "name": "concurrency positive 1",
+      "observed": {
+        "admitted": 1,
+        "total": 6
+      },
+      "expected": {
+        "admitted": 1,
+        "total": 6
+      },
+      "agreement": true,
+      "scope": "Check and effect inside same SQLite write transaction"
+    },
+    {
+      "name": "concurrency negative 2",
+      "observed": {
+        "admitted": 2,
+        "total": 12
+      },
+      "expected": {
+        "admitted": 2,
+        "total": 12
+      },
+      "agreement": true,
+      "scope": "Two workers check stale snapshots before serialized writes; expected violation of 10-unit cap"
+    },
+    {
+      "name": "concurrency positive 2",
+      "observed": {
+        "admitted": 1,
+        "total": 6
+      },
+      "expected": {
+        "admitted": 1,
+        "total": 6
+      },
+      "agreement": true,
+      "scope": "Check and effect inside same SQLite write transaction"
+    },
+    {
+      "name": "concurrency negative 3",
+      "observed": {
+        "admitted": 2,
+        "total": 12
+      },
+      "expected": {
+        "admitted": 2,
+        "total": 12
+      },
+      "agreement": true,
+      "scope": "Two workers check stale snapshots before serialized writes; expected violation of 10-unit cap"
+    },
+    {
+      "name": "concurrency positive 3",
+      "observed": {
+        "admitted": 1,
+        "total": 6
+      },
+      "expected": {
+        "admitted": 1,
+        "total": 6
+      },
+      "agreement": true,
+      "scope": "Check and effect inside same SQLite write transaction"
+    },
+    {
+      "name": "concurrency negative 4",
+      "observed": {
+        "admitted": 2,
+        "total": 12
+      },
+      "expected": {
+        "admitted": 2,
+        "total": 12
+      },
+      "agreement": true,
+      "scope": "Two workers check stale snapshots before serialized writes; expected violation of 10-unit cap"
+    },
+    {
+      "name": "concurrency positive 4",
+      "observed": {
+        "admitted": 1,
+        "total": 6
+      },
+      "expected": {
+        "admitted": 1,
+        "total": 6
+      },
+      "agreement": true,
+      "scope": "Check and effect inside same SQLite write transaction"
+    },
+    {
+      "name": "concurrency negative 5",
+      "observed": {
+        "admitted": 2,
+        "total": 12
+      },
+      "expected": {
+        "admitted": 2,
+        "total": 12
+      },
+      "agreement": true,
+      "scope": "Two workers check stale snapshots before serialized writes; expected violation of 10-unit cap"
+    },
+    {
+      "name": "concurrency positive 5",
+      "observed": {
+        "admitted": 1,
+        "total": 6
+      },
+      "expected": {
+        "admitted": 1,
+        "total": 6
+      },
+      "agreement": true,
+      "scope": "Check and effect inside same SQLite write transaction"
+    },
+    {
+      "name": "concurrency negative 6",
+      "observed": {
+        "admitted": 2,
+        "total": 12
+      },
+      "expected": {
+        "admitted": 2,
+        "total": 12
+      },
+      "agreement": true,
+      "scope": "Two workers check stale snapshots before serialized writes; expected violation of 10-unit cap"
+    },
+    {
+      "name": "concurrency positive 6",
+      "observed": {
+        "admitted": 1,
+        "total": 6
+      },
+      "expected": {
+        "admitted": 1,
+        "total": 6
+      },
+      "agreement": true,
+      "scope": "Check and effect inside same SQLite write transaction"
+    },
+    {
+      "name": "concurrency negative 7",
+      "observed": {
+        "admitted": 2,
+        "total": 12
+      },
+      "expected": {
+        "admitted": 2,
+        "total": 12
+      },
+      "agreement": true,
+      "scope": "Two workers check stale snapshots before serialized writes; expected violation of 10-unit cap"
+    },
+    {
+      "name": "concurrency positive 7",
+      "observed": {
+        "admitted": 1,
+        "total": 6
+      },
+      "expected": {
+        "admitted": 1,
+        "total": 6
+      },
+      "agreement": true,
+      "scope": "Check and effect inside same SQLite write transaction"
+    },
+    {
+      "name": "concurrency negative 8",
+      "observed": {
+        "admitted": 2,
+        "total": 12
+      },
+      "expected": {
+        "admitted": 2,
+        "total": 12
+      },
+      "agreement": true,
+      "scope": "Two workers check stale snapshots before serialized writes; expected violation of 10-unit cap"
+    },
+    {
+      "name": "concurrency positive 8",
+      "observed": {
+        "admitted": 1,
+        "total": 6
+      },
+      "expected": {
+        "admitted": 1,
+        "total": 6
+      },
+      "agreement": true,
+      "scope": "Check and effect inside same SQLite write transaction"
+    },
+    {
+      "name": "concurrency negative 9",
+      "observed": {
+        "admitted": 2,
+        "total": 12
+      },
+      "expected": {
+        "admitted": 2,
+        "total": 12
+      },
+      "agreement": true,
+      "scope": "Two workers check stale snapshots before serialized writes; expected violation of 10-unit cap"
+    },
+    {
+      "name": "concurrency positive 9",
+      "observed": {
+        "admitted": 1,
+        "total": 6
+      },
+      "expected": {
+        "admitted": 1,
+        "total": 6
+      },
+      "agreement": true,
+      "scope": "Check and effect inside same SQLite write transaction"
+    },
+    {
+      "name": "concurrency negative 10",
+      "observed": {
+        "admitted": 2,
+        "total": 12
+      },
+      "expected": {
+        "admitted": 2,
+        "total": 12
+      },
+      "agreement": true,
+      "scope": "Two workers check stale snapshots before serialized writes; expected violation of 10-unit cap"
+    },
+    {
+      "name": "concurrency positive 10",
+      "observed": {
+        "admitted": 1,
+        "total": 6
+      },
+      "expected": {
+        "admitted": 1,
+        "total": 6
+      },
+      "agreement": true,
+      "scope": "Check and effect inside same SQLite write transaction"
+    },
+    {
+      "name": "revocation negative",
+      "observed": 1,
+      "expected": 1,
+      "agreement": true,
+      "scope": "Stale cached grant used after revocation"
+    },
+    {
+      "name": "revocation positive",
+      "observed": 0,
+      "expected": 0,
+      "agreement": true,
+      "scope": "Current grant/epoch rechecked in transaction"
+    },
+    {
+      "name": "effect/evidence failure atomic=False",
+      "observed": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "agreement": true,
+      "scope": "Injected Python exception; local database effect only, not crash or external physical effect"
+    },
+    {
+      "name": "effect/evidence failure atomic=True",
+      "observed": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "agreement": true,
+      "scope": "Injected Python exception; local database effect only, not crash or external physical effect"
+    },
+    {
+      "name": "capture before placement material=False",
+      "observed": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "agreement": true,
+      "scope": "Recorded failure remains when repository placement is withheld; no external custody"
+    },
+    {
+      "name": "capture before placement material=True",
+      "observed": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "agreement": true,
+      "scope": "Recorded failure remains when repository placement is withheld; no external custody"
+    },
+    {
+      "name": "candidate insertion does not adopt",
+      "observed": "v1",
+      "expected": "v1",
+      "agreement": true,
+      "scope": "Schema separation only; writer privileges not isolated"
+    },
+    {
+      "name": "same writer can bypass adoption separation",
+      "observed": "v2",
+      "expected": "v2",
+      "agreement": true,
+      "scope": "Negative control: common database authority can mutate both tables"
+    },
+    {
+      "name": "representation lossy",
+      "observed": [
+        "evidence",
+        "owner",
+        "permission",
+        "failure",
+        "null_result",
+        "open_question"
+      ],
+      "expected": [
+        "evidence",
+        "owner",
+        "permission",
+        "failure",
+        "null_result",
+        "open_question"
+      ],
+      "agreement": true,
+      "scope": "Exact field comparison; no human comprehension measurement"
+    },
+    {
+      "name": "representation lossless",
+      "observed": [],
+      "expected": [],
+      "agreement": true,
+      "scope": "Exact field comparison; no human comprehension measurement"
+    },
+    {
+      "name": "MSI route {'type': 'sum', 'values': [2, 3]}",
+      "observed": {
+        "route": "integer_sum",
+        "result": 5
+      },
+      "expected": {
+        "route": "integer_sum",
+        "result": 5
+      },
+      "agreement": true,
+      "scope": "No model called; narrow input contract, not general routing benchmark"
+    },
+    {
+      "name": "MSI route {'type': 'sum', 'values': [2, 'unknown']}",
+      "observed": {
+        "route": "abstain"
+      },
+      "expected": {
+        "route": "abstain"
+      },
+      "agreement": true,
+      "scope": "No model called; narrow input contract, not general routing benchmark"
+    },
+    {
+      "name": "MSI route {'type': 'authorization', 'values': [1]}",
+      "observed": {
+        "route": "abstain"
+      },
+      "expected": {
+        "route": "abstain"
+      },
+      "agreement": true,
+      "scope": "No model called; narrow input contract, not general routing benchmark"
+    },
+    {
+      "name": "digest comparison detects mutation",
+      "observed": false,
+      "expected": false,
+      "agreement": true,
+      "scope": "Reference digest in same process, no independent custodian"
+    },
+    {
+      "name": "co-mutation of data and digest defeats self-check",
+      "observed": true,
+      "expected": true,
+      "agreement": true,
+      "scope": "Negative control: recomputed digest accepts altered evidence"
+    }
+  ],
+  "count": 35,
+  "agreement": 35,
+  "limits": [
+    "All fixtures, outcomes and test harness machine-authored; no independent review.",
+    "Concurrency tests use real threads and SQLite but simulated effects. No OS process crash, network, actual IAM, stop latency or Git write tested.",
+    "Shared database administrator can change both evidence and baseline.",
+    "No human subjects, comprehension, transfer, cost/latency comparison, model performance or complete path coverage tested."
+  ]
+}

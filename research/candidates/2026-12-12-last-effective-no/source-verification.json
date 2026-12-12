@@ -1,0 +1,51 @@
+[
+  {
+    "source": "evidence/bt-physics-sandbox/sandbox.py",
+    "receipt": "evidence/bt-physics-sandbox/receipt.json",
+    "observed": "c31cb643442e1215b89a5211b6c335b0664d0afd80a7de293f24c0909dc23683",
+    "recorded": "c31cb643442e1215b89a5211b6c335b0664d0afd80a7de293f24c0909dc23683",
+    "match": true
+  },
+  {
+    "source": "evidence/bt-thermal-lab/thermal.py",
+    "receipt": "evidence/bt-thermal-lab/receipt.json",
+    "observed": "9f8c954af69fa7e7fb83db777891c646ef10f178b55390eb56c708cfd96b49ee",
+    "recorded": "9f8c954af69fa7e7fb83db777891c646ef10f178b55390eb56c708cfd96b49ee",
+    "match": true
+  },
+  {
+    "source": "evidence/bt-stop-reserve/battery.py",
+    "receipt": "evidence/bt-stop-reserve/receipt.json",
+    "observed": "233aeba3811d224f54d361e9638750f3cf3ad62ecf5ad35dc64df9e1665ea856",
+    "recorded": "233aeba3811d224f54d361e9638750f3cf3ad62ecf5ad35dc64df9e1665ea856",
+    "match": true
+  },
+  {
+    "source": "evidence/bt-stop-reserve/battery-initial.py",
+    "receipt": "evidence/bt-stop-reserve/receipt-initial.json",
+    "observed": "82c501860be82ac8f721961f408eac5e8b6621d4a0ae7702c1d28fe2ef6e6234",
+    "recorded": "82c501860be82ac8f721961f408eac5e8b6621d4a0ae7702c1d28fe2ef6e6234",
+    "match": true
+  },
+  {
+    "source": "evidence/bt-joint-lab/lab.py",
+    "receipt": "evidence/bt-joint-lab/receipt.json",
+    "observed": "2c9b1d4bf47917fb2195dbfbecfb9867ac19b87499d11c0afebad115866bbe1f",
+    "recorded": "2c9b1d4bf47917fb2195dbfbecfb9867ac19b87499d11c0afebad115866bbe1f",
+    "match": true
+  },
+  {
+    "source": "evidence/bt-composition-battery/battery.py",
+    "receipt": "evidence/bt-composition-battery/receipt.json",
+    "observed": "0dce60abd7eb346dfc242466292d631dfb16ee732f3b1044316d63f3e9f2e31e",
+    "recorded": "0dce60abd7eb346dfc242466292d631dfb16ee732f3b1044316d63f3e9f2e31e",
+    "match": true
+  },
+  {
+    "source": "evidence/living-ledger-battery/battery.py",
+    "receipt": "evidence/living-ledger-battery/receipt.json",
+    "observed": "6bd5973bd664bb83486bc45cea19a428c8025d7a8e4dde2855602fcb728fe3f9",
+    "recorded": "6bd5973bd664bb83486bc45cea19a428c8025d7a8e4dde2855602fcb728fe3f9",
+    "match": true
+  }
+]
