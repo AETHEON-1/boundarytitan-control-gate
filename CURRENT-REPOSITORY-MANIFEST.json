@@ -736,6 +736,11 @@
       "sha256": "d6943eda710fb1a74faa3640478e78999b0c02c21cce168ba7d1a6ec376104c9"
     },
     {
+      "path": "challenges/SPECIALIST-DISCOVERY-WORKFLOW-v0.1.md",
+      "size_bytes": 6020,
+      "sha256": "36cd1e5195370c4eca13cc2e70f28924870678731d7ddd14112e0cc6e211782e"
+    },
+    {
       "path": "challenges/SPECIALIST-HANDOFF-LEDGER.md",
       "size_bytes": 2292,
       "sha256": "228bcd059c4ade7fcf0b8f758edaaa003260c5b507d236bf69af934da9040968"
@@ -1144,6 +1149,11 @@
       "path": "research/candidates/2026-11-24-global-update-specialist-routing-v0.1.md",
       "size_bytes": 7448,
       "sha256": "28352476bf95209ede145a657954c0a1a5ef7518446ec5de9ce2a465e9c0e669"
+    },
+    {
+      "path": "research/candidates/2026-12-11-specialist-discovery-open-weights-pilot-v0.1.md",
+      "size_bytes": 5083,
+      "sha256": "bcf169d07fd2faed096c8003a15d27c9daa0d5a05a23b944baac444454edcb6b"
     },
     {
       "path": "research/candidates/NSA-NSANET-OUTAGE-BT-HC-004-EVIDENCE-MAP-2026-11-20.md",
