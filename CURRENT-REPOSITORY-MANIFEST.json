@@ -1196,6 +1196,21 @@
       "sha256": "ae8dfed4c64aa77d0d19bdba5a94b89cd4fe787f9d6d8e58a69a214c845daf80"
     },
     {
+      "path": "research/routing-cpd/2026-12-12/README.md",
+      "size_bytes": 6432,
+      "sha256": "f941575fbe0e90b31ad947e0a92ea0601640af4a4bd842d1715c8a81a002772c"
+    },
+    {
+      "path": "research/routing-cpd/2026-12-12/test_cpd.py",
+      "size_bytes": 7776,
+      "sha256": "a5666562d375edda8c00cf9ff7cbaa3fc733fedf15bc0e50b94da6728fc2af7b"
+    },
+    {
+      "path": "research/routing-cpd/2026-12-12/test_joints.py",
+      "size_bytes": 2473,
+      "sha256": "c7ac08879f0a7673b8ae448ea4ca7042980d1d1e2330438a657ddfad8ddf1356"
+    },
+    {
       "path": "scripts/interaction_sensor.py",
       "size_bytes": 4039,
       "sha256": "150e09c976013126779980525e7c921ce843add6540f658a086ffb1037a4f311"
