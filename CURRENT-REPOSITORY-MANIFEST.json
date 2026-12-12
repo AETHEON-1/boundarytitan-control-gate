@@ -1196,6 +1196,96 @@
       "sha256": "ae8dfed4c64aa77d0d19bdba5a94b89cd4fe787f9d6d8e58a69a214c845daf80"
     },
     {
+      "path": "research/routing-cpd/2026-12-12/README.md",
+      "size_bytes": 6432,
+      "sha256": "f941575fbe0e90b31ad947e0a92ea0601640af4a4bd842d1715c8a81a002772c"
+    },
+    {
+      "path": "research/routing-cpd/2026-12-12/sledgehammer/results.json",
+      "size_bytes": 2588,
+      "sha256": "5cf7040bd837242b707586c577d5ef5554d5decd5f7e4acddd407a24aecf3618"
+    },
+    {
+      "path": "research/routing-cpd/2026-12-12/sledgehammer/test_routing.py",
+      "size_bytes": 3719,
+      "sha256": "370f892e3e9a18e3580e5cbb0c00a2047ff2b678e5555c52fcc94599a4b3e19c"
+    },
+    {
+      "path": "research/routing-cpd/2026-12-12/test_cpd.py",
+      "size_bytes": 7776,
+      "sha256": "a5666562d375edda8c00cf9ff7cbaa3fc733fedf15bc0e50b94da6728fc2af7b"
+    },
+    {
+      "path": "research/routing-cpd/2026-12-12/test_joints.py",
+      "size_bytes": 2473,
+      "sha256": "c7ac08879f0a7673b8ae448ea4ca7042980d1d1e2330438a657ddfad8ddf1356"
+    },
+    {
+      "path": "research/routing-cpd/2026-12-12/tranche-2/README.md",
+      "size_bytes": 4306,
+      "sha256": "fd2b22c64314bb55446d8bc484c3276909041055aba2d7d2c27353db7e32adb3"
+    },
+    {
+      "path": "research/routing-cpd/2026-12-12/tranche-2/SHA256SUMS.txt",
+      "size_bytes": 841,
+      "sha256": "0efdc60a5a7bd28f3e9646d0cc6f77933505f1ce961935b46794b84aff1b03d6"
+    },
+    {
+      "path": "research/routing-cpd/2026-12-12/tranche-2/isolation-run.log",
+      "size_bytes": 417,
+      "sha256": "63dcb1775bf2a45643409dd9a2a5b09ef3561af92af450bcc288dc63f290a78c"
+    },
+    {
+      "path": "research/routing-cpd/2026-12-12/tranche-2/test_cost.py",
+      "size_bytes": 3444,
+      "sha256": "f8d270b233d100e8993de70dda53a3ded49e693da8c512be42365c4af91dfc8e"
+    },
+    {
+      "path": "research/routing-cpd/2026-12-12/tranche-2/test_isolation.py",
+      "size_bytes": 12217,
+      "sha256": "57a1a86e5b2e862e499128e313a75ff4bab3f0827eb33fce413e9e3568cfe8b1"
+    },
+    {
+      "path": "research/routing-cpd/2026-12-12/tranche-2/test_natural_cost.py",
+      "size_bytes": 3485,
+      "sha256": "bd51f54f272e504fc37b37eba5688dbadb588095026092164295d790ec5f3fc0"
+    },
+    {
+      "path": "research/routing-cpd/2026-12-12/tranche-3/README.md",
+      "size_bytes": 2457,
+      "sha256": "50452a1a571403326fa461e726a7afd9084d83320572b8ca3c99d864f9e492cf"
+    },
+    {
+      "path": "research/routing-cpd/2026-12-12/tranche-3/SHA256SUMS.txt",
+      "size_bytes": 589,
+      "sha256": "d4b56009d1c421d883515ca4dc104338eff0c36b93276f088456fae92f9c5dc4"
+    },
+    {
+      "path": "research/routing-cpd/2026-12-12/tranche-3/recovery-results.json",
+      "size_bytes": 7544,
+      "sha256": "fdddc58f0ee754db306639d8d15170865f3ee3051dab94b63df69f6df7ce9a45"
+    },
+    {
+      "path": "research/routing-cpd/2026-12-12/tranche-3/recovery-run.log",
+      "size_bytes": 726,
+      "sha256": "ea103cf8c80c18395ce12b09cb6d88eab102b663334d5402f23d6f5c7370c825"
+    },
+    {
+      "path": "research/routing-cpd/2026-12-12/tranche-3/stronger-run.log",
+      "size_bytes": 1360,
+      "sha256": "e3507b5ca0c4b84cc773aa8c3d49886887c4e9384c8ae78f39eb3dd31337688b"
+    },
+    {
+      "path": "research/routing-cpd/2026-12-12/tranche-3/test_cost_stronger.py",
+      "size_bytes": 5406,
+      "sha256": "ced33cf1d77babcb2ca845ce066b472a63229606af367980f3392ae45e92c52a"
+    },
+    {
+      "path": "research/routing-cpd/2026-12-12/tranche-3/test_recovery.py",
+      "size_bytes": 5339,
+      "sha256": "c073201186b6e0355cfbb9cbc5bc5296d6a6761707e05a53335f391ce2329684"
+    },
+    {
       "path": "scripts/interaction_sensor.py",
       "size_bytes": 4039,
       "sha256": "150e09c976013126779980525e7c921ce843add6540f658a086ffb1037a4f311"

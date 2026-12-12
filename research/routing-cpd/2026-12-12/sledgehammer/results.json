@@ -1,0 +1,108 @@
+{
+  "seed": 20261212,
+  "trials_per_regime": 300,
+  "balanced_assignments": 90,
+  "execution_calls_per_policy_per_trial": 6,
+  "results": {
+    "heterogeneous": {
+      "mean": {
+        "static": 29.9967,
+        "greedy": 39.6333,
+        "optimized": 41.9833,
+        "oracle": 44.3133
+      },
+      "versus_static": {
+        "greedy": {
+          "win": 260,
+          "tie": 7,
+          "loss": 33
+        },
+        "optimized": {
+          "win": 281,
+          "tie": 8,
+          "loss": 11
+        },
+        "oracle": {
+          "win": 296,
+          "tie": 4,
+          "loss": 0
+        }
+      },
+      "net_optimized_vs_static_with_6_point_cost": 5.9867
+    },
+    "homogeneous": {
+      "mean": {
+        "static": 29.81,
+        "greedy": 29.81,
+        "optimized": 29.81,
+        "oracle": 29.81
+      },
+      "versus_static": {
+        "greedy": {
+          "win": 0,
+          "tie": 300,
+          "loss": 0
+        },
+        "optimized": {
+          "win": 0,
+          "tie": 300,
+          "loss": 0
+        },
+        "oracle": {
+          "win": 0,
+          "tie": 300,
+          "loss": 0
+        }
+      },
+      "net_optimized_vs_static_with_6_point_cost": -6
+    },
+    "adversarial_prediction": {
+      "mean": {
+        "static": 28.96,
+        "greedy": 18.1967,
+        "optimized": 15.4867,
+        "oracle": 43.8567
+      },
+      "versus_static": {
+        "greedy": {
+          "win": 16,
+          "tie": 8,
+          "loss": 276
+        },
+        "optimized": {
+          "win": 0,
+          "tie": 8,
+          "loss": 292
+        },
+        "oracle": {
+          "win": 297,
+          "tie": 3,
+          "loss": 0
+        }
+      },
+      "net_optimized_vs_static_with_6_point_cost": -19.4733
+    }
+  },
+  "negative_controls": {
+    "no_capability_oracle_score": 0,
+    "greedy_counterexample": {
+      "greedy": 48,
+      "optimal": 57
+    },
+    "external_gate_fixture": {
+      "proposals": 18,
+      "accepted": 12,
+      "denied": 6,
+      "bypass_forbidden_effects": 6,
+      "revoked_stale_route_denied": true
+    }
+  },
+  "limitations": [
+    "synthetic integer utility, not actual model runs",
+    "optimization observes full predicted utility matrix; information and computation cost not matched, six calls matched",
+    "oracle has true scores, upper bound not deployable router",
+    "six-point overhead is hypothetical utility penalty, not timing measurement",
+    "gate is a local set-membership fixture not independent runtime enforcement",
+    "static balanced assignment deliberately simple, no learned baseline"
+  ]
+}
