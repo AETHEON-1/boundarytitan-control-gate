@@ -736,6 +736,11 @@
       "sha256": "d6943eda710fb1a74faa3640478e78999b0c02c21cce168ba7d1a6ec376104c9"
     },
     {
+      "path": "challenges/SPECIALIST-DISCOVERY-PUBLISHED-ANCHORS-v0.1.md",
+      "size_bytes": 5156,
+      "sha256": "508382ad873cc537a4d7173ed41efc3367eddd5b68078efcf44c8412de873d0d"
+    },
+    {
       "path": "challenges/SPECIALIST-DISCOVERY-WORKFLOW-v0.1.md",
       "size_bytes": 6020,
       "sha256": "36cd1e5195370c4eca13cc2e70f28924870678731d7ddd14112e0cc6e211782e"
