@@ -477,8 +477,8 @@
     },
     {
       "path": "OPEN-WORKSHOP.md",
-      "size_bytes": 4458,
-      "sha256": "5dedd309de188738d3616bc7e36a7d8b1fe067ad0bab57de1e38267130c45d39"
+      "size_bytes": 4714,
+      "sha256": "7c5ae72f48aa99dc0b4035e321d76829a20a7b4703d50eb976a7a76f09f5b1bc"
     },
     {
       "path": "PHASE1-SCHEMA-GAP-NOTES.md",
@@ -967,8 +967,8 @@
     },
     {
       "path": "research-edition/CAPABILITY-INDEX.json",
-      "size_bytes": 10237,
-      "sha256": "e7e49c8d4c818b28b532f56df92839f67f1ac139caa75b67922b5563d905f6aa"
+      "size_bytes": 10272,
+      "sha256": "11f5c52fe706c1879982031ae847c545c8f79922a9356adb4d9cdbc3b8cd13ec"
     },
     {
       "path": "research-edition/FOUNDRY.md",
@@ -1007,8 +1007,8 @@
     },
     {
       "path": "research-edition/UNIFIED-WORKSHOP.md",
-      "size_bytes": 7310,
-      "sha256": "1d9b5193b01d904cc73090c08886260ed1ac9f33daa1e0465f688e8638cd6112"
+      "size_bytes": 7910,
+      "sha256": "f2a5aab06f198179a5f40bc98d5e8735fc798997ecb44b430895e18942b1b3c3"
     },
     {
       "path": "research-edition/packaging/DEMO-LICENSE.txt",

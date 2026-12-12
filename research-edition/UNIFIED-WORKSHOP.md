@@ -39,7 +39,7 @@ All entries are descriptive aliases of code at pinned commit `6619a885c9425930e3
 | 14 | Fixed-code plain-language translation | `code` |
 | 15 | Assumption challenge questions | `claim,assumptions` |
 | 16 | Declared dependencies | `edges,start` |
-| 17 | Undeclared assumptions | `required,supplied` |
+| 17 | Required assumption labels missing from the supplied list | `required,supplied` |
 | 18 | Finite Boolean quantifiers | `matrix` |
 | 19 | Outside declared boundary | `observed,declared` |
 | 20 | Declared graph intervention | `edges,start,remove` |
@@ -61,7 +61,7 @@ All entries are descriptive aliases of code at pinned commit `6619a885c9425930e3
 
 ## Practical first run
 
-After following the pinned reproduction guide, run in its exported folder:
+After following the [Foundry fast route](REPRODUCE.md#fast-route-no-npm-install), run in its exported folder:
 
 ```sh
 printf '%s\n' '{"command":"observe","input":{"id":1,"value":{"required":["length","units","material"],"supplied":["length","material"]}}}' | node cli.cjs
@@ -70,6 +70,12 @@ printf '%s\n' '{"command":"observe","input":{"id":1,"value":{"required":["length
 Expected: `detail` contains `units`, authority is `NONE`. This checks a supplied list; it cannot validate measurements or certify a physical build. Confirm units and measurements independently before cutting material.
 
 For comparing declared costs, use ID 26 with `{"costs":[2,3]}` as the value; expected detail 5. For candidate comparison, ID 27 sorts supplied matching candidates by declared cost; it does not verify prices or choose a purchase. For multi-stage observations, existing recipe names are gaps, scope, evidence, quantifiers, recovery, coverage; see pinned source and contracts. Arbitrary semantic chaining is not established.
+
+## Newcomer test card (unexecuted)
+
+Start at [Open Workshop](../OPEN-WORKSHOP.md). A cut list requires length, material, and units. You have recorded length and material. Use the workshop to identify what is missing. Explain what you would still check before making the cut.
+
+Participant receipt: record the first link chosen, first wrong turn or blocker, elapsed time, help received, command and actual output if reached, and your own explanation. If setup stops you, record where. No participant result has been recorded here.
 
 ## Human return and practical evaluation
 

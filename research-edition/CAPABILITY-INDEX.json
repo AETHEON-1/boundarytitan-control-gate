@@ -198,7 +198,7 @@
       {
         "id": "FOUNDry-17",
         "instrument": 17,
-        "operation": "Undeclared assumptions",
+        "operation": "Required assumption labels missing from the supplied list",
         "input_keys": [
           "required",
           "supplied"
