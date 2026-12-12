@@ -1151,6 +1151,11 @@
       "sha256": "28352476bf95209ede145a657954c0a1a5ef7518446ec5de9ce2a465e9c0e669"
     },
     {
+      "path": "research/candidates/2026-12-12-last-effective-no/BT-LENO-002-PROVING-GROUND.md",
+      "size_bytes": 6205,
+      "sha256": "9b9dac16977f263eb866f8561e75b86837b47b1ed44419fcc196767cf3e48baf"
+    },
+    {
       "path": "research/candidates/2026-12-12-last-effective-no/MANIFEST-RECONCILIATION.md",
       "size_bytes": 1467,
       "sha256": "d733c3865ceae987dfbdccc87c983665e8e5e9874f7babe7e75608818577995d"
