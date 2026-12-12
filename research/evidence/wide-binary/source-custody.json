@@ -1,0 +1,22 @@
+{
+  "revision": "4333e9fbb437142ce14e01b9451719a79a0113e7",
+  "repository": "https://github.com/seratsaad/wb3d-gamma",
+  "method": "Connector base64 decoded to bytes; SHA-256 computed in JS; abc known-answer test matched. Independent digest verification pending; upstream files not vendored; historical publication revision unknown.",
+  "files": [
+    {
+      "path": "run_gamma_analysis.py",
+      "bytes": 20006,
+      "sha256": "c1835639ac694b9459b4f770a575bbd756844449f187e9761f59160a3696d157"
+    },
+    {
+      "path": "data/chae_2026_data.csv",
+      "bytes": 3382,
+      "sha256": "3e73289e61a6621bd176f859fba8dfa8339ada321c263bc44649731e0d29f7d4"
+    },
+    {
+      "path": "data/chae_2026_gaia.csv",
+      "bytes": 24704,
+      "sha256": "0ba1b9b42c89159c05e895d6c857ce7aacf6b2e4fb379241a6f3fc11ab467bd5"
+    }
+  ]
+}
