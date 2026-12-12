@@ -1146,6 +1146,11 @@
       "sha256": "28352476bf95209ede145a657954c0a1a5ef7518446ec5de9ce2a465e9c0e669"
     },
     {
+      "path": "research/candidates/2026-12-11-authority-arrow-infinite-order-v0.1.md",
+      "size_bytes": 9395,
+      "sha256": "88cebc2dd45f34a3d9a3b9fddf27503dd0f958689718e9fc762df56ea734f23e"
+    },
+    {
       "path": "research/candidates/NSA-NSANET-OUTAGE-BT-HC-004-EVIDENCE-MAP-2026-11-20.md",
       "size_bytes": 10808,
       "sha256": "d210398a2e804d0e0c72691242e0c6353e87e7bb080d9cd45443b0a0f335dfe4"
