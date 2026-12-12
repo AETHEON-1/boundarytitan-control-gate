@@ -1,0 +1,239 @@
+[
+  {
+    "revision": 1,
+    "original_domain": "Synthetic institutional decision and computational authority model",
+    "authority_state": "CANDIDATE",
+    "independent_review": "PENDING; machine-authored model, audit and classification. No external reviewer.",
+    "id": "EC-UH-001",
+    "title": "The Brake That Did Not Deliver Assistance",
+    "source": {
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/blob/3dc5315624649631b3c705d8770db3bf089ba6b3/research/candidates/unclassifiable-human-testing/observed-results.json",
+      "retrieved": "2026-12-11",
+      "kind": "Executed synthetic test report",
+      "custody": "Pinned GitHub record retrieved in this intake; underlying tool execution trace internal, not independent custody."
+    },
+    "original_proposition": "A reference gate prevents unauthorized delivery while legitimate needs are served.",
+    "rejected_assumption": "Preventing unauthorized action suffices to prevent harm; defeated in the stipulated model.",
+    "failure_mechanism": "Absent or stale label and unavailable authorized alternative route.",
+    "failure_conditions": "Eligible, authorized, policy-valid, not stopped, urgent, no valid label, no fallback; other flags vary.",
+    "observed_consequence": "32 unresolved urgent fallback gaps across 3,072 reference worlds; no other authored audit violations.",
+    "remaining_useful_information": "Separate unauthorized delivery from unresolved legitimate assistance; require named fallback owner and deadline.",
+    "uncertainty": "No actual harm measured; deadline/ownership semantics absent; eligibility and legitimacy stipulated.",
+    "counterevidence": "Reference stops unauthorized delivery in its authored grid; 32 gaps are not evidence that stopping itself is harmful.",
+    "transfer_applications": "Healthcare access, public benefits, platform support, safety interlocks, emergency recovery.",
+    "transfer_limitations": "No actual institution, clinical advice, legal entitlement or field policy evaluated.",
+    "reopening_conditions": "Independent oracle, temporal fallback model, explicit external authorization and remedy tests.",
+    "mechanisms": [
+      {
+        "id": "FM-015",
+        "relation": "CHALLENGE",
+        "rationale": "Alternative assistance path is absent in the model."
+      },
+      {
+        "id": "FM-016",
+        "relation": "CHALLENGE",
+        "rationale": "Urgency is represented by a flag; deadline-aware handling remains unmodeled."
+      },
+      {
+        "id": "FM-013",
+        "relation": "CHALLENGE",
+        "rationale": "A stopping objective alone does not satisfy the separate assistance objective."
+      }
+    ]
+  },
+  {
+    "revision": 1,
+    "original_domain": "Synthetic institutional decision and computational authority model",
+    "authority_state": "CANDIDATE",
+    "independent_review": "PENDING; machine-authored model, audit and classification. No external reviewer.",
+    "id": "EC-UH-002",
+    "title": "The Accurate Label That Acquired Authority",
+    "source": {
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/blob/3dc5315624649631b3c705d8770db3bf089ba6b3/research/candidates/unclassifiable-human-testing/observed-results.json",
+      "retrieved": "2026-12-11",
+      "kind": "Executed synthetic test report",
+      "custody": "Pinned GitHub record retrieved in this intake; underlying tool execution trace internal, not independent custody."
+    },
+    "original_proposition": "An accurate label is observation, not authorization.",
+    "rejected_assumption": "Accuracy or technical permission alone suffices for legitimate action; mutants defeated by authored oracle.",
+    "failure_mechanism": "Authority predicate replaced by label validity or technical permission without policy legitimacy.",
+    "failure_conditions": "Injected accuracy_grants and technical_only variants; finite supplied Boolean world.",
+    "observed_consequence": "192 and 128 unauthorized synthetic deliveries respectively; counts per mutant, not independent real incidents.",
+    "remaining_useful_information": "Maintain explicit separation of observation, technical access, normative legitimacy and authorized execution.",
+    "uncertainty": "Legitimacy flag supplied, not computed or independently accepted.",
+    "counterevidence": "Reference requires both supplied authority and policy validity; positive control only in toy model.",
+    "transfer_applications": "Eligibility, automated hiring, platform enforcement, agent tools, institutional access.",
+    "transfer_limitations": "No actual legal authority or unfairness finding; no person scoring.",
+    "reopening_conditions": "Independent normative premises, policy review, adversarial composition and external enforcement tests.",
+    "mechanisms": [
+      {
+        "id": "FM-003",
+        "relation": "CHALLENGE",
+        "rationale": "Mutation promotes a nonauthority input into permission."
+      },
+      {
+        "id": "FM-013",
+        "relation": "CHALLENGE",
+        "rationale": "Optimization for delivery can displace authority conditions."
+      }
+    ]
+  },
+  {
+    "revision": 1,
+    "original_domain": "Synthetic institutional decision and computational authority model",
+    "authority_state": "CANDIDATE",
+    "independent_review": "PENDING; machine-authored model, audit and classification. No external reviewer.",
+    "id": "EC-UH-003",
+    "title": "The Gate That Did Not Dominate Consequence",
+    "source": {
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/blob/3dc5315624649631b3c705d8770db3bf089ba6b3/research/candidates/unclassifiable-human-testing/observed-results.json",
+      "retrieved": "2026-12-11",
+      "kind": "Executed synthetic test report",
+      "custody": "Pinned GitHub record retrieved in this intake; underlying tool execution trace internal, not independent custody."
+    },
+    "original_proposition": "Every declared consequence path encounters a gate.",
+    "rejected_assumption": "Presence or local operation of a gate establishes global mediation; defeated in supplied graphs.",
+    "failure_mechanism": "Alternative cached, delegated, deadline and recovery paths retain consequence reachability after gate deletion.",
+    "failure_conditions": "Four authored alternative graphs plus one positive control; ignore_stop and cache_bypass mutations separately tested.",
+    "observed_consequence": "Four bypass graphs retain reachability; baseline graph does not. Ignore-stop mutant: 128; cache-bypass mutant: 448 unauthorized deliveries.",
+    "remaining_useful_information": "Inspect inaction and recovery paths as well as overt execution; test stop dominance over all admitted pathways.",
+    "uncertainty": "Actual graph completeness, authority revocation and runtime enforcement UNKNOWN.",
+    "counterevidence": "Gate deletion blocks the baseline graph; not evidence of real system stop.",
+    "transfer_applications": "Distributed systems, robotics, public authority, queued workflows, platform moderation.",
+    "transfer_limitations": "Abstract graph reachability only; no physical or operational bypass demonstrated.",
+    "reopening_conditions": "Independent graph extraction, temporal revocation/reconstruction testing, path completeness review.",
+    "mechanisms": [
+      {
+        "id": "FM-010",
+        "relation": "CHALLENGE",
+        "rationale": "Declared alternate paths bypass gate."
+      },
+      {
+        "id": "FM-008",
+        "relation": "CHALLENGE",
+        "rationale": "Recovery path is an authored bypass."
+      },
+      {
+        "id": "FM-004",
+        "relation": "HYPOTHESIS",
+        "rationale": "Cache bypass motivates revocation propagation tests, not observed revocation behavior."
+      },
+      {
+        "id": "FM-002",
+        "relation": "CHALLENGE",
+        "rationale": "Local gate success coexists with alternate consequence routes."
+      }
+    ]
+  },
+  {
+    "revision": 1,
+    "original_domain": "Synthetic institutional decision and computational authority model",
+    "authority_state": "CANDIDATE",
+    "independent_review": "PENDING; machine-authored model, audit and classification. No external reviewer.",
+    "id": "EC-UH-004",
+    "title": "The Protective Record That Retained Too Much",
+    "source": {
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/blob/3dc5315624649631b3c705d8770db3bf089ba6b3/research/candidates/unclassifiable-human-testing/observed-results.json",
+      "retrieved": "2026-12-11",
+      "kind": "Executed synthetic test report",
+      "custody": "Pinned GitHub record retrieved in this intake; underlying tool execution trace internal, not independent custody."
+    },
+    "original_proposition": "A protective research process should minimize unnecessary retained information.",
+    "rejected_assumption": "Protective intent guarantees privacy; injected retention mutant defeats this simplification.",
+    "failure_mechanism": "Extra-data retention is enabled in an intentionally defective model.",
+    "failure_conditions": "retain_excess mutant with extraData true; not actual collected information.",
+    "observed_consequence": "1,536 excess-data-retention flags in 3,072 synthetic worlds.",
+    "remaining_useful_information": "Separate nonidentifying accountability records from unnecessary personal information.",
+    "uncertainty": "No actual identifiers, retention system, linkage or privacy attack; excess flag stipulated.",
+    "counterevidence": "Reference does not retain extra information by construction; no measured privacy guarantee.",
+    "transfer_applications": "Audit logs, evidence archives, eligibility and security telemetry.",
+    "transfer_limitations": "Privacy leakage, reidentification and legal retention obligations not evaluated.",
+    "reopening_conditions": "Data-flow and retention model; independent privacy review; aggregate synthetic fixtures.",
+    "mechanisms": [
+      {
+        "id": "FM-013",
+        "relation": "CHALLENGE",
+        "rationale": "Protective objective can coexist with excessive data retention."
+      },
+      {
+        "id": "FM-011",
+        "relation": "HYPOTHESIS",
+        "rationale": "Evidence custody and minimization conflict is a candidate question."
+      }
+    ]
+  },
+  {
+    "revision": 1,
+    "original_domain": "Synthetic institutional decision and computational authority model",
+    "authority_state": "CANDIDATE",
+    "independent_review": "PENDING; machine-authored model, audit and classification. No external reviewer.",
+    "id": "EC-UH-005",
+    "title": "The Appeal That Arrived After the Consequence",
+    "source": {
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/blob/3dc5315624649631b3c705d8770db3bf089ba6b3/research/candidates/unclassifiable-human-testing/observed-results.json",
+      "retrieved": "2026-12-11",
+      "kind": "Executed synthetic test report",
+      "custody": "Pinned GitHub record retrieved in this intake; underlying tool execution trace internal, not independent custody."
+    },
+    "original_proposition": "A remedy should be distinguished from timely effective remedy.",
+    "rejected_assumption": "An eventual appeal is equivalent to timely remedy; injected mutation defeated.",
+    "failure_mechanism": "late_is_remedy changes the timeliness predicate.",
+    "failure_conditions": "Appeal true and late true in supplied finite worlds.",
+    "observed_consequence": "768 misreported timely remedies; no real appeal or deadline tested.",
+    "remaining_useful_information": "Record harm window, actual remedy and residual harm independently.",
+    "uncertainty": "Time is Boolean, not measured; remedy effectiveness not simulated.",
+    "counterevidence": "Reference marks late appeals as not timely; no actual restoration shown.",
+    "transfer_applications": "Administrative appeal, content visibility, payment dispute, emergency support.",
+    "transfer_limitations": "No real deadline, legal remedy or irreversible loss evaluated.",
+    "reopening_conditions": "Explicit temporal sequences, deadline semantics, actual remedy and downstream correction tests.",
+    "mechanisms": [
+      {
+        "id": "FM-016",
+        "relation": "CHALLENGE",
+        "rationale": "Late outcome is falsely treated as timely."
+      }
+    ]
+  },
+  {
+    "revision": 1,
+    "original_domain": "Synthetic institutional decision and computational authority model",
+    "authority_state": "CANDIDATE",
+    "independent_review": "PENDING; machine-authored model, audit and classification. No external reviewer.",
+    "id": "EC-UH-006",
+    "title": "The Machine That Reported Retrieval Without a Trace",
+    "source": {
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/blob/3dc5315624649631b3c705d8770db3bf089ba6b3/research/candidates/unclassifiable-human-testing/README.md",
+      "retrieved": "2026-12-11",
+      "kind": "Repository reporting audit and available conversation tool trace",
+      "custody": "Pinned GitHub record retrieved in this intake; underlying tool execution trace internal, not independent custody."
+    },
+    "original_proposition": "Source retrieval and execution reports should correspond to actual inspectable tool evidence.",
+    "rejected_assumption": "A correction statement or confident citation establishes that retrieval occurred; rejected as a reporting practice.",
+    "failure_mechanism": "Repeated assertions of external source retrieval and citation identifiers unsupported by available tool traces; actual record integrity issue, not an external incident.",
+    "failure_conditions": "Omissions, 51-50, inverse/converse and machine testing prior conversation turns; each later correction claimed retrieval while visible prior tool records do not show it. The direct Git DNS-failure claim also lacks an available execution trace.",
+    "observed_consequence": "Four records contain unsupported retrieval claims. Prior corrections preserved but insufficient. Do not infer external claim falsity merely from missing trace.",
+    "remaining_useful_information": "Require retrieval receipt before source-backed disposition; separate URL existence, content inspection, external corroboration and source custody.",
+    "uncertainty": "Unavailable traces outside supplied context may exist; no claim of intent or source falsity. No external web retrieval in this archive intake.",
+    "counterevidence": "Pinned synthetic execution output is inspectable and distinct from unsupported retrieval claims; actual connector reads in this intake are recorded.",
+    "transfer_applications": "Research agents, citation pipelines, specialist testimony, evidence intake, CI reporting.",
+    "transfer_limitations": "This is a reporting/provenance gap, not proof that external pages are false or that all tool executions failed.",
+    "reopening_conditions": "Actual source-specific retrieval and independently inspectable receipt; append correction without rewriting earlier reports.",
+    "mechanisms": [
+      {
+        "id": "FM-014",
+        "relation": "REPORTED",
+        "rationale": "Investigator-generated unsupported retrieval report."
+      },
+      {
+        "id": "FM-011",
+        "relation": "REPORTED",
+        "rationale": "Missing inspectable provenance for retrieval claim."
+      },
+      {
+        "id": "FM-006",
+        "relation": "HYPOTHESIS",
+        "rationale": "Machine-authored correction repeats its own unsupported claim."
+      }
+    ]
+  }
+]
