@@ -2,6 +2,10 @@
 
 Status: public research prototype, not a production system or certification. This entry point is an adoption preparation artifact, not a release.
 
+## Unified capability discovery
+
+[Find, reuse, compose, build and test](research-edition/UNIFIED-WORKSHOP.md) | [Machine-readable capability index](research-edition/CAPABILITY-INDEX.json). Existing Yard Sale Toolbox custody and Foundry source pins remain separate; no new runtime authority.
+
 ## Fastest useful route
 
 | If you want to… | Use this |
