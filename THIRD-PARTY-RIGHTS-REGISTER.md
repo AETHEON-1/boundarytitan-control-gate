@@ -127,3 +127,57 @@ Disposition: **YELLOW / SOURCE LICENSE EVIDENCE FOUND / DISTRIBUTION PACKAGE NOT
 This is not a finding of infringement, legal clearance, or permission for the BoundaryTitan project to redistribute the dependency outside the terms actually applicable to it.
 
 CAN ⊬ MAY.
+
+
+## Dependency and notice audit | bounded repository screen | 2026-12-13
+
+### Inventory facts
+
+The current root `package.json` has `"private": true`, declares seven direct development dependencies, and has no production `dependencies` field. It has no `publish` script. The inspected bounded-verification workflow installs dependencies with `npm ci` for typechecking and tests. The root package metadata therefore describes a private development/test project, not a declared runtime package distribution.
+
+The lockfile contains 287 package instances. A fresh parse of the checked-in lockfile produced:
+
+| Lockfile `license` metadata | Instances |
+|---|---:|
+| MIT | 231 |
+| ISC | 30 |
+| BSD-3-Clause | 14 |
+| Apache-2.0 | 6 |
+| CC-BY-4.0 | 1 |
+| BSD-2-Clause | 2 |
+| (MIT OR CC0-1.0) | 2 |
+| No `license` or `licenses` property | 1 |
+| **Total** | **287** |
+
+The only package instance without either field is `node_modules/exit` version `0.1.2`. Its upstream evidence and unresolved archive check are recorded under `BT-LIC-DEP-EXIT-001` above.
+
+### Notice surface inspected
+
+- Root `package.json`: private package; seven development dependencies; no production dependency declaration; no publish script.
+- `package-lock.json`: 287 dependency package instances, all marked development dependencies in the lockfile context; package-level metadata only.
+- `.gitignore`: excludes `node_modules/`.
+- `.github/workflows/verify.yml`: runs `npm ci`, typecheck, Jest and Python tests; no publish or package-upload step appears in this workflow.
+- Root `LICENSES/` directory: contains the project's Apache-2.0 and CC-BY-4.0 license texts. The directory listing did not show dependency-specific third-party notices or an SBOM.
+- Root inventory search did not surface a separate root `NOTICE`, `SBOM`, or dependency-attribution document. This is a bounded path/name inspection, not proof that no notice obligations exist in dependency packages or generated distributions.
+
+### What this audit establishes
+
+It establishes the lockfile metadata distribution, identifies the sole package record with no license field, confirms that the project manifest marks itself private and has no production dependencies, and identifies the checked CI workflow's use of development dependencies. It does not establish the complete contents of any installed dependency, the presence or absence of package-specific NOTICE files, the licenses of every file inside every package archive, compatibility across all package terms, or the contents of any future distribution artifact.
+
+No package tarballs were downloaded and unpacked in this pass. No dependency SBOM was generated. No notice bundle was constructed. No package archive was compared against its lockfile SRI value. Consequently, this is a metadata-and-distribution-surface screen, not a complete third-party license compliance audit.
+
+### Required remaining work
+
+1. Generate a reproducible SBOM from the exact lockfile and installed dependency tree at a pinned commit.
+2. Retrieve each exact package archive, verify its SRI digest against the lockfile, and preserve archive provenance.
+3. Inspect package-level license texts, copyright headers, NOTICE files, bundled assets, and any dual-license or exception terms.
+4. Compare actual package contents with declared lockfile metadata; investigate any absent, ambiguous, or conflicting declarations.
+5. Determine whether and how development dependencies are distributed, copied, bundled, or otherwise included in any intended release artifact.
+6. Produce a consolidated third-party notice inventory and have a human reviewer assess attribution and compatibility obligations for the intended distribution.
+7. Keep all dependencies and transitive dependencies outside the BoundaryTitan scoped grant unless a separate rights basis is established.
+
+Disposition: **YELLOW / LOCKFILE METADATA SCREEN COMPLETE / PACKAGE-CONTENT AND NOTICE AUDIT INCOMPLETE**.
+
+No dependency has been added to the BoundaryTitan grant. No incompatibility or infringement is asserted. No distribution is cleared by this screen.
+
+CAN ⊬ MAY.
