@@ -46,3 +46,18 @@ Existing route: #166 (formal methods and compositional security), coordinated th
 **Falsifier, NOT EXECUTED:** a formally specified admissible model in which bare capability, without any normative rule, authorization-bearing capability or collective-acceptance premise, entails permission under the same semantics would challenge the non-entailment claim. A model in which permission follows only after a valid constitutive rule or acceptance premise does not falsify CAN ⊬ MAY; it identifies the additional premise that must remain explicit.
 
 **State:** candidate attribution completion / comparison prepared / NOT TESTED / independent review PENDING / human disposition RESERVED. No novelty, priority, universality or doctrine admission claim.
+
+
+## Custody and disposition state | append-only correction | 2026-12-13
+
+custodyAuthorized: true
+mergeAuthorized: false
+executionAuthorized: false
+publicationOutsideRepoAuthorized: false
+specialistReview: PENDING
+humanDisposition: RESERVED
+specialistHandoff: PREPARED
+specialistSent: false
+specialistAcknowledged: false
+
+This custody state authorizes only the additive documentation already recorded on the existing draft branch. It does not admit doctrine, execute tests, contact or assign a specialist, change the draft state, merge, publish outside the repository, or deploy.

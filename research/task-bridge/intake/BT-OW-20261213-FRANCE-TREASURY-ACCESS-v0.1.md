@@ -50,3 +50,18 @@ The public statement establishes neither the completeness of the access inventor
 **Next evidence dependency:** an official technical advisory naming the affected application/version and vulnerability, plus an incident update or independently examinable access/containment record. No live probing, credentials or operational exercise.
 
 **State:** PREPARED / NOT TESTED / SPECIALIST REVIEW PENDING / HUMAN DISPOSITION RESERVED. No doctrine admission, certification, closure, deployment or publication.
+
+
+## Custody and disposition state | append-only correction | 2026-12-13
+
+custodyAuthorized: true
+mergeAuthorized: false
+executionAuthorized: false
+publicationOutsideRepoAuthorized: false
+specialistReview: PENDING
+humanDisposition: RESERVED
+specialistHandoff: PREPARED
+specialistSent: false
+specialistAcknowledged: false
+
+This custody state authorizes only the additive documentation already recorded on the existing draft branch. It does not admit doctrine, execute tests, contact or assign a specialist, change the draft state, merge, publish outside the repository, or deploy.

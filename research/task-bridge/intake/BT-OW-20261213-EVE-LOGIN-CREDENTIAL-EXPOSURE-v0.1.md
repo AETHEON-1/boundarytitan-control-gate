@@ -57,3 +57,18 @@ Credential rotation can prevent future use of that credential; it cannot retract
 **Next evidence dependency:** an operator technical update, regulator filing or independently examinable access/rotation records. No live probing, credential use or account action.
 
 **State:** PREPARED / NOT TESTED / SPECIALIST REVIEW PENDING / HUMAN DISPOSITION RESERVED. No doctrine admission, certification, closure, deployment or publication.
+
+
+## Custody and disposition state | append-only correction | 2026-12-13
+
+custodyAuthorized: true
+mergeAuthorized: false
+executionAuthorized: false
+publicationOutsideRepoAuthorized: false
+specialistReview: PENDING
+humanDisposition: RESERVED
+specialistHandoff: PREPARED
+specialistSent: false
+specialistAcknowledged: false
+
+This custody state authorizes only the additive documentation already recorded on the existing draft branch. It does not admit doctrine, execute tests, contact or assign a specialist, change the draft state, merge, publish outside the repository, or deploy.
