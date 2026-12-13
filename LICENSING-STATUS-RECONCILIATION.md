@@ -54,3 +54,34 @@ This branch prepares evidence and explanatory documentation only. LICENSE-SCOPE.
 No blanket licensing, official release, deployment, or independent legal certification is asserted.
 
 CAN ⊬ MAY.
+
+
+## Verification update | 2026-12-13
+
+The earlier INDETERMINATE content-hash attempt is preserved as an insufficient verification attempt. A subsequent independently validated SHA-256 implementation passed the standard `abc` test vector and recomputed all 50 third-batch source files from the current evidence branch:
+
+- SHA-256 matches: 50/50.
+- Current Git blob matches against `git_blob`: 50/50.
+- Historical commit changed-file records contain each path's recorded blob in at least one commit listed by that path: 50/50.
+- Content or blob mismatches: zero.
+
+PR #229 changed nine licensing/reference/manifest files; none of the 50 source paths appears in that PR's changed-file list. The 50 source paths were already present at the PR base. The PR is evidence of licensing-record integration, not evidence that it introduced those source files.
+
+The repository lockfile contains 287 dependency package instances with embedded license metadata: MIT 231, ISC 30, BSD-3-Clause 14, Apache-2.0 6, CC-BY-4.0 1, BSD-2-Clause 2, dual MIT/CC0 2, and one missing declaration (`exit@0.1.2`). These metadata values are not independent license-text or compatibility verification. Dependencies remain excluded from the grant.
+
+## Updated evidence state
+
+- Repository manifest: expected to be refreshed for the three amended evidence documents; CI re-run pending.
+- 50-path content integrity: GREEN, 50/50 SHA-256 matches.
+- Current Git blob identity: GREEN, 50/50 matches.
+- Historical blob-to-commit correspondence: GREEN, 50/50 matches.
+- PR #229 integration evidence: SUBSTANTIATED; exact owner-instruction scope remains for independent human review.
+- Dependency license metadata: YELLOW; one missing metadata declaration and no independent compatibility review.
+- Authorship, legal title, assignment and patent rights: YELLOW, not independently verified.
+- Third-party rights clearance: YELLOW, not performed.
+- Independent legal review: NOT PERFORMED.
+- Merge to main, public release, and deployment: HOLD.
+
+No controlling license scope, owner decision, standard license notice, or historical source record was changed by this reconciliation.
+
+CAN ⊬ MAY.
