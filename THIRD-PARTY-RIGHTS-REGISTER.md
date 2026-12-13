@@ -40,3 +40,38 @@ LICENSE-SCOPE.json excludes third-party material and quotations even inside list
 A blank register entry means unknown, not cleared. Absence of a detected marker is not proof of absence of third-party rights.
 
 CAN ⊬ MAY.
+
+
+## Evidence update | 2026-12-13
+
+### Dependency inventory observed in the repository lockfile
+
+Source: `package-lock.json`, lockfileVersion 3, Git blob `48c4f059ece8076b76447680c4179a1abcb62da9`. The lockfile contains 287 `node_modules` package instances. Its embedded license metadata declares:
+
+| Lockfile metadata value | Package instances |
+|---|---:|
+| MIT | 231 |
+| ISC | 30 |
+| BSD-3-Clause | 14 |
+| Apache-2.0 | 6 |
+| CC-BY-4.0 | 1 |
+| BSD-2-Clause | 2 |
+| (MIT OR CC0-1.0) | 2 |
+| Missing license metadata | 1 |
+| **Total** | **287** |
+
+The package with missing license metadata is `exit@0.1.2` (`node_modules/exit`). The root package record declares seven direct development dependencies: `@types/jest`, `@types/node`, `ajv`, `ajv-formats`, `jest`, `ts-jest`, and `typescript`; the root `dependencies` field is empty.
+
+**Disposition:** These are facts about metadata present in the repository lockfile, not independent verification of package license terms, source distribution contents, notice compliance, or compatibility. All dependencies and transitive dependencies remain outside the scoped grant. The missing metadata for `exit@0.1.2` is an open rights-review item, not evidence of infringement or permission.
+
+### Historical 50-path content verification
+
+The exact 50 software paths in the third batch were re-fetched from the evidence branch. A separately implemented SHA-256 routine passed the standard SHA-256 test vector for `abc`. Recomputed content digests matched all 50 recorded `sha256` values. All 50 current Git blob IDs also matched the recorded `git_blob` values.
+
+For each of the 50 paths, the recorded blob ID was found in the changed-file record of at least one commit listed in that path's `observed_path_commits`. This verifies recorded blob-to-history correspondence for the selected path records. It does not establish who legally authored the material or who owns the rights.
+
+The earlier verification attempt that was marked INDETERMINATE remains part of the review history. It is superseded for content-integrity findings by this validated re-run; no historical digest, blob identifier, path history, or licensing decision was rewritten.
+
+No newly identified third-party code, quotation, or conflicting notice is asserted by this re-run. The original marker scan's negative result remains bounded screening evidence only.
+
+CAN ⊬ MAY.
