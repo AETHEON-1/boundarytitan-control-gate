@@ -85,3 +85,31 @@ The repository lockfile contains 287 dependency package instances with embedded 
 No controlling license scope, owner decision, standard license notice, or historical source record was changed by this reconciliation.
 
 CAN ⊬ MAY.
+
+
+## Follow-up reconciliation | 2026-12-13
+
+The prior “one missing metadata declaration” finding is now more precisely bounded. The lockfile omits a normalized `license` property for `exit@0.1.2`, but the upstream `v0.1.2` tag contains legacy package metadata identifying MIT, a README statement identifying MIT, and a `LICENSE-MIT` file. The npm package page's structured License field displays `none`. The exact published tarball was not retrieved or inspected; archive contents and lockfile SRI remain unverified. See `BT-LIC-DEP-EXIT-001` in `THIRD-PARTY-RIGHTS-REGISTER.md`.
+
+A fresh lockfile parse reconfirmed 287 package instances and the prior metadata distribution: MIT 231, ISC 30, BSD-3-Clause 14, Apache-2.0 6, CC-BY-4.0 1, BSD-2-Clause 2, dual MIT/CC0 2, and one package record without a `license` or `licenses` property (`exit@0.1.2`). Root `package.json` is private, declares seven development dependencies, and has no production dependency field. The inspected verification workflow uses `npm ci` for tests and typechecking. This is a bounded metadata/distribution-surface screen, not verification of all package archive contents or notice obligations.
+
+### Evidence-only authorization chronology
+
+A separate `LICENSING-AUTHORIZATION-EVIDENCE-TIMELINE.md` now records the owner-direction entries, PR #229 head/base/merge metadata, integration timestamp, and unresolved questions. It is a chronology only. It does not normalize or amend an activation receipt, change the legal scope, or determine the sufficiency of the recorded instruction.
+
+The timeline preserves this distinction: PR #229 merged nine licensing/reference/manifest files; none of the 50 third-batch source paths appears in its changed-file list because the paths were already present at the PR base. The PR is evidence of licensing-record integration, not source-file introduction.
+
+### Current follow-up state
+
+- Independent 50-path challenge protocol: PREPARED; reviewer not identified or contacted.
+- 50-path content/hash/blob/history findings: prior internal result remains 50/50; external reproduction PENDING.
+- `exit@0.1.2`: upstream MIT source evidence FOUND; published archive and SRI NOT VERIFIED.
+- Dependency metadata inventory: REPRODUCED, 287 instances.
+- Dependency archive/notice/compatibility audit: INCOMPLETE; no complete SBOM or notice bundle produced.
+- Owner-direction and PR #229 chronology: DOCUMENTED; exact instruction-to-50-path scope remains for human/independent review.
+- Authorship, assignments, legal title, patent rights, and third-party clearance: NOT ESTABLISHED.
+- Independent legal review: NOT PERFORMED.
+- `LICENSE-SCOPE.json`, `LICENSE-DECISION.md`, `LICENSING.md`, license texts, and effective grant status: UNCHANGED by this follow-up.
+- Main merge, publication, release, and deployment: HOLD.
+
+CAN ⊬ MAY.
