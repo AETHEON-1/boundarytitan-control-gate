@@ -61,3 +61,15 @@ specialistSent: false
 specialistAcknowledged: false
 
 This custody state authorizes only the additive documentation already recorded on the existing draft branch. It does not admit doctrine, execute tests, contact or assign a specialist, change the draft state, merge, publish outside the repository, or deploy.
+
+
+## Execution receipt correction | append-only | 2026-12-13
+
+sourceTaskDefinitionId: 6ae2b9d15f8481919d0cdff95cf9f06a
+executionRunId: a40fdfdf-d70c-8331-aa1b-c9f4ee19e97b
+scheduledFor: 2026-12-13T14:28:29Z (2026-12-13 08:28:29 America/Chicago)
+startedAt: 2026-12-13T14:31:17.192238Z (2026-12-13 08:31:17.192238 America/Chicago)
+completedAt: null at readback
+recordedStatus: in_progress at readback
+
+This append-only correction supersedes the earlier null / NOT EXPOSED executionRunId statement. The source task definition ID and execution run ID are distinct. Completion, delivery and independent verification are not inferred from invocation.
