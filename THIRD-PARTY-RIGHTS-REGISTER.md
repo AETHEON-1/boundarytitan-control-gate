@@ -181,3 +181,14 @@ Disposition: **YELLOW / LOCKFILE METADATA SCREEN COMPLETE / PACKAGE-CONTENT AND 
 No dependency has been added to the BoundaryTitan grant. No incompatibility or infringement is asserted. No distribution is cleared by this screen.
 
 CAN ⊬ MAY.
+
+
+## Ancillary dependency security signal | 2026-12-13
+
+The final bounded-verification workflow run `49079877083` completed successfully on commit `8e6502be182399f8c612f584a3fd33d577508196`. Its `npm ci` log reported “19 moderate severity vulnerabilities” while auditing 287 packages. The same install log emitted a deprecation/security warning for `glob@7.2.3`.
+
+This is recorded as an ancillary dependency-security signal, not a licensing, infringement, or notice-compliance finding. The workflow log does not include the detailed advisory list; `npm audit` was not run separately in this pass. No dependency update, forced remediation, or package-lock change was made. Route the finding to the repository's security/dependency-maintenance lane for a separate advisory-level review.
+
+Disposition: **SECURITY SIGNAL OBSERVED / DETAILS NOT YET REPRODUCED / NO REMEDIATION AUTHORIZED OR PERFORMED**.
+
+CAN ⊬ MAY.
