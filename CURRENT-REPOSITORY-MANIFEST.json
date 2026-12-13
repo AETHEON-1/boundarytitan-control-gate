@@ -652,8 +652,8 @@
     },
     {
       "path": "INDEPENDENT-LICENSING-REVIEW-PACKET.md",
-      "size_bytes": 7584,
-      "sha256": "83b1d704543ddc41625e3ae6397a24b6342adf22fa5399a455732050d701495d"
+      "size_bytes": 14196,
+      "sha256": "40588ecaf352612f3ad1ac8fd07bca814380ca3420e184f893b0fc51cb4f2652"
     },
     {
       "path": "INQUISITION-ENGINE-WORKFLOW-v0.1.md",
@@ -701,9 +701,14 @@
       "sha256": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744"
     },
     {
+      "path": "LICENSING-AUTHORIZATION-EVIDENCE-TIMELINE.md",
+      "size_bytes": 7651,
+      "sha256": "890c6dbe024c7d178c0a6749644ea434d57c1594ffd79384596b97147756c608"
+    },
+    {
       "path": "LICENSING-STATUS-RECONCILIATION.md",
-      "size_bytes": 5798,
-      "sha256": "249fd0050a354d39d21869e88e11a7c264e66001e48c413dc6d8729907c8f23f"
+      "size_bytes": 8634,
+      "sha256": "29611161a22fec144fcd2fa6f0eebea8d94712fb174631c805363e9dc9bb6211"
     },
     {
       "path": "LICENSING.md",
@@ -1732,8 +1737,8 @@
     },
     {
       "path": "THIRD-PARTY-RIGHTS-REGISTER.md",
-      "size_bytes": 5215,
-      "sha256": "a26345c28112d0edeff88789f786dd1ffc1cb00e8cdd6d746b4a7df284f2c731"
+      "size_bytes": 12880,
+      "sha256": "89cc5231cba2e21a040dc2f135406753d860d3341468f6bb2da7e2a9cb2c45a0"
     },
     {
       "path": "trust-boundaries.mmd",
