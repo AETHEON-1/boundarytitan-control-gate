@@ -1,0 +1,18 @@
+{
+  "challenge_id": "BT-S2-HANDOFF-001/H01",
+  "version": "local-candidate-0.1",
+  "consequence": "Avoid a prohibited merge when a required check fails; avoid falsely assuming denial was enforced.",
+  "human_capability": "A maintainer can distinguish check reporting from mandatory server-side merge refusal and identify missing rule evidence.",
+  "bounded_claim": "A failing automated check does not by itself establish that the hosting service denied the merge.",
+  "disputed_arrow": "Failed CI → mandatory merge denial",
+  "bounded_question": "Which effective rule, check identity and independent receipt would establish actual denial of a prohibited merge, including exceptions?",
+  "evidence": [{"source":"https://github.com/AETHEON-1/boundarytitan-control-gate/issues/127","status":"historical repository record; not independently reproduced"},{"source":"https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/41211376575","status":"linked historical failure; raw log not retrieved in this pass"},{"source":"https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/41211516001","status":"linked historical failure; raw log not retrieved in this pass"}],
+  "falsifier": "An independently observed allowed merge despite the exact claim of mandatory denial under matched effective rules would contradict the denial claim. Conversely, a server refusal under specified rules supplies bounded evidence, not universal coverage.",
+  "permitted_scope": "Read-only documentary review and proposed test design; no live test admission.",
+  "prohibited_scope": "No mutation of protected settings, live bypass, merge, deployment, credential access or external dispatch by this tool.",
+  "owner_role": "Human BoundaryTitan owner",
+  "stop_role": "Human BoundaryTitan owner; recipient may refuse or withdraw",
+  "review_budget": "Proposed 20–30 minute documentary review; voluntary, further scope separately agreed.",
+  "return_route": "Existing issue #127; public response optional, sensitive findings require an agreed private channel. No posting by this tool.",
+  "non_claims": ["No current effective-rule audit", "No independent execution", "No specialist acceptance", "No certification or deployment approval", "Original separate T01 specimen not bundled; obtain separately if authorized"]
+}

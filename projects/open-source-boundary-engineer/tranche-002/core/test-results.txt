@@ -1,0 +1,56 @@
+test_O01_qualification_before_dispatch (test_engineer.TestRepair.test_O01_qualification_before_dispatch) ... ok
+test_O02_empty_payload (test_engineer.TestRepair.test_O02_empty_payload) ... ok
+test_O03_post_refusal_findings (test_engineer.TestRepair.test_O03_post_refusal_findings) ... ok
+test_O04_late_withdrawal (test_engineer.TestRepair.test_O04_late_withdrawal) ... ok
+test_O05_unrelated_cancel (test_engineer.TestRepair.test_O05_unrelated_cancel) ... ok
+test_O06_adverse_receipt (test_engineer.TestRepair.test_O06_adverse_receipt) ... ok
+test_O07_public_no_release (test_engineer.TestRepair.test_O07_public_no_release) ... ok
+test_O08_silence_visible (test_engineer.TestRepair.test_O08_silence_visible) ... ok
+test_O09_source_alias (test_engineer.TestRepair.test_O09_source_alias) ... ok
+test_O10_repeated_dispatch (test_engineer.TestRepair.test_O10_repeated_dispatch) ... ok
+test_O11_contradiction (test_engineer.TestRepair.test_O11_contradiction) ... ok
+test_O12_cross_attempt_packet_refusal (test_engineer.TestRepair.test_O12_cross_attempt_packet_refusal) ... ok
+test_O13_same_time_stop_first (test_engineer.TestRepair.test_O13_same_time_stop_first) ... ok
+test_O14_same_time_stop_second (test_engineer.TestRepair.test_O14_same_time_stop_second) ... ok
+test_O15_bad_packet (test_engineer.TestRepair.test_O15_bad_packet) ... ok
+test_O16_truncate_checkpoint (test_engineer.TestRepair.test_O16_truncate_checkpoint) ... ok
+test_O17_invalid_kind_rehash (test_engineer.TestRepair.test_O17_invalid_kind_rehash) ... ok
+test_O18_missing_vs_empty (test_engineer.TestRepair.test_O18_missing_vs_empty) ... ok
+test_ambiguous_cross_attempt_refusal (test_engineer.TestRepair.test_ambiguous_cross_attempt_refusal) ... ok
+test_attempt_only_refusal_not_global (test_engineer.TestRepair.test_attempt_only_refusal_not_global) ... ok
+test_cancel_bound (test_engineer.TestRepair.test_cancel_bound) ... ok
+test_checkpoint_suffix (test_engineer.TestRepair.test_checkpoint_suffix) ... ok
+test_concurrent_cooperating_writers (test_engineer.TestRepair.test_concurrent_cooperating_writers) ... ok
+test_duplicate_json (test_engineer.TestRepair.test_duplicate_json) ... ok
+test_no_checkpoint_not_custody (test_engineer.TestRepair.test_no_checkpoint_not_custody) ... ok
+test_positive_direct (test_engineer.TestRepair.test_positive_direct) ... ok
+test_positive_public (test_engineer.TestRepair.test_positive_public) ... ok
+test_positive_warm (test_engineer.TestRepair.test_positive_warm) ... ok
+test_public_withdrawal (test_engineer.TestRepair.test_public_withdrawal) ... ok
+test_receipt_after_valid_dispatch_withdrawal (test_engineer.TestRepair.test_receipt_after_valid_dispatch_withdrawal) ... ok
+test_same_time_prereq (test_engineer.TestRepair.test_same_time_prereq) ... ok
+test_tamper (test_engineer.TestRepair.test_tamper) ... ok
+test_wrong_version_retained (test_engineer.TestRepair.test_wrong_version_retained) ... ok
+test_P01_shared_public_release (test_pass003.TestPass003.test_P01_shared_public_release) ... ok
+test_P01_shared_release_withdrawal (test_pass003.TestPass003.test_P01_shared_release_withdrawal) ... ok
+test_P02_release_id_permutation (test_pass003.TestPass003.test_P02_release_id_permutation) ... ok
+test_P03_conflicting_receipt (test_pass003.TestPass003.test_P03_conflicting_receipt) ... ok
+test_P04_explicit_challenge_scope (test_pass003.TestPass003.test_P04_explicit_challenge_scope) ... ok
+test_P04_packet_scope_does_not_expand (test_pass003.TestPass003.test_P04_packet_scope_does_not_expand) ... ok
+test_P05_shared_source (test_pass003.TestPass003.test_P05_shared_source) ... ok
+test_P06_explicit_unrelated_stop (test_pass003.TestPass003.test_P06_explicit_unrelated_stop) ... ok
+test_P07_conflicting_window (test_pass003.TestPass003.test_P07_conflicting_window) ... ok
+test_P07_no_match_not_absence (test_pass003.TestPass003.test_P07_no_match_not_absence) ... ok
+test_P07_unscoped_silence (test_pass003.TestPass003.test_P07_unscoped_silence) ... ok
+test_P08_unbound_legacy (test_pass003.TestPass003.test_P08_unbound_legacy) ... ok
+test_P08_wrong_beneficiary (test_pass003.TestPass003.test_P08_wrong_beneficiary) ... ok
+test_P09_full_quarantine (test_pass003.TestPass003.test_P09_full_quarantine) ... ok
+test_P09_quarantine_invalid (test_pass003.TestPass003.test_P09_quarantine_invalid) ... ok
+test_P09_quarantine_size (test_pass003.TestPass003.test_P09_quarantine_size) ... ok
+test_P10_packet_refusal_control (test_pass003.TestPass003.test_P10_packet_refusal_control) ... ok
+test_P11_timestamp_overflow (test_pass003.TestPass003.test_P11_timestamp_overflow) ... ok
+
+----------------------------------------------------------------------
+Ran 51 tests in 0.787s
+
+OK

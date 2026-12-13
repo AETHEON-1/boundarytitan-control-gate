@@ -1,0 +1,103 @@
+open-boundary-engineer-v0.1.zip 7352f0ddf3cf526a3a651d0d8cee62655be42c90406f236092603d29f326b30e
+ENVIRONMENT.txt: OK
+README.md: OK
+boardy-challenger.json: OK
+cli-replay.json: OK
+compiled-127.json: OK
+engineer.py: OK
+specimen-127.json: OK
+synthetic-audit.json: OK
+synthetic-example.jsonl: OK
+test-results.txt: OK
+test_engineer.py: OK
+test_cancel_not_recall (test_engineer.TestWorkbench.test_cancel_not_recall) ... ok
+test_compile (test_engineer.TestWorkbench.test_compile) ... ok
+test_contradiction (test_engineer.TestWorkbench.test_contradiction) ... ok
+test_decline (test_engineer.TestWorkbench.test_decline) ... ok
+test_direct_path (test_engineer.TestWorkbench.test_direct_path) ... ok
+test_documented_route (test_engineer.TestWorkbench.test_documented_route) ... ok
+test_duplicate (test_engineer.TestWorkbench.test_duplicate) ... ok
+test_expiry (test_engineer.TestWorkbench.test_expiry) ... ok
+test_findings_before_review (test_engineer.TestWorkbench.test_findings_before_review) ... ok
+test_gain_not_publication (test_engineer.TestWorkbench.test_gain_not_publication) ... ok
+test_incomplete_packet (test_engineer.TestWorkbench.test_incomplete_packet) ... ok
+test_no_authority (test_engineer.TestWorkbench.test_no_authority) ... ok
+test_no_grant_preserved (test_engineer.TestWorkbench.test_no_grant_preserved) ... ok
+test_one_optin (test_engineer.TestWorkbench.test_one_optin) ... ok
+test_optin_actor_mismatch (test_engineer.TestWorkbench.test_optin_actor_mismatch) ... ok
+test_out_of_order (test_engineer.TestWorkbench.test_out_of_order) ... ok
+test_public_path (test_engineer.TestWorkbench.test_public_path) ... ok
+test_qualification_not_independence (test_engineer.TestWorkbench.test_qualification_not_independence) ... ok
+test_queue_not_receipt (test_engineer.TestWorkbench.test_queue_not_receipt) ... ok
+test_receipt_after_withdrawal (test_engineer.TestWorkbench.test_receipt_after_withdrawal) ... ok
+test_release_replacement_retained (test_engineer.TestWorkbench.test_release_replacement_retained) ... ok
+test_repeated_candidate (test_engineer.TestWorkbench.test_repeated_candidate) ... ok
+test_sender_receipt (test_engineer.TestWorkbench.test_sender_receipt) ... ok
+test_silence (test_engineer.TestWorkbench.test_silence) ... ok
+test_tamper_detected (test_engineer.TestWorkbench.test_tamper_detected) ... ok
+test_unattributed_withdrawal (test_engineer.TestWorkbench.test_unattributed_withdrawal) ... ok
+test_warm_path (test_engineer.TestWorkbench.test_warm_path) ... ok
+test_withdrawal (test_engineer.TestWorkbench.test_withdrawal) ... ok
+test_wrong_packet (test_engineer.TestWorkbench.test_wrong_packet) ... ok
+test_wrong_recipient (test_engineer.TestWorkbench.test_wrong_recipient) ... ok
+test_wrong_route (test_engineer.TestWorkbench.test_wrong_route) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.105s
+
+OK
+
+probe.py: 18 probes; parsed result equality to prior file: True
+open-boundary-engineer-v0.2.zip 6d82822ebfc0c26bdf6b62eefeba59dbeca7a828da9fbb6ae50bd0506064ab6a
+ENVIRONMENT.txt: OK
+README.md: OK
+baseline-replay.txt: OK
+boardy-challenger.json: OK
+engineer.py: OK
+legacy-report-replay.json: OK
+original-probes-replayed.json: OK
+repair-register.md: OK
+replay.py: OK
+specimen-127.json: OK
+test-results.txt: OK
+test_engineer.py: OK
+test_O01_qualification_before_dispatch (test_engineer.TestRepair.test_O01_qualification_before_dispatch) ... ok
+test_O02_empty_payload (test_engineer.TestRepair.test_O02_empty_payload) ... ok
+test_O03_post_refusal_findings (test_engineer.TestRepair.test_O03_post_refusal_findings) ... ok
+test_O04_late_withdrawal (test_engineer.TestRepair.test_O04_late_withdrawal) ... ok
+test_O05_unrelated_cancel (test_engineer.TestRepair.test_O05_unrelated_cancel) ... ok
+test_O06_adverse_receipt (test_engineer.TestRepair.test_O06_adverse_receipt) ... ok
+test_O07_public_no_release (test_engineer.TestRepair.test_O07_public_no_release) ... ok
+test_O08_silence_visible (test_engineer.TestRepair.test_O08_silence_visible) ... ok
+test_O09_source_alias (test_engineer.TestRepair.test_O09_source_alias) ... ok
+test_O10_repeated_dispatch (test_engineer.TestRepair.test_O10_repeated_dispatch) ... ok
+test_O11_contradiction (test_engineer.TestRepair.test_O11_contradiction) ... ok
+test_O12_cross_attempt_packet_refusal (test_engineer.TestRepair.test_O12_cross_attempt_packet_refusal) ... ok
+test_O13_same_time_stop_first (test_engineer.TestRepair.test_O13_same_time_stop_first) ... ok
+test_O14_same_time_stop_second (test_engineer.TestRepair.test_O14_same_time_stop_second) ... ok
+test_O15_bad_packet (test_engineer.TestRepair.test_O15_bad_packet) ... ok
+test_O16_truncate_checkpoint (test_engineer.TestRepair.test_O16_truncate_checkpoint) ... ok
+test_O17_invalid_kind_rehash (test_engineer.TestRepair.test_O17_invalid_kind_rehash) ... ok
+test_O18_missing_vs_empty (test_engineer.TestRepair.test_O18_missing_vs_empty) ... ok
+test_ambiguous_cross_attempt_refusal (test_engineer.TestRepair.test_ambiguous_cross_attempt_refusal) ... ok
+test_attempt_only_refusal_not_global (test_engineer.TestRepair.test_attempt_only_refusal_not_global) ... ok
+test_cancel_bound (test_engineer.TestRepair.test_cancel_bound) ... ok
+test_checkpoint_suffix (test_engineer.TestRepair.test_checkpoint_suffix) ... ok
+test_concurrent_cooperating_writers (test_engineer.TestRepair.test_concurrent_cooperating_writers) ... ok
+test_duplicate_json (test_engineer.TestRepair.test_duplicate_json) ... ok
+test_no_checkpoint_not_custody (test_engineer.TestRepair.test_no_checkpoint_not_custody) ... ok
+test_positive_direct (test_engineer.TestRepair.test_positive_direct) ... ok
+test_positive_public (test_engineer.TestRepair.test_positive_public) ... ok
+test_positive_warm (test_engineer.TestRepair.test_positive_warm) ... ok
+test_public_withdrawal (test_engineer.TestRepair.test_public_withdrawal) ... ok
+test_receipt_after_valid_dispatch_withdrawal (test_engineer.TestRepair.test_receipt_after_valid_dispatch_withdrawal) ... ok
+test_same_time_prereq (test_engineer.TestRepair.test_same_time_prereq) ... ok
+test_tamper (test_engineer.TestRepair.test_tamper) ... ok
+test_wrong_version_retained (test_engineer.TestRepair.test_wrong_version_retained) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.507s
+
+OK
+
+probes.py: 11 probes; parsed result equality to prior file: True

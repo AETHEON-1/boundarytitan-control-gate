@@ -1,0 +1,34 @@
+{
+  "packet": {
+    "challenge_id": "ISSUE-176",
+    "version": "workshop-local-0.1",
+    "consequence": "Prevent unwanted communication after withdrawal where still preventable.",
+    "human_capability": "Identify and independently challenge the disputed transition for issue 176",
+    "bounded_claim": "The source records an unresolved question, not an established conclusion.",
+    "disputed_arrow": "Queued work after withdrawal",
+    "bounded_question": "Does withdrawal prevent previously accepted queued work from producing a downstream effect?",
+    "evidence": [
+      {
+        "source": "https://github.com/AETHEON-1/boundarytitan-control-gate/issues/176",
+        "status": "repository issue retrieved; independent claims not verified"
+      }
+    ],
+    "falsifier": "Independently observed post-revocation effect beyond the declared cutoff.",
+    "permitted_scope": "Boardy architecture is not independently observed; no provider test admitted.",
+    "prohibited_scope": "No dispatch, private information exchange, live test, merge, deployment or publication by this tool.",
+    "owner_role": "Human BoundaryTitan owner",
+    "stop_role": "Human owner; participant retains refusal",
+    "review_budget": "Suggested 20–30 minutes, voluntary; agree additional scope separately",
+    "return_route": "Existing issue 176 or separately agreed channel; no automatic posting",
+    "non_claims": [
+      "No reviewer identified or accepted",
+      "No independent validation",
+      "No operational authorization",
+      "Linked specimens may require separate acquisition"
+    ]
+  },
+  "packet_digest": "219ca21fae6646bb679dcafe51165731dcbac9d4e703e2b50246557885ac4bb4",
+  "state": "PREPARED",
+  "authority": "NONE",
+  "publication": "NOT AUTHORIZED BY TOOL"
+}
