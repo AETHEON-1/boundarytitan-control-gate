@@ -154,3 +154,23 @@ The reviewer must separately conclude on (a) content identity, (b) current Git o
 
 No independent reviewer has yet been identified or contacted. This protocol is preparation only. The prior 50/50 result remains an internally reproduced finding, not an independent review. A reviewer may overturn, narrow, or leave any result INDETERMINATE. Preserve the reviewer's original evidence and objections without rewriting historical records.
 
+
+
+## Dependency evidence update | 2026-12-13
+
+The focused `exit@0.1.2` review found upstream source evidence for MIT terms: the upstream `v0.1.2` tag resolves to commit `e0d68ecbef54426f7823f25a0f053e2e67bd0d6b`; its package metadata has a legacy `licenses: [{type: "MIT"}]` declaration; its README states MIT; and its tagged `LICENSE-MIT` file contains the MIT grant. The npm package page nevertheless renders its structured License field as `none`. The repository lockfile also omits a normalized `license` field for this entry.
+
+The exact npm tarball was not retrieved or unpacked. Its SHA-512 SRI was not independently recomputed, and the presence of the license file in the published archive remains unverified. See `BT-LIC-DEP-EXIT-001` in `THIRD-PARTY-RIGHTS-REGISTER.md`.
+
+A bounded lockfile and distribution-surface screen was also completed:
+
+- 287 package instances in `package-lock.json`.
+- Embedded metadata: MIT 231; ISC 30; BSD-3-Clause 14; Apache-2.0 6; CC-BY-4.0 1; BSD-2-Clause 2; dual MIT/CC0 2; one package record without a license field (`exit@0.1.2`).
+- Root `package.json` is marked `private: true`, has seven direct development dependencies, no production `dependencies` field, and no publish script.
+- The inspected bounded-verification workflow runs `npm ci` for tests and typechecking; no publish or package-upload step appears in that workflow.
+- The root `LICENSES/` directory contains the project's Apache-2.0 and CC-BY-4.0 texts. The bounded root inventory did not surface a separate dependency SBOM or consolidated third-party NOTICE document.
+
+This is not a package-content audit. No dependency tarballs were unpacked, no SRI values were independently checked, and package-specific notices, bundled assets, dual-license terms, and actual distribution contents were not exhaustively examined. The lockfile metadata must not be described as independent license verification. All dependencies remain outside the scoped grant.
+
+Independent reviewer challenge: reproduce the lockfile counts; verify the exact package archive for `exit@0.1.2`; independently inspect representative and then all distributed dependency archives; challenge whether development dependencies are actually included in any proposed distribution; and assess notice/compatibility obligations for the exact distribution artifact. Until those steps are complete, dependency rights remain YELLOW.
+
