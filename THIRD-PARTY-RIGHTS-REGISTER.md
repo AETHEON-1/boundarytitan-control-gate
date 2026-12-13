@@ -75,3 +75,55 @@ The earlier verification attempt that was marked INDETERMINATE remains part of t
 No newly identified third-party code, quotation, or conflicting notice is asserted by this re-run. The original marker scan's negative result remains bounded screening evidence only.
 
 CAN ⊬ MAY.
+
+
+## Focused package investigation | exit@0.1.2 | 2026-12-13
+
+Register ID: BT-LIC-DEP-EXIT-001  
+Affected lockfile entry: `node_modules/exit`  
+Pinned version: `0.1.2`  
+Lockfile source: `package-lock.json`, lockfileVersion 3, blob `48c4f059ece8076b76447680c4179a1abcb62da9`.
+
+### Repository evidence
+
+The lockfile entry records:
+
+- Version: `0.1.2`.
+- Resolved archive: `https://registry.npmjs.org/exit/-/exit-0.1.2.tgz`.
+- Integrity declaration: `sha512-Zk/eNKV2zbjpKzrsQ+n1G6poVbErQxJ0LBOJXaKZ1EViLzH+hrLu9cdXI4zw9dBQJslwBEpbQ2P1oS7nDxs6jQ==`.
+- Development dependency: `true`.
+- A `license` field is absent from this lockfile package record.
+
+### Upstream source evidence
+
+The upstream repository is `cowboy/node-exit`. The version tag `v0.1.2` resolves to commit `e0d68ecbef54426f7823f25a0f053e2e67bd0d6b`, dated 2013-11-26. The tag's `package.json` contains the legacy `licenses` array identifying MIT and points to `LICENSE-MIT`. The tagged README states that the package is licensed under the MIT license. The tagged `LICENSE-MIT` file contains the MIT grant and the copyright line `Copyright (c) 2013 "Cowboy" Ben Alman`.
+
+The npm package page's rendered metadata reports its structured License field as `none`, while the package README displayed on that page states MIT. This is a metadata representation discrepancy, not evidence that the upstream source contains no license text. The tagged upstream package metadata and license file are affirmative source evidence for an MIT declaration.
+
+### Bounded finding
+
+The previous label “missing license metadata” is narrowed: the repository lockfile omits a normalized `license` property for this package. Upstream tag metadata, README text, and the tagged MIT license file identify an MIT license. The npm page's structured field still displays “none.”
+
+The npm tarball itself was not downloaded or unpacked in this review pass. Its lockfile SRI value was not independently recomputed, and the presence and exact bytes of `LICENSE-MIT` inside the published tarball have not been confirmed. The repository's dependency installation contents and final distribution bundle were not inspected. Do not mark this item cleared on the basis of upstream repository evidence alone.
+
+### Evidence references
+
+- npm package page, `exit@0.1.2`: https://www.npmjs.com/package/exit?activeTab=versions
+- Upstream tag metadata: https://github.com/cowboy/node-exit/commit/e0d68ecbef54426f7823f25a0f053e2e67bd0d6b
+- Tagged package metadata: https://github.com/cowboy/node-exit/blob/v0.1.2/package.json
+- Tagged README: https://github.com/cowboy/node-exit/blob/v0.1.2/README.md
+- Tagged license text: https://github.com/cowboy/node-exit/blob/v0.1.2/LICENSE-MIT
+
+### Required closure evidence
+
+1. Retrieve the exact npm tarball from the lockfile's resolved URL.
+2. Verify its SHA-512 digest against the lockfile SRI value.
+3. Inspect the archive file list and confirm whether the MIT license text and required copyright/permission notice are included.
+4. Compare the archive's `package.json`, README, and license files with the exact upstream tag.
+5. Preserve the archive, digest, retrieval date, and inspection output.
+6. Have a human reviewer determine the appropriate notice treatment for any distribution that includes this package.
+
+Disposition: **YELLOW / SOURCE LICENSE EVIDENCE FOUND / DISTRIBUTION PACKAGE NOT VERIFIED**.  
+This is not a finding of infringement, legal clearance, or permission for the BoundaryTitan project to redistribute the dependency outside the terms actually applicable to it.
+
+CAN ⊬ MAY.
