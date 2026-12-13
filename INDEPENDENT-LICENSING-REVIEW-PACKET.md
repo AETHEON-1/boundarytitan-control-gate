@@ -101,3 +101,56 @@ Automated scans and repository attribution are triage evidence only. They cannot
 No license is granted, expanded, narrowed, revoked, certified, or published by this packet.
 
 CAN ⊬ MAY.
+
+
+## Independent technical challenge protocol | 2026-12-13
+
+This protocol is intended for a reviewer operating in a separate, clean environment. The reviewer should not rely on the prior verification output or reuse its SHA-256 implementation.
+
+### Fixed review inputs
+
+- Repository: `AETHEON-1/boundarytitan-control-gate`.
+- Evidence branch at protocol preparation: `licensing/evidence-reconciliation-2026-12-13`.
+- Reviewed commit before this packet amendment: `83323006a2d9b56d7c96f17c8792c4b0bfa013f9`.
+- Scope source: the exact third-batch 50-path records and associated `observed_path_commits` in `LICENSE-SCOPE.json`.
+- Expected cardinality: 50 distinct source paths.
+
+The reviewer must record the exact commit actually checked out. If the branch advances, use the commit recorded in this packet amendment's Git history and preserve the prior snapshot as a separate review input.
+
+### Independent reproduction
+
+1. Clone the repository into a new directory and check out the exact reviewed commit. Confirm the working tree is clean.
+2. Extract the exact 50 third-batch paths from `LICENSE-SCOPE.json`. Confirm 50 entries, 50 unique paths, no path substitutions, and no missing files.
+3. Recompute each file's SHA-256 with a standard implementation independent of the original custom implementation (for example, `sha256sum`, OpenSSL, or Python's standard-library `hashlib.sha256`). Compare the resulting digest byte-for-byte with the corresponding manifest value.
+4. Independently calculate each current Git blob ID using Git's object hashing (for example, `git hash-object -- <path>`). Compare it with the corresponding `git_blob` value in the manifest.
+5. For each path, inspect every commit listed in that record's `observed_path_commits`. Use the commit tree, not only a path-history display, to establish whether the exact path resolves to the recorded blob at that commit. A changed-file summary alone is insufficient if it does not expose the resulting blob identity.
+6. Inspect relevant parent commits and rename/copy history where needed. Report ambiguous mappings, path reuse, deleted/recreated files, or commits that do not contain the expected blob.
+7. Repeat selected hashes with a second independent implementation or operating environment. Preserve command output, tool versions, repository URL, commit SHA, date, and environment details.
+
+### Required reviewer output
+
+For each of the 50 paths, record:
+
+- Exact path and manifest record identifier or location.
+- Expected and observed SHA-256.
+- Expected and observed Git blob ID.
+- Historical commit(s) examined and the exact tree entry/blob observed.
+- Tool and version, command or method, environment, and timestamp.
+- PASS, FAIL, or INDETERMINATE, with explanation.
+- Any discrepancy, reproduction limitation, or competing interpretation.
+
+The reviewer must separately conclude on (a) content identity, (b) current Git object identity, and (c) historical path-to-commit correspondence. Do not collapse these into a single “verified” result.
+
+### Independent challenge questions
+
+- Is the 50-path set extracted from the controlling manifest without omission or accidental inclusion of earlier batches?
+- Does the custom SHA-256 implementation's prior test vector and reported output agree with a standard independent implementation?
+- Are the inputs the exact repository bytes, with no newline conversion, text decoding, or checkout-filter transformation?
+- Does each historical commit's tree actually contain the expected blob at the expected path?
+- Could a path have been renamed, deleted, recreated, or copied in a way that makes the current mapping misleading?
+- Does any evidence support a conclusion stronger than file identity and Git history? If so, identify the independent legal or authorship evidence rather than relying on commit attribution.
+
+### Challenge disposition
+
+No independent reviewer has yet been identified or contacted. This protocol is preparation only. The prior 50/50 result remains an internally reproduced finding, not an independent review. A reviewer may overturn, narrow, or leave any result INDETERMINATE. Preserve the reviewer's original evidence and objections without rewriting historical records.
+
