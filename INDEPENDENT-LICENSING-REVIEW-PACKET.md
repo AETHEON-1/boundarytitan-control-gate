@@ -31,23 +31,64 @@ PR [#229](https://github.com/AETHEON-1/boundarytitan-control-gate/pull/229) merg
 
 This is substantial evidence of the required main integration. The manifest does not yet carry a normalized activation receipt. An independent reviewer should verify that the exact 50-path set in the manifest matches the PR head and that the owner's prior instruction covered this batch. Do not treat the PR merge as proof of legal title.
 
+## Independent content and history reconciliation | 2026-12-13
+
+The 50-path third-batch content check has now been independently re-run against the evidence branch:
+
+- SHA-256 implementation validation: standard `abc` test vector passed.
+- Recorded SHA-256 values recomputed from retrieved UTF-8 file content: 50/50 match.
+- Recorded Git blob IDs compared with current branch file blobs: 50/50 match.
+- Recorded Git blob IDs located in the changed-file records of at least one commit listed for each path in `observed_path_commits`: 50/50 match.
+- Content-hash mismatches: zero.
+- Current-blob mismatches: zero.
+- Historical-commit blob mismatches: zero.
+
+PR #229 changed nine licensing/reference/manifest files. None of the 50 source paths appears in its changed-file list. This is consistent with the recorded base revision already containing the 50 historical paths: PR #229 integrated the licensing and reference records, rather than introducing those source files. Do not describe the PR diff as the source of the 50 files.
+
+The prior verification attempt was reported INDETERMINATE and remains preserved as a failed/insufficient attempt. This validated re-run supersedes it only for the content-integrity question. No recorded historical evidence was silently changed.
+
+These checks verify identity and recorded Git history. They do not prove legal authorship, ownership, assignments, work-for-hire status, patent rights, or authority to license.
+
 ## Priority review questions
 
 1. Does the recorded owner instruction, together with the owner-account merge of PR #229, satisfy the stated authorization condition for the exact 50-path batch?
 2. Does the exact 50-path set match the v0.4.0 manifest and PR head revision?
 3. Do the active arrays, candidate arrays, activation fields, decision record, and public notice agree after the activation receipt is normalized?
-4. Are the recorded hashes and blob IDs tied to the exact reviewed revisions?
+4. Confirm the 50/50 SHA-256, current blob, and historical-commit blob reconciliations from an independent environment; challenge the implementation, retrieved encoding, and path-to-commit mapping.
 5. Do commit histories and available agreements support the asserted grantor's rights?
 6. Were contractors, collaborators, prior employers, or other contributors involved?
-7. Are any code, text, schemas, diagrams, examples, standards, quotations, or dependencies third-party material?
+7. Are any code, text, schemas, diagrams, examples, standards, quotations, or dependencies third-party material? The lockfile records 287 package instances, including one package with missing license metadata (`exit@0.1.2`); verify package terms and notices independently.
 8. Are notices and license compatibility obligations satisfied?
 9. Are branding, patent, model, dataset, and evidence exclusions accurate and sufficiently clear?
+
+## Falsifiers and challenge criteria
+
+The reviewer should treat the following as concrete falsifiers or reopening triggers:
+
+- Any one of the 50 recomputed SHA-256 values differs from the value recorded in `LICENSE-SCOPE.json`.
+- Any current Git blob differs from its recorded `git_blob`, or the recorded blob cannot be located in a commit listed for that path.
+- A path-to-commit mapping is ambiguous, incomplete, or contradicted by the parent/tree history.
+- The owner instruction does not cover this exact 50-path batch, or the PR #229 integration evidence is not sufficient under the repository's stated activation condition.
+- A contributor, contractor, employer, collaborator, prior assignment, or third-party source has a plausible rights claim.
+- A package's actual license, notices, or distribution terms conflict with the lockfile metadata or the proposed distribution.
+- A source file contains copied/adapted material, a retained notice, an external schema, or a dependency artifact not covered by the scope.
+- A patent, trademark, model, dataset, or branding restriction is omitted or misstated.
+
+For each falsifier, preserve the exact source, revision, hash, reviewer method, uncertainty, and disposition. Do not repair historical records to make a discrepancy disappear.
 
 ## Review method and limits
 
 Recompute file hashes from the exact reviewed commit. Inspect full content, path history, relevant parent commits, contributor records, dependency metadata, and notices. Compare every public statement with the resulting evidence. Record independent reviewer identity or declared anonymity, qualifications relevant to the review, conflicts, scope, method, limitations, and conclusion.
 
 Automated scans and repository attribution are triage evidence only. They cannot establish legal title, detect all unattributed copying, or clear patent rights. No independent legal review is represented as completed.
+
+## Reviewer record
+
+- Independent reviewer identity or declared anonymity: NOT YET PROVIDED.
+- Relevant qualifications and review scope: NOT YET PROVIDED.
+- Conflicts or prior involvement: NOT YET PROVIDED.
+- Review date and method: PENDING.
+- Independent conclusion: PENDING.
 
 ## Gate
 
