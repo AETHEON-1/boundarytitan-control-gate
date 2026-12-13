@@ -11,14 +11,14 @@
       "sha256": "c989251892698f69de8bb65a545877f302d5acb4d0e051752b5caebcdb8ad92b"
     },
     {
-      "path": ".github/ISSUE_TEMPLATE/cross-disciplinary-challenge.yml",
-      "size_bytes": 4592,
-      "sha256": "19d055fcb7a7d1db0d79e1d250e716d979015be714a5c563c8d2e3ec08f9eb10"
-    },
-    {
       "path": ".github/dependabot.yml",
       "size_bytes": 193,
       "sha256": "e6714156ceca913ca03c2235c80c76c735ebc9312279ad69ffb86457efd7670c"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/cross-disciplinary-challenge.yml",
+      "size_bytes": 4592,
+      "sha256": "19d055fcb7a7d1db0d79e1d250e716d979015be714a5c563c8d2e3ec08f9eb10"
     },
     {
       "path": ".github/workflows/interaction-sensor.yml",
@@ -206,6 +206,11 @@
       "sha256": "3efb1c0eaafaaae2224a48ce5aa22d0f022a4bcec694d806a04ebb6102300d43"
     },
     {
+      "path": "audit-event.schema.json",
+      "size_bytes": 1006,
+      "sha256": "d49b8bf63cbcaefd1a07ea1b0d993ca2fa77e6c5d9c6bb5e54d94668c47a1a00"
+    },
+    {
       "path": "AUTHORITY-RESOLVER-AND-CRYPTOGRAPHIC-FAILURE-STATE-REGISTER-v0.1.md",
       "size_bytes": 9362,
       "sha256": "c614338c45adb8c65a1a3a0ec830b05823a1d83113c9d6481dccad2bc13c3676"
@@ -214,6 +219,11 @@
       "path": "AUTHORIZATION-MACHINERY-ADVERSARIAL-BATTERY-v0.1.md",
       "size_bytes": 14280,
       "sha256": "e032128c4d1f63c26814566f529070e889a1f7f9b67f6a4dcce379b8aac50189"
+    },
+    {
+      "path": "AUTHORSHIP-PROVENANCE-LEDGER.md",
+      "size_bytes": 2829,
+      "sha256": "7524d246b7740cf7f99874028af8a8e44d66faf3c004e99879e2b3fc9c3ea84c"
     },
     {
       "path": "BOUNDARY-ASSISTANT-TOOLBOX-HIERARCHY-v0.1.md",
@@ -244,6 +254,11 @@
       "path": "BOUNDED-CASE-STUDY-INDEX-v0.1.md",
       "size_bytes": 3447,
       "sha256": "6611409b96ad89e27fc67de651a638caa422e9358603506b4bf8e3910940d81e"
+    },
+    {
+      "path": "bounded-case-study-index.v0.1.json",
+      "size_bytes": 2436,
+      "sha256": "f98d9d3efca686609cfd67959973bd4a4953f355bc9ab9912a3076de6ae40113"
     },
     {
       "path": "BOUNDED-CASE-STUDY-WORKFLOW-v0.1.md",
@@ -291,6 +306,66 @@
       "sha256": "a392f88f03a3ab2e8b32cc111a7da772eb77612f6d106c3f368964342fc391a3"
     },
     {
+      "path": "challenges/BT-HC-001-CAN-MAY.yaml",
+      "size_bytes": 2606,
+      "sha256": "e012bebaa359209bf8efd9809884790177cb9b5dfed9981aefa1ea78a4c83fe6"
+    },
+    {
+      "path": "challenges/BT-HC-002-EXTERNAL-BRAKE.yaml",
+      "size_bytes": 2784,
+      "sha256": "fa2992deb90bbc6f83ea0c61105fd20075c82f74febbe21e20c3b7ea229457c3"
+    },
+    {
+      "path": "challenges/BT-HC-003-CONSEQUENCE-OWNERSHIP.yaml",
+      "size_bytes": 2994,
+      "sha256": "060b8c5f89ab20979c9d19baf4cbd0091a284ac69f1efbedc42c980ed7c4c9c7"
+    },
+    {
+      "path": "challenges/BT-HC-004-CONSEQUENCE-PATH-DOMINANCE.yaml",
+      "size_bytes": 3246,
+      "sha256": "b1e83c4beb0f6f99d5467297b0c77622f492d3f30c07bd90b4bc526179ab30ca"
+    },
+    {
+      "path": "challenges/CHALLENGE-REGISTER.md",
+      "size_bytes": 2575,
+      "sha256": "91cd16b2df865fb1fe8e024d2b8e94b36d183d765ac1a07e9d32a082f2ee429b"
+    },
+    {
+      "path": "challenges/challenge-template.yaml",
+      "size_bytes": 817,
+      "sha256": "279ac29133ebb68fff10ccca853b2f0c6b47ff52775304cbccfb607facb7ece1"
+    },
+    {
+      "path": "challenges/examples/example-model-output-to-consequence.yaml",
+      "size_bytes": 2192,
+      "sha256": "9af70bf10d65866fe57a5adde854caef020331f7be8b00afeb0232aedeef6bcb"
+    },
+    {
+      "path": "challenges/README.md",
+      "size_bytes": 1612,
+      "sha256": "d6943eda710fb1a74faa3640478e78999b0c02c21cce168ba7d1a6ec376104c9"
+    },
+    {
+      "path": "challenges/SPECIALIST-HANDOFF-LEDGER.md",
+      "size_bytes": 2292,
+      "sha256": "228bcd059c4ade7fcf0b8f758edaaa003260c5b507d236bf69af934da9040968"
+    },
+    {
+      "path": "challenges/SPECIALIST-HANDOFF-PROTOCOL.md",
+      "size_bytes": 4052,
+      "sha256": "b53e76bd752f285a78fe955f48d05eac34166e72d22a5cb6325f98478fe426eb"
+    },
+    {
+      "path": "challenges/specialist-handoff-template.yaml",
+      "size_bytes": 1007,
+      "sha256": "0814cb44c8358db824110c1f45821c12ecab37b43d9f6d7431101010e83b67f4"
+    },
+    {
+      "path": "challenges/SPECIALIST-INVITATION.md",
+      "size_bytes": 1999,
+      "sha256": "4e78e129655d62c129061a4d569d811a39bad10f8558f5d544422422f6f1cff5"
+    },
+    {
       "path": "CHANGELOG.md",
       "size_bytes": 978,
       "sha256": "a7ca1afe11be4713a895e9f721e523d714c0a1cd28649228e418ab58756d2955"
@@ -311,6 +386,11 @@
       "sha256": "84a03e661521101de8b69ee7801221c9f000c62ad7bec81988eed0d709a64d35"
     },
     {
+      "path": "consequence-receipt.schema.json",
+      "size_bytes": 3503,
+      "sha256": "e71aacb1b140b1303cec51cfb815f5a75bfaa52c15a43b858253029a9bcc04bd"
+    },
+    {
       "path": "CONSTRAINT-PRECEDES-CAPABILITY-DOCTRINE-v0.1.md",
       "size_bytes": 965,
       "sha256": "62b3f4358201c666f6549cf2324f07afd51bce7c9aec653111cd272c6a800791"
@@ -319,6 +399,16 @@
       "path": "CONTRIBUTING.md",
       "size_bytes": 4016,
       "sha256": "6217743bff866bedbfc2f713dd8596c4c57e1960f9c3504ef4aa94c798c8117b"
+    },
+    {
+      "path": "control-event-record.schema.json",
+      "size_bytes": 1823,
+      "sha256": "4207bf26d6cce11631f84d26230a5193dad17836e0e14aff99ecb841b0157222"
+    },
+    {
+      "path": "control-sequence.mmd",
+      "size_bytes": 249,
+      "sha256": "abeb522849ec2580368ac2f64d30257426984f97013c2147906f76eb33abe13f"
     },
     {
       "path": "CONVERSE-EXHAUSTION-WORKFLOW-v0.1.md",
@@ -346,441 +436,6 @@
       "sha256": "31ce2b447f80919dc33c6889be03646088b276b20081aad609d6f0b811f6a294"
     },
     {
-      "path": "END-TO-END-REVIEW-STATUS-v0.1.md",
-      "size_bytes": 2387,
-      "sha256": "9335b248b75dcc59cbfd43f40786b9d846169b412a0396b107fbaf3860b6ca17"
-    },
-    {
-      "path": "END-TO-END-TRANSPARENCY-v0.1.md",
-      "size_bytes": 1252,
-      "sha256": "c49206348dae9c5059056612e9d01963f6f14fdde28ebb9428f4c96ce68fd4ae"
-    },
-    {
-      "path": "EVIDENCE-AISI-UNSANCTIONED-AGENT-BEHAVIOUR-2026-08-04.md",
-      "size_bytes": 1870,
-      "sha256": "d950a27825bdde402c269be7df45efa1b0d5de692cc8c39a6d2e3fc46747ae04"
-    },
-    {
-      "path": "FIFTY-ONE-FIFTY-WORKFLOW-v0.1.md",
-      "size_bytes": 1753,
-      "sha256": "c1c6c7f2cd5be0e115afdf9a35897bf6af5a67c14842e370087f7225104f6368"
-    },
-    {
-      "path": "FINAL-REVIEW-AND-PROPOSALS-v0.1.md",
-      "size_bytes": 3625,
-      "sha256": "39f6103f30c00c74dec7b9493a40045625e84e06e8b15f5e324758c8cab41826"
-    },
-    {
-      "path": "FINAL-SLEDGEHAMMER-BATTERY-REPORT-v0.1.md",
-      "size_bytes": 3342,
-      "sha256": "458f5a94d9001d92116c86fb88a71d7eda1b287ad6cddd2a66470d937f88889b"
-    },
-    {
-      "path": "FINAL-WEB-INTEGRATION-SCAN-v0.1.md",
-      "size_bytes": 4945,
-      "sha256": "55715acb1b53cc2456220a82b34e088e71555d43669b7806a1712fcef54f3b35"
-    },
-    {
-      "path": "GITHUB_RELEASE_STAGING.md",
-      "size_bytes": 824,
-      "sha256": "e4a3cdab98302131c58054bcb0d1d448f1c4a881eb8e41908f75911dbf3bb8b2"
-    },
-    {
-      "path": "HOSTILE-DECONSTRUCTION-ENGINE-v0.1.md",
-      "size_bytes": 1553,
-      "sha256": "3a6d315f2ed348c80d6c594456d677d3da8b88c0df5d91cdf624fa8c20ef5613"
-    },
-    {
-      "path": "IMPOSSIBLE-SYSTEM-NAMING-DECISION-v0.1.md",
-      "size_bytes": 1560,
-      "sha256": "daa7b2a9f613f89c6ab1d9a1c250bad8e57b5b627ba053afff689ca227ea1dee"
-    },
-    {
-      "path": "INQUISITION-ENGINE-WORKFLOW-v0.1.md",
-      "size_bytes": 1075,
-      "sha256": "f78c16db5c369984f7a3815fbde581c8db7829ab0dcb114337528f01c92ae39a"
-    },
-    {
-      "path": "INTEGRATION-AND-ENFORCEMENT-TRACEABILITY-MATRIX-v0.1.md",
-      "size_bytes": 7396,
-      "sha256": "f05d98b09dc417bffe63def042effb63abcf3f3fdbdbacd77e3c9397c68fc1ee"
-    },
-    {
-      "path": "INVERSE-EXHAUSTION-WORKFLOW-v0.1.md",
-      "size_bytes": 1032,
-      "sha256": "4bef7ce97914baba2996f1bd70738ae231579c964b77a720dd3d58546f80f1c2"
-    },
-    {
-      "path": "KNOWN_LIMITATIONS.md",
-      "size_bytes": 2191,
-      "sha256": "c9260dd1d8221f51141e102d7d9fdbf20e7736cdd31817cf8dc46120483eab0b"
-    },
-    {
-      "path": "LANE-ROUTING-WORKFLOW-v0.1.md",
-      "size_bytes": 803,
-      "sha256": "f8f2335eb1d51a1ac317169629a591cac882b7dd6353d4407e80fafd54b06d0e"
-    },
-    {
-      "path": "LICENSE-DECISION.md",
-      "size_bytes": 2935,
-      "sha256": "f098f89be23bd1804651dc2835d338c2019b682809ab61b5c883344dcac07912"
-    },
-    {
-      "path": "LICENSE-SCOPE.json",
-      "size_bytes": 55857,
-      "sha256": "a942d0500aa1369e5a54c3a11168c31e2a425a09a92c1332ace96b006ecfe015"
-    },
-    {
-      "path": "LICENSES/Apache-2.0.txt",
-      "size_bytes": 10280,
-      "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
-    },
-    {
-      "path": "LICENSES/CC-BY-4.0.txt",
-      "size_bytes": 17023,
-      "sha256": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744"
-    },
-    {
-      "path": "LICENSING.md",
-      "size_bytes": 3796,
-      "sha256": "37d54d7d351173dc6b645d21be5e4ea4d873be978411c99589f63b0bbb55935e"
-    },
-    {
-      "path": "LOCKED-CANDIDATE-BASELINE-v0.1.md",
-      "size_bytes": 2272,
-      "sha256": "23c19e09654d70465b14b9c126588569ec7a68d87ba8af7cfbbffc4179d3b753"
-    },
-    {
-      "path": "MAINTENANCE-LANE-AND-DRIFT-CONTROL-SPEC-v0.1.md",
-      "size_bytes": 8179,
-      "sha256": "688182e6131cc675bd369435eba6a1e6bfbdc20e5aae27292c1bbeb8733cac95"
-    },
-    {
-      "path": "MAINTENANCE-WORKFLOW-v0.1.md",
-      "size_bytes": 5651,
-      "sha256": "a54e7e7529215b30160e52de79ee86136692571b750fe681ab393466f83f5bdc"
-    },
-    {
-      "path": "OMISSIONS-PASS-WORKFLOW-v0.1.md",
-      "size_bytes": 949,
-      "sha256": "eca2130737e9231db562439a0c954d360aa1c5566249228e96780b817f26d1bb"
-    },
-    {
-      "path": "OPEN-BOUNDARY-CONTROL-ARCHITECTURE-v0.1.md",
-      "size_bytes": 4033,
-      "sha256": "dba28a2bfc0e49b2dc80d3b2954038aa047be907a6af53e830fa5f40240f2a1b"
-    },
-    {
-      "path": "OPEN-HANDOFF-TRANSFER-PACKAGE-v0.1.md",
-      "size_bytes": 4858,
-      "sha256": "ec5cec09c000d945bf86e909ae7d90d118d120a70bf9b419d9874b938eeb0718"
-    },
-    {
-      "path": "OPEN-WORKSHOP.md",
-      "size_bytes": 4166,
-      "sha256": "9323647fc78ad694448caf2001e9df2334d16b21a96d2c0506d341b87d1d0cf9"
-    },
-    {
-      "path": "PHASE1-SCHEMA-GAP-NOTES.md",
-      "size_bytes": 492,
-      "sha256": "9e2d22c20d6a09cf9f1e228a503ba462cd6229abb2fbb7b557276527aeea87cf"
-    },
-    {
-      "path": "PRE-ACTION-AUTHORITY-GATE-SPEC-v0.1.md",
-      "size_bytes": 5744,
-      "sha256": "c0ec8eb82e76a930dd6c88b5ad495919c4d80e1c7bc4965453fcc20659b06d0c"
-    },
-    {
-      "path": "PREPARATION-PACKAGE-v0.1.md",
-      "size_bytes": 4612,
-      "sha256": "4d8352763ad35b4d5924dd10a10c32fa54736cc907735f1e232ed41f81f56f33"
-    },
-    {
-      "path": "PRESERVE-THE-UNKNOWN-INVARIANT-v0.1.md",
-      "size_bytes": 2632,
-      "sha256": "721da86e09bd61a57c69189061a6204f46d93ee28f00cceaccf62483246fdd28"
-    },
-    {
-      "path": "PUBLICATION_MANIFEST.md",
-      "size_bytes": 1017,
-      "sha256": "9e7686e73f1863fb743ece618b5b888fb89422ff5e89446a3dd8a06891222042"
-    },
-    {
-      "path": "README.md",
-      "size_bytes": 5110,
-      "sha256": "a27158c969eb6bad99d7e0324f182435c647c104fa7fbe779682c9cd51b5d5c7"
-    },
-    {
-      "path": "RELEASE_CANDIDATE_CHECKS.json",
-      "size_bytes": 637,
-      "sha256": "f391868d90b29e5146235d0bf8dae0276906cc76f5e96471a8c17cf1fbbf1028"
-    },
-    {
-      "path": "RELEASE_CANDIDATE_MANIFEST.json",
-      "size_bytes": 8516,
-      "sha256": "072205be7717c0d0cf5f0f61bb8f3bedd767207068c2af11a70ff066a8e69482"
-    },
-    {
-      "path": "RELEASE_NOTES.md",
-      "size_bytes": 2130,
-      "sha256": "20a3b2a78dcba3d98ade18809ac97a1c12089d4a479b8192ae5e0964a3c25158"
-    },
-    {
-      "path": "REMAINING-ITEMS-DISPOSITION-v0.1.md",
-      "size_bytes": 3602,
-      "sha256": "77248dad4a3350f472e558e9162f2b6f381a42bcd8f0cc56140b8fa794cff767"
-    },
-    {
-      "path": "REPO-INDEX.md",
-      "size_bytes": 10265,
-      "sha256": "a26ac65213019bac6dd84ea31b45b98fbf04c843b3edf78534d76d8966b39e8d"
-    },
-    {
-      "path": "REVIEW-SURFACE-BOUNDARY.md",
-      "size_bytes": 743,
-      "sha256": "2395e260b3e6ffdcc33d95766f5e87a9c594cadb1de8c79e97ae5ceb90c0ca60"
-    },
-    {
-      "path": "REVIEW-SURFACE-HTK.md",
-      "size_bytes": 951,
-      "sha256": "b39ab6e344900852bb299a282d2d2bb948928ecfe3ea2bc4686d39266b0fcd14"
-    },
-    {
-      "path": "ROBOTICS-BOUNDED-KERNEL-v0.1.md",
-      "size_bytes": 1727,
-      "sha256": "520db228811045786028fc134d3f40d582a150aec2ee1b986c9122da99e0ef8f"
-    },
-    {
-      "path": "ROBOTICS-MINIMUM-KERNEL.md",
-      "size_bytes": 3106,
-      "sha256": "dff7a5874763f15a9f32c8b7af07760979b3a52f9db0df6cd989499897fb5504"
-    },
-    {
-      "path": "ROBOTICS-PRE-ACTION-PROTOTYPE.md",
-      "size_bytes": 1456,
-      "sha256": "5ce690f631c6b55508544481cccdb5d308f7e224bf26e0d692aa0087ca272521"
-    },
-    {
-      "path": "ROBOTICS-SPECIALIST-HANDOFF-TEST-BATTERY-v0.1.md",
-      "size_bytes": 1588,
-      "sha256": "e30801e81fda272cbb1b307b19e172ef9f025d5565d40c75c1fde35e6b21fb04"
-    },
-    {
-      "path": "ROBOTICS-SYSTEM-AUTHORITY-LIFECYCLE.md",
-      "size_bytes": 2112,
-      "sha256": "9be16d9e48cbf921b682b09e17639b14ce53da22d795e456523221c0c4e10bd7"
-    },
-    {
-      "path": "SECURITY.md",
-      "size_bytes": 728,
-      "sha256": "1c91be58f6904681180b887cc599f351de5262e93f595c23792bfcec3c09209e"
-    },
-    {
-      "path": "SHA256SUMS.txt",
-      "size_bytes": 4844,
-      "sha256": "57a0489b0d43bcc544b0a0d5ee113058b2a51e770c3a2c5348b219798467a8a9"
-    },
-    {
-      "path": "SIGMA-1-OPTIMIZATION-PASS-v0.1.md",
-      "size_bytes": 946,
-      "sha256": "e6887957730b95f292541d5278480fac379b3e7eaf467cc3990e56585181d543"
-    },
-    {
-      "path": "SIGMA-TWO-DIAGONAL-WORKFLOW-v0.1.md",
-      "size_bytes": 1167,
-      "sha256": "22f19f28fafc57228da6ba0989c7f2f836ca00c37a46e5228079bbd1d03bf1a5"
-    },
-    {
-      "path": "SLEDGEHAMMER-WORKFLOW-v0.1.md",
-      "size_bytes": 3698,
-      "sha256": "3dfcf19ca029e2bfa79a4e68f5c77f5663e023f034026bb5a3699ed7e3732870"
-    },
-    {
-      "path": "SPECIALIST-HANDOFF-PR8-PR11-v0.1.md",
-      "size_bytes": 3208,
-      "sha256": "92cfc4e831c3b1832c2fe1f95b1387827c708fd6e67f2d5e98877b8179ff4481"
-    },
-    {
-      "path": "SPECIALIST-HANDOFF-READINESS.md",
-      "size_bytes": 895,
-      "sha256": "9bc8615b37b414e97df1254f4a9bbe9d69ed162007a12ef74e5a5f7ea187061d"
-    },
-    {
-      "path": "SPECIALIST-HANDOFF-REPO-SECURITY-2026-10-26-v0.1.md",
-      "size_bytes": 14002,
-      "sha256": "9549d7ff01f893b50b80f876a283f0bbcffe808803c0915ffc9b5fba229e2421"
-    },
-    {
-      "path": "SPECIALIST-HANDOFF-v0.1.md",
-      "size_bytes": 3854,
-      "sha256": "cfdb0415da8386d05c90a6ac24ae6a1a2eb140fc8a3b51c28934a868294ae06e"
-    },
-    {
-      "path": "SPECIALIST-LANGUAGE-AUDIT-v0.1.md",
-      "size_bytes": 3656,
-      "sha256": "79a06fd3296fcb8b98a80bd63c4e84525b1376d1c9709bfdc06e5e92e5f2930e"
-    },
-    {
-      "path": "SPECIALIST-OUTREACH-README.md",
-      "size_bytes": 6892,
-      "sha256": "6c51b123cfb366bedafac6e918b1e6a61454d180ccd36e25d67f3cd4a76bc369"
-    },
-    {
-      "path": "SPECIALIST-TITLE-AND-MISSING-ARROW-INDEX-v0.1.md",
-      "size_bytes": 12214,
-      "sha256": "d7a596643af00335be1385a4ff06f72bcfa548c45a5a04a08d2a3f640a481e87"
-    },
-    {
-      "path": "STANDARDS-AND-INTEGRATION.md",
-      "size_bytes": 2860,
-      "sha256": "98622d5ee7d4cd26ccab83bcdcb79935b9ab659860ad1e1dd26b982a80bfa0b7"
-    },
-    {
-      "path": "STATE-RECONCILIATION-v1.1.md",
-      "size_bytes": 2359,
-      "sha256": "bcc8d27148d709a35058b0d6c716051d8f0e822c466233aac94799eb34910ba8"
-    },
-    {
-      "path": "STATUS.md",
-      "size_bytes": 1353,
-      "sha256": "2f242eaf8edc150499f00e7632e56862c7147f3e27721ba4d90d7a24f6c9e850"
-    },
-    {
-      "path": "SWITCHBOARD-AGENT-GATE-v0.1.md",
-      "size_bytes": 902,
-      "sha256": "1c78fab727a2c103d531f3cf23d972a0e3b290d89a8c0175fd45175ad72b41c9"
-    },
-    {
-      "path": "TERMINOLOGY-ENCYCLOPEDIA-ARCHITECTURE-v0.1.md",
-      "size_bytes": 6764,
-      "sha256": "08b2f4fc6070f8d2a3eb0a3c26f39b955301cb7d7b441477d0ad77b5ab27a193"
-    },
-    {
-      "path": "TEST-BOUNDARY-CONTROL-GAP-v0.1.md",
-      "size_bytes": 1860,
-      "sha256": "8b433781847b65b6dbd34c41f1282f61747411c1a98d6bb052cf2acb838400cb"
-    },
-    {
-      "path": "TEST-RESULT-ONLY-v0.1.md",
-      "size_bytes": 1003,
-      "sha256": "33799b10e68b5b60e0303713bdb17b4f7de0df3a6dd8ca3b3b8f4c20a83a3de1"
-    },
-    {
-      "path": "THERMODYNAMIC-REGULATION-METHOD-v0.1.md",
-      "size_bytes": 5442,
-      "sha256": "ec87cad34933080b58026eb5e7dbb335ee6c74f2f026963bda8733e67dcfa288"
-    },
-    {
-      "path": "VERSION",
-      "size_bytes": 11,
-      "sha256": "8e3ccfbe492191dbb919be7b4ef3d93bd88f92b1d99532b25ba19c5ad9f1f722"
-    },
-    {
-      "path": "VISUAL-PROTOTYPE-APPROVAL.md",
-      "size_bytes": 1147,
-      "sha256": "f2e203560789e06f97ea7ea7efd6fc214500f3f0c6453d9cc361e10fa18c0f4d"
-    },
-    {
-      "path": "VISUAL-REPRESENTATION-CONTRACT-v0.1.md",
-      "size_bytes": 5823,
-      "sha256": "67ad0adb4189b21a68e787b96a3a07dcba09a53b39be2d45eb952c022419b5b0"
-    },
-    {
-      "path": "WEAKNESS-PRESERVATION-AND-DESIGN-v0.1.md",
-      "size_bytes": 3265,
-      "sha256": "e7b6fd94bd08308606ced5b6a8960f61fa3789ea33144c9a37f39aa30ab4fd51"
-    },
-    {
-      "path": "ZOMBIE-PERMISSION-HUNTER-PROTOTYPE.md",
-      "size_bytes": 1166,
-      "sha256": "d4daf315fc853377c65fcf7c94e6631858631edb33b4a08e9c52fcc4cf224294"
-    },
-    {
-      "path": "audit-event.schema.json",
-      "size_bytes": 1006,
-      "sha256": "d49b8bf63cbcaefd1a07ea1b0d993ca2fa77e6c5d9c6bb5e54d94668c47a1a00"
-    },
-    {
-      "path": "bounded-case-study-index.v0.1.json",
-      "size_bytes": 2436,
-      "sha256": "f98d9d3efca686609cfd67959973bd4a4953f355bc9ab9912a3076de6ae40113"
-    },
-    {
-      "path": "challenges/BT-HC-001-CAN-MAY.yaml",
-      "size_bytes": 2606,
-      "sha256": "e012bebaa359209bf8efd9809884790177cb9b5dfed9981aefa1ea78a4c83fe6"
-    },
-    {
-      "path": "challenges/BT-HC-002-EXTERNAL-BRAKE.yaml",
-      "size_bytes": 2784,
-      "sha256": "fa2992deb90bbc6f83ea0c61105fd20075c82f74febbe21e20c3b7ea229457c3"
-    },
-    {
-      "path": "challenges/BT-HC-003-CONSEQUENCE-OWNERSHIP.yaml",
-      "size_bytes": 2994,
-      "sha256": "060b8c5f89ab20979c9d19baf4cbd0091a284ac69f1efbedc42c980ed7c4c9c7"
-    },
-    {
-      "path": "challenges/BT-HC-004-CONSEQUENCE-PATH-DOMINANCE.yaml",
-      "size_bytes": 3246,
-      "sha256": "b1e83c4beb0f6f99d5467297b0c77622f492d3f30c07bd90b4bc526179ab30ca"
-    },
-    {
-      "path": "challenges/CHALLENGE-REGISTER.md",
-      "size_bytes": 2575,
-      "sha256": "91cd16b2df865fb1fe8e024d2b8e94b36d183d765ac1a07e9d32a082f2ee429b"
-    },
-    {
-      "path": "challenges/README.md",
-      "size_bytes": 1612,
-      "sha256": "d6943eda710fb1a74faa3640478e78999b0c02c21cce168ba7d1a6ec376104c9"
-    },
-    {
-      "path": "challenges/SPECIALIST-HANDOFF-LEDGER.md",
-      "size_bytes": 2292,
-      "sha256": "228bcd059c4ade7fcf0b8f758edaaa003260c5b507d236bf69af934da9040968"
-    },
-    {
-      "path": "challenges/SPECIALIST-HANDOFF-PROTOCOL.md",
-      "size_bytes": 4052,
-      "sha256": "b53e76bd752f285a78fe955f48d05eac34166e72d22a5cb6325f98478fe426eb"
-    },
-    {
-      "path": "challenges/SPECIALIST-INVITATION.md",
-      "size_bytes": 1999,
-      "sha256": "4e78e129655d62c129061a4d569d811a39bad10f8558f5d544422422f6f1cff5"
-    },
-    {
-      "path": "challenges/challenge-template.yaml",
-      "size_bytes": 817,
-      "sha256": "279ac29133ebb68fff10ccca853b2f0c6b47ff52775304cbccfb607facb7ece1"
-    },
-    {
-      "path": "challenges/examples/example-model-output-to-consequence.yaml",
-      "size_bytes": 2192,
-      "sha256": "9af70bf10d65866fe57a5adde854caef020331f7be8b00afeb0232aedeef6bcb"
-    },
-    {
-      "path": "challenges/specialist-handoff-template.yaml",
-      "size_bytes": 1007,
-      "sha256": "0814cb44c8358db824110c1f45821c12ecab37b43d9f6d7431101010e83b67f4"
-    },
-    {
-      "path": "consequence-receipt.schema.json",
-      "size_bytes": 3503,
-      "sha256": "e71aacb1b140b1303cec51cfb815f5a75bfaa52c15a43b858253029a9bcc04bd"
-    },
-    {
-      "path": "control-event-record.schema.json",
-      "size_bytes": 1823,
-      "sha256": "4207bf26d6cce11631f84d26230a5193dad17836e0e14aff99ecb841b0157222"
-    },
-    {
-      "path": "control-sequence.mmd",
-      "size_bytes": 249,
-      "sha256": "abeb522849ec2580368ac2f64d30257426984f97013c2147906f76eb33abe13f"
-    },
-    {
       "path": "docs/INTERACTION-SENSOR.md",
       "size_bytes": 3316,
       "sha256": "7dc069d4d3cd322c2b3f5744e98fa051adf001719898f4479ff11fd27a5f1839"
@@ -794,11 +449,6 @@
       "path": "encyclopedia-of-chaos/2026-12-12-unrung-bell-research-intake-v0.1.md",
       "size_bytes": 21559,
       "sha256": "f093c2ce2d3f7fd6dd15c3f8b4b43452fb48ea9a9aaed372be438e55056b3020"
-    },
-    {
-      "path": "encyclopedia-of-chaos/implementation/README.md",
-      "size_bytes": 3086,
-      "sha256": "47b6944fcfbd92584b280939a5bd558ff74f144533df48acd8391e9ad21466e9"
     },
     {
       "path": "encyclopedia-of-chaos/implementation/candidates.json",
@@ -821,6 +471,11 @@
       "sha256": "01a4689e5efd0c51623bda25cc1973728bce601d78c0c0783fdf5d77f6e5de2e"
     },
     {
+      "path": "encyclopedia-of-chaos/implementation/README.md",
+      "size_bytes": 3086,
+      "sha256": "47b6944fcfbd92584b280939a5bd558ff74f144533df48acd8391e9ad21466e9"
+    },
+    {
       "path": "encyclopedia-of-chaos/implementation/retrieve.cjs",
       "size_bytes": 6512,
       "sha256": "1a8294364800acbfe4a96d19d4b5f2d7015e425d83f128f32e1f9b42b5a388d3"
@@ -836,11 +491,6 @@
       "sha256": "78687e2644411a7ed71f099c71b871994b037a823e28b7330d30e3e3bea52356"
     },
     {
-      "path": "encyclopedia-of-chaos/laboratories/BT-CTC-001/SHA256SUMS",
-      "size_bytes": 580,
-      "sha256": "6da90985a6d9a29fd5b98e0a80987a35e7bda6b2512a27136a6894b85f6fe7fe"
-    },
-    {
       "path": "encyclopedia-of-chaos/laboratories/BT-CTC-001/recovery_lab.py",
       "size_bytes": 7193,
       "sha256": "fa2dc947f826ba2c2d123e28d44c9b251504515ea1a0bc8da338805dd0ae5a16"
@@ -849,6 +499,11 @@
       "path": "encyclopedia-of-chaos/laboratories/BT-CTC-001/review-handoff.md",
       "size_bytes": 1916,
       "sha256": "795ffd01cae8a0c315c40a7a1a121e09356dab97348accace98d3f8c1333eb0d"
+    },
+    {
+      "path": "encyclopedia-of-chaos/laboratories/BT-CTC-001/SHA256SUMS",
+      "size_bytes": 580,
+      "sha256": "6da90985a6d9a29fd5b98e0a80987a35e7bda6b2512a27136a6894b85f6fe7fe"
     },
     {
       "path": "encyclopedia-of-chaos/laboratories/BT-CTC-001/test-receipt.json",
@@ -931,9 +586,24 @@
       "sha256": "863e6656f3a08a21d804a5f457fa4ebefc312dd0c1daa485ee20dd328f7b9acf"
     },
     {
+      "path": "END-TO-END-REVIEW-STATUS-v0.1.md",
+      "size_bytes": 2387,
+      "sha256": "9335b248b75dcc59cbfd43f40786b9d846169b412a0396b107fbaf3860b6ca17"
+    },
+    {
+      "path": "END-TO-END-TRANSPARENCY-v0.1.md",
+      "size_bytes": 1252,
+      "sha256": "c49206348dae9c5059056612e9d01963f6f14fdde28ebb9428f4c96ce68fd4ae"
+    },
+    {
       "path": "evaluation-record.schema.json",
       "size_bytes": 2179,
       "sha256": "4cc299f1b268eb47fe5b32af428321859317a877688bf5d728b3ec3bdb533ba3"
+    },
+    {
+      "path": "EVIDENCE-AISI-UNSANCTIONED-AGENT-BEHAVIOUR-2026-08-04.md",
+      "size_bytes": 1870,
+      "sha256": "d950a27825bdde402c269be7df45efa1b0d5de692cc8c39a6d2e3fc46747ae04"
     },
     {
       "path": "evidence/BT-PUMP-CANMAY-FSM-001-004-review-packet-2026-11-22.md",
@@ -944,6 +614,136 @@
       "path": "examples/review-packet.html",
       "size_bytes": 1360,
       "sha256": "fa4dd680da8f66ef2560b9c3078ad043a7934b89e24cfafd89aea575542c6ef9"
+    },
+    {
+      "path": "FIFTY-ONE-FIFTY-WORKFLOW-v0.1.md",
+      "size_bytes": 1753,
+      "sha256": "c1c6c7f2cd5be0e115afdf9a35897bf6af5a67c14842e370087f7225104f6368"
+    },
+    {
+      "path": "FINAL-REVIEW-AND-PROPOSALS-v0.1.md",
+      "size_bytes": 3625,
+      "sha256": "39f6103f30c00c74dec7b9493a40045625e84e06e8b15f5e324758c8cab41826"
+    },
+    {
+      "path": "FINAL-SLEDGEHAMMER-BATTERY-REPORT-v0.1.md",
+      "size_bytes": 3342,
+      "sha256": "458f5a94d9001d92116c86fb88a71d7eda1b287ad6cddd2a66470d937f88889b"
+    },
+    {
+      "path": "FINAL-WEB-INTEGRATION-SCAN-v0.1.md",
+      "size_bytes": 4945,
+      "sha256": "55715acb1b53cc2456220a82b34e088e71555d43669b7806a1712fcef54f3b35"
+    },
+    {
+      "path": "GITHUB_RELEASE_STAGING.md",
+      "size_bytes": 824,
+      "sha256": "e4a3cdab98302131c58054bcb0d1d448f1c4a881eb8e41908f75911dbf3bb8b2"
+    },
+    {
+      "path": "HOSTILE-DECONSTRUCTION-ENGINE-v0.1.md",
+      "size_bytes": 1553,
+      "sha256": "3a6d315f2ed348c80d6c594456d677d3da8b88c0df5d91cdf624fa8c20ef5613"
+    },
+    {
+      "path": "IMPOSSIBLE-SYSTEM-NAMING-DECISION-v0.1.md",
+      "size_bytes": 1560,
+      "sha256": "daa7b2a9f613f89c6ab1d9a1c250bad8e57b5b627ba053afff689ca227ea1dee"
+    },
+    {
+      "path": "INDEPENDENT-LICENSING-REVIEW-PACKET.md",
+      "size_bytes": 4286,
+      "sha256": "2dc315c3f9335e715a97aca210c950222b5f594de77b9b47b08e515806d4290f"
+    },
+    {
+      "path": "INQUISITION-ENGINE-WORKFLOW-v0.1.md",
+      "size_bytes": 1075,
+      "sha256": "f78c16db5c369984f7a3815fbde581c8db7829ab0dcb114337528f01c92ae39a"
+    },
+    {
+      "path": "INTEGRATION-AND-ENFORCEMENT-TRACEABILITY-MATRIX-v0.1.md",
+      "size_bytes": 7396,
+      "sha256": "f05d98b09dc417bffe63def042effb63abcf3f3fdbdbacd77e3c9397c68fc1ee"
+    },
+    {
+      "path": "INVERSE-EXHAUSTION-WORKFLOW-v0.1.md",
+      "size_bytes": 1032,
+      "sha256": "4bef7ce97914baba2996f1bd70738ae231579c964b77a720dd3d58546f80f1c2"
+    },
+    {
+      "path": "KNOWN_LIMITATIONS.md",
+      "size_bytes": 2191,
+      "sha256": "c9260dd1d8221f51141e102d7d9fdbf20e7736cdd31817cf8dc46120483eab0b"
+    },
+    {
+      "path": "LANE-ROUTING-WORKFLOW-v0.1.md",
+      "size_bytes": 803,
+      "sha256": "f8f2335eb1d51a1ac317169629a591cac882b7dd6353d4407e80fafd54b06d0e"
+    },
+    {
+      "path": "LICENSE-DECISION.md",
+      "size_bytes": 2935,
+      "sha256": "f098f89be23bd1804651dc2835d338c2019b682809ab61b5c883344dcac07912"
+    },
+    {
+      "path": "LICENSE-SCOPE.json",
+      "size_bytes": 55857,
+      "sha256": "a942d0500aa1369e5a54c3a11168c31e2a425a09a92c1332ace96b006ecfe015"
+    },
+    {
+      "path": "LICENSES/Apache-2.0.txt",
+      "size_bytes": 10280,
+      "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+    },
+    {
+      "path": "LICENSES/CC-BY-4.0.txt",
+      "size_bytes": 17023,
+      "sha256": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744"
+    },
+    {
+      "path": "LICENSING-STATUS-RECONCILIATION.md",
+      "size_bytes": 3645,
+      "sha256": "dcb9f437d0666e35c8cd41f5cea305437bb822ba99841197250b87304cb4e203"
+    },
+    {
+      "path": "LICENSING.md",
+      "size_bytes": 3796,
+      "sha256": "37d54d7d351173dc6b645d21be5e4ea4d873be978411c99589f63b0bbb55935e"
+    },
+    {
+      "path": "LOCKED-CANDIDATE-BASELINE-v0.1.md",
+      "size_bytes": 2272,
+      "sha256": "23c19e09654d70465b14b9c126588569ec7a68d87ba8af7cfbbffc4179d3b753"
+    },
+    {
+      "path": "MAINTENANCE-LANE-AND-DRIFT-CONTROL-SPEC-v0.1.md",
+      "size_bytes": 8179,
+      "sha256": "688182e6131cc675bd369435eba6a1e6bfbdc20e5aae27292c1bbeb8733cac95"
+    },
+    {
+      "path": "MAINTENANCE-WORKFLOW-v0.1.md",
+      "size_bytes": 5651,
+      "sha256": "a54e7e7529215b30160e52de79ee86136692571b750fe681ab393466f83f5bdc"
+    },
+    {
+      "path": "OMISSIONS-PASS-WORKFLOW-v0.1.md",
+      "size_bytes": 949,
+      "sha256": "eca2130737e9231db562439a0c954d360aa1c5566249228e96780b817f26d1bb"
+    },
+    {
+      "path": "OPEN-BOUNDARY-CONTROL-ARCHITECTURE-v0.1.md",
+      "size_bytes": 4033,
+      "sha256": "dba28a2bfc0e49b2dc80d3b2954038aa047be907a6af53e830fa5f40240f2a1b"
+    },
+    {
+      "path": "OPEN-HANDOFF-TRANSFER-PACKAGE-v0.1.md",
+      "size_bytes": 4858,
+      "sha256": "ec5cec09c000d945bf86e909ae7d90d118d120a70bf9b419d9874b938eeb0718"
+    },
+    {
+      "path": "OPEN-WORKSHOP.md",
+      "size_bytes": 4166,
+      "sha256": "9323647fc78ad694448caf2001e9df2334d16b21a96d2c0506d341b87d1d0cf9"
     },
     {
       "path": "operational-guidance.schema.json",
@@ -966,9 +766,64 @@
       "sha256": "47297033148e95c4ec39fd0d5b122edfd1175f0783dc479bcf789d91e753f313"
     },
     {
+      "path": "PHASE1-SCHEMA-GAP-NOTES.md",
+      "size_bytes": 492,
+      "sha256": "9e2d22c20d6a09cf9f1e228a503ba462cd6229abb2fbb7b557276527aeea87cf"
+    },
+    {
+      "path": "PRE-ACTION-AUTHORITY-GATE-SPEC-v0.1.md",
+      "size_bytes": 5744,
+      "sha256": "c0ec8eb82e76a930dd6c88b5ad495919c4d80e1c7bc4965453fcc20659b06d0c"
+    },
+    {
+      "path": "PREPARATION-PACKAGE-v0.1.md",
+      "size_bytes": 4612,
+      "sha256": "4d8352763ad35b4d5924dd10a10c32fa54736cc907735f1e232ed41f81f56f33"
+    },
+    {
+      "path": "PRESERVE-THE-UNKNOWN-INVARIANT-v0.1.md",
+      "size_bytes": 2632,
+      "sha256": "721da86e09bd61a57c69189061a6204f46d93ee28f00cceaccf62483246fdd28"
+    },
+    {
       "path": "projects/CR-1-Friction/PROJECT-RECORD.md",
       "size_bytes": 11420,
       "sha256": "54c31876ae9307c534192f736562d975a1b33245cb4af20417b02fec9658b50e"
+    },
+    {
+      "path": "PUBLICATION_MANIFEST.md",
+      "size_bytes": 1017,
+      "sha256": "9e7686e73f1863fb743ece618b5b888fb89422ff5e89446a3dd8a06891222042"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 5110,
+      "sha256": "a27158c969eb6bad99d7e0324f182435c647c104fa7fbe779682c9cd51b5d5c7"
+    },
+    {
+      "path": "RELEASE_CANDIDATE_CHECKS.json",
+      "size_bytes": 637,
+      "sha256": "f391868d90b29e5146235d0bf8dae0276906cc76f5e96471a8c17cf1fbbf1028"
+    },
+    {
+      "path": "RELEASE_CANDIDATE_MANIFEST.json",
+      "size_bytes": 8516,
+      "sha256": "072205be7717c0d0cf5f0f61bb8f3bedd767207068c2af11a70ff066a8e69482"
+    },
+    {
+      "path": "RELEASE_NOTES.md",
+      "size_bytes": 2130,
+      "sha256": "20a3b2a78dcba3d98ade18809ac97a1c12089d4a479b8192ae5e0964a3c25158"
+    },
+    {
+      "path": "REMAINING-ITEMS-DISPOSITION-v0.1.md",
+      "size_bytes": 3602,
+      "sha256": "77248dad4a3350f472e558e9162f2b6f381a42bcd8f0cc56140b8fa794cff767"
+    },
+    {
+      "path": "REPO-INDEX.md",
+      "size_bytes": 10265,
+      "sha256": "a26ac65213019bac6dd84ea31b45b98fbf04c843b3edf78534d76d8966b39e8d"
     },
     {
       "path": "research-edition/BRANCH-INDEX.json",
@@ -984,6 +839,26 @@
       "path": "research-edition/INDEX.md",
       "size_bytes": 65250,
       "sha256": "2f9688796d347aff4da2ba6e19c370c046919695bdbe3ee46ea2b71f36cb8d31"
+    },
+    {
+      "path": "research-edition/packaging/build-foundry.cjs",
+      "size_bytes": 2174,
+      "sha256": "faccff77de723f9d3d70a1a68664eabae039e8afcce15e41ec517e5dd072fa9b"
+    },
+    {
+      "path": "research-edition/packaging/DEMO-LICENSE.txt",
+      "size_bytes": 10280,
+      "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+    },
+    {
+      "path": "research-edition/packaging/demo.cjs",
+      "size_bytes": 1999,
+      "sha256": "dc2153a4b61583a15176223cc17b2af5d5ac42eedefd32a875e2253ee67d8af5"
+    },
+    {
+      "path": "research-edition/packaging/foundry-pin.json",
+      "size_bytes": 1974,
+      "sha256": "7c25c540032ffdf46f5b2b736f7ce67d07b6d3d68952ae212788efbd77550580"
     },
     {
       "path": "research-edition/REFERENCE-RECONCILIATION.json",
@@ -1009,26 +884,6 @@
       "path": "research-edition/RIGHTS-REVIEW.md",
       "size_bytes": 3426,
       "sha256": "be0f212c1d3f22366978250f2df35e1bc75a580a499a4d26bc83794c44ad6a44"
-    },
-    {
-      "path": "research-edition/packaging/DEMO-LICENSE.txt",
-      "size_bytes": 10280,
-      "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
-    },
-    {
-      "path": "research-edition/packaging/build-foundry.cjs",
-      "size_bytes": 2174,
-      "sha256": "faccff77de723f9d3d70a1a68664eabae039e8afcce15e41ec517e5dd072fa9b"
-    },
-    {
-      "path": "research-edition/packaging/demo.cjs",
-      "size_bytes": 1999,
-      "sha256": "dc2153a4b61583a15176223cc17b2af5d5ac42eedefd32a875e2253ee67d8af5"
-    },
-    {
-      "path": "research-edition/packaging/foundry-pin.json",
-      "size_bytes": 1974,
-      "sha256": "7c25c540032ffdf46f5b2b736f7ce67d07b6d3d68952ae212788efbd77550580"
     },
     {
       "path": "research/candidates/2026-10-16-external-evidence/BT-OWKS-20261016-C3-C5-REVOCATION-GAP.json",
@@ -1206,6 +1061,46 @@
       "sha256": "ae8dfed4c64aa77d0d19bdba5a94b89cd4fe787f9d6d8e58a69a214c845daf80"
     },
     {
+      "path": "REVIEW-SURFACE-BOUNDARY.md",
+      "size_bytes": 743,
+      "sha256": "2395e260b3e6ffdcc33d95766f5e87a9c594cadb1de8c79e97ae5ceb90c0ca60"
+    },
+    {
+      "path": "REVIEW-SURFACE-HTK.md",
+      "size_bytes": 951,
+      "sha256": "b39ab6e344900852bb299a282d2d2bb948928ecfe3ea2bc4686d39266b0fcd14"
+    },
+    {
+      "path": "RIGHTS-AND-LICENSING.md",
+      "size_bytes": 3861,
+      "sha256": "516763ec52e4ad68fdbcae4e139ef272e480acac49b603b8dfe51455ad5bb860"
+    },
+    {
+      "path": "ROBOTICS-BOUNDED-KERNEL-v0.1.md",
+      "size_bytes": 1727,
+      "sha256": "520db228811045786028fc134d3f40d582a150aec2ee1b986c9122da99e0ef8f"
+    },
+    {
+      "path": "ROBOTICS-MINIMUM-KERNEL.md",
+      "size_bytes": 3106,
+      "sha256": "dff7a5874763f15a9f32c8b7af07760979b3a52f9db0df6cd989499897fb5504"
+    },
+    {
+      "path": "ROBOTICS-PRE-ACTION-PROTOTYPE.md",
+      "size_bytes": 1456,
+      "sha256": "5ce690f631c6b55508544481cccdb5d308f7e224bf26e0d692aa0087ca272521"
+    },
+    {
+      "path": "ROBOTICS-SPECIALIST-HANDOFF-TEST-BATTERY-v0.1.md",
+      "size_bytes": 1588,
+      "sha256": "e30801e81fda272cbb1b307b19e172ef9f025d5565d40c75c1fde35e6b21fb04"
+    },
+    {
+      "path": "ROBOTICS-SYSTEM-AUTHORITY-LIFECYCLE.md",
+      "size_bytes": 2112,
+      "sha256": "9be16d9e48cbf921b682b09e17639b14ce53da22d795e456523221c0c4e10bd7"
+    },
+    {
       "path": "scripts/interaction_sensor.py",
       "size_bytes": 4039,
       "sha256": "150e09c976013126779980525e7c921ce843add6540f658a086ffb1037a4f311"
@@ -1216,9 +1111,69 @@
       "sha256": "34dd776dae9297524d3c30f7d5f8069fd64cd6a39b551dd0450ac6cf3d1edb1f"
     },
     {
+      "path": "SECURITY.md",
+      "size_bytes": 728,
+      "sha256": "1c91be58f6904681180b887cc599f351de5262e93f595c23792bfcec3c09209e"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 4844,
+      "sha256": "57a0489b0d43bcc544b0a0d5ee113058b2a51e770c3a2c5348b219798467a8a9"
+    },
+    {
+      "path": "SIGMA-1-OPTIMIZATION-PASS-v0.1.md",
+      "size_bytes": 946,
+      "sha256": "e6887957730b95f292541d5278480fac379b3e7eaf467cc3990e56585181d543"
+    },
+    {
+      "path": "SIGMA-TWO-DIAGONAL-WORKFLOW-v0.1.md",
+      "size_bytes": 1167,
+      "sha256": "22f19f28fafc57228da6ba0989c7f2f836ca00c37a46e5228079bbd1d03bf1a5"
+    },
+    {
+      "path": "SLEDGEHAMMER-WORKFLOW-v0.1.md",
+      "size_bytes": 3698,
+      "sha256": "3dfcf19ca029e2bfa79a4e68f5c77f5663e023f034026bb5a3699ed7e3732870"
+    },
+    {
       "path": "source-manifest.csv",
       "size_bytes": 2373,
       "sha256": "b469137f63bf6d19f7cb540da29e26b8d884e8f8f5ccbdf8608c85683d453030"
+    },
+    {
+      "path": "SPECIALIST-HANDOFF-PR8-PR11-v0.1.md",
+      "size_bytes": 3208,
+      "sha256": "92cfc4e831c3b1832c2fe1f95b1387827c708fd6e67f2d5e98877b8179ff4481"
+    },
+    {
+      "path": "SPECIALIST-HANDOFF-READINESS.md",
+      "size_bytes": 895,
+      "sha256": "9bc8615b37b414e97df1254f4a9bbe9d69ed162007a12ef74e5a5f7ea187061d"
+    },
+    {
+      "path": "SPECIALIST-HANDOFF-REPO-SECURITY-2026-10-26-v0.1.md",
+      "size_bytes": 14002,
+      "sha256": "9549d7ff01f893b50b80f876a283f0bbcffe808803c0915ffc9b5fba229e2421"
+    },
+    {
+      "path": "SPECIALIST-HANDOFF-v0.1.md",
+      "size_bytes": 3854,
+      "sha256": "cfdb0415da8386d05c90a6ac24ae6a1a2eb140fc8a3b51c28934a868294ae06e"
+    },
+    {
+      "path": "SPECIALIST-LANGUAGE-AUDIT-v0.1.md",
+      "size_bytes": 3656,
+      "sha256": "79a06fd3296fcb8b98a80bd63c4e84525b1376d1c9709bfdc06e5e92e5f2930e"
+    },
+    {
+      "path": "SPECIALIST-OUTREACH-README.md",
+      "size_bytes": 6892,
+      "sha256": "6c51b123cfb366bedafac6e918b1e6a61454d180ccd36e25d67f3cd4a76bc369"
+    },
+    {
+      "path": "SPECIALIST-TITLE-AND-MISSING-ARROW-INDEX-v0.1.md",
+      "size_bytes": 12214,
+      "sha256": "d7a596643af00335be1385a4ff06f72bcfa548c45a5a04a08d2a3f640a481e87"
     },
     {
       "path": "src/can-may/universal-kernel.ts",
@@ -1721,9 +1676,34 @@
       "sha256": "2f241d2a8c95822a4a3a21fac73be60196583e2096e50d96892b669660f0e417"
     },
     {
+      "path": "STANDARDS-AND-INTEGRATION.md",
+      "size_bytes": 2860,
+      "sha256": "98622d5ee7d4cd26ccab83bcdcb79935b9ab659860ad1e1dd26b982a80bfa0b7"
+    },
+    {
       "path": "state-machine.mmd",
       "size_bytes": 635,
       "sha256": "2a384af9b08b4636235b50942b70bb13782639c52910113eb3cff8d7b8d422ac"
+    },
+    {
+      "path": "STATE-RECONCILIATION-v1.1.md",
+      "size_bytes": 2359,
+      "sha256": "bcc8d27148d709a35058b0d6c716051d8f0e822c466233aac94799eb34910ba8"
+    },
+    {
+      "path": "STATUS.md",
+      "size_bytes": 1353,
+      "sha256": "2f242eaf8edc150499f00e7632e56862c7147f3e27721ba4d90d7a24f6c9e850"
+    },
+    {
+      "path": "SWITCHBOARD-AGENT-GATE-v0.1.md",
+      "size_bytes": 902,
+      "sha256": "1c78fab727a2c103d531f3cf23d972a0e3b290d89a8c0175fd45175ad72b41c9"
+    },
+    {
+      "path": "TERMINOLOGY-ENCYCLOPEDIA-ARCHITECTURE-v0.1.md",
+      "size_bytes": 6764,
+      "sha256": "08b2f4fc6070f8d2a3eb0a3c26f39b955301cb7d7b441477d0ad77b5ab27a193"
     },
     {
       "path": "test_agentic_handoff.py",
@@ -1731,9 +1711,29 @@
       "sha256": "2d0a69bcdde5145ae3ff59f423ef683568438b9853626549bbb500e1d1de0ffc"
     },
     {
+      "path": "TEST-BOUNDARY-CONTROL-GAP-v0.1.md",
+      "size_bytes": 1860,
+      "sha256": "8b433781847b65b6dbd34c41f1282f61747411c1a98d6bb052cf2acb838400cb"
+    },
+    {
+      "path": "TEST-RESULT-ONLY-v0.1.md",
+      "size_bytes": 1003,
+      "sha256": "33799b10e68b5b60e0303713bdb17b4f7de0df3a6dd8ca3b3b8f4c20a83a3de1"
+    },
+    {
       "path": "tests/test_interaction_sensor.py",
       "size_bytes": 2094,
       "sha256": "ddc1f1df4f65327fbc9b66ab76dd1931dab7b562f7cee9b3a472bd87a985fbc7"
+    },
+    {
+      "path": "THERMODYNAMIC-REGULATION-METHOD-v0.1.md",
+      "size_bytes": 5442,
+      "sha256": "ec87cad34933080b58026eb5e7dbb335ee6c74f2f026963bda8733e67dcfa288"
+    },
+    {
+      "path": "THIRD-PARTY-RIGHTS-REGISTER.md",
+      "size_bytes": 2837,
+      "sha256": "89a6be1c1b9c68d413cd3f2680ef4da967de66a8ba020d0da20d798bdc3fa7e9"
     },
     {
       "path": "trust-boundaries.mmd",
@@ -1746,6 +1746,26 @@
       "sha256": "92ae0627b950d671cb8b5d9321c0132406a2cf7ba8725815e29125ce38ba3ac3"
     },
     {
+      "path": "VERSION",
+      "size_bytes": 11,
+      "sha256": "8e3ccfbe492191dbb919be7b4ef3d93bd88f92b1d99532b25ba19c5ad9f1f722"
+    },
+    {
+      "path": "VISUAL-PROTOTYPE-APPROVAL.md",
+      "size_bytes": 1147,
+      "sha256": "f2e203560789e06f97ea7ea7efd6fc214500f3f0c6453d9cc361e10fa18c0f4d"
+    },
+    {
+      "path": "VISUAL-REPRESENTATION-CONTRACT-v0.1.md",
+      "size_bytes": 5823,
+      "sha256": "67ad0adb4189b21a68e787b96a3a07dcba09a53b39be2d45eb952c022419b5b0"
+    },
+    {
+      "path": "visual/index.html",
+      "size_bytes": 4483,
+      "sha256": "a39ecb286832edfcbe9c5f764bd94c698044cec05eca7c31758bca1eda786a85"
+    },
+    {
       "path": "visual/README.md",
       "size_bytes": 707,
       "sha256": "4a47655aedb029e5ef2e174014011da6850d4cb055b93667eb5c67e908a66b8b"
@@ -1754,11 +1774,6 @@
       "path": "visual/UNSUPPORTED-ARROW-README.md",
       "size_bytes": 622,
       "sha256": "6e44de52b07f67da99f1e1daaad5597010d8a30254995d7af57df3854356460e"
-    },
-    {
-      "path": "visual/index.html",
-      "size_bytes": 4483,
-      "sha256": "a39ecb286832edfcbe9c5f764bd94c698044cec05eca7c31758bca1eda786a85"
     },
     {
       "path": "visual/unsupported-arrow.html",
@@ -1791,9 +1806,9 @@
       "sha256": "50acceaffc9cc7c75aadd4af3029ec5e17a15f2a93678f6284244a6d827c17ad"
     },
     {
-      "path": "workshops/fr001/README.md",
-      "size_bytes": 3468,
-      "sha256": "2f25be21ee36476d0399e978ed6c0f74ad57f6b6940e6e2031bc8fe3edbe26bc"
+      "path": "WEAKNESS-PRESERVATION-AND-DESIGN-v0.1.md",
+      "size_bytes": 3265,
+      "sha256": "e7b6fd94bd08308606ced5b6a8960f61fa3789ea33144c9a37f39aa30ab4fd51"
     },
     {
       "path": "workshops/fr001/claim-register.md",
@@ -1806,6 +1821,11 @@
       "sha256": "6dae7d640dc0c57b318fb626dc74bcd9b220118ddc21ee10b57288606fcdab15"
     },
     {
+      "path": "workshops/fr001/README.md",
+      "size_bytes": 3468,
+      "sha256": "2f25be21ee36476d0399e978ed6c0f74ad57f6b6940e6e2031bc8fe3edbe26bc"
+    },
+    {
       "path": "workshops/fr001/review-template.md",
       "size_bytes": 1343,
       "sha256": "f7b24b21a1b983da05983fae40e8bbfc0f5806dea8d73f51fe448392e3f01bcf"
@@ -1814,6 +1834,11 @@
       "path": "workshops/fr001/specialist-matrix.md",
       "size_bytes": 3544,
       "sha256": "04af76ac35aa8dae99fc58ded97fd6d0846278abc7fda8fdf6a7d30eb27d7ffe"
+    },
+    {
+      "path": "ZOMBIE-PERMISSION-HUNTER-PROTOTYPE.md",
+      "size_bytes": 1166,
+      "sha256": "d4daf315fc853377c65fcf7c94e6631858631edb33b4a08e9c52fcc4cf224294"
     }
   ]
 }
