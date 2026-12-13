@@ -25,24 +25,23 @@ Determine whether the exact path-level grants recorded in the repository are sup
 
 The exact path lists and recorded digests are in LICENSE-SCOPE.json. This packet intentionally does not duplicate that inventory, reducing the risk of a second, drifting list.
 
-## Priority discrepancy
+## Activation receipt
 
-The manifest's `active_apache_2_0` list contains 61 historical paths. Its activation language states that the additional 50 software paths activate only upon authorized integration of the relevant revision into main. LICENSE-DECISION.md describes the 50 as a third batch with conditional activation. The public LICENSING.md likewise describes v0.4.0 as conditional.
+PR [#229](https://github.com/AETHEON-1/boundarytitan-control-gate/pull/229) merged the third-batch review into main on 2026-12-11 at 18:48:34 UTC. The head was `6b05a063418a9827e16474c24c393839d7e13264`, the merge commit was `d894657648f62a859a015a7c72cd30214798996e`, and GitHub records `AETHEON-1` as merger. The PR body calls the work an owner-directed continuation. LICENSE-DECISION.md records the prior owner instruction to activate cleared scope on main and connects the third-batch screening to that instruction.
 
-The records reviewed here do not independently establish the precise owner authorization event and integration event that satisfy this condition. The label `active` must therefore not be treated as self-authenticating proof. The owner must reconcile the exact revision, authorization, integration commit, effective date, and path set. Any correction to a legal grant or public notice requires explicit human authorization.
+This is substantial evidence of the required main integration. The manifest does not yet carry a normalized activation receipt. An independent reviewer should verify that the exact 50-path set in the manifest matches the PR head and that the owner's prior instruction covered this batch. Do not treat the PR merge as proof of legal title.
 
-## Questions for independent reviewer
+## Priority review questions
 
-1. What exact owner instruction authorized the v0.4.0 third batch, and what revision did it identify?
-2. Was that revision integrated into main, by which commit, and under what authorization?
-3. Does the effective grant cover all 50 additional paths, only some paths, or none?
-4. Do the active arrays, candidate arrays, activation fields, decision record, and public notice agree?
-5. Are the recorded hashes and blob IDs tied to the exact reviewed revisions?
-6. Do commit histories and available agreements support the asserted grantor's rights?
-7. Were contractors, collaborators, prior employers, or other contributors involved?
-8. Are any code, text, schemas, diagrams, examples, standards, quotations, or dependencies third-party material?
-9. Are notices and license compatibility obligations satisfied?
-10. Are branding, patent, model, dataset, and evidence exclusions accurate and sufficiently clear?
+1. Does the recorded owner instruction, together with the owner-account merge of PR #229, satisfy the stated authorization condition for the exact 50-path batch?
+2. Does the exact 50-path set match the v0.4.0 manifest and PR head revision?
+3. Do the active arrays, candidate arrays, activation fields, decision record, and public notice agree after the activation receipt is normalized?
+4. Are the recorded hashes and blob IDs tied to the exact reviewed revisions?
+5. Do commit histories and available agreements support the asserted grantor's rights?
+6. Were contractors, collaborators, prior employers, or other contributors involved?
+7. Are any code, text, schemas, diagrams, examples, standards, quotations, or dependencies third-party material?
+8. Are notices and license compatibility obligations satisfied?
+9. Are branding, patent, model, dataset, and evidence exclusions accurate and sufficiently clear?
 
 ## Review method and limits
 
@@ -53,7 +52,7 @@ Automated scans and repository attribution are triage evidence only. They cannot
 ## Gate
 
 - Repository documentation preparation: GREEN.
-- 50-path activation semantics: YELLOW pending owner reconciliation.
+- 50-path main integration: evidenced by PR #229; owner-instruction scope confirmation remains a review question.
 - Independent legal/title review: YELLOW, not performed.
 - Third-party rights and branding: YELLOW, unresolved by default.
 - Public release, blanket licensing, and claims beyond exact supported scope: HOLD.

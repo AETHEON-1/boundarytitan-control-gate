@@ -1,48 +1,56 @@
 # Licensing status reconciliation | v0.4.0
 
 Date: 2026-12-13
-Status: YELLOW | unresolved authorization semantics
+Status: YELLOW | activation receipt should be normalized
 Repository: AETHEON-1/boundarytitan-control-gate
 
-## Observed inconsistency
+## Initial observation
 
-The current LICENSE-SCOPE.json contains 61 entries in `candidate_apache_2_0` and 61 entries in `active_apache_2_0`. It also states that the additional 50 exact software paths activate only upon authorized integration of the relevant revision into main.
+The current LICENSE-SCOPE.json contains 61 entries in `candidate_apache_2_0` and 61 entries in `active_apache_2_0`. Its activation text says that the additional 50 exact software paths activate only upon authorized integration of the relevant revision into main. LICENSE-DECISION.md describes those 50 paths as a third batch with conditional activation.
 
-LICENSE-DECISION.md describes the 50 paths as a third batch whose activation is conditional on authorized main integration. LICENSING.md describes v0.4.0 as the current proposed disposition and likewise makes the grant conditional on authorized integration.
+This initially appeared to be a status-control mismatch: an active array was not accompanied by an explicit activation receipt.
 
-The current active array therefore appears to include paths whose own activation condition is separately stated as conditional. This is a record-consistency defect. It does not, by itself, prove that the grant was or was not authorized.
+## Additional integration evidence located
 
-## Evidence preserved
+Further repository inspection found:
 
-- The manifest records exact paths, hashes, and Git blob identifiers.
-- The decision record documents earlier owner decisions and a third-batch screening operation.
-- The rights review states that independent legal title verification was not performed.
-- The public licensing description preserves the condition that the new batch becomes effective only on authorized main integration.
-- The current main branch is the comparison target; the relevant revision and integration receipt must be tied to an exact commit.
+- PR #229, “Open Workshop | complete initial provenance screen and reference reconciliation.”
+- Head commit: `6b05a063418a9827e16474c24c393839d7e13264`.
+- Base commit: `d8acd2cc63a3ff25d2f9ca0c53dd6e4efd677315`.
+- Merge commit: `d894657648f62a859a015a7c72cd30214798996e`.
+- Merged into `main` at 2026-12-11 18:48:34 UTC.
+- GitHub records the merge actor as `AETHEON-1`.
+- PR body describes the work as an “Owner-directed continuation.”
+- LICENSE-DECISION.md records the prior owner instruction to “Activate the cleared licensing scope on main,” and the third-batch entry states that the 50 paths were screened under that prior instruction and continued owner request.
 
-## Missing proof
+This is direct evidence of integration and an owner-account merge, with a contemporaneous record connecting the work to the prior owner direction. It substantially supports satisfaction of the stated integration condition. It is not merely inferred from file presence.
 
-The evidence packet must identify, without inference:
+## Corrected finding
 
-1. The exact owner instruction authorizing the v0.4.0 batch.
-2. The exact revision covered by that instruction.
-3. The exact main integration commit, if any.
-4. The authorized integration event and its date.
-5. The exact 50 paths that became effective, if the condition was satisfied.
-6. A consistent effective-status representation across the manifest, decision record, and public notice.
+The evidence no longer supports describing the 50-path integration event as missing. The more precise finding is:
 
-An earlier instruction to activate previously cleared scope must not automatically be stretched to a later, separately conditional batch without verifying its scope and chronology.
+**The 50-path batch has a documented owner-directed main integration receipt in PR #229, but LICENSE-SCOPE.json does not explicitly link its activation fields to that receipt.**
 
-## Permitted correction paths for the human owner
+The active list is therefore not shown to have outrun the recorded integration event. The manifest's status-control weakness is the missing normalized receipt and effective-date cross-reference, not proven unauthorized activation.
 
-- If the 50-path condition was satisfied: record the authorization and integration evidence, then reconcile the status fields and notices to the proven event.
-- If it was not satisfied: retain the 50 paths as candidates/pending and correct any active-status representation through an explicitly authorized change.
-- If the evidence is incomplete: mark the activation state unresolved and preserve the 50-path hold.
+The owner instruction's scope and the legal sufficiency of the grant remain matters for human/legal review. The repository screen itself does not establish independent legal title, patent clearance, or third-party rights.
 
-This document does not choose among those paths and does not alter any existing grant.
+## Recommended record correction
+
+A future, explicitly authorized manifest-only correction should add an append-only activation receipt containing:
+
+1. Exact 50-path batch identifier and exact path set (already in the manifest).
+2. Owner instruction reference in LICENSE-DECISION.md.
+3. PR #229 URL, head SHA, base SHA, merge SHA, merge actor, and merge timestamp.
+4. Effective date/time represented consistently with the controlling decision.
+5. Explicit statement that the grant reaches only original rights actually held and does not alter exclusions or earlier grants.
+
+Do not change license texts, expand the path set, revoke prior grants, or imply independent legal clearance as part of this receipt correction.
 
 ## Change control
 
-Any edit to LICENSE-SCOPE.json, LICENSE-DECISION.md, LICENSING.md, standard license notices, or effective grant status requires explicit human authorization after the evidence is assembled. Independent legal review remains outstanding. No merge, release, deployment, blanket licensing, or public claim of expanded rights is authorized by this reconciliation record.
+This branch prepares evidence and explanatory documentation only. LICENSE-SCOPE.json, LICENSE-DECISION.md, LICENSING.md, standard license notices, and effective grant status remain unchanged. Any change to those controlling records or public licensing notices requires explicit human authorization after review.
+
+No blanket licensing, official release, deployment, or independent legal certification is asserted.
 
 CAN ⊬ MAY.
