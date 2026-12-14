@@ -48,6 +48,19 @@ The placement receipt records an original package of 28 files, with 19 transferr
 
 Until every member is reconciled, the package is PARTIALLY TRANSFERRED. Do not call the GitHub tree complete. Do not reconstruct absent originals from summaries, derived outputs, screenshots, or model-generated content.
 
+## 2.1 Mandatory sequencing gate
+
+Independent adversarial test work is HOLD until independent evidence custody is complete. The protocol below is a prepared design specification only; it does not authorize the test process to advance.
+
+The gate may be reconsidered only after:
+1. The original archive and all nine missing originals are recovered without reconstruction.
+2. Provenance and transfer history are recorded.
+3. An independent custodian verifies the archive digest and original member manifest.
+4. All 28 archive members are reconciled, with every discrepancy retained and dispositioned as MATCH / MISMATCH / MISSING / UNREADABLE.
+5. The custodian issues an attributable custody receipt and the human repository owner accepts the custody record for the next stage.
+
+Until those conditions are met: no independent test designer is to be assigned, no hidden test plan is to be opened or executed, no adversarial test campaign is to begin, and no test result may be inferred from this document. Test planning described below remains dormant preparation. Custody completion does not itself authorize physical testing; any consequence-bearing test still requires separate human approval and the safety/admission conditions in Section 3.5.
+
 ## 3. Independent negative-test protocol
 
 ### 3.1 Independence conditions
@@ -154,8 +167,8 @@ No specialist has been contacted or assigned by this document. Routing is not as
 
 - Nine original files: NOT TRANSFERRED; custody recovery outstanding.
 - Original archive external custody: NOT ESTABLISHED.
-- Independent negative-test design: SPECIFIED HERE AS A PROPOSAL; NOT INDEPENDENTLY REVIEWED.
-- Test execution: NOT PERFORMED.
+- Independent negative-test design: DORMANT PREPARATION ONLY; ADVANCE HOLD UNTIL INDEPENDENT CUSTODY IS COMPLETE.
+- Test execution: NOT PERFORMED; ADVERSARIAL TEST PROCESS ON HOLD PENDING CUSTODY GATE.
 - Physical validation: NOT TESTED.
 - BT-HC-002: OPEN / NOT TESTED.
 - BT-HC-004: OPEN / NOT TESTED.
