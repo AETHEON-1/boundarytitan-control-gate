@@ -1161,14 +1161,19 @@
       "sha256": "d733c3865ceae987dfbdccc87c983665e8e5e9874f7babe7e75608818577995d"
     },
     {
+      "path": "research/candidates/2026-12-12-last-effective-no/MISSING-EVIDENCE-AND-INDEPENDENT-TEST-PROTOCOL.md",
+      "size_bytes": 16845,
+      "sha256": "b6d2c18e394b092d7d65ab8066f6c8235bdfb2e4a0688f996d3f3e7eec7ca414"
+    },
+    {
       "path": "research/candidates/2026-12-12-last-effective-no/PLACEMENT-RECEIPT.md",
       "size_bytes": 5559,
       "sha256": "ce7eb3716b4a082a9f99d264fddaf6fa9176959f83b8168aa4957a7197b1e8e1"
     },
     {
       "path": "research/candidates/2026-12-12-last-effective-no/README.md",
-      "size_bytes": 12518,
-      "sha256": "21c3b802fbdf289b6f87682503ea57b725740a84d2152a935c149edff53103c6"
+      "size_bytes": 14035,
+      "sha256": "500a9b2bd59506fe26f27c39a4673d30e83fc36118773beaa8d0e23cec7729c9"
     },
     {
       "path": "research/candidates/2026-12-12-last-effective-no/SHA256SUMS.txt",
