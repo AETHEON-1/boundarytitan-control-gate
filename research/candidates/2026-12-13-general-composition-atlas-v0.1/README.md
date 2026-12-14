@@ -110,12 +110,12 @@ The source crosswalk is in [CROSSWALK.tsv](CROSSWALK.tsv). The provenance and ga
 
 Important existing repository anchors include:
 
-- [Σ₂ Diagonal Workflow](../../../../SIGMA-TWO-DIAGONAL-WORKFLOW-v0.1.md)
-- [Consequence Receipt Specification](../../../../12-CONSEQUENCE-RECEIPT-SPEC.md)
-- [BT-HC-004 Consequence Path Dominance](../../../../challenges/BT-HC-004-CONSEQUENCE-PATH-DOMINANCE.yaml)
-- [Specialist Handoff Protocol](../../../../challenges/SPECIALIST-HANDOFF-PROTOCOL.md)
-- [Global Authority Composition Addendum](../2026-11-24-global-authority-composition-addendum-v0.1.md)
-- [Global Consequence Crosswalk](../../../../encyclopedia-of-chaos/reality-benchmarks/2026-12-12-global-consequence-crosswalk-v0.1.md)
+- [Σ₂ Diagonal Workflow](https://github.com/AETHEON-1/boundarytitan-control-gate/blob/main/SIGMA-TWO-DIAGONAL-WORKFLOW-v0.1.md)
+- [Consequence Receipt Specification](https://github.com/AETHEON-1/boundarytitan-control-gate/blob/main/12-CONSEQUENCE-RECEIPT-SPEC.md)
+- [BT-HC-004 Consequence Path Dominance](https://github.com/AETHEON-1/boundarytitan-control-gate/blob/main/challenges/BT-HC-004-CONSEQUENCE-PATH-DOMINANCE.yaml)
+- [Specialist Handoff Protocol](https://github.com/AETHEON-1/boundarytitan-control-gate/blob/main/challenges/SPECIALIST-HANDOFF-PROTOCOL.md)
+- [Global Authority Composition Addendum](https://github.com/AETHEON-1/boundarytitan-control-gate/blob/main/research/candidates/2026-11-24-global-authority-composition-addendum-v0.1.md)
+- [Global Consequence Crosswalk](https://github.com/AETHEON-1/boundarytitan-control-gate/blob/main/encyclopedia-of-chaos/reality-benchmarks/2026-12-12-global-consequence-crosswalk-v0.1.md)
 - [PR #242, Last Effective NO](https://github.com/AETHEON-1/boundarytitan-control-gate/pull/242), a separate open draft with a specific evidence-custody hold.
 
 PR #242 is not modified by this candidate. Its nine-file recovery and archive reconciliation gate remains in force. This candidate does not advance the adversarial test process described there.
