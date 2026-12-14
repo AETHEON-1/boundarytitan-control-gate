@@ -253,3 +253,20 @@ This placement is a research artifact, not a receipt of its own validity. Human 
 
 Freeze the evidence. Never freeze the search.  
 CAN ⊬ MAY. ⚒️
+
+
+---
+
+## 7. Append-only source reconciliation addendum | 2026-12-13
+
+**New source pointer:** UKMTO / Joint Maritime Information Center (JMIC), *Operational Summary – Last 96 Hours*, Advisory Update 121, dated 2026-12-10: https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_121_final-10-dec-2026.pdf
+
+The advisory reports two tankers struck by unknown projectiles on 2026-12-07 and states: “Iranian claims of mine strikes on tankers have not been confirmed by any official or national authorities.” It also reports reduced commercial traffic and provides its own bounded AIS/NCAGS transit observations. These are advisory statements and reported tracking observations; the underlying vessel-level records and methodology have not been independently acquired in this work.
+
+**Effect on GCD-01:** This is material corroborating context for keeping the December 7 unknown-projectile reports separate from the December 13 five-vessel mine-strike claims reported by Reuters. It strengthens the statement that the mine-strike claim was unconfirmed in the December 10 advisory. It does not establish whether the December 13 claim concerns the same vessels or events, nor does it independently prove the absence or occurrence of a mine strike.
+
+**Required reviewer challenge:** Determine whether the December 7 two-tanker reports are distinct from, overlap with, or are later recharacterized as part of the December 13 five-vessel claim. Reconcile vessel identities, event times, coordinates, incident categories, and source lineage. Preserve the possibility of separate incidents and the possibility of later correction.
+
+**Custody:** Web-rendered source text inspected. Original PDF bytes NOT ACQUIRED by preparer. SHA-256 NOT CALCULATED. See the companion custody workpaper for the explicit acquisition gap and independent custodian requirements.
+
+**Disposition:** SOURCE POINTER ADDED / CLAIM NOT UPGRADED / INDEPENDENT REVIEW PENDING. No other record is amended by this addendum.
