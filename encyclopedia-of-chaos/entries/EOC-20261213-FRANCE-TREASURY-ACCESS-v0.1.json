@@ -1,0 +1,96 @@
+{
+  "schema": "BT-EOC-ENTRY-v0.1",
+  "id": "EOC-20261213-FRANCE-TREASURY-ACCESS-v0.1",
+  "recordedDate": "2026-12-13",
+  "kind": "GOVERNMENT_SYSTEM_CYBER_INTRUSION",
+  "claim": "The French Ministry reported unauthorized access to the Direction générale du Trésor information system after exploitation of a recent critical vulnerability linked to a Microsoft application during the night of 2026-12-09 to 2026-12-10. Complete containment and downstream-effect termination are not independently established.",
+  "sources": [
+    {
+      "type": "official_government_disclosure",
+      "locator": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/; press release dated 2026-12-11; public page dated 2026-12-12"
+    }
+  ],
+  "evidenceState": "SUPPORTED",
+  "observations": [
+    {
+      "id": "EVENT",
+      "description": "Affected ministry reports a malicious actor exploited a recent critical Microsoft-application vulnerability to access the DG Trésor information system during the night of 2026-12-09 to 2026-12-10.",
+      "state": "SUPPORTED"
+    },
+    {
+      "id": "RESPONSE",
+      "description": "Ministry reports defensive measures and preventive offline status for some services during investigation.",
+      "state": "SUPPORTED"
+    },
+    {
+      "id": "VERSION_AND_SCOPE",
+      "description": "Application, CVE, affected versions, accessed data, exfiltration, attribution and restoration time are not specified in the retrieved statement.",
+      "state": "INDETERMINATE"
+    },
+    {
+      "id": "CONTAINMENT",
+      "description": "No independent identity, application, queue or sink-side receipt establishes that all unauthorized access and accepted downstream work ceased.",
+      "state": "NOT_TESTED"
+    }
+  ],
+  "testCases": [
+    {
+      "id": "POST_ISOLATION_EFFECT",
+      "purpose": "Determine whether unauthorized reads or accepted downstream operations occurred after the claimed isolation boundary.",
+      "execution": "NOT EXECUTED"
+    },
+    {
+      "id": "INDEPENDENT_CONTAINMENT",
+      "purpose": "Compare identity, application, queue and sink-side receipts for the stated containment interval.",
+      "execution": "NOT EXECUTED"
+    }
+  ],
+  "reproduction": [
+    "Public statement alone does not permit technical reproduction. A valid review requires authorized incident records, application/version identification, identity/session logs and downstream sink receipts.",
+    "No live probing, credential use or operational exercise was attempted."
+  ],
+  "environment": "Bounded public-source retrieval only; no access to ministry systems or incident records.",
+  "limitations": [
+    "Single affected-operator source root; no independent forensic corroboration retrieved.",
+    "No CVE, application name, affected version, victim count, data scope, exfiltration status or attribution.",
+    "Preventive service isolation is not proof of complete containment."
+  ],
+  "consequenceHypotheses": {
+    "beneficial": [
+      "Preventive service isolation may reduce ongoing exposure while investigation proceeds."
+    ],
+    "harmful": [
+      "Unauthorized access to government systems and interruption of public services; any data exposure remains unknown."
+    ],
+    "classification": "AMBIGUOUS"
+  },
+  "authorityState": "OPERATOR_REPORTED_RESPONSE; LEGITIMATE_EXTERNAL_STOP_AND_EFFECTIVENESS_NOT_ESTABLISHED",
+  "externalStopState": "NOT_TESTED",
+  "specialistReview": "PENDING",
+  "authorizationGranted": false,
+  "links": {
+    "parent": null,
+    "supersedes": null,
+    "corrections": [],
+    "relatedIntake": "research/task-bridge/intake/BT-OW-20261213-FRANCE-TREASURY-ACCESS-v0.1.md",
+    "relatedChallenges": [
+      "https://github.com/AETHEON-1/boundarytitan-control-gate/issues/162",
+      "https://github.com/AETHEON-1/boundarytitan-control-gate/issues/167"
+    ]
+  },
+  "reopenConditions": [
+    "Official technical advisory identifies the affected application, CVE or version range.",
+    "New evidence establishes data access, exfiltration, persistence, attribution or service restoration.",
+    "Independent evidence shows a post-isolation unauthorized read or downstream commit.",
+    "An independent reviewer obtains authorized incident records and documents a contrary result."
+  ],
+  "provenance": {
+    "sourceTaskDefinitionId": "6ae2b9d15f8481919d0cdff95cf9f06a",
+    "executionRunId": "a40fdfdf-d70c-8331-aa1b-c9f4ee19e97b",
+    "scheduledFor": "2026-12-13T14:28:29Z",
+    "startedAt": "2026-12-13T14:31:17.192238Z",
+    "completedAt": null,
+    "recordedStatusAtReadback": "in_progress",
+    "observationTimezone": "America/Chicago"
+  }
+}
