@@ -117,6 +117,7 @@
 | `SPECIALIST-HANDOFF-v0.1.md` | Specialist handoff contract |
 | [`SPECIALIST-HANDOFF-REPO-SECURITY-2026-10-26-v0.1.md`](./SPECIALIST-HANDOFF-REPO-SECURITY-2026-10-26-v0.1.md) | October 26 CI hardening evidence, dependency-audit findings, unenabled merge gate, and bounded specialist denial tests |
 | `SPECIALIST-HANDOFF-READINESS.md` | Handoff readiness state |
+| [`research/evidence/BT-BCS-AZURE-20261213-recovery-authority-execution-verification-addendum-v0.1.md`](./research/evidence/BT-BCS-AZURE-20261213-recovery-authority-execution-verification-addendum-v0.1.md) | Azure recovery authority, execution systems, shared dependencies, survivability under impairment, and independent verification challenge (RCI-002) |
 | `STATE-RECONCILIATION-v1.1.md` | State reconciliation |
 | `examples/review-packet.html` | Review-packet example |
 
