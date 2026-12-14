@@ -22,6 +22,7 @@ A successful defense of A does not establish A -> B.
 | BT-HC-002 | Credible consequence control requires an external brake | Control claim -> Binding stop authority | Open | Must be identified | Must be outside controlled system if claim survives | NOT TESTED | OPEN |
 | BT-HC-003 | Consequential authority requires identifiable consequence ownership | Disposition authority -> Consequence ownership | Open | Under challenge | Must remain identifiable and external where applicable | NOT TESTED | OPEN |
 | BT-HC-004 | Every reachable consequence path is forced through a revocable gate that can make NO stick | Gate present -> Complete mediation | Observed mediation -> Consequence-path dominance | Must be named per deployment | Independent of executor | NOT TESTED | OPEN |
+| BT-BCS-AZURE-RCI-002 | Provider-reported recovery -> independently verified physical, service and customer-workflow restoration | Recovery action / health state -> verified consequence closure | Operator-reported or reset health signal -> independent effect verification | Azure provider and affected customer consequence owners remain to be identified | Independent of recovery executor and shared impaired dependencies | INDETERMINATE | OPEN |
 
 ## Authorization-machinery subchallenge register
 
