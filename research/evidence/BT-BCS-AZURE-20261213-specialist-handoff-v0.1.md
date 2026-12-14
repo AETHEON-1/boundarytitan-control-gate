@@ -249,3 +249,21 @@ Before external routing, the human owner must approve:
 The machine may prepare the map. It does not become the territory's authority.
 
 **CAN ⊬ MAY. KNOWN ⊬ COMPLETE.**
+
+
+## 13. Completed specialist question set
+
+The full, filled-out question set is maintained as a companion artifact and is part of this handoff:
+
+[BT-BCS-AZURE-20261213 — Completed Specialist Question Set v0.1](./BT-BCS-AZURE-20261213-completed-specialist-question-set-v0.1.md)
+
+It contains:
+- Shared questions for every reviewer.
+- Twelve distributed-storage/fault-tolerance questions for the storage specialist lane.
+- Twelve incident-response/cognitive-systems/SRE questions for the human-factors specialist lane.
+- Twelve safety-systems/assurance questions for the independent-assurance specialist lane.
+- A complete reviewer response record, conflict disclosure fields, evidence classification rules, falsifiers, counterexample requirements, and disposition vocabulary.
+
+The questions are fully drafted and ready to be answered. They are not a request already sent, an assignment, or evidence of specialist acceptance. The blind first-pass sequence remains mandatory: reviewers independently reconstruct the incident before seeing the project-authored E0–E6 graph or RIC-001. Phase 2 remains withheld until first-pass responses are frozen and separately approved.
+
+**Current routing state:** QUESTIONS IN REPOSITORY / NOT SENT / NO SPECIALIST RESPONSE.
