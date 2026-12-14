@@ -124,8 +124,8 @@ No live plant, public target, production system, third-party credential, or unow
 
 These are existing, unchanged challenge records. This document links to them; it does not revise their claims, status, or acceptance criteria.
 
-- [BT-HC-002 | External Brake](../../../../../../challenges/BT-HC-002-EXTERNAL-BRAKE.yaml) — internal-hostile challenge to the proposition that credible consequence control requires a binding stop authority external to the controlled system. It remains OPEN / NOT TESTED.
-- [BT-HC-004 | Consequence Path Dominance](../../../../../../challenges/BT-HC-004-CONSEQUENCE-PATH-DOMINANCE.yaml) — challenges the claim that every reachable path to declared consequence is mediated by an independently grounded, revocable authority gate. It remains OPEN / NOT TESTED.
+- [BT-HC-002 | External Brake](https://github.com/AETHEON-1/boundarytitan-control-gate/blob/main/challenges/BT-HC-002-EXTERNAL-BRAKE.yaml) — internal-hostile challenge to the proposition that credible consequence control requires a binding stop authority external to the controlled system. It remains OPEN / NOT TESTED.
+- [BT-HC-004 | Consequence Path Dominance](https://github.com/AETHEON-1/boundarytitan-control-gate/blob/main/challenges/BT-HC-004-CONSEQUENCE-PATH-DOMINANCE.yaml) — challenges the claim that every reachable path to declared consequence is mediated by an independently grounded, revocable authority gate. It remains OPEN / NOT TESTED.
 - [Issue #127 | Independent enforcement-arrow specialist handoff](https://github.com/AETHEON-1/boundarytitan-control-gate/issues/127) — specialist routes for enforcement, revocation, consequence containment, independent custody, and blind evaluation. This is a handoff, not evidence of completed review.
 - [Issue #168 | Military and critical-infrastructure safety](https://github.com/AETHEON-1/boundarytitan-control-gate/issues/168) — cross-domain specialist route for operator/interlock/abort/physical-effect mapping. NOT TESTED.
 - [Issue #131 | Cross-PR compositional falsification](https://github.com/AETHEON-1/boundarytitan-control-gate/issues/131) — formal/compositional challenge routing.
