@@ -1091,6 +1091,11 @@
       "sha256": "9f517812bfe4048c973bbc6be84e55802d9e53ae6f87c89614a0e53099186a07"
     },
     {
+      "path": "research/evidence/BT-REPO-MANIFEST-INDEPENDENT-REVIEW-HANDOFF-20261215-v0.1.md",
+      "size_bytes": 10240,
+      "sha256": "727319305e6219bc8acee7b61986f438c56807c61a6bb42a9654241697a19c1f"
+    },
+    {
       "path": "research/evidence/BT-SCI-2026-001-mitochondrial-71THz.md",
       "size_bytes": 3074,
       "sha256": "ef7fccced7ea0d43be8a0d8d20f6ff0f10d027b9e2117e2b9649260ade92adf6"
