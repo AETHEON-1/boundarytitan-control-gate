@@ -1086,6 +1086,11 @@
       "sha256": "0effb6ab37ae0767d8ad5be811cfb80f783cb2e0e0230a52303c53ef574e80c8"
     },
     {
+      "path": "research/evidence/BT-PR235-PR243-BOUNDED-RECONCILIATION-20261215-v0.1.md",
+      "size_bytes": 10872,
+      "sha256": "42473b74c01df57eb1f473f50da444756fe9b37e0f3926b7f0e279905018ca36"
+    },
+    {
       "path": "research/evidence/BT-REPO-MANIFEST-CORRECTION-VERIFICATION-PLAN-20261215-v0.1.md",
       "size_bytes": 10112,
       "sha256": "9f517812bfe4048c973bbc6be84e55802d9e53ae6f87c89614a0e53099186a07"
