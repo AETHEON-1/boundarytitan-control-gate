@@ -74,3 +74,8 @@ The initial pre-write digests for the two candidate documentation files did not 
 ## Additional hash-calculation correction (preserved)
 
 A subsequent digest-calculation variant was found to omit SHA-256 round constants. Its outputs are invalid and were discarded. The replacement digest routine was checked against the standard SHA-256 “abc” test vector and the pre-existing RCI-005 manifest digest before being used. The stored documentation files were then re-read and their entries recalculated. This correction does not substitute for independent raw-byte recomputation or the repository verifier.
+
+
+## Raw-byte digest discrepancy (preserved)
+
+The first candidate CI run for commit `8587e02d3b912dac06b1a0394916fc9d7c04198e` failed only at repository-state verification, identifying digest drift for `challenges/CHALLENGE-REGISTER.md` and `challenges/SPECIALIST-HANDOFF-LEDGER.md`. Their recorded byte lengths matched. Text-mode retrieval produced digest values that did not match the repository verifier. The files were re-read through the GitHub base64 representation and SHA-256 was calculated over the decoded raw bytes. The candidate manifest will use those raw-byte values. The cause of the text-mode/raw-byte discrepancy remains UNKNOWN. The failed CI run and superseded values are preserved; no historical result is rewritten.
