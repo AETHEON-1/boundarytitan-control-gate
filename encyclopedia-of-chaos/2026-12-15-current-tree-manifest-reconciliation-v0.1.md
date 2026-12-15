@@ -1,0 +1,66 @@
+# Encyclopedia of Chaos — Current-Tree Manifest Drift and the Self-Inventory Gap
+
+**Entry:** EOC-REPO-20261215-001  
+**Date:** 2026-12-15  
+**Lane:** Repository integrity / evidence custody  
+**Gate:** YELLOW  
+**State:** Candidate preparation; verification pending  
+**Kernel:** CAN ⊬ MAY
+
+## Mechanism
+
+A repository can contain the evidence while its own inventory omits that evidence or records stale byte counts and digests. The inventory then ceases to be a faithful map of the tree it claims to describe.
+
+This is a self-inventory gap: the system's record of its own contents diverges from the contents actually present. A successful typecheck or unit-test suite does not repair that discrepancy. Nor does a manifest that is internally well-formed establish that it covers the repository.
+
+## Observed case
+
+At pinned commit `436421e1b665ff93f2051fec821518f134752d3a`, the complete recursive Git tree contained 377 file blobs excluding `CURRENT-REPOSITORY-MANIFEST.json`. The manifest contained 362 entries.
+
+The comparison found:
+
+- 15 tracked files absent from the manifest;
+- 4 entries with byte-count drift;
+- 0 phantom manifest paths;
+- 0 duplicate manifest paths.
+
+The four drifted records were `README.md`, `REPO-INDEX.md`, `challenges/CHALLENGE-REGISTER.md`, and `challenges/SPECIALIST-HANDOFF-LEDGER.md`.
+
+The pinned-main workflow run `49522320132` recorded repository-state verification failure. Typecheck, Jest and Python handoff tests passed; the repository-state check failed and Foundry reproduction was skipped. This is a documented verification failure, not evidence that the repository's substantive research claims are false.
+
+## Distinctions preserved
+
+- File present in Git tree ≠ file represented in manifest.
+- Manifest path present ≠ size and digest correct.
+- Inventory consistency ≠ artifact correctness.
+- Passing tests ≠ repository-state verification.
+- Repository-state verification ≠ independent custody.
+- Independent reproduction ≠ permission to merge or deploy.
+
+The manifest verifier is useful precisely because it can reject the repository's own declared state. Its failure must remain visible until a corrected candidate is independently checked.
+
+## Bounded correction
+
+An isolated candidate branch, `candidate/2026-12-15-manifest-reconciliation`, is prepared from the pinned baseline. It updates the 15 omitted entries and four drifted entries, and adds this entry plus a verification plan to the candidate inventory.
+
+The correction is not applied to `main`. Candidate values are preparer-generated from the pinned file contents and remain subject to independent raw-byte recomputation and the repository's own verifier.
+
+## Verification questions
+
+1. Does a clean checkout enumerate exactly the same file set as the candidate manifest?
+2. Do raw byte lengths and SHA-256 digests match for every entry?
+3. Does `npm run verify:state` pass on the exact candidate commit?
+4. Can a reviewer independent of preparation reproduce the result?
+5. Does the process preserve the original failed run and its scope?
+
+## Open state
+
+- Candidate CI: NOT YET OBSERVED.
+- Independent reproduction: NOT ESTABLISHED.
+- Human review: PENDING.
+- Merge authorization: NONE.
+- Deployment authority: NONE.
+
+A corrected ledger can make an omission visible and repairable. It cannot certify the evidence it lists.
+
+**No ledger, no trust. The ledger itself is not exempt from the audit. CAN ⊬ MAY.**
