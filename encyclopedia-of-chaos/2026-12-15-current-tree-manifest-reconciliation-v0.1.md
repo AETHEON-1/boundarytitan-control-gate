@@ -69,3 +69,8 @@ A corrected ledger can make an omission visible and repairable. It cannot certif
 ## Preparation round-trip note
 
 The initial pre-write digests for the two candidate documentation files did not match the branch read-back digests, while byte lengths matched. The cause remains UNKNOWN. The candidate manifest was reconciled against the stored branch bytes. This is a preserved preparation discrepancy, not evidence of malicious modification or an explanation of the mismatch. Independent raw-byte recomputation remains pending.
+
+
+## Additional hash-calculation correction (preserved)
+
+A subsequent digest-calculation variant was found to omit SHA-256 round constants. Its outputs are invalid and were discarded. The replacement digest routine was checked against the standard SHA-256 “abc” test vector and the pre-existing RCI-005 manifest digest before being used. The stored documentation files were then re-read and their entries recalculated. This correction does not substitute for independent raw-byte recomputation or the repository verifier.
