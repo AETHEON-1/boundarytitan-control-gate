@@ -118,3 +118,8 @@ Even a clean manifest proves only correspondence between a declared inventory an
 ## Preparation round-trip discrepancy (preserved)
 
 The first pre-write SHA-256 values calculated for these two newly created documentation files did not match the values calculated from their branch read-back, although the UTF-8 byte lengths matched. The cause was not established. The candidate manifest was reconciled to the stored branch contents after read-back. The initial mismatch is preserved here rather than silently discarded. Independent raw-byte recomputation remains required; do not treat this preparer's hashes as independent validation.
+
+
+## Additional hash-calculation correction (preserved)
+
+A subsequent digest-calculation variant was found to omit SHA-256 round constants. Its outputs are invalid and were discarded. The replacement digest routine was checked against the standard SHA-256 “abc” test vector and the pre-existing RCI-005 manifest digest before being used. The stored documentation files were then re-read and their entries recalculated. This correction does not substitute for independent raw-byte recomputation or the repository verifier.
