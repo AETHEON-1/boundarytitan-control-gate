@@ -323,7 +323,7 @@
     {
       "path": "challenges/CHALLENGE-REGISTER.md",
       "size_bytes": 3023,
-      "sha256": "8eb71c3161789f04377fb8643f6d73ab26f8b4c8fe905f59b1ad876afe2360fe"
+      "sha256": "74e2296974449a797e564c5cedd2bf2cc92a89f18c4253f9d2a36913c4434f13"
     },
     {
       "path": "challenges/challenge-template.yaml",
@@ -343,7 +343,7 @@
     {
       "path": "challenges/SPECIALIST-HANDOFF-LEDGER.md",
       "size_bytes": 2677,
-      "sha256": "e647851b850ece1e6e970ff9c0c88a2c43b21e65737ea07bfcc0f5509b54cdfa"
+      "sha256": "a84ff9b6db19151d288cecf36db15fd167544b00c213a81c4d3f4b2091a40cd5"
     },
     {
       "path": "challenges/SPECIALIST-HANDOFF-PROTOCOL.md",
@@ -447,8 +447,8 @@
     },
     {
       "path": "encyclopedia-of-chaos/2026-12-15-current-tree-manifest-reconciliation-v0.1.md",
-      "size_bytes": 4410,
-      "sha256": "db33f6877a6da41994a93f32b06fa77d3f10d3cbd8b73dfd584a55a119152ac8"
+      "size_bytes": 5147,
+      "sha256": "3f37df2889946e3f3e179be7232565b0d748eebc42536fe351a7660775b93c12"
     },
     {
       "path": "encyclopedia-of-chaos/implementation/candidates.json",
@@ -1087,8 +1087,8 @@
     },
     {
       "path": "research/evidence/BT-REPO-MANIFEST-CORRECTION-VERIFICATION-PLAN-20261215-v0.1.md",
-      "size_bytes": 7744,
-      "sha256": "49037b77874bd07b0f1c82c6fbe0c226cbe7954577120faceffdbb2134cdf4c6"
+      "size_bytes": 8481,
+      "sha256": "cb9d2b02dd30dd181e3259e7e8510036203d9bffa46a95f9df01cedc0166574b"
     },
     {
       "path": "research/evidence/BT-SCI-2026-001-mitochondrial-71THz.md",
