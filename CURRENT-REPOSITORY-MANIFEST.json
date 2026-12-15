@@ -391,6 +391,11 @@
       "sha256": "3a6d315f2ed348c80d6c594456d677d3da8b88c0df5d91cdf624fa8c20ef5613"
     },
     {
+      "path": "HUMAN-TRANSLATION-KEY-v0.2.md",
+      "size_bytes": 11148,
+      "sha256": "ca9d6d942ccede51a92a7d370c36d57d57f58b4633715208cf6cce0047c2a2c6"
+    },
+    {
       "path": "IMPOSSIBLE-SYSTEM-NAMING-DECISION-v0.1.md",
       "size_bytes": 1560,
       "sha256": "daa7b2a9f613f89c6ab1d9a1c250bad8e57b5b627ba053afff689ca227ea1dee"
@@ -507,8 +512,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 5110,
-      "sha256": "a27158c969eb6bad99d7e0324f182435c647c104fa7fbe779682c9cd51b5d5c7"
+      "size_bytes": 5282,
+      "sha256": "ff07bbb0362f29977d4fc2b469f076ed6afa160cac30efc5ea8857226edb3355"
     },
     {
       "path": "RELEASE_CANDIDATE_CHECKS.json",
@@ -532,8 +537,8 @@
     },
     {
       "path": "REPO-INDEX.md",
-      "size_bytes": 10265,
-      "sha256": "a26ac65213019bac6dd84ea31b45b98fbf04c843b3edf78534d76d8966b39e8d"
+      "size_bytes": 10864,
+      "sha256": "f3db6ae6c998ae4824dfcce51689070912b53ebae92b31c5f38c58f45c8156a2"
     },
     {
       "path": "REVIEW-SURFACE-BOUNDARY.md",
@@ -727,8 +732,8 @@
     },
     {
       "path": "challenges/CHALLENGE-REGISTER.md",
-      "size_bytes": 2575,
-      "sha256": "91cd16b2df865fb1fe8e024d2b8e94b36d183d765ac1a07e9d32a082f2ee429b"
+      "size_bytes": 3023,
+      "sha256": "74e2296974449a797e564c5cedd2bf2cc92a89f18c4253f9d2a36913c4434f13"
     },
     {
       "path": "challenges/README.md",
@@ -737,8 +742,8 @@
     },
     {
       "path": "challenges/SPECIALIST-HANDOFF-LEDGER.md",
-      "size_bytes": 2292,
-      "sha256": "228bcd059c4ade7fcf0b8f758edaaa003260c5b507d236bf69af934da9040968"
+      "size_bytes": 2677,
+      "sha256": "a84ff9b6db19151d288cecf36db15fd167544b00c213a81c4d3f4b2091a40cd5"
     },
     {
       "path": "challenges/SPECIALIST-HANDOFF-PROTOCOL.md",
@@ -1161,6 +1166,76 @@
       "sha256": "d210398a2e804d0e0c72691242e0c6353e87e7bb080d9cd45443b0a0f335dfe4"
     },
     {
+      "path": "research/evidence/BT-BCS-AZURE-20261213-RIC-001-recovery-independence-challenge-v0.1.md",
+      "size_bytes": 17250,
+      "sha256": "357e2183ea4541643ffe16bfc01ba83d4fe915d7b97283a5b1b6ed18697428ef"
+    },
+    {
+      "path": "research/evidence/BT-BCS-AZURE-20261213-blind-first-pass-packet-v0.1.md",
+      "size_bytes": 8838,
+      "sha256": "ffd67684847673dd73a968e6adbb39f9f8b24922a032cdfcf1756ead5e1f2c89"
+    },
+    {
+      "path": "research/evidence/BT-BCS-AZURE-20261213-completed-specialist-question-set-v0.1.md",
+      "size_bytes": 16796,
+      "sha256": "b698d99b5c160048111546ed063eafbd42fba841df8d99ae3c25ae5d4235cd0e"
+    },
+    {
+      "path": "research/evidence/BT-BCS-AZURE-20261213-recovery-authority-execution-verification-addendum-v0.1.md",
+      "size_bytes": 16592,
+      "sha256": "d4adcdb8f99fcbe1eb853177335b705683e0f5edc45cb27c90be6c2b9ddd9611"
+    },
+    {
+      "path": "research/evidence/BT-BCS-AZURE-20261213-recovery-independence-challenge-RIC-001.md",
+      "size_bytes": 14434,
+      "sha256": "bcd74f7fce3573b4ef33846893d3cefe0d987e5fdf8af591ece6c27fcc6603e0"
+    },
+    {
+      "path": "research/evidence/BT-BCS-AZURE-20261213-specialist-handoff-v0.1.md",
+      "size_bytes": 20795,
+      "sha256": "e80fbe6bed317c85647480751f15615bacccafedd5ede7738250e9a4f5928181"
+    },
+    {
+      "path": "research/evidence/BT-BCS-AZURE-20261213-three-reviewer-routing-v0.1.md",
+      "size_bytes": 8132,
+      "sha256": "b14afe5ccb0270a34a575e823130de65b0524b818ab1012c4057b82edf2bf565"
+    },
+    {
+      "path": "research/evidence/BT-BCS-AZURE-20261213-validation-permission-identity-monitoring-acquisition-map-RCI-003-v0.1.md",
+      "size_bytes": 15253,
+      "sha256": "81b6b47eec56ac38e33c178929ae48f836542ce56125531e221158a6aa19fdcb"
+    },
+    {
+      "path": "research/evidence/BT-BCS-AZURE-20261214-RCI-004-validation-record-provenance-ledger-v0.1.md",
+      "size_bytes": 7068,
+      "sha256": "0af783e682ac2e5367b19ce187205c216e52804641200494b0cecff4e41e58b0"
+    },
+    {
+      "path": "research/evidence/BT-BCS-AZURE-20261214-RCI-005-authorization-denial-decision-ledger-v0.1.md",
+      "size_bytes": 7178,
+      "sha256": "6e2581fc5c25e59e825a7414a6720b3946a96baa4d46ad5c374f0d8612385b61"
+    },
+    {
+      "path": "research/evidence/BT-BCS-AZURE-20261214-RCI-006-identity-to-execution-graph-v0.1.md",
+      "size_bytes": 6495,
+      "sha256": "9ea15c32387fdcc2611b53dda398242840f6969e0d81458fc6fb09de3eb91251"
+    },
+    {
+      "path": "research/evidence/BT-BCS-AZURE-20261214-RCI-007-independent-monitoring-effect-verification-matrix-v0.1.md",
+      "size_bytes": 8132,
+      "sha256": "756625ce821980897545b68ca27ebf5b562372e23b261ff8de8953ea04f239e2"
+    },
+    {
+      "path": "research/evidence/BT-BCS-AZURE-20261214-bounded-autonomy-scope-v0.1.md",
+      "size_bytes": 8381,
+      "sha256": "4189228b73806146a500b6fb798e454306c468f30aae2e9e29d2ee95dda50435"
+    },
+    {
+      "path": "research/evidence/BT-FINANCIAL-SYSTEM-AI-CYBER-SPECIALIST-HANDOFF-20261215-v0.1.md",
+      "size_bytes": 16080,
+      "sha256": "3267f3480f8d3cd737e2379518fff9e1e0090887ac7422ab825d0d8f25e9bc21"
+    },
+    {
       "path": "research/evidence/BT-GLOBAL-AC-LEDGER-001-v0.1.md",
       "size_bytes": 21932,
       "sha256": "0effb6ab37ae0767d8ad5be811cfb80f783cb2e0e0230a52303c53ef574e80c8"
@@ -1204,6 +1279,11 @@
       "path": "research/repository-integrity/MANIFEST-FAILURE-REPAIR-20261019.md",
       "size_bytes": 3177,
       "sha256": "ae8dfed4c64aa77d0d19bdba5a94b89cd4fe787f9d6d8e58a69a214c845daf80"
+    },
+    {
+      "path": "research/sigma2/CONSTRAINT-SOVEREIGNTY-REPOSITORY-CROSSWALK-v0.1.md",
+      "size_bytes": 19055,
+      "sha256": "0ec027ee53ac9331f8186cec31d961e7286f1004d297fcd1263138b63da2a409"
     },
     {
       "path": "scripts/interaction_sensor.py",
