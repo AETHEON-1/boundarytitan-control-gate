@@ -79,3 +79,14 @@ A subsequent digest-calculation variant was found to omit SHA-256 round constant
 ## Raw-byte digest discrepancy (preserved)
 
 The first candidate CI run for commit `8587e02d3b912dac06b1a0394916fc9d7c04198e` failed only at repository-state verification, identifying digest drift for `challenges/CHALLENGE-REGISTER.md` and `challenges/SPECIALIST-HANDOFF-LEDGER.md`. Their recorded byte lengths matched. Text-mode retrieval produced digest values that did not match the repository verifier. The files were re-read through the GitHub base64 representation and SHA-256 was calculated over the decoded raw bytes. The candidate manifest will use those raw-byte values. The cause of the text-mode/raw-byte discrepancy remains UNKNOWN. The failed CI run and superseded values are preserved; no historical result is rewritten.
+
+
+## Candidate verification result (append-only, 2026-12-15)
+
+The final candidate commit at this point, `910f924d92f5784dbaeddc6440e2abfe4ca519c5`, completed GitHub Actions run `49533205439` with conclusion **SUCCESS**. Typecheck, Jest, Python handoff tests, repository-state verification, and the synthetic Foundry reproduction all completed successfully. The exact run is recorded at https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/49533205439.
+
+A complete, non-truncated recursive tree comparison at that commit showed 379 file blobs excluding the self-referential manifest and 379 manifest entries: zero omissions, zero phantom paths, zero duplicate paths, and zero size mismatches. Raw base64 retrieval and SHA-256 recomputation matched all 15 newly added inventory entries and all four refreshed entries. The two new documentation files also match their stored raw-byte sizes and digests. The final candidate diff against the pinned baseline is limited to this manifest, this plan, and the Encyclopedia entry. The branch contains 12 commits because intermediate digest discrepancies and their corrections were preserved.
+
+The earlier failed candidate runs remain preserved, including the run that identified digest drift in the two challenge ledgers. They are not erased by the later successful run. The main branch remained at `436421e1b665ff93f2051fec821518f134752d3a`. No PR was opened and no merge occurred.
+
+**Remaining:** independent reproduction NOT ESTABLISHED; human review PENDING; merge authorization NONE; deployment authority NONE. CI success is not independent validation or authorization.
