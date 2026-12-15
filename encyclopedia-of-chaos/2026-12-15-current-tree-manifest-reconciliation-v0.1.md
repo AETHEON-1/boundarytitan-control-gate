@@ -64,3 +64,8 @@ The correction is not applied to `main`. Candidate values are preparer-generated
 A corrected ledger can make an omission visible and repairable. It cannot certify the evidence it lists.
 
 **No ledger, no trust. The ledger itself is not exempt from the audit. CAN ⊬ MAY.**
+
+
+## Preparation round-trip note
+
+The initial pre-write digests for the two candidate documentation files did not match the branch read-back digests, while byte lengths matched. The cause remains UNKNOWN. The candidate manifest was reconciled against the stored branch bytes. This is a preserved preparation discrepancy, not evidence of malicious modification or an explanation of the mismatch. Independent raw-byte recomputation remains pending.
