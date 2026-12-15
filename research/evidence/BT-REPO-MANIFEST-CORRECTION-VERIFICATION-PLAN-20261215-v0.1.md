@@ -113,3 +113,8 @@ Even a clean manifest proves only correspondence between a declared inventory an
 **Disposition:** ISOLATED CANDIDATE PREPARED / VERIFICATION PENDING / YELLOW / PREPARATION ONLY.
 
 **CAN ⊬ MAY. Freeze the evidence. Never freeze the search.**
+
+
+## Preparation round-trip discrepancy (preserved)
+
+The first pre-write SHA-256 values calculated for these two newly created documentation files did not match the values calculated from their branch read-back, although the UTF-8 byte lengths matched. The cause was not established. The candidate manifest was reconciled to the stored branch contents after read-back. The initial mismatch is preserved here rather than silently discarded. Independent raw-byte recomputation remains required; do not treat this preparer's hashes as independent validation.
