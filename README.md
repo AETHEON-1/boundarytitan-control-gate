@@ -49,6 +49,8 @@ It is not limited to AI. It studies how capability becomes access, permission, a
 
 ## Specialist entry points
 
+- `research/daf-001/README.md` — Discovery Architecture Failure Audit, blinded cross-disciplinary test battery, specialist handoff and evidence custody requirements.
+
 - `SPECIALIST-OUTREACH-README.md` — what this is and what specialists are being asked to challenge.
 - `CARPENTERS-NOTE.md` — human-origin statement and invitation to counterexample.
 - `TERMINOLOGY-ENCYCLOPEDIA-ARCHITECTURE-v0.1.md` — shared cross-domain language surface.

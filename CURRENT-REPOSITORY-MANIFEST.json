@@ -507,8 +507,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 5110,
-      "sha256": "a27158c969eb6bad99d7e0324f182435c647c104fa7fbe779682c9cd51b5d5c7"
+      "size_bytes": 5279,
+      "sha256": "4d2117c1429bc3eb96624092407d46d612140063098fc6f749fb3ca8632b06b4"
     },
     {
       "path": "RELEASE_CANDIDATE_CHECKS.json",
@@ -1814,6 +1814,37 @@
       "path": "workshops/fr001/specialist-matrix.md",
       "size_bytes": 3544,
       "sha256": "04af76ac35aa8dae99fc58ded97fd6d0846278abc7fda8fdf6a7d30eb27d7ffe"
+    }
+,
+    {
+      "path": "research/daf-001/README.md",
+      "size_bytes": 3012,
+      "sha256": "2e5c3bbaaac052defa3a170fd8fc7b2812e67244e18c76d36a0af3f6cb5b90a0"
+    },
+    {
+      "path": "research/daf-001/PROTOCOL.md",
+      "size_bytes": 5303,
+      "sha256": "7569db908e84b733a5aa2b03e1216e33408998475eb33929fc2385cb3597e523"
+    },
+    {
+      "path": "research/daf-001/TEST-BATTERY.md",
+      "size_bytes": 9542,
+      "sha256": "934d72990401af19bf1407688b65ef3c3bfda82376353b0994046e2ace4e226a"
+    },
+    {
+      "path": "research/daf-001/SPECIALIST-HANDOFF.md",
+      "size_bytes": 2434,
+      "sha256": "25b58efbd7085bc2cf0d0ce4f4337d3f5f222ee7e93e5ed289d735f414976242"
+    },
+    {
+      "path": "research/daf-001/REVIEW-CHARTER.md",
+      "size_bytes": 2754,
+      "sha256": "85238125700c2e436c1935c2524741208db0027a807b680017367cc8b71d48b3"
+    },
+    {
+      "path": "research/daf-001/EVIDENCE-CUSTODY.md",
+      "size_bytes": 3835,
+      "sha256": "649501c06903dfd3f97cccb914ada0a4ce8da39312d9787edf2c9ee48cc26e28"
     }
   ]
 }
