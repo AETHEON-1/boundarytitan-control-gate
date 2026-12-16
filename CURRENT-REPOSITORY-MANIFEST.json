@@ -1251,6 +1251,11 @@
       "sha256": "3735cf61dd6bb128d4b99e6c5b55b2c24e47e44fdc1d62a4a6ad1c11366d981f"
     },
     {
+      "path": "research/evidence/DOCUMENTATION-RECONCILIATION-REGISTER-20261215-v0.1.md",
+      "size_bytes": 11838,
+      "sha256": "b7e4285fe0097f93f59d2ad828d3b608103b33119f5167268b854461d89307d5"
+    },
+    {
       "path": "research/quora-lane/RESPONSE-RECONCILIATION-v0.1.md",
       "size_bytes": 4067,
       "sha256": "77abaf043739d9ae7e94b3d24e18596e3dbb354e4abd6eae000bf8837c66003f"
