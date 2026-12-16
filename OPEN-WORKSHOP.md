@@ -2,6 +2,14 @@
 
 Status: public research prototype, not a production system or certification. This entry point is an adoption preparation artifact, not a release.
 
+## Unified capability discovery | isolated candidate
+
+A separate current-main-based candidate carries a discovery index and workshop guide for review:
+- [Unified workshop candidate](research-edition/UNIFIED-WORKSHOP.md)
+- [Machine-readable capability index candidate](research-edition/CAPABILITY-INDEX.json)
+
+These files remain on an isolated candidate branch and are not admitted to main. The index describes 35 pinned Foundry instrument identifiers, not 35 independently trained models. The original Yard Sale Toolbox v2.0 workbook (historically 300 resources) remains NOT RECOVERED; an empty entries array means missing source, not an empty registry. No tool adoption, registry admission, independent validation, or operational authority follows from this index. See the candidate's exact baseline and source pins in the files themselves.
+
 ## Fastest useful route
 
 | If you want to… | Use this |
