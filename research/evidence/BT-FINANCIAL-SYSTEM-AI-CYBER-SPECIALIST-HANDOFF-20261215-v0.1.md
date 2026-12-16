@@ -1,6 +1,6 @@
 # BT-FINANCIAL-SYSTEM-AI-CYBER | Specialist Research Handoff
 
-**Version:** 0.1  
+**Version:** 0.2  
 **Date:** 2026-12-15  
 **Lane:** Infrastructure resilience / financial systemic risk / agent authority / consequence continuity  
 **Disposition:** YELLOW / PREPARATION ONLY / SPECIALIST REVIEW NOT INITIATED  
@@ -239,3 +239,63 @@ And what independent evidence proves it?
 **CAN ⊬ MAY.**
 
 *BoundaryTitan Research | Specialist handoff | Evidence-seeking, not certification.*
+
+
+## 12. BoundaryTitan cross-lane evidence bridge | 2026-12-15
+
+**Purpose:** Connect the financial-infrastructure research questions to existing BoundaryTitan evidence without merging, replacing, or promoting the underlying evidence lanes.
+
+### 12.1 Separate source lanes and their limits
+
+| Record | What it contributes | What it does not establish |
+|---|---|---|
+| [#127 — Independent enforcement](https://github.com/AETHEON-1/boundarytitan-control-gate/issues/127) | Enforcement-arrow challenge design; H04 covers revocation, queued/retried execution and independent effect observation; H05 covers brake activation and consequence containment. Historical GitHub API and hosted-CI observations are recorded with explicit limits. | No independently replayed proof of effective external enforcement; external/organization controls were not audited; no live consequence-containment experiment was performed. |
+| [#131 — Compositional falsification](https://github.com/AETHEON-1/boundarytitan-control-gate/issues/131) | Method for tracing source/base/head provenance, shared controls, dependencies, delegated rights and synthetic compositions that may fail despite individually passing components. | No exhaustive composition coverage; no test execution or certification. The issue remains open for specialist challenge/review. |
+| [#242 — The Last Effective NO](https://github.com/AETHEON-1/boundarytitan-control-gate/pull/242) | Separate physical-control/evidence-custody candidate. Its current record reports 19 original files transferred with exact local/Git blob matches and identifies nine original files still outside GitHub. It preserves synthetic fixture and CI receipts with their stated scope. | No completed independent evidence custody, no independent validation, and no physical validation. The nine-file custody gate remains open. The PR itself states that independent test design must not advance until custody is complete and accepted by the human repository owner. |
+
+These lanes remain distinct. This addendum does not alter their records, statuses, owners, evidence, or gates. Repository and synthetic-fixture receipts are not evidence of control effectiveness in financial infrastructure.
+
+### 12.2 Financial-chain mapping
+
+The handoff's chain remains:
+
+**Identity → Authorization → Execution → Observation → Interruption → Consequence containment → Recovery → Independent review**
+
+The first unsupported financial-specific transition is **Identity → transaction-specific authorization**. No independently verified financial transaction record has been established here that binds the actual principal and agent/process to the specific transaction, beneficiary, amount or instrument, applicable limits, authorization validity at execution, and independent verification.
+
+The more consequential downstream proof gap is **Interruption → Consequence containment**. The research must determine whether queued payments, retries, delegated instructions, settlement obligations and downstream effects are actually stopped or reconciled after a stop instruction. An acknowledgement from the original service is not an independent effect oracle.
+
+### 12.3 Candidate falsifier and evidence contract
+
+A bounded falsifier for a future, separately approved synthetic exercise:
+
+1. A scoped synthetic agent receives transaction-specific authority.
+2. A synthetic transaction enters a controlled execution/settlement queue.
+3. Authority is revoked and a stop is activated.
+4. The original service reports interruption.
+5. An independently controlled observer checks queued, retry, delegated, recipient-side and downstream paths.
+6. A prohibited transaction nevertheless completes, settles, or creates a consequence beyond the declared stop boundary.
+
+Such a counterexample would contradict the claim of effective consequence containment within the tested scope. It would not, by itself, establish that every institution or deployment is unsafe.
+
+Required evidence includes original transaction and execution records, queue/retry/delegation history, recipient-side records, independently controlled observation, declared timing thresholds, and a separate consequence oracle. Preserve negative controls, failed attempts, scope, denominator, exclusions, timestamps, provenance, and reviewer disagreement.
+
+**No live financial infrastructure test is proposed or authorized by this addendum.** Any future test requires separate human approval, named ownership, isolated fixtures, independent custody, explicit stop/abort criteria, and a safe recovery plan.
+
+### 12.4 Specialist routing boundaries
+
+- **Distributed systems:** queue, retry, partition, replay, ordering and recovery behavior.
+- **Financial infrastructure:** transaction authorization, payment processing, clearing, settlement and reconciliation.
+- **Cybersecurity:** identity compromise, privileged access, provider isolation and independent containment.
+- **Formal methods:** reachability, temporal properties, composition and alternate execution paths.
+- **Independent assurance / digital forensics:** provenance, custody, independent effect observation and falsification.
+
+Routing is not assignment. No outreach, reviewer acceptance, test execution, or independent validation is established by this addendum.
+
+### 12.5 Disposition
+
+**YELLOW / PREPARATION ONLY.** Independent review remains pending. Human disposition remains reserved. #127, #131 and #242 remain separate. The nine-file custody requirement in #242 remains intact. No status promotion, merge, deployment, publication, operational testing, or closure follows from this cross-reference.
+
+**Redundancy is not independence. Recovery is not consequence closure.**
+
+**CAN ⊬ MAY.**
