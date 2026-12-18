@@ -79,3 +79,27 @@ Adding verified size and digest entries repairs the inventory record; it does no
 **Evidence rule:** Freeze the evidence so nobody can quietly change what happened. Keep the search open so nobody can dictate what may be discovered.
 
 **Disposition:** `YELLOW — PREPARATION ONLY — MERGE HOLD`.
+
+
+## 7. Post-correction verification receipt
+
+**Correction commit:** `1532e7f6f12be2fae4fe060452b32b72fc457fac`  
+**Workflow:** `bounded verification`, run #1570  
+**Run ID:** `50333469539`  
+**Run head SHA:** `1532e7f6f12be2fae4fe060452b32b72fc457fac`  
+**Conclusion:** `SUCCESS`
+
+The run completed successfully against the exact correction commit. Observed steps:
+
+- Dependency installation: PASS.
+- TypeScript typecheck: PASS.
+- Jest: PASS.
+- Python handoff tests: PASS.
+- Repository-state verification: PASS.
+- Pinned Foundry package reproduction (synthetic only): PASS.
+
+The manifest was independently re-read after the correction. All five inherited file entries and this Encyclopedia record had matching UTF-8 byte lengths and SHA-256 values. The manifest contained 386 entries and retained canonical path ordering.
+
+This is evidence that the corrected branch passed the configured bounded-verification workflow at the recorded commit. It is not independent specialist review, production integration, physical containment evidence, merge authorization, or deployment authorization.
+
+**Next required step:** append this receipt to the record, update its manifest digest, and obtain a final CI result against that resulting exact commit. Preserve this run and the earlier failed run #1567 as separate historical evidence.
