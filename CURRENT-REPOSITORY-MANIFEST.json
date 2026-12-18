@@ -473,7 +473,7 @@
     {
       "path": "encyclopedia-of-chaos/2026-12-18-production-verifier-manifest-omission-reconciliation.md",
       "size_bytes": 5375,
-      "sha256": "087fb34f6767a6854df7fd01ad7a649d9c59799308ef2e22464d6c9402cbaf2a"
+      "sha256": "402bf0671f740250ed0d25d32c01bf376f04fa7241c94dfd08fd6c8a92f05422"
     },
     {
       "path": "encyclopedia-of-chaos/implementation/candidates.json",
@@ -818,7 +818,7 @@
     {
       "path": "publications/wordpress/the-carpenter-who-checked-the-code.md",
       "size_bytes": 20811,
-      "sha256": "00fd85aba429bbfe8f1eabd610959382956dd84a"
+      "sha256": "00fd85aba429bbfe8f1eabd6109593825552185210a9db3e1b4dd346c586652a"
     },
     {
       "path": "README.md",
