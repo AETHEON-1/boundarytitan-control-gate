@@ -1362,8 +1362,8 @@
     },
     {
       "path": "research/verifier-vq-06-12/vq-readonly-verifier-prototype.test.js",
-      "size_bytes": 3202,
-      "sha256": "cdde2cbbb82c8a27d366db1d666a74fd0eab89812a3bd95df97dab8c8eab38f1"
+      "size_bytes": 3211,
+      "sha256": "16c08e193735ca59e43c3d6daabb95b9c19a589f9209d0b5d95ba0aa5ea76826"
     },
     {
       "path": "scripts/interaction_sensor.py",
