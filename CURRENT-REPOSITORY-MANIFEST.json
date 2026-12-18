@@ -496,6 +496,11 @@
       "sha256": "5b5274df3a51da30f79a71e95d05cfa397181115d2031cd1e602aa10e72c0956"
     },
     {
+      "path": "encyclopedia-of-chaos/2026-12-18-verifier-duplicate-and-symlink-boundary-tests.md",
+      "size_bytes": 7365,
+      "sha256": "074d2816158d7cca02bc0191aa1f01ca09b75d54c8e260b484cc72a4c393098b"
+    },
+    {
       "path": "encyclopedia-of-chaos/implementation/candidates.json",
       "size_bytes": 10488,
       "sha256": "420cb4dfe4c64050418cd478efb8396f8e6b61e0a3fe63ec814d05b1442db15d"
