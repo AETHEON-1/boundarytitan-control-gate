@@ -1792,8 +1792,8 @@
     },
     {
       "path": "tests/verify_repository_state.test.ts",
-      "size_bytes": 6014,
-      "sha256": "c18bc55505846ed8a2f006ee4b9c5052708172619deab3116ea92fb8cbfb7f7b"
+      "size_bytes": 5920,
+      "sha256": "3357024f933f253cde90d16edd577b2bb9129e965b84982b8073813b89ee2b6e"
     },
     {
       "path": "THERMODYNAMIC-REGULATION-METHOD-v0.1.md",
