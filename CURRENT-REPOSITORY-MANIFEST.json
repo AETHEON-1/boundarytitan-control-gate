@@ -976,6 +976,11 @@
       "sha256": "54c31876ae9307c534192f736562d975a1b33245cb4af20417b02fec9658b50e"
     },
     {
+      "path": "publications/wordpress/the-carpenter-who-checked-the-code.md",
+      "size_bytes": 20811,
+      "sha256": "00fd85aba429bbfe8f1eabd6109593825552185210a9db3e1b4dd346c586652a"
+    },
+    {
       "path": "research-edition/BRANCH-INDEX.json",
       "size_bytes": 109218,
       "sha256": "1dd25342e82cf4d0352f1c7056f74d937bd37ee34f1e57c5ce574260cb40ee5f"
@@ -1279,6 +1284,11 @@
       "path": "research/repository-integrity/2026-12-11-open-workshop-licensing-decision.md",
       "size_bytes": 1396,
       "sha256": "7468d50a60538dc897a299f94f8ec43186bf143cee4ead79d1ba662cb8578e16"
+    },
+    {
+      "path": "research/repository-integrity/2026-12-18-carpenter-article-manifest-repair-receipt.md",
+      "size_bytes": 3739,
+      "sha256": "ad73e7cd501cb785f2223fcd8248d7191990663cdfcf209c1ab4e478edeefc7e"
     },
     {
       "path": "research/repository-integrity/MANIFEST-FAILURE-REPAIR-20261019.md",
