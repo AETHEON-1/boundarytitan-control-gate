@@ -158,3 +158,32 @@ The following run outcomes are intentionally retained as separate events:
 | #1572 | `3b6e723e76fd9bca4efdd647fb9dcccb16c84953` | SUCCESS | Final manifest commit passed |
 
 The configured CI result is evidence of repository hygiene for each exact commit only. It does not certify the production verifier, independently review the work, establish physical containment, or authorize merge or deployment.
+
+
+## 10. Final manifest retry failures and succeeding verification
+
+### 10.1 Run #1573 — record digest stale during append-only update
+
+- **Run ID:** `50333855146`
+- **Head:** `87f94e4e90e82213dfd02cf854d0b16e058ed021`
+- **Conclusion:** FAILURE.
+- Typecheck, Jest, and Python handoff tests passed.
+- Repository-state verification reported drift for this Encyclopedia record because Section 8 had been appended before its manifest size and SHA-256 were refreshed.
+- Synthetic Foundry reproduction was skipped.
+
+This was a sequencing failure in the documentation-and-manifest update, not a test failure. The record and manifest are now being updated in one Git commit so CI sees a self-consistent tree.
+
+### 10.2 Run #1574 — reconciled record and manifest
+
+- **Run ID:** `50333898516`
+- **Head:** `3d2f3fa49d5834d87c4f6a6f4378729008811962`
+- **Conclusion:** SUCCESS.
+- Typecheck: PASS.
+- Jest: PASS.
+- Python handoff tests: PASS.
+- Repository-state verification: PASS.
+- Pinned Foundry package reproduction (synthetic only): PASS.
+
+Run #1574 verified the commit after the record digest was refreshed. The current append-only addition in Section 10 is itself followed by a new manifest digest and a new exact-head CI run.
+
+The correction sequence demonstrates why the manifest must be treated as an evidence-bearing artifact: a correct content record with a stale digest is still a failed repository-state check. Preserve each failure, correct the accounting, and rerun against the exact resulting tree.
