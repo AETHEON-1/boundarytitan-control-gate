@@ -90,3 +90,17 @@ The Encyclopedia must preserve its own failures.
 
 The machine cannot be the final judge of the machine.  
 CAN ⊬ MAY. ⚒️
+
+## 9. Follow-on verification sequence: run #1582 and #1583
+
+The first archival commit created this failure record before the corresponding manifest update was committed. That non-atomic two-commit sequence triggered run [#1582](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50407945473), which failed at `Verify repository state` because this newly added record itself was not yet present in the manifest.
+
+This is a separately preserved maintenance-sequencing failure. It was introduced by the order of the documentation and manifest writes, not by a new production-code defect. The exact missing path was:
+
+- `encyclopedia-of-chaos/2026-12-18-main-verify-1581-six-manifest-omissions.md`
+
+The manifest was then reconciled with the six original omissions and this record. Run [#1583](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50408008687) completed successfully on commit `fdb50ec7bb7dee9a32a77601818f09c0af38e627`. All workflow steps passed, including TypeScript typecheck, Jest, Python handoff tests, repository-state verification, and synthetic-only Foundry reproduction.
+
+**Process correction:** Future multi-file documentation-plus-manifest updates should be committed atomically where possible. A sequence of individually valid writes can expose an intermediate inconsistent tree to CI. This does not justify hiding or deleting run #1582.
+
+Run #1583 establishes checks for its exact commit only. It does not independently certify the verifier, the repository's complete inventory, or governance effectiveness.

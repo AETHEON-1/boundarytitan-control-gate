@@ -471,9 +471,14 @@
       "sha256": "73ebdc8b7d7172103ddf00972902bdd3f77bd3818168e54d6e5602a572d3500a"
     },
     {
+      "path": "encyclopedia-of-chaos/2026-12-18-gradiated-grad-tokenreview-regression.md",
+      "size_bytes": 7784,
+      "sha256": "39e49d0c18229da36a5d312f421b1b1e6c8609ef7eef5b396362a499babedc15"
+    },
+    {
       "path": "encyclopedia-of-chaos/2026-12-18-main-verify-1581-six-manifest-omissions.md",
-      "size_bytes": 5370,
-      "sha256": "be3f170be9ce39e32864dafb15d6588d73fde91c66feff49f9e586dfd1ee051e"
+      "size_bytes": 6937,
+      "sha256": "83b80d5692050af09ff90c49d72dd6d27a4baeadee4188ff89e46460fa001a91"
     },
     {
       "path": "encyclopedia-of-chaos/implementation/candidates.json",
