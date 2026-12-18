@@ -482,8 +482,8 @@
     },
     {
       "path": "OPEN-WORKSHOP.md",
-      "size_bytes": 4166,
-      "sha256": "9323647fc78ad694448caf2001e9df2334d16b21a96d2c0506d341b87d1d0cf9"
+      "size_bytes": 4714,
+      "sha256": "7c5ae72f48aa99dc0b4035e321d76829a20a7b4703d50eb976a7a76f09f5b1bc"
     },
     {
       "path": "PHASE1-SCHEMA-GAP-NOTES.md",
@@ -981,6 +981,11 @@
       "sha256": "1dd25342e82cf4d0352f1c7056f74d937bd37ee34f1e57c5ce574260cb40ee5f"
     },
     {
+      "path": "research-edition/CAPABILITY-INDEX.json",
+      "size_bytes": 10272,
+      "sha256": "11f5c52fe706c1879982031ae847c545c8f79922a9356adb4d9cdbc3b8cd13ec"
+    },
+    {
       "path": "research-edition/FOUNDRY.md",
       "size_bytes": 3349,
       "sha256": "861645c2b6647f6d00ae39cfa18c1c6dfa6aba8f4f4095bb8c4fb3a5ad5006cd"
@@ -1014,6 +1019,11 @@
       "path": "research-edition/RIGHTS-REVIEW.md",
       "size_bytes": 3426,
       "sha256": "be0f212c1d3f22366978250f2df35e1bc75a580a499a4d26bc83794c44ad6a44"
+    },
+    {
+      "path": "research-edition/UNIFIED-WORKSHOP.md",
+      "size_bytes": 7910,
+      "sha256": "f2a5aab06f198179a5f40bc98d5e8735fc798997ecb44b430895e18942b1b3c3"
     },
     {
       "path": "research-edition/packaging/DEMO-LICENSE.txt",

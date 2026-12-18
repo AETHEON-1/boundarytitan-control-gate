@@ -2,7 +2,13 @@
 
 Status: public research prototype, not a production system or certification. This entry point is an adoption preparation artifact, not a release.
 
+## Unified capability discovery
+
+[Find, reuse, compose, build and test](research-edition/UNIFIED-WORKSHOP.md) | [Machine-readable capability index](research-edition/CAPABILITY-INDEX.json). Browse 35 pinned Foundry instrument IDs. The original Yard Sale Toolbox workbook historically listed 300 resources and remains unrecovered. This index supplies no workbook rows.
+
 ## Fastest useful route
+
+First visit? Use the [Foundry fast route](research-edition/REPRODUCE.md#fast-route-no-npm-install) to run one missing-field check. You’ll need Git, Node.js 24, and a terminal.
 
 | If you want to… | Use this |
 |---|---|
@@ -11,7 +17,7 @@ Status: public research prototype, not a production system or certification. Thi
 | Compare related research without enabling it | [Consolidated review route](research-edition/REFERENCE-RECONCILIATION.md) |
 | Understand reuse permissions | [Exact license scope](LICENSE-SCOPE.json) |
 
-Current verified baseline: f0cd739fbbc266eaa6ee8b717849461f85def926; [main CI 48853140483](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/48853140483) passed with 19 moderate reported dependency entries and no high/critical entries. The Foundry subset requires no additional npm packages. The full TypeScript test suite still uses Jest. These are separate paths; do not install the full project just to try Foundry.
+Prior baseline CI at revision f0cd739fbbc266eaa6ee8b717849461f85def926; [main CI 48853140483](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/48853140483) passed with 19 moderate reported dependency entries and no high/critical entries. The Foundry subset requires no additional npm packages. The full TypeScript test suite still uses Jest. These are separate paths; do not install the full project just to try Foundry.
 
 ## Choose your path
 
@@ -26,7 +32,7 @@ Current verified baseline: f0cd739fbbc266eaa6ee8b717849461f85def926; [main CI 48
 | Reuse or redistribute | [Licensing scope and exclusions](LICENSING.md) |
 | Inspect ongoing research | [Pull requests](https://github.com/AETHEON-1/boundarytitan-control-gate/pulls), [branches](https://github.com/AETHEON-1/boundarytitan-control-gate/branches) |
 
-## Local verification (no deployment)
+## Full repository tests
 
 Use an isolated checkout without production credentials. Inspect code and dependencies before executing. Node.js 24.22.1 is the current CI configuration at the source baseline; Python 3 is needed for the handoff tests. The current npm package remains private.
 
@@ -58,4 +64,4 @@ See [Research Edition index](research-edition/INDEX.md) and [dependency-free Fou
 
 ## Next-person route
 
-For a first practical run, use [the pinned Foundry reproduction guide](research-edition/REPRODUCE.md). The baseline's post-merge CI has passed. For licensing, use the exact scope register rather than assume all material is reusable. Research review holds remain intact.
+For a first practical run, use [the Foundry fast route](research-edition/REPRODUCE.md#fast-route-no-npm-install). The baseline's post-merge CI has passed. For licensing, use the exact scope register rather than assume all material is reusable. Research review holds remain intact.
