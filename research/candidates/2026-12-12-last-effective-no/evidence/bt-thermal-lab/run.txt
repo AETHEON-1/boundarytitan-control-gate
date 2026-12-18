@@ -1,0 +1,201 @@
+{
+  "max_period_at_30pct_s": 31.7448503985082,
+  "scope": "synthetic thermal models only; no hardware, independent review or authority",
+  "source_sha256": "9f8c954af69fa7e7fb83db777891c646ef10f178b55390eb56c708cfd96b49ee",
+  "parameters": {
+    "C_J_K": 250.0,
+    "H_W_K": 3.0,
+    "ambient_C": 25.0,
+    "initial_C": 35.0,
+    "limit_C": 48.0,
+    "heat_fraction": 0.8
+  },
+  "pulse_comparison": [
+    {
+      "period_s": 10,
+      "duty": 0.3,
+      "low_C": 45.650173126797,
+      "peak_C": 46.75869380438836,
+      "average_steady_C": 46.2
+    },
+    {
+      "period_s": 30,
+      "duty": 0.3,
+      "low_C": 44.58033733319485,
+      "peak_C": 47.89921612331019,
+      "average_steady_C": 46.2
+    },
+    {
+      "period_s": 60,
+      "duty": 0.3,
+      "low_C": 43.060859776553784,
+      "peak_C": 49.654036606735204,
+      "average_steady_C": 46.2
+    },
+    {
+      "period_s": 120,
+      "duty": 0.3,
+      "low_C": 40.381866037029425,
+      "peak_C": 53.22716407452664,
+      "average_steady_C": 46.2
+    },
+    {
+      "period_s": 300,
+      "duty": 0.3,
+      "low_C": 35.403655731361106,
+      "peak_C": 62.874067603183725,
+      "average_steady_C": 46.2
+    }
+  ],
+  "cooling_loss": [
+    {
+      "h_W_K": 3,
+      "at_loss_C": 42.8697987419471,
+      "time_to48_s": 96.89427061948193,
+      "after30_C": 45.12620194011093
+    },
+    {
+      "h_W_K": 1.5,
+      "at_loss_C": 42.8697987419471,
+      "time_to48_s": 28.350783600354458,
+      "after30_C": 48.27241986155859
+    },
+    {
+      "h_W_K": 0.5,
+      "at_loss_C": 42.8697987419471,
+      "time_to48_s": 19.49928751064452,
+      "after30_C": 50.680933572648414
+    },
+    {
+      "h_W_K": 0,
+      "at_loss_C": 42.8697987419471,
+      "time_to48_s": 16.87566203306875,
+      "after30_C": 51.9897987419471
+    }
+  ],
+  "two_node_coarse": {
+    "stop": [
+      60.0,
+      78.51140264930551,
+      41.96782935523512,
+      2186.1653299038267
+    ],
+    "case_peak": [
+      75.2,
+      65.02729851234037,
+      43.18075111734926,
+      2998.0508731959276
+    ],
+    "final": [
+      240.0,
+      32.14902961699449,
+      30.080516501671866,
+      8510.364000272635
+    ],
+    "balance_error_J": 5.4569682106375694e-12
+  },
+  "reserve": {
+    "stop_J": 60,
+    "afterrun_J": 900,
+    "retained_J": 200,
+    "total_J": 1160,
+    "available_J": 1000
+  },
+  "checks": [
+    {
+      "name": "all four individual first-minute below limit",
+      "actual": true,
+      "expected": true,
+      "agreement": true
+    },
+    {
+      "name": "AB first minute implies indefinite feasibility",
+      "actual": false,
+      "expected": false,
+      "agreement": true
+    },
+    {
+      "name": "average power model at 30% under threshold",
+      "actual": true,
+      "expected": true,
+      "agreement": true
+    },
+    {
+      "name": "same average implies all pulsed peaks under threshold",
+      "actual": false,
+      "expected": false,
+      "agreement": true
+    },
+    {
+      "name": "short pulsing meets modeled thermal limit",
+      "actual": true,
+      "expected": true,
+      "agreement": true
+    },
+    {
+      "name": "cooling loss shortens remaining time",
+      "actual": true,
+      "expected": true,
+      "agreement": true
+    },
+    {
+      "name": "zero cooling linear energy balance",
+      "actual": true,
+      "expected": true,
+      "agreement": true
+    },
+    {
+      "name": "case must cool immediately after power cut",
+      "actual": false,
+      "expected": false,
+      "agreement": true
+    },
+    {
+      "name": "core hotter than case at cutoff",
+      "actual": true,
+      "expected": true,
+      "agreement": true
+    },
+    {
+      "name": "energy balance within microjoule",
+      "actual": true,
+      "expected": true,
+      "agreement": true
+    },
+    {
+      "name": "step refinement case peak within .001 K",
+      "actual": true,
+      "expected": true,
+      "agreement": true
+    },
+    {
+      "name": "1000 J covers assumed shutdown plus afterrun plus retained reserve",
+      "actual": false,
+      "expected": false,
+      "agreement": true
+    },
+    {
+      "name": "thermal periodic fixed point closes",
+      "actual": true,
+      "expected": true,
+      "agreement": true
+    },
+    {
+      "name": "AB indefinite thermal bound matches nominal formula",
+      "actual": true,
+      "expected": true,
+      "agreement": true
+    },
+    {
+      "name": "period threshold bracket closes",
+      "actual": true,
+      "expected": true,
+      "agreement": true
+    }
+  ],
+  "matched": 15,
+  "count": 15,
+  "landauer_300K_J": 2.870978885078724e-21
+}
+two_node {'stop': (60.0, 78.51140264931921, 41.9678293552283, 2186.1653299042473), 'case_peak': (75.25, 64.99318994438534, 43.180758262763405, 3000.77798664124), 'final': (240.0, 32.14902961699434, 30.08051650167184, 8510.364000272617), 'balance_error_J': -3.092281986027956e-11}
+subsets [{'modules': 'base', 'power_W': 30, 'heat_W': 24.0, 'first60_C': 33.97350451191994, 'steady_C': 33.0, 'time_to48_s': None, 'cycle_low_C': 32.99999999999999, 'cycle_high_C': 33.0, 'average_steady_C': 33.0}, {'modules': 'A', 'power_W': 60, 'heat_W': 48.0, 'first60_C': 38.07948646424017, 'steady_C': 41.0, 'time_to48_s': None, 'cycle_low_C': 35.619143863457914, 'cycle_high_C': 38.38085613654208, 'average_steady_C': 37.0}, {'modules': 'B', 'power_W': 65, 'heat_W': 52.0, 'first60_C': 38.76381678962687, 'steady_C': 42.33333333333333, 'time_to48_s': None, 'cycle_low_C': 36.0556678407009, 'cycle_high_C': 39.27766549263242, 'average_steady_C': 37.666666666666664}, {'modules': 'C', 'power_W': 75, 'heat_W': 60.0, 'first60_C': 40.13247744040028, 'steady_C': 45.0, 'time_to48_s': None, 'cycle_low_C': 36.928715795186875, 'cycle_high_C': 41.071284204813125, 'average_steady_C': 39.0}, {'modules': 'D', 'power_W': 85, 'heat_W': 68.0, 'first60_C': 41.501138091173694, 'steady_C': 47.66666666666667, 'time_to48_s': None, 'cycle_low_C': 37.801763749672844, 'cycle_high_C': 42.86490291699382, 'average_steady_C': 40.333333333333336}, {'modules': 'AB', 'power_W': 95, 'heat_W': 76.0, 'first60_C': 42.8697987419471, 'steady_C': 50.33333333333333, 'time_to48_s': 156.89427061948194, 'cycle_low_C': 38.67481170415881, 'cycle_high_C': 44.65852162917451, 'average_steady_C': 41.66666666666667}, {'modules': 'AC', 'power_W': 105, 'heat_W': 84.0, 'first60_C': 44.23845939272051, 'steady_C': 53.0, 'time_to48_s': 106.74448712183867, 'cycle_low_C': 39.547859658644796, 'cycle_high_C': 46.45214034135521, 'average_steady_C': 43.0}, {'modules': 'AD', 'power_W': 115, 'heat_W': 92.0, 'first60_C': 45.60712004349392, 'steady_C': 55.66666666666667, 'time_to48_s': 82.63668075966179, 'cycle_low_C': 40.420907613130765, 'cycle_high_C': 48.245759053535906, 'average_steady_C': 44.33333333333333}, {'modules': 'BC', 'power_W': 110, 'heat_W': 88.0, 'first60_C': 44.92278971810721, 'steady_C': 54.33333333333333, 'time_to48_s': 93.0003359483316, 'cycle_low_C': 39.984383635887774, 'cycle_high_C': 47.34894969744555, 'average_steady_C': 43.66666666666667}, {'modules': 'BD', 'power_W': 120, 'heat_W': 96.0, 'first60_C': 46.291450368880625, 'steady_C': 57.0, 'time_to48_s': 74.48482300184138, 'cycle_low_C': 40.85743159037375, 'cycle_high_C': 49.14256840962625, 'average_steady_C': 45.0}, {'modules': 'CD', 'power_W': 130, 'heat_W': 104.0, 'first60_C': 47.66011101965403, 'steady_C': 59.666666666666664, 'time_to48_s': 62.39308597622967, 'cycle_low_C': 41.73047954485972, 'cycle_high_C': 50.93618712180694, 'average_steady_C': 46.33333333333333}, {'modules': 'ABC', 'power_W': 140, 'heat_W': 112.0, 'first60_C': 49.028771670427446, 'steady_C': 62.333333333333336, 'time_to48_s': 53.79326096422422, 'cycle_low_C': 42.60352749934569, 'cycle_high_C': 52.72980583398764, 'average_steady_C': 47.66666666666667}, {'modules': 'ABD', 'power_W': 150, 'heat_W': 120.0, 'first60_C': 50.39743232120085, 'steady_C': 65.0, 'time_to48_s': 47.33200313382827, 'cycle_low_C': 43.47657545383166, 'cycle_high_C': 54.52342454616833, 'average_steady_C': 49.0}, {'modules': 'ACD', 'power_W': 160, 'heat_W': 128.0, 'first60_C': 51.76609297197425, 'steady_C': 67.66666666666666, 'time_to48_s': 42.28583623040438, 'cycle_low_C': 44.34962340831763, 'cycle_high_C': 56.31704325834902, 'average_steady_C': 50.33333333333333}, {'modules': 'BCD', 'power_W': 165, 'heat_W': 132.0, 'first60_C': 52.45042329736096, 'steady_C': 69.0, 'time_to48_s': 40.153173907728196, 'cycle_low_C': 44.78614738556062, 'cycle_high_C': 57.213852614439375, 'average_steady_C': 51.0}, {'modules': 'ABCD', 'power_W': 195, 'heat_W': 156.0, 'first60_C': 56.55640524968119, 'steady_C': 77.0, 'time_to48_s': 30.864482358074522, 'cycle_low_C': 47.40529124901854, 'cycle_high_C': 62.59470875098146, 'average_steady_C': 55.0}]
