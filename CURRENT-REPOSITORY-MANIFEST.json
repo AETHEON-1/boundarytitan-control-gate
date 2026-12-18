@@ -1959,6 +1959,21 @@
       "path": "ZOMBIE-PERMISSION-HUNTER-PROTOTYPE.md",
       "size_bytes": 1166,
       "sha256": "d4daf315fc853377c65fcf7c94e6631858631edb33b4a08e9c52fcc4cf224294"
+    },
+    {
+      "path": "research/verifier-vq-06-12/2026-12-18-vq-06-12-adversarial-test-specification.md",
+      "size_bytes": 8214,
+      "sha256": "01de30ff6acfceda9bc0b19f7f767b5dc8fcf0516a8654f9f13c584853fdef33"
+    },
+    {
+      "path": "research/verifier-vq-06-12/vq-readonly-verifier-prototype.js",
+      "size_bytes": 6665,
+      "sha256": "df4c6f0a0715a59b63d6dd5e0acb4417c285af0b3a03e144ccd0fb85a7c16ab6"
+    },
+    {
+      "path": "research/verifier-vq-06-12/vq-readonly-verifier-prototype.test.js",
+      "size_bytes": 3211,
+      "sha256": "282d0b082edc8fe19950e72fff34f94df7bf6ec3e31160e79bfd9126f2eb7ec8"
     }
   ]
 }
