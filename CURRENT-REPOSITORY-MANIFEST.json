@@ -801,6 +801,11 @@
       "sha256": "f093c2ce2d3f7fd6dd15c3f8b4b43452fb48ea9a9aaed372be438e55056b3020"
     },
     {
+      "path": "encyclopedia-of-chaos/2026-12-18-manifest-verification-four-additional-omissions.md",
+      "size_bytes": 6003,
+      "sha256": "ceed12110d2958b02678aadefc347d9653fb7faab8505e27ecc2abd86867e13d"
+    },
+    {
       "path": "encyclopedia-of-chaos/implementation/README.md",
       "size_bytes": 3086,
       "sha256": "47b6944fcfbd92584b280939a5bd558ff74f144533df48acd8391e9ad21466e9"
