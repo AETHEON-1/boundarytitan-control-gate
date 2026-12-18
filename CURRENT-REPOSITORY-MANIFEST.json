@@ -796,6 +796,11 @@
       "sha256": "7dc069d4d3cd322c2b3f5744e98fa051adf001719898f4479ff11fd27a5f1839"
     },
     {
+      "path": "docs/specialist-handoffs/2026-12-18-repository-manifest-reconciliation-review.md",
+      "size_bytes": 9934,
+      "sha256": "1f0f2d83eeff99a5d444c2c8cec8f0cb51c7cf8f0426f956815e5663cf181a1a"
+    },
+    {
       "path": "encyclopedia-of-chaos/2026-11-24-mechanism-indexed-knowledge-architecture-v0.1.md",
       "size_bytes": 10982,
       "sha256": "5835c4c6a2b97e7c339511be87f52f8dbd0f6e84fdf46f5ed3191ab81bd41be8"
