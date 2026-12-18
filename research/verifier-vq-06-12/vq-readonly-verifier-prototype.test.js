@@ -55,7 +55,7 @@ test('VQ-08/VQ-09 rejects a tracked symlink', { skip: process.platform === 'win3
     fs.unlinkSync(path.join(root, 'fixture.txt'));
     fs.symlinkSync('target.txt', path.join(root, 'fixture.txt'));
     fs.writeFileSync(path.join(root, 'target.txt'), 'target\n');
-    spawnSync('git', ['add', '-A'], { cwd: root });
+    spawnSync('git', ['add', 'fixture.txt'], { cwd: root });
     const result = verify({ root, baseline: { files: [{ path: 'fixture.txt', size_bytes: 7, sha256: '0'.repeat(64) }] } });
     assert.equal(result.ok, false);
     assert.ok(result.findings.some((f) => f.code === 'SYMLINK_REJECTED' || f.code === 'BASELINE_EXTRA_PATH'));
