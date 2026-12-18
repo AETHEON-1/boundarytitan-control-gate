@@ -786,6 +786,11 @@
       "sha256": "abeb522849ec2580368ac2f64d30257426984f97013c2147906f76eb33abe13f"
     },
     {
+      "path": "docs/BT-PCL-IMPL-001-SPECIALIST-HANDOFF.md",
+      "size_bytes": 8744,
+      "sha256": "e1d1b8af4b81ea9652c5139ab6ea2c9d57d643e34d76ee429150a32237bbdd41"
+    },
+    {
       "path": "docs/INTERACTION-SENSOR.md",
       "size_bytes": 3316,
       "sha256": "7dc069d4d3cd322c2b3f5744e98fa051adf001719898f4479ff11fd27a5f1839"
@@ -799,6 +804,21 @@
       "path": "encyclopedia-of-chaos/2026-12-12-unrung-bell-research-intake-v0.1.md",
       "size_bytes": 21559,
       "sha256": "f093c2ce2d3f7fd6dd15c3f8b4b43452fb48ea9a9aaed372be438e55056b3020"
+    },
+    {
+      "path": "encyclopedia-of-chaos/2026-12-16-gemini-prep-010-010a-repeated-correction-failures.md",
+      "size_bytes": 7606,
+      "sha256": "9457ada7b34f22ab230760c89d3934cdf0c9e4e18a9c23d8caacb1e8cc131061"
+    },
+    {
+      "path": "encyclopedia-of-chaos/2026-12-16-gemini-prep-011-final-correction-failure.md",
+      "size_bytes": 7786,
+      "sha256": "c2000cd3c1aa8649c92fbd2da672c994c8f09a1c3d57f97263a286e3c09343f3"
+    },
+    {
+      "path": "encyclopedia-of-chaos/2026-12-16-gemini-schema-inspection-failure-prep-009.md",
+      "size_bytes": 4755,
+      "sha256": "0dcea3bbd726910a26ad499be481be61afd274ed1961877e01d0b9009d145f83"
     },
     {
       "path": "encyclopedia-of-chaos/2026-12-18-investigation-four-manifest-omissions.md",
