@@ -486,6 +486,11 @@
       "sha256": "e69ca45b29de4acd9712745139cea9f63672a9f035980cd13971d1e50b3127c9"
     },
     {
+      "path": "encyclopedia-of-chaos/2026-12-18-repository-integrity-failure-series-and-verifier-challenge.md",
+      "size_bytes": 12548,
+      "sha256": "5b5274df3a51da30f79a71e95d05cfa397181115d2031cd1e602aa10e72c0956"
+    },
+    {
       "path": "encyclopedia-of-chaos/implementation/candidates.json",
       "size_bytes": 10488,
       "sha256": "420cb4dfe4c64050418cd478efb8396f8e6b61e0a3fe63ec814d05b1442db15d"
