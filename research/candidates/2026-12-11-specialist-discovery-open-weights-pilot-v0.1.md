@@ -1,0 +1,25 @@
+# BT-SDW-001-P01 | Open-weight legislative specialist discovery pilot
+
+Date: 2026-12-11 CST. Source case: [PR #238](https://github.com/AETHEON-1/boundarytitan-control-gate/pull/238). Existing primary route [#172](https://github.com/AETHEON-1/boundarytitan-control-gate/issues/172).
+State: CANDIDATE DISCOVERY / NOT CONTACTED / NOT ASSIGNED / NO SPECIALIST ACCEPTANCE.
+
+Exact disputed arrows: government risk finding -> lawful restriction of dissemination; model-origin classification -> justified collection of identity information; open release -> marginal societal risk; Foundry artifact characteristics -> statutory coverage. Search did not determine any of these arrows.
+
+| ID | Candidate / work evidence | Narrow challenge | Limitations |
+|---|---|---|---|
+| P01-01 | Ben Vagle: [Oct 28 2026 analysis](https://www.lawfaremedia.org/article/a-first-amendment-approach-to-regulating-ai-model-weights); [author profile](https://www.lawfaremedia.org/contributors/bvagle) identifies Stanford JD candidate and Knight-Hennessy scholar | Which licensing safeguards apply even if weights' speech status remains unresolved? | Relevant policy/legal research, not established licensed counsel; current profile self-description via publisher; conflicts and availability unknown. |
+| P01-02 | Alan Z. Rozenshtein: [Apr 4 2024 contrary analysis](https://www.lawfaremedia.org/article/there-is-no-general-first-amendment-right-to-distribute-machine-learning-model-weights); [author profile](https://www.lawfaremedia.org/contributors/arozenshtein) | What distinguishes protected source code and expressive use from weight distribution, and where could restrictions still implicate rights? | Profile identifies Anthropic technical staff and law professor on leave; industry interest relevant; independence not established; shared Lawfare publication venue with P01-01. |
+| P01-03 | Jeff Kosseff: [2022 book on anonymity](https://academic.oup.com/cornell-scholarship-online/book/45283); [University of Minnesota profile](https://cla.umn.edu/about/directory/profile/jkosseff) | What constitutional and procedural limits apply to compelled identification of people seeking expressive information? | Book not a TRACE Act review; applicability to model downloads unresolved; availability and conflicts unknown. |
+| P01-04 | Sayash Kapoor and Rishi Bommasani: [ICML 2024 coauthored paper](https://proceedings.mlr.press/v235/kapoor24a.html); [project research page](https://crfm.stanford.edu/open-fms/) | Which empirically measurable marginal risks survive targeted execution controls, including independent offline copies? | Shared paper is one evidence lineage, not two independent reviews; current individual affiliations and conflicts not fully verified; published research not a legal determination. |
+
+Public professional routes: author/profile links above only; no direct outreach. All candidates unassigned. Existing FIRE advocacy is an originating testimony source, not independent review. No author is claimed to have assessed these specific bills or BoundaryTitan unless their source explicitly says so.
+
+## Search execution and negative results
+
+Public web search queries: First Amendment AI model weights open source free speech FIRE SAFE AI TRACE Act December 2026; First Amendment AI model weights open source code speech scholars law AI regulation model weights prior restraint; AI open weight models policy risk researchers open foundation models Stanford Princeton law privacy anonymous speech; anonymous speech identity verification First Amendment EFF legal specialist attorney anonymous speech; Jeff Kosseff current faculty biography anonymous speech 2026; On societal impact open foundation models Rishi Bommasani authors marginal risk Stanford. Opened relevant HTML works and publisher profiles; did not analyze full PDFs. SSRN abstract and Illinois publication page for Are AI Model Weights Protected Speech were inaccessible through the retrieval tool; no candidate admitted from them. Search for original FIRE permalink using site:fire.org and site:x.com/TheFIREorg with both bill names returned no results; permalink and source hashes still open. No independent source snapshot hashes captured.
+
+## Remaining coverage and disposition
+
+Independent licensed constitutional counsel, federal administrative-law specialist, technically independent cybersecurity specialist and an artifact-level software/weights classifier remain open routes. P01-02 supplies adverse reasoning, not a neutral or independent reviewer; seek an alternative legal route without the same industry dependency. Published technical research predates current proposals; updated risk evidence needed. No artifact-level applicability determination. No external contact, legal opinion, specialist consent, review, or closure. Discovery pilot is limited to sources actually inspected and not a global census. PR #238 CI run [48930578554](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/48930578554) was observed completed/success; structural CI is not substantive legal review.
+
+CAN ⊬ MAY.
