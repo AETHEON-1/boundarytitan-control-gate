@@ -466,6 +466,11 @@
       "sha256": "0dcea3bbd726910a26ad499be481be61afd274ed1961877e01d0b9009d145f83"
     },
     {
+      "path": "encyclopedia-of-chaos/2026-12-18-a2ui-sandbox-navigation-escape-upstream-fix.md",
+      "size_bytes": 5622,
+      "sha256": "9d983883840ca0d436c9042abe7410ed19c9df0bb6784ac58d14e21395c7da8d"
+    },
+    {
       "path": "encyclopedia-of-chaos/2026-12-18-assistant-ledger-status-ambiguity.md",
       "size_bytes": 4675,
       "sha256": "73ebdc8b7d7172103ddf00972902bdd3f77bd3818168e54d6e5602a572d3500a"
