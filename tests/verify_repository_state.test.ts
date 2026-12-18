@@ -95,8 +95,8 @@ describe("production repository-state verifier: negative baseline", () => {
     expect(runVerifier(root).status).toBe(0);
   });
   test("KNOWN GAP: a symlinked tracked path is followed rather than rejected", () => {
-    const source = path.join(root, "CURRENT-REPOSITORY-STATE-v0.2.md"), replacement = path.join(root, "replacement.md");
-    fs.writeFileSync(replacement, "Synthetic fixture only.\n"); fs.unlinkSync(source); fs.symlinkSync("replacement.md", source);
+    const source = path.join(root, "CURRENT-REPOSITORY-STATE-v0.2.md");
+    fs.unlinkSync(source); fs.symlinkSync("RELEASE_CANDIDATE_CHECKS.json", source);
     const p = path.join(root, "CURRENT-REPOSITORY-MANIFEST.json"), m = JSON.parse(fs.readFileSync(p, "utf8"));
     const bytes = fs.readFileSync(source), e = m.files.find((item: {path: string}) => item.path === "CURRENT-REPOSITORY-STATE-v0.2.md");
     e.size_bytes = bytes.length; e.sha256 = crypto.createHash("sha256").update(bytes).digest("hex");
