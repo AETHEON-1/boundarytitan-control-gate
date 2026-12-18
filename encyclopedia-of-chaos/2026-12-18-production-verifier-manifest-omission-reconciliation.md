@@ -103,3 +103,58 @@ The manifest was independently re-read after the correction. All five inherited 
 This is evidence that the corrected branch passed the configured bounded-verification workflow at the recorded commit. It is not independent specialist review, production integration, physical containment evidence, merge authorization, or deployment authorization.
 
 **Next required step:** append this receipt to the record, update its manifest digest, and obtain a final CI result against that resulting exact commit. Preserve this run and the earlier failed run #1567 as separate historical evidence.
+
+
+## 8. Intermediate correction failures — preserved, not overwritten
+
+The correction sequence produced three additional failed workflow runs. They remain distinct evidence events; later success does not erase them.
+
+### 8.1 Run #1568 — six unaccounted tracked files
+
+- **Run ID:** `50333126595`
+- **Head:** `e69a08785df16baaed9dc8116f536bfe688ad1e5`
+- **Conclusion:** FAILURE.
+- Typecheck, Jest (37 suites / 122 tests), and Python handoff tests passed.
+- Repository-state verification failed because the manifest omitted six tracked paths: the five inherited omissions in Section 3 and this newly created Encyclopedia occurrence record.
+- Synthetic Foundry reproduction was skipped.
+
+This was the first CI attempt after creating the failure record but before adding the six manifest entries.
+
+### 8.2 Run #1569 — two manifest digest mismatches
+
+- **Run ID:** `50333180704`
+- **Head:** `20cd2f106fba83f92ab256260d6adbeb537f0816`
+- **Conclusion:** FAILURE.
+- Typecheck, Jest (37 suites / 122 tests), and Python handoff tests passed.
+- Repository-state verification reported manifest drift for:
+  - `encyclopedia-of-chaos/2026-12-18-production-verifier-manifest-omission-reconciliation.md`
+  - `publications/wordpress/the-carpenter-who-checked-the-code.md`
+- Synthetic Foundry reproduction was skipped.
+
+The cause was incorrect SHA-256 values in those two manifest entries. The file contents and byte lengths were not the source of the discrepancy. The digests were recalculated with a SHA-256 implementation checked against the standard `abc` test vector, and the manifest entries were corrected.
+
+### 8.3 Run #1571 — stale digest after appending the CI receipt
+
+- **Run ID:** `50333616558`
+- **Head:** `6903f9a36488a9aad5a2902f55ac91143736de8d`
+- **Conclusion:** FAILURE.
+- Typecheck, Jest, and Python handoff tests passed.
+- Repository-state verification reported drift only for this Encyclopedia record because Section 7 had been appended after its previous manifest digest was calculated.
+- Synthetic Foundry reproduction was skipped.
+
+The record's byte length and SHA-256 entry were then refreshed in the manifest. The subsequent final-head run is recorded in the external CI receipt and must be evaluated against its exact head SHA.
+
+## 9. Failure accounting
+
+The following run outcomes are intentionally retained as separate events:
+
+| Run | Head SHA | Result | Repository-state finding |
+|---|---|---|---|
+| #1567 | `3dce491960a2c662d5dcdcdbf3d85a68077c1cf1` | FAILURE | Five inherited omissions |
+| #1568 | `e69a08785df16baaed9dc8116f536bfe688ad1e5` | FAILURE | Six tracked paths absent, including this record |
+| #1569 | `20cd2f106fba83f92ab256260d6adbeb537f0816` | FAILURE | Two incorrect manifest digests |
+| #1570 | `1532e7f6f12be2fae4fe060452b32b72fc457fac` | SUCCESS | Reconciled manifest passed |
+| #1571 | `6903f9a36488a9aad5a2902f55ac91143736de8d` | FAILURE | This record's digest stale after append |
+| #1572 | `3b6e723e76fd9bca4efdd647fb9dcccb16c84953` | SUCCESS | Final manifest commit passed |
+
+The configured CI result is evidence of repository hygiene for each exact commit only. It does not certify the production verifier, independently review the work, establish physical containment, or authorize merge or deployment.
