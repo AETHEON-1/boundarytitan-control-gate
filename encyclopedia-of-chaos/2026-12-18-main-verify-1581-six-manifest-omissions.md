@@ -104,3 +104,54 @@ The manifest was then reconciled with the six original omissions and this record
 **Process correction:** Future multi-file documentation-plus-manifest updates should be committed atomically where possible. A sequence of individually valid writes can expose an intermediate inconsistent tree to CI. This does not justify hiding or deleting run #1582.
 
 Run #1583 establishes checks for its exact commit only. It does not independently certify the verifier, the repository's complete inventory, or governance effectiveness.
+
+## 10. Consolidated December 18 manifest-failure sequence
+
+A retrospective read of the relevant workflow logs establishes the following sequence. Each failure below occurred at the repository-state verification step; the specific diagnostics are retained here rather than collapsed into a generic “CI failed” label.
+
+| Run | Result | Exact repository-state diagnostic |
+|---|---|---|
+| #1554 | FAIL | Four omissions: specialist handoff plus Gemini PREP-009, PREP-010/010A, and PREP-011 records. |
+| #1567 | FAIL | The same four omissions plus the WordPress article draft. |
+| #1568 | FAIL | Six omissions: the five above plus the production-verifier reconciliation record. |
+| #1569 | FAIL | Digest/size drift for the production-verifier reconciliation record and WordPress article draft. |
+| #1571 | FAIL | Digest/size drift for the production-verifier reconciliation record. |
+| #1573 | FAIL | Digest/size drift for the same reconciliation record. |
+| #1576 | FAIL | Missing `docs/specialist-handoffs/2026-12-18-production-verifier-independent-review.md`. |
+| #1577 | FAIL | Digest/size drift for that specialist-handoff file. |
+| #1581 | FAIL | Six omissions listed in Section 2 of this record. |
+| #1582 | FAIL | This record itself was absent from the manifest because the record and manifest had been written in separate commits. |
+
+Runs #1570, #1572, #1574, #1575, #1578, #1579 and #1580 passed on their respective commits. Run #1583 passed after the six original omissions and the #1581 record were reconciled. Run #1584 passed after this record was updated with the external Gradiated/grad case and the #1582 sequencing failure.
+
+The sequence demonstrates repeated manifest maintenance failures across more than one branch and more than one artifact family. It does not, by itself, establish a defect in the verifier's comparison algorithm. The recurring proximate failure was a mismatch between the repository file set and the manifest at the commit being tested. The precise human/process cause for every earlier run remains indeterminate.
+
+## 11. Controlled synthetic negative control: manifest is not independent custody
+
+A read-only source inspection of `scripts/verify-repository-state.js` shows that the verifier computes SHA-256 digests and byte sizes from the checked-out repository file set, then compares those values with `CURRENT-REPOSITORY-MANIFEST.json`. The manifest is in the same repository and is excluded from its own inventory.
+
+A controlled synthetic harness implementing this inspected comparison logic was run in an isolated temporary Git repository:
+
+1. Create a fixture source file and matching manifest.
+2. Run the verifier: PASS.
+3. Change the fixture source file.
+4. Regenerate the manifest in the same working copy.
+5. Run the verifier again: PASS.
+
+This is a successful negative-control demonstration of a boundary, not a production exploit and not evidence of malicious activity. A coherent rewrite of both the source artifact and its in-repository manifest can remain internally consistent. The verifier is therefore a repository consistency check; it is not, by itself, an independently held tamper-evident ledger, trusted timestamp, signature authority, or proof of historical integrity.
+
+**Classification:** DESIGN LIMITATION / INDEPENDENT-CUSTODY GAP — STATIC INSPECTION PLUS ISOLATED SYNTHETIC REPRODUCTION.  
+**Not established:** compromise, unauthorized modification, signature forgery, or bypass of an external independent custodian. No such custodian was tested.
+
+A next bounded experiment would compare the current in-repository manifest with a separately controlled, independently retained checkpoint and test whether mismatches are detected without granting the verifier custody over that checkpoint. That experiment is NOT EXECUTED and requires a named independent custodian and an approved custody protocol.
+
+## 12. Reconciliation
+
+- **Governance warning:** The machine cannot be the final judge of the machine.
+- **Invariant kernel:** CAN ⊬ MAY.
+- The verifier can report consistency relative to the manifest it reads; it cannot independently establish the trustworthiness of that manifest.
+- A digest is an identity/checksum signal, not authorization or independent custody.
+- A successful CI run does not close the independent-review gap.
+- The current record preserves failures, intermediate successes, and the synthetic limitation without promoting the gate.
+
+The correct disposition remains YELLOW. Preserve the evidence; do not convert a clean comparison into a claim of independent integrity.
