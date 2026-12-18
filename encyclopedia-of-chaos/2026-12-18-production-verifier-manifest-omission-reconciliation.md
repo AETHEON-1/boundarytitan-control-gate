@@ -187,3 +187,34 @@ This was a sequencing failure in the documentation-and-manifest update, not a te
 Run #1574 verified the commit after the record digest was refreshed. The current append-only addition in Section 10 is itself followed by a new manifest digest and a new exact-head CI run.
 
 The correction sequence demonstrates why the manifest must be treated as an evidence-bearing artifact: a correct content record with a stale digest is still a failed repository-state check. Preserve each failure, correct the accounting, and rerun against the exact resulting tree.
+
+
+## 11. Specialist handoff manifest failures — preserved
+
+### 11.1 Run #1576 — new handoff absent from manifest
+
+- **Run ID:** `50334735902`
+- **Head:** `5cb4304c41fa3b274f2a696a69fe0d704b577bb0`
+- **Conclusion:** FAILURE.
+- Typecheck: PASS.
+- Jest: PASS — 37 suites / 122 tests.
+- Python handoff tests: PASS — 3 tests.
+- Repository-state verification: FAILURE — tracked file missing from manifest: `docs/specialist-handoffs/2026-12-18-production-verifier-independent-review.md`.
+- Synthetic Foundry reproduction: SKIPPED.
+
+The handoff file was committed before its manifest entry was added. This was a sequencing omission; the failure is preserved.
+
+### 11.2 Run #1577 — incorrect handoff manifest size and digest
+
+- **Run ID:** `50334742803`
+- **Head:** `568aca5b24dc8c29f5c12e0194bef300924b3cb1`
+- **Conclusion:** FAILURE.
+- Typecheck: PASS.
+- Jest: PASS — 37 suites / 122 tests.
+- Python handoff tests: PASS — 3 tests.
+- Repository-state verification: FAILURE — manifest drift for `docs/specialist-handoffs/2026-12-18-production-verifier-independent-review.md`.
+- Synthetic Foundry reproduction: SKIPPED.
+
+The initial manifest size and SHA-256 values did not match the exact UTF-8 bytes of the committed handoff. The discrepancy was corrected by recalculating both values from the exact fetched file content using a SHA-256 implementation checked against the standard `abc` vector. The handoff content itself was not changed.
+
+These runs demonstrate two separate requirements: a tracked handoff must be entered in the manifest, and the entry must match the exact committed bytes. Neither failure is erased by the subsequent correction.
