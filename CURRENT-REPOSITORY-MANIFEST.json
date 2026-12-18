@@ -442,8 +442,8 @@
     },
     {
       "path": "docs/specialist-handoffs/2026-12-18-production-verifier-independent-review.md",
-      "size_bytes": 10291,
-      "sha256": "ac873f1df3c1b2faa2dc8173c6afba59fae196225a06dc8137a5ebb95c05dfa8"
+      "size_bytes": 10203,
+      "sha256": "fc2283a86769c1d3fcf76f5acb5018b4aad7cc3b7e5d8a49f390fa5a231bd852"
     },
     {
       "path": "docs/specialist-handoffs/2026-12-18-production-verifier-negative-test-baseline.md",
