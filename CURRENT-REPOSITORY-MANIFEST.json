@@ -1007,8 +1007,8 @@
     },
     {
       "path": "msi_observability_benchmark.py",
-      "size_bytes": 4961,
-      "sha256": "a7020efeb9a9a9c7d83d2a56b907ab9bf9064848d1ce539b5ab560c697828151"
+      "size_bytes": 4918,
+      "sha256": "5728ab13b0ed7029ee322dafac39399c6e45383c56e50c2aab601a91897f9ca5"
     },
     {
       "path": "operational-guidance.schema.json",
