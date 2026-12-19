@@ -54,7 +54,13 @@ describe('Permission Surface Coverage Auditor', () => {
   });
 
   it('treats multiple control domains as a review lead, not proof of independence', () => {
-    const result = auditPermissionSurfaces(base);
+    const result = auditPermissionSurfaces({
+      ...base,
+      observations: [
+        ...base.observations,
+        { observation_id: 'obs-3', surface_id: 'identity-main', surface_type: 'identity', source_id: 'idp-replica', control_domain_id: 'identity-secondary', state: 'OBSERVED', evidence_ids: ['ev-3'] },
+      ],
+    });
     const finding = result.findings.find((item) => item.surface_id === 'identity-main');
     expect(finding?.observation_independence).toBe('MULTIPLE_DECLARED_CONTROL_DOMAINS_REQUIRES_REVIEW');
     expect(finding?.notes.join(' ')).toContain('not proof of independence');
