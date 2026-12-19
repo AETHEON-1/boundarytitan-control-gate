@@ -2014,6 +2014,11 @@
       "path": "research/BT-PSCA-BOUNDARY-AND-CONSEQUENCE-CHALLENGE-v0.1.md",
       "size_bytes": 23617,
       "sha256": "f03fc7e9ed6d138a53a2998089b38c86b1c7d39f11d933e5330bb08e1a2b4e18"
+    },
+    {
+      "path": "research/evidence/BT-PSCA-BOUNDARY-AND-CONSEQUENCE-SPECIALIST-ROUTING-HANDOFF-20261219-v0.1.md",
+      "size_bytes": 13285,
+      "sha256": "4254eff1eaa356681d457797306a4e97ae675b5236e190e3bcf84a9426758f56"
     }
   ]
 }
