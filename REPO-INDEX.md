@@ -195,3 +195,16 @@ The newest robotics battery is `src/tests/robotics-specialist-handoff-battery.te
 ## Boundary disposition
 
 This index is an inventory and navigation aid. It is not a certification, release approval, safety determination, or deployment authorization. The machine-produced index cannot close its own review. Human consequence ownership and external stop authority remain outside the repository.
+
+
+## BT-MSI-001 — Minimum Sufficient Intelligence and consequence observability
+
+| File | Role |
+|---|---|
+| `BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY.md` | Top-level project entry, current evidence, disposition, and links |
+| `research/BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY-BENCHMARK-v0.1.md` | Research protocol, hypotheses, experimental design, metrics, and limitations |
+| `msi_observability_benchmark.py` | Synthetic evaluator against independent reference ledgers |
+| `test_msi_observability.py` | Falsification, scoring, pairing, and input-validation tests |
+| `BT-MSI-001-SPECIALIST-HANDOFF-v0.1.md` | Prepared role-based independent challenge request; not assigned or sent |
+
+Final recorded CI: [50448476127](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50448476127). Synthetic-only verification. Empirical comparison, independent specialist reproduction, and physical validation are not established.
