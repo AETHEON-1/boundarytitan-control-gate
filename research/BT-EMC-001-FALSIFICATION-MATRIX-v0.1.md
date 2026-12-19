@@ -228,3 +228,81 @@ PR #280 must remain draft until the tests and baseline comparisons are reviewed.
 **Audit role:** This matrix challenges the architecture. It does not certify it.
 
 CAN ⊬ MAY. ⚒️
+
+
+## 11. Read-only baseline comparison — robotics and complete MSI set
+
+**Comparison refs:** `main` and `research/bt-emc-001-falsification-matrix-20261218`.  
+**Method:** GitHub file/blob read-back. Matching blob SHA establishes byte-identical content at the inspected refs, not correctness, adequacy, or safety.
+
+### 11.1 Robotics baseline pinned
+
+The robotics stopping-boundary baseline is now identified and pinned. The following files have matching blob identities at `main` and the matrix branch:
+
+| Artifact | Blob SHA |
+|---|---|
+| `ROBOTICS-BOUNDED-KERNEL-v0.1.md` | `f38656cb53fb443d3f4bb43710bc3b4b60b4bbe4` |
+| `ROBOTICS-MINIMUM-KERNEL.md` | `ada65f318fa6a68053c619c434e322c761732ccb` |
+| `ROBOTICS-PRE-ACTION-PROTOTYPE.md` | `a990ab49b7db3ca85d87f49f478af163e02d0677` |
+| `ROBOTICS-SPECIALIST-HANDOFF-TEST-BATTERY-v0.1.md` | `934f7215fe33f5a9a6d78701ba47780b790502f3` |
+| `ROBOTICS-SYSTEM-AUTHORITY-LIFECYCLE.md` | `7f16bb1f97aab92374f76b1f22968b44bd3ff597` |
+| `src/robotics/bounded-kernel.ts` | `929c7f7486ca72736e3399a147e61375ebb092d5` |
+| `src/robotics/pre-action-gate.ts` | `373a8f6adf0f1f4b17a94bb2662b943da46b9c68` |
+| `src/robotics/system-lifecycle.ts` | `c93734fc610b4b3c4411fd365a4b8cca62b24d5f` |
+| `src/types/robotics-bounded-kernel-contracts.ts` | `28a744e4298fff23420427dca6cc80a7dabb4f74` |
+| `src/types/robotics-pre-action-contracts.ts` | `dbe6303de9fba6bd25c90c2bf7bb0590a80067e0` |
+| `src/types/robotics-system-authority-lifecycle-contracts.ts` | `c99967fbf6a0a9a77f34a434e9c3d3622937c89d` |
+| `src/tests/robotics-bounded-kernel.test.ts` | `c967fe4c070976f635f5d5529b14b1575c00df83` |
+| `src/tests/robotics-pre-action-gate.test.ts` | `7ca25c214eb7508d6f0044af316135328bed8eb0` |
+| `src/tests/robotics-system-lifecycle.test.ts` | `ad6a76de026e391990d7699be949df3267ef130d` |
+
+### 11.2 Robotics source review findings
+
+These are source-level observations from the pinned artifacts, not claims about a deployed robot.
+
+1. **Brake independence is declared, not demonstrated by the contract.** The bounded-kernel contract represents independence with literal `true` fields (`independent_of_model`, `independent_of_planner`, `bypasses_ordinary_motion_control`). The evaluator also checks a passing brake-test status, measured latency, test validity timestamps, and a verifier identifier. Those checks do not themselves establish electrical, mechanical, communications, clock, environmental, or organizational failure-domain independence.
+2. **Pre-action freshness is not enforced by the inspected function.** The context contains `as_of` and the world state contains `observed_at`, but `assessRoboticsPreAction` does not compare them or reject stale observations. EMC-F12 should therefore include an adapter-level stale-world-state case and a source-level assertion that freshness is actually enforced before evidence is treated as current.
+3. **Several critical facts enter as booleans or enum declarations.** `permission_valid`, `human_release_present`, stop availability, and residual-energy state are supplied values. The function does not independently establish their provenance, scope, expiry, revocation state, or source independence.
+4. **Stop latency has a conditional check.** The pre-action function rejects missing measured latency, and compares it to a maximum only when that maximum is supplied. A fixture with no maximum must not be described as demonstrating bounded stop performance.
+5. **Lifecycle completeness is not physical verification.** The lifecycle evaluator checks required references and records, but does not prove that a stop path dominates the integrated system or that ground-truth sources are independent. Its own result remains HOLD or HUMAN_REVIEW_REQUIRED.
+6. **No explicit cross-lane arbiter contract was found in the inspected robotics interfaces.** The pinned artifacts define bounded gates, external-stop declarations, and lifecycle records. They do not specify an EMC/robotics stop-priority arbiter or dual-latch precedence model. EMC-F13 and EMC-F14 must remain proposed integration tests until such an interface is separately specified and reviewed.
+7. **Existing tests are narrow boundary tests.** The inspected robotics tests cover selected missing energy, brake evidence, unresolved state, and lifecycle completeness cases. They do not establish shared-failure-domain independence, persistence across all reset/recovery paths, latch arbitration, stale-clock resistance, or physical interruption.
+
+**Consequence for the matrix:** EMC-F09, EMC-F12, EMC-F13, EMC-F14, and EMC-F15 remain high-priority falsification targets. Do not treat the current robotics declarations or existing tests as satisfying them. Any future adapter must distinguish asserted independence from evidenced independence.
+
+### 11.3 Full BT-MSI-001 artifact comparison
+
+The following MSI artifacts have matching blob identities at `main` and the matrix branch:
+
+| Artifact | Blob SHA |
+|---|---|
+| `BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY.md` | `47c3a13839ca7730cdf055044295b3b6be31f49d` |
+| `research/BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY-BENCHMARK-v0.1.md` | `589d79aa0291d12a948787574f7c90d907b20580` |
+| `msi_observability_benchmark.py` | `28ebb0bdc01fc07dbe15a059551c4623de22e777` |
+| `test_msi_observability.py` | `c55ac9f1134dc096ea689bf69a3c04b2563a3034` |
+| `BT-MSI-001-SPECIALIST-HANDOFF-v0.1.md` | `acb94ff0505e3141e4875d8215bb7e6b22c26f27` |
+
+This closes the requested **file identity comparison** for the five listed MSI artifacts at the two inspected refs. It does not independently reproduce the MSI evaluator, prove reference-ledger independence, or establish non-interference with a future EMC implementation.
+
+### 11.4 Integration implications and remaining gaps
+
+- EMC-F19 may test only the declared observation-only contract: MSI outputs must not be accepted as authorization or physical measurement merely because they are produced by the benchmark.
+- The MSI evaluator's reference ledger is an input to the scoring function. Its independence is a protocol requirement, not something the evaluator can prove.
+- The MSI weighted score is supplemental under its protocol; raw per-channel metrics remain primary. EMC energy accounting must not import a single weighted score as a safety or authorization signal.
+- The current robotics types and functions do not provide a verified interface for persistent EMC authorization holds or cross-lane stop arbitration.
+- No robotics source file, MSI artifact, or frozen thermodynamic file was modified by this comparison.
+
+**Baseline comparison status:** robotics baseline PINNED AND HASH-COMPARED; MSI five-artifact set HASH-COMPARED; semantic integration and non-interference NOT TESTED.
+
+## 12. Matrix review amendments required before harness implementation
+
+The source review requires these clarifications when executable test cases are designed:
+
+- EMC-F12 must test freshness at the adapter boundary because the inspected pre-action function currently does not enforce `observed_at` against `as_of`.
+- EMC-F09 must model shared dependencies explicitly; literal independence flags are not acceptable evidence.
+- EMC-F13/F14 cannot be implemented as cross-lane tests until a versioned arbitration contract and robotics interface mapping are defined. The current baseline does not provide that arbiter.
+- EMC-F15 must separate controller-reported state, independent sensor state, and independently witnessed physical interruption. Existing declaration fields are not proof of independence.
+- EMC-F19 must preserve the MSI evaluator as observation-only and keep its reference ledger outside both analysis arms and outside the EMC controller's authority path.
+- Every expected tuple must be reviewed against a declared event timeline. A test must not claim `OBSERVED` or `INDEPENDENTLY_VERIFIED` unless its fixture contains the corresponding evidence event and provenance.
+
+All 20 tests remain **NOT EXECUTED**. These source observations refine the challenge; they do not validate the architecture.
