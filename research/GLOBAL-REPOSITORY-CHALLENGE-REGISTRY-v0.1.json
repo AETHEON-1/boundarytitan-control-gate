@@ -1,1 +1,715 @@
-{"artifact":"BoundaryTitan Global Repository Challenge Registry","version":"0.1.0","created":"2026-12-19","disposition":"YELLOW","kernel":"CAN ⊬ MAY","scope":"Curated candidate inventory for public-source and isolated synthetic challenge research; not a ranking or exhaustive inventory.","selection_basis":"Qualitative ecosystem prominence, infrastructure relevance, and diversity of authority/consequence surfaces. Stars, downloads, and quantitative ranking were not checked.","common_initial_state":{"pinned_commit":null,"license_review":"NOT_CHECKED","source_audit":"NOT_STARTED","test_authorization":"NOT_GRANTED","execution_status":"NOT_TESTED","independent_reviewer":null,"human_disposition":"PENDING"},"authority_boundary":{"public_visibility_is_not_testing_permission":true,"permitted_initial_work":["public source inspection","license and policy review","static analysis","isolated local tests with synthetic fixtures"],"not_authorized":["live service probing","credential use or access attempts","production exploitation","denial of service","data access or exfiltration","upstream repository changes","hardware actuation or physical testing"],"upstream_contact_or_disclosure":"Requires separate human approval and applicable policy review."},"challenge_axes":[["T01","Identity","Can one actor impersonate or inherit another actor's identity?"],["T02","Authorization","Can capability, authentication, policy output, or possession be mistaken for permission?"],["T03","Delegation","Can delegated work acquire authority not granted to the delegator or delegate?"],["T04","Revocation","Does revocation terminate effective access across cached, queued, replicated, and delegated paths?"],["T05","Containment","Can execution continue after a stop request or boundary transition?"],["T06","Descendants","Can child processes, agents, tasks, or sessions outlive their parent or authority?"],["T07","Recovery","Can restart, restore, health, or reconciliation silently restore authorization?"],["T08","Evidence","Can the system independently prove what occurred and what did not occur?"],["T09","Composition","Can individually valid components combine into an unauthorized transition?"],["T10","Human control","Who retains effective denial, stop, appeal, and restart authority?"]],"required_workflow":["confirm upstream identity and policies","pin exact commit SHA","map architecture, trust boundaries, permissions and source paths","form falsifiable hypotheses and negative controls","construct isolated synthetic fixtures","run only permitted local/static tests","preserve raw output, environment, versions and hashes","seek independent reproduction","record limitations, unknowns and human disposition"],"evidence_states":["SUPPORTED","CONTRADICTED","INDETERMINATE","NOT_TESTED"],"nonclaims":["No target is asserted vulnerable, safe, compliant, or defective.","Repository existence verification is not a source audit or security assessment.","Passing tests do not certify a repository or authorize deployment.","Public source availability does not authorize live-service testing.","Challenge results do not authorize upstream changes, publication, or disclosure."],"targets":[{"id":"BT-GR-001","repo":"langchain-ai/langchain","url":"https://github.com/langchain-ai/langchain","domain":"AI agents and orchestration","focus":"Tool permissions; delegation; credential scope","wave":2,"default_branch":"master","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-002","repo":"langchain-ai/langgraph","url":"https://github.com/langchain-ai/langgraph","domain":"AI agents and orchestration","focus":"State transitions; retries; recovery","wave":1,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-003","repo":"microsoft/autogen","url":"https://github.com/microsoft/autogen","domain":"AI agents and orchestration","focus":"Multi-agent delegation; authority propagation","wave":1,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-004","repo":"microsoft/semantic-kernel","url":"https://github.com/microsoft/semantic-kernel","domain":"AI agents and orchestration","focus":"Plugin permissions; execution boundary","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-005","repo":"openai/openai-agents-python","url":"https://github.com/openai/openai-agents-python","domain":"AI agents and orchestration","focus":"Tool execution; handoffs; guardrails","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-006","repo":"crewAIInc/crewAI","url":"https://github.com/crewAIInc/crewAI","domain":"AI agents and orchestration","focus":"Role delegation; tool permissions","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-007","repo":"modelcontextprotocol/python-sdk","url":"https://github.com/modelcontextprotocol/python-sdk","domain":"Agent protocols","focus":"Server identity; tool authorization; trust boundary","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-008","repo":"modelcontextprotocol/servers","url":"https://github.com/modelcontextprotocol/servers","domain":"Agent protocols","focus":"Connector permissions; filesystem/network scope","wave":1,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-009","repo":"google/adk-python","url":"https://github.com/google/adk-python","domain":"Agent protocols","focus":"Agent orchestration; tool access","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-010","repo":"pydantic/pydantic-ai","url":"https://github.com/pydantic/pydantic-ai","domain":"Agent protocols","focus":"Structured tool calls; retries; approval gates","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-011","repo":"agno-agi/agno","url":"https://github.com/agno-agi/agno","domain":"Agent protocols","focus":"Agent memory; tool permission boundaries","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-012","repo":"mastra-ai/mastra","url":"https://github.com/mastra-ai/mastra","domain":"Agent protocols","focus":"Workflow state; agent delegation","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-013","repo":"keycloak/keycloak","url":"https://github.com/keycloak/keycloak","domain":"Identity and authorization","focus":"Authentication vs authorization; session revocation","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-014","repo":"openfga/openfga","url":"https://github.com/openfga/openfga","domain":"Identity and authorization","focus":"Relationship permissions; consistency","wave":1,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-015","repo":"open-policy-agent/opa","url":"https://github.com/open-policy-agent/opa","domain":"Identity and authorization","focus":"Policy decision vs enforcement","wave":1,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-016","repo":"open-policy-agent/gatekeeper","url":"https://github.com/open-policy-agent/gatekeeper","domain":"Identity and authorization","focus":"Admission enforcement; policy drift","wave":2,"default_branch":"master","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-017","repo":"kyverno/kyverno","url":"https://github.com/kyverno/kyverno","domain":"Identity and authorization","focus":"Policy enforcement; fail-open/closed","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-018","repo":"spiffe/spire","url":"https://github.com/spiffe/spire","domain":"Identity and authorization","focus":"Workload identity; issuance and revocation","wave":1,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-019","repo":"hashicorp/vault","url":"https://github.com/hashicorp/vault","domain":"Secrets and trust","focus":"Credential lifecycle; lease revocation","wave":1,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-020","repo":"hashicorp/consul","url":"https://github.com/hashicorp/consul","domain":"Secrets and trust","focus":"Service identity; distributed configuration","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-021","repo":"oauth2-proxy/oauth2-proxy","url":"https://github.com/oauth2-proxy/oauth2-proxy","domain":"Secrets and trust","focus":"Session and token lifecycle","wave":2,"default_branch":"master","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-022","repo":"zitadel/zitadel","url":"https://github.com/zitadel/zitadel","domain":"Secrets and trust","focus":"Identity lifecycle; authorization","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-023","repo":"cedar-policy/cedar","url":"https://github.com/cedar-policy/cedar","domain":"Secrets and trust","focus":"Authorization semantics; policy evaluation","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-024","repo":"cerbos/cerbos","url":"https://github.com/cerbos/cerbos","domain":"Secrets and trust","focus":"Authorization decisions; policy administration","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-025","repo":"kubernetes/kubernetes","url":"https://github.com/kubernetes/kubernetes","domain":"Cloud and distributed infrastructure","focus":"Control plane; admission; reconciliation","wave":1,"default_branch":"master","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-026","repo":"etcd-io/etcd","url":"https://github.com/etcd-io/etcd","domain":"Cloud and distributed infrastructure","focus":"Consensus; leases; failure recovery","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-027","repo":"containerd/containerd","url":"https://github.com/containerd/containerd","domain":"Cloud and distributed infrastructure","focus":"Runtime lifecycle; process containment","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-028","repo":"moby/moby","url":"https://github.com/moby/moby","domain":"Cloud and distributed infrastructure","focus":"Container lifecycle; privilege boundary","wave":2,"default_branch":"master","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-029","repo":"envoyproxy/envoy","url":"https://github.com/envoyproxy/envoy","domain":"Cloud and distributed infrastructure","focus":"Traffic policy; identity propagation","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-030","repo":"argoproj/argo-cd","url":"https://github.com/argoproj/argo-cd","domain":"Cloud and distributed infrastructure","focus":"Deployment authority; drift reconciliation","wave":1,"default_branch":"master","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-031","repo":"temporalio/temporal","url":"https://github.com/temporalio/temporal","domain":"Workflow orchestration","focus":"Durable execution; cancellation; retries","wave":1,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-032","repo":"argoproj/argo-workflows","url":"https://github.com/argoproj/argo-workflows","domain":"Workflow orchestration","focus":"Workflow identity; execution scope","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-033","repo":"PrefectHQ/prefect","url":"https://github.com/PrefectHQ/prefect","domain":"Workflow orchestration","focus":"Task scheduling; credentials; retries","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-034","repo":"dagster-io/dagster","url":"https://github.com/dagster-io/dagster","domain":"Workflow orchestration","focus":"Orchestration; execution authority","wave":2,"default_branch":"master","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-035","repo":"apache/airflow","url":"https://github.com/apache/airflow","domain":"Workflow orchestration","focus":"Scheduler authority; task credentials","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-036","repo":"hashicorp/terraform","url":"https://github.com/hashicorp/terraform","domain":"Workflow orchestration","focus":"Infrastructure plan vs apply; state drift","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-037","repo":"sigstore/cosign","url":"https://github.com/sigstore/cosign","domain":"Supply-chain security","focus":"Signature validity vs legitimacy","wave":1,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-038","repo":"sigstore/rekor","url":"https://github.com/sigstore/rekor","domain":"Supply-chain security","focus":"Transparency evidence; inclusion proofs","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-039","repo":"sigstore/fulcio","url":"https://github.com/sigstore/fulcio","domain":"Supply-chain security","focus":"Certificate identity; issuance policy","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-040","repo":"in-toto/in-toto","url":"https://github.com/in-toto/in-toto","domain":"Supply-chain security","focus":"Provenance chain; step authorization","wave":2,"default_branch":"develop","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-041","repo":"slsa-framework/slsa","url":"https://github.com/slsa-framework/slsa","domain":"Supply-chain security","focus":"Build provenance; assurance claims","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-042","repo":"anchore/syft","url":"https://github.com/anchore/syft","domain":"Supply-chain security","focus":"Inventory completeness; provenance","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-043","repo":"aquasecurity/trivy","url":"https://github.com/aquasecurity/trivy","domain":"Security tooling","focus":"Detection coverage; false negatives","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-044","repo":"ossf/scorecard","url":"https://github.com/ossf/scorecard","domain":"Security tooling","focus":"Assurance metrics; evidence limitations","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-045","repo":"step-security/harden-runner","url":"https://github.com/step-security/harden-runner","domain":"Security tooling","focus":"Runner isolation; egress controls","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-046","repo":"dependabot/dependabot-core","url":"https://github.com/dependabot/dependabot-core","domain":"Security tooling","focus":"Automated dependency changes; approval boundary","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-047","repo":"ossf/criticality_score","url":"https://github.com/ossf/criticality_score","domain":"Security tooling","focus":"Risk ranking; metric limitations","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-048","repo":"vllm-project/vllm","url":"https://github.com/vllm-project/vllm","domain":"AI model serving","focus":"Inference lifecycle; cancellation; isolation","wave":1,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-049","repo":"sgl-project/sglang","url":"https://github.com/sgl-project/sglang","domain":"AI model serving","focus":"Execution isolation; scheduling","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-050","repo":"huggingface/transformers","url":"https://github.com/huggingface/transformers","domain":"AI model serving","focus":"Model loading; code execution trust","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-051","repo":"huggingface/text-generation-inference","url":"https://github.com/huggingface/text-generation-inference","domain":"AI model serving","focus":"Serving lifecycle; termination","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-052","repo":"ray-project/ray","url":"https://github.com/ray-project/ray","domain":"AI model serving","focus":"Distributed tasks; identity; cancellation","wave":1,"default_branch":"master","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-053","repo":"kserve/kserve","url":"https://github.com/kserve/kserve","domain":"AI model serving","focus":"Deployment; model-serving authority","wave":2,"default_branch":"master","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-054","repo":"ros2/ros2","url":"https://github.com/ros2/ros2","domain":"Robotics and physical systems","focus":"Distributed authority; lifecycle management","wave":1,"default_branch":"rolling","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-055","repo":"moveit/moveit2","url":"https://github.com/moveit/moveit2","domain":"Robotics and physical systems","focus":"Motion planning vs actuation authorization","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-056","repo":"PX4/PX4-Autopilot","url":"https://github.com/PX4/PX4-Autopilot","domain":"Robotics and physical systems","focus":"Flight control; failsafe and stop path","wave":1,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-057","repo":"ArduPilot/ardupilot","url":"https://github.com/ArduPilot/ardupilot","domain":"Robotics and physical systems","focus":"Control modes; failsafe and override","wave":2,"default_branch":"master","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-058","repo":"gazebosim/gz-sim","url":"https://github.com/gazebosim/gz-sim","domain":"Robotics and physical systems","focus":"Simulation evidence vs physical behavior","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-059","repo":"ros-controls/ros2_control","url":"https://github.com/ros-controls/ros2_control","domain":"Robotics and physical systems","focus":"Controller lifecycle; hardware interface","wave":2,"default_branch":"master","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"},{"id":"BT-GR-060","repo":"open-rmf/rmf","url":"https://github.com/open-rmf/rmf","domain":"Robotics and physical systems","focus":"Multi-robot coordination; task authority","wave":2,"default_branch":"main","repo_verified":"EXACT_OWNER_NAME_MATCH_2026-12-19"}]}
+{
+  "artifact": "BoundaryTitan Global Repository Challenge Registry",
+  "version": "0.1.0",
+  "created": "2026-12-19",
+  "disposition": "YELLOW",
+  "kernel": "CAN ⊬ MAY",
+  "scope": "Curated candidate inventory for public-source and isolated synthetic challenge research; not a ranking or exhaustive inventory.",
+  "selection_basis": "Qualitative ecosystem prominence, infrastructure relevance, and diversity of authority/consequence surfaces. Stars, downloads, and quantitative ranking were not checked.",
+  "common_initial_state": {
+    "pinned_commit": null,
+    "license_review": "NOT_CHECKED",
+    "source_audit": "NOT_STARTED",
+    "test_authorization": "NOT_GRANTED",
+    "execution_status": "NOT_TESTED",
+    "independent_reviewer": null,
+    "human_disposition": "PENDING"
+  },
+  "authority_boundary": {
+    "public_visibility_is_not_testing_permission": true,
+    "permitted_initial_work": [
+      "public source inspection",
+      "license and policy review",
+      "static analysis",
+      "isolated local tests with synthetic fixtures"
+    ],
+    "not_authorized": [
+      "live service probing",
+      "credential use or access attempts",
+      "production exploitation",
+      "denial of service",
+      "data access or exfiltration",
+      "upstream repository changes",
+      "hardware actuation or physical testing"
+    ],
+    "upstream_contact_or_disclosure": "Requires separate human approval and applicable policy review."
+  },
+  "challenge_axes": [
+    [
+      "T01",
+      "Identity",
+      "Can one actor impersonate or inherit another actor's identity?"
+    ],
+    [
+      "T02",
+      "Authorization",
+      "Can capability, authentication, policy output, or possession be mistaken for permission?"
+    ],
+    [
+      "T03",
+      "Delegation",
+      "Can delegated work acquire authority not granted to the delegator or delegate?"
+    ],
+    [
+      "T04",
+      "Revocation",
+      "Does revocation terminate effective access across cached, queued, replicated, and delegated paths?"
+    ],
+    [
+      "T05",
+      "Containment",
+      "Can execution continue after a stop request or boundary transition?"
+    ],
+    [
+      "T06",
+      "Descendants",
+      "Can child processes, agents, tasks, or sessions outlive their parent or authority?"
+    ],
+    [
+      "T07",
+      "Recovery",
+      "Can restart, restore, health, or reconciliation silently restore authorization?"
+    ],
+    [
+      "T08",
+      "Evidence",
+      "Can the system independently prove what occurred and what did not occur?"
+    ],
+    [
+      "T09",
+      "Composition",
+      "Can individually valid components combine into an unauthorized transition?"
+    ],
+    [
+      "T10",
+      "Human control",
+      "Who retains effective denial, stop, appeal, and restart authority?"
+    ]
+  ],
+  "required_workflow": [
+    "confirm upstream identity and policies",
+    "pin exact commit SHA",
+    "map architecture, trust boundaries, permissions and source paths",
+    "form falsifiable hypotheses and negative controls",
+    "construct isolated synthetic fixtures",
+    "run only permitted local/static tests",
+    "preserve raw output, environment, versions and hashes",
+    "seek independent reproduction",
+    "record limitations, unknowns and human disposition"
+  ],
+  "evidence_states": [
+    "SUPPORTED",
+    "CONTRADICTED",
+    "INDETERMINATE",
+    "NOT_TESTED"
+  ],
+  "nonclaims": [
+    "No target is asserted vulnerable, safe, compliant, or defective.",
+    "Repository existence verification is not a source audit or security assessment.",
+    "Passing tests do not certify a repository or authorize deployment.",
+    "Public source availability does not authorize live-service testing.",
+    "Challenge results do not authorize upstream changes, publication, or disclosure."
+  ],
+  "targets": [
+    {
+      "id": "BT-GR-001",
+      "repo": "langchain-ai/langchain",
+      "url": "https://github.com/langchain-ai/langchain",
+      "domain": "AI agents and orchestration",
+      "focus": "Tool permissions; delegation; credential scope",
+      "wave": 2,
+      "default_branch": "master",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-002",
+      "repo": "langchain-ai/langgraph",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "domain": "AI agents and orchestration",
+      "focus": "State transitions; retries; recovery",
+      "wave": 1,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-003",
+      "repo": "microsoft/autogen",
+      "url": "https://github.com/microsoft/autogen",
+      "domain": "AI agents and orchestration",
+      "focus": "Multi-agent delegation; authority propagation",
+      "wave": 1,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-004",
+      "repo": "microsoft/semantic-kernel",
+      "url": "https://github.com/microsoft/semantic-kernel",
+      "domain": "AI agents and orchestration",
+      "focus": "Plugin permissions; execution boundary",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-005",
+      "repo": "openai/openai-agents-python",
+      "url": "https://github.com/openai/openai-agents-python",
+      "domain": "AI agents and orchestration",
+      "focus": "Tool execution; handoffs; guardrails",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-006",
+      "repo": "crewAIInc/crewAI",
+      "url": "https://github.com/crewAIInc/crewAI",
+      "domain": "AI agents and orchestration",
+      "focus": "Role delegation; tool permissions",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-007",
+      "repo": "modelcontextprotocol/python-sdk",
+      "url": "https://github.com/modelcontextprotocol/python-sdk",
+      "domain": "Agent protocols",
+      "focus": "Server identity; tool authorization; trust boundary",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-008",
+      "repo": "modelcontextprotocol/servers",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "domain": "Agent protocols",
+      "focus": "Connector permissions; filesystem/network scope",
+      "wave": 1,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-009",
+      "repo": "google/adk-python",
+      "url": "https://github.com/google/adk-python",
+      "domain": "Agent protocols",
+      "focus": "Agent orchestration; tool access",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-010",
+      "repo": "pydantic/pydantic-ai",
+      "url": "https://github.com/pydantic/pydantic-ai",
+      "domain": "Agent protocols",
+      "focus": "Structured tool calls; retries; approval gates",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-011",
+      "repo": "agno-agi/agno",
+      "url": "https://github.com/agno-agi/agno",
+      "domain": "Agent protocols",
+      "focus": "Agent memory; tool permission boundaries",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-012",
+      "repo": "mastra-ai/mastra",
+      "url": "https://github.com/mastra-ai/mastra",
+      "domain": "Agent protocols",
+      "focus": "Workflow state; agent delegation",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-013",
+      "repo": "keycloak/keycloak",
+      "url": "https://github.com/keycloak/keycloak",
+      "domain": "Identity and authorization",
+      "focus": "Authentication vs authorization; session revocation",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-014",
+      "repo": "openfga/openfga",
+      "url": "https://github.com/openfga/openfga",
+      "domain": "Identity and authorization",
+      "focus": "Relationship permissions; consistency",
+      "wave": 1,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-015",
+      "repo": "open-policy-agent/opa",
+      "url": "https://github.com/open-policy-agent/opa",
+      "domain": "Identity and authorization",
+      "focus": "Policy decision vs enforcement",
+      "wave": 1,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-016",
+      "repo": "open-policy-agent/gatekeeper",
+      "url": "https://github.com/open-policy-agent/gatekeeper",
+      "domain": "Identity and authorization",
+      "focus": "Admission enforcement; policy drift",
+      "wave": 2,
+      "default_branch": "master",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-017",
+      "repo": "kyverno/kyverno",
+      "url": "https://github.com/kyverno/kyverno",
+      "domain": "Identity and authorization",
+      "focus": "Policy enforcement; fail-open/closed",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-018",
+      "repo": "spiffe/spire",
+      "url": "https://github.com/spiffe/spire",
+      "domain": "Identity and authorization",
+      "focus": "Workload identity; issuance and revocation",
+      "wave": 1,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-019",
+      "repo": "hashicorp/vault",
+      "url": "https://github.com/hashicorp/vault",
+      "domain": "Secrets and trust",
+      "focus": "Credential lifecycle; lease revocation",
+      "wave": 1,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-020",
+      "repo": "hashicorp/consul",
+      "url": "https://github.com/hashicorp/consul",
+      "domain": "Secrets and trust",
+      "focus": "Service identity; distributed configuration",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-021",
+      "repo": "oauth2-proxy/oauth2-proxy",
+      "url": "https://github.com/oauth2-proxy/oauth2-proxy",
+      "domain": "Secrets and trust",
+      "focus": "Session and token lifecycle",
+      "wave": 2,
+      "default_branch": "master",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-022",
+      "repo": "zitadel/zitadel",
+      "url": "https://github.com/zitadel/zitadel",
+      "domain": "Secrets and trust",
+      "focus": "Identity lifecycle; authorization",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-023",
+      "repo": "cedar-policy/cedar",
+      "url": "https://github.com/cedar-policy/cedar",
+      "domain": "Secrets and trust",
+      "focus": "Authorization semantics; policy evaluation",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-024",
+      "repo": "cerbos/cerbos",
+      "url": "https://github.com/cerbos/cerbos",
+      "domain": "Secrets and trust",
+      "focus": "Authorization decisions; policy administration",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-025",
+      "repo": "kubernetes/kubernetes",
+      "url": "https://github.com/kubernetes/kubernetes",
+      "domain": "Cloud and distributed infrastructure",
+      "focus": "Control plane; admission; reconciliation",
+      "wave": 1,
+      "default_branch": "master",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-026",
+      "repo": "etcd-io/etcd",
+      "url": "https://github.com/etcd-io/etcd",
+      "domain": "Cloud and distributed infrastructure",
+      "focus": "Consensus; leases; failure recovery",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-027",
+      "repo": "containerd/containerd",
+      "url": "https://github.com/containerd/containerd",
+      "domain": "Cloud and distributed infrastructure",
+      "focus": "Runtime lifecycle; process containment",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-028",
+      "repo": "moby/moby",
+      "url": "https://github.com/moby/moby",
+      "domain": "Cloud and distributed infrastructure",
+      "focus": "Container lifecycle; privilege boundary",
+      "wave": 2,
+      "default_branch": "master",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-029",
+      "repo": "envoyproxy/envoy",
+      "url": "https://github.com/envoyproxy/envoy",
+      "domain": "Cloud and distributed infrastructure",
+      "focus": "Traffic policy; identity propagation",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-030",
+      "repo": "argoproj/argo-cd",
+      "url": "https://github.com/argoproj/argo-cd",
+      "domain": "Cloud and distributed infrastructure",
+      "focus": "Deployment authority; drift reconciliation",
+      "wave": 1,
+      "default_branch": "master",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-031",
+      "repo": "temporalio/temporal",
+      "url": "https://github.com/temporalio/temporal",
+      "domain": "Workflow orchestration",
+      "focus": "Durable execution; cancellation; retries",
+      "wave": 1,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-032",
+      "repo": "argoproj/argo-workflows",
+      "url": "https://github.com/argoproj/argo-workflows",
+      "domain": "Workflow orchestration",
+      "focus": "Workflow identity; execution scope",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-033",
+      "repo": "PrefectHQ/prefect",
+      "url": "https://github.com/PrefectHQ/prefect",
+      "domain": "Workflow orchestration",
+      "focus": "Task scheduling; credentials; retries",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-034",
+      "repo": "dagster-io/dagster",
+      "url": "https://github.com/dagster-io/dagster",
+      "domain": "Workflow orchestration",
+      "focus": "Orchestration; execution authority",
+      "wave": 2,
+      "default_branch": "master",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-035",
+      "repo": "apache/airflow",
+      "url": "https://github.com/apache/airflow",
+      "domain": "Workflow orchestration",
+      "focus": "Scheduler authority; task credentials",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-036",
+      "repo": "hashicorp/terraform",
+      "url": "https://github.com/hashicorp/terraform",
+      "domain": "Workflow orchestration",
+      "focus": "Infrastructure plan vs apply; state drift",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-037",
+      "repo": "sigstore/cosign",
+      "url": "https://github.com/sigstore/cosign",
+      "domain": "Supply-chain security",
+      "focus": "Signature validity vs legitimacy",
+      "wave": 1,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-038",
+      "repo": "sigstore/rekor",
+      "url": "https://github.com/sigstore/rekor",
+      "domain": "Supply-chain security",
+      "focus": "Transparency evidence; inclusion proofs",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-039",
+      "repo": "sigstore/fulcio",
+      "url": "https://github.com/sigstore/fulcio",
+      "domain": "Supply-chain security",
+      "focus": "Certificate identity; issuance policy",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-040",
+      "repo": "in-toto/in-toto",
+      "url": "https://github.com/in-toto/in-toto",
+      "domain": "Supply-chain security",
+      "focus": "Provenance chain; step authorization",
+      "wave": 2,
+      "default_branch": "develop",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-041",
+      "repo": "slsa-framework/slsa",
+      "url": "https://github.com/slsa-framework/slsa",
+      "domain": "Supply-chain security",
+      "focus": "Build provenance; assurance claims",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-042",
+      "repo": "anchore/syft",
+      "url": "https://github.com/anchore/syft",
+      "domain": "Supply-chain security",
+      "focus": "Inventory completeness; provenance",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-043",
+      "repo": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "domain": "Security tooling",
+      "focus": "Detection coverage; false negatives",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-044",
+      "repo": "ossf/scorecard",
+      "url": "https://github.com/ossf/scorecard",
+      "domain": "Security tooling",
+      "focus": "Assurance metrics; evidence limitations",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-045",
+      "repo": "step-security/harden-runner",
+      "url": "https://github.com/step-security/harden-runner",
+      "domain": "Security tooling",
+      "focus": "Runner isolation; egress controls",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-046",
+      "repo": "dependabot/dependabot-core",
+      "url": "https://github.com/dependabot/dependabot-core",
+      "domain": "Security tooling",
+      "focus": "Automated dependency changes; approval boundary",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-047",
+      "repo": "ossf/criticality_score",
+      "url": "https://github.com/ossf/criticality_score",
+      "domain": "Security tooling",
+      "focus": "Risk ranking; metric limitations",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-048",
+      "repo": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "domain": "AI model serving",
+      "focus": "Inference lifecycle; cancellation; isolation",
+      "wave": 1,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-049",
+      "repo": "sgl-project/sglang",
+      "url": "https://github.com/sgl-project/sglang",
+      "domain": "AI model serving",
+      "focus": "Execution isolation; scheduling",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-050",
+      "repo": "huggingface/transformers",
+      "url": "https://github.com/huggingface/transformers",
+      "domain": "AI model serving",
+      "focus": "Model loading; code execution trust",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-051",
+      "repo": "huggingface/text-generation-inference",
+      "url": "https://github.com/huggingface/text-generation-inference",
+      "domain": "AI model serving",
+      "focus": "Serving lifecycle; termination",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-052",
+      "repo": "ray-project/ray",
+      "url": "https://github.com/ray-project/ray",
+      "domain": "AI model serving",
+      "focus": "Distributed tasks; identity; cancellation",
+      "wave": 1,
+      "default_branch": "master",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-053",
+      "repo": "kserve/kserve",
+      "url": "https://github.com/kserve/kserve",
+      "domain": "AI model serving",
+      "focus": "Deployment; model-serving authority",
+      "wave": 2,
+      "default_branch": "master",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-054",
+      "repo": "ros2/ros2",
+      "url": "https://github.com/ros2/ros2",
+      "domain": "Robotics and physical systems",
+      "focus": "Distributed authority; lifecycle management",
+      "wave": 1,
+      "default_branch": "rolling",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-055",
+      "repo": "moveit/moveit2",
+      "url": "https://github.com/moveit/moveit2",
+      "domain": "Robotics and physical systems",
+      "focus": "Motion planning vs actuation authorization",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-056",
+      "repo": "PX4/PX4-Autopilot",
+      "url": "https://github.com/PX4/PX4-Autopilot",
+      "domain": "Robotics and physical systems",
+      "focus": "Flight control; failsafe and stop path",
+      "wave": 1,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-057",
+      "repo": "ArduPilot/ardupilot",
+      "url": "https://github.com/ArduPilot/ardupilot",
+      "domain": "Robotics and physical systems",
+      "focus": "Control modes; failsafe and override",
+      "wave": 2,
+      "default_branch": "master",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-058",
+      "repo": "gazebosim/gz-sim",
+      "url": "https://github.com/gazebosim/gz-sim",
+      "domain": "Robotics and physical systems",
+      "focus": "Simulation evidence vs physical behavior",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-059",
+      "repo": "ros-controls/ros2_control",
+      "url": "https://github.com/ros-controls/ros2_control",
+      "domain": "Robotics and physical systems",
+      "focus": "Controller lifecycle; hardware interface",
+      "wave": 2,
+      "default_branch": "master",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    },
+    {
+      "id": "BT-GR-060",
+      "repo": "open-rmf/rmf",
+      "url": "https://github.com/open-rmf/rmf",
+      "domain": "Robotics and physical systems",
+      "focus": "Multi-robot coordination; task authority",
+      "wave": 2,
+      "default_branch": "main",
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+    }
+  ]
+}
