@@ -75,6 +75,42 @@ class MsiObservabilityBenchmarkTests(unittest.TestCase):
         result = compare_arms([msi, broad])
         self.assertEqual(result["winner"], "MSI")
 
+    def test_unpaired_scenario_sets_are_rejected(self):
+        msi = score_estimate(
+            self.reference,
+            self.estimate("MSI", paths=self.reference.path_ids),
+        )
+        other = ReferenceLedger(
+            scenario_id="other-case", energy_in=10, energy_out=5,
+            stored_delta=5, path_ids=frozenset({"input", "output"}),
+        )
+        broad = score_estimate(
+            other,
+            ArmEstimate("BROAD", "other-case", 10, 5, 5, other.path_ids),
+        )
+        with self.assertRaises(ValueError):
+            compare_arms([msi, broad])
+
+    def test_duplicate_scenario_scores_are_rejected(self):
+        score = score_estimate(
+            self.reference,
+            self.estimate("MSI", paths=self.reference.path_ids),
+        )
+        with self.assertRaises(ValueError):
+            compare_arms([score, score, score_estimate(
+                self.reference,
+                self.estimate("BROAD", paths=self.reference.path_ids),
+            )])
+
+    def test_unsupported_path_prevents_completeness_claim(self):
+        estimate = self.estimate(
+            "MSI", paths=self.reference.path_ids | {"imaginary-path"},
+            unavailable={"thermal-sensor"}, complete=True,
+        )
+        result = score_estimate(self.reference, estimate)
+        self.assertTrue(result.false_completeness)
+        self.assertEqual(result.unsupported_paths, 1)
+
     def test_tie_is_indeterminate(self):
         msi = score_estimate(
             self.reference,
