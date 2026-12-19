@@ -772,8 +772,8 @@
     },
     {
       "path": "msi_observability_benchmark.py",
-      "size_bytes": 4515,
-      "sha256": "55a3f629797be7844bd2b30ee90662a968402b503ab5aa70b6738f0099e70a9d"
+      "size_bytes": 4961,
+      "sha256": "a7020efeb9a9a9c7d83d2a56b907ab9bf9064848d1ce539b5ab560c697828151"
     },
     {
       "path": "OMISSIONS-PASS-WORKFLOW-v0.1.md",
@@ -1847,8 +1847,8 @@
     },
     {
       "path": "test_msi_observability.py",
-      "size_bytes": 4210,
-      "sha256": "58469ffe5c8ed1ca283595ef7ca1b5aa03df450aeb097012cc89713d42c78be9"
+      "size_bytes": 5466,
+      "sha256": "8c6646c4aff055062dea3703d8158601181909a322220e64be63fecbbe2aa2c4"
     },
     {
       "path": "TEST-BOUNDARY-CONTROL-GAP-v0.1.md",
