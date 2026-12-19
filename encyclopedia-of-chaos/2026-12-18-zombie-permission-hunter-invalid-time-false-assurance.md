@@ -123,3 +123,22 @@ While updating the current repository manifest, an initial local SHA-256 impleme
 **Disposition:** correction committed; final repository-state verification remains pending.
 
 The erroneous intermediate manifest commit is preserved in branch history. This note does not erase it.
+
+## 11. Corrected branch verification result
+
+The corrected branch revision was verified by GitHub Actions:
+
+- [Workflow run 50444251455](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50444251455)
+- Head commit: `84068b69004b89ab1b3591abe0e4863014100abc`
+- TypeScript typecheck: PASS
+- Jest: 36 suites passed; 125 tests passed
+- Python handoff tests: 3 passed
+- Repository-state manifest verification: PASS
+- Pinned Foundry synthetic reproduction: PASS
+- Overall workflow: SUCCESS
+
+The earlier failures remain preserved:
+- Typecheck failed with `TS2322` on the optional revocation-authority translation value in the initial patch attempts; the guarded value was narrowed and the failure was corrected.
+- Later runs passed typecheck, Jest, and Python but failed `verify:state` because changed test and Encyclopedia file digests had not yet been correctly reconciled in the current-tree manifest. The manifest entries were recomputed with a SHA-256 implementation checked against the known SHA-256("abc") value, then the final workflow passed repository-state verification.
+
+The final green run is evidence that this repository revision passed the named CI checks. It is not independent review, runtime permission inspection, external revocation proof, stop-path effectiveness, complete coverage, or operational authorization. The source-level finding remains preserved and open to independent falsification.
