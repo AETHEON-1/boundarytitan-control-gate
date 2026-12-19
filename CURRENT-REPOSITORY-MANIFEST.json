@@ -1958,17 +1958,17 @@
     {
       "path": "src/workflows/msi-observability-benchmark.ts",
       "size_bytes": 4826,
-      "sha256": "342d620539f256b56030755e57ecaeb19c6a4509f81abb69c8d804b6bf1827d5"
+      "sha256": "37cd7e3b0cd0f04074971ff9969f3a7401b1834604793321e414b64e95d40e5f"
     },
     {
       "path": "src/tests/msi-observability-benchmark.test.ts",
       "size_bytes": 3497,
-      "sha256": "a01b89dd269dd4a59fbeac020c407b0292e9c5653f6e09f565f6adc49286deed"
+      "sha256": "3464a11996e6dd132ac46cbb14c0a05d33b1b9a8586c15c76bd5a8497bcbecce"
     },
     {
       "path": "research/BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY-BENCHMARK-v0.1.md",
       "size_bytes": 4515,
-      "sha256": "56d2364b083fe0e4bd3b3851105101a9a49a233c646a0ee2a00b8003991dbee6"
+      "sha256": "dd3dd60f57edece172b30ae3fb1201b24b561a4a7ef23bddf63cc2a80b6d67bb"
     }
   ]
 }
