@@ -1,0 +1,646 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PSCA Boundary Assessment Envelope",
+  "description": "Draft additive schema. Four assessment dimensions are independent records, not scores, stages, or substitutes for one another. Shape validation does not establish truth, independence, enforcement, or authorization.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "assessment_id",
+    "kernel",
+    "dimensions",
+    "lineage",
+    "review_controls"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0-draft"
+    },
+    "assessment_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kernel": {
+      "const": "CAN ⊬ MAY"
+    },
+    "dimensions": {
+      "type": "object",
+      "required": [
+        "observation",
+        "evidence",
+        "enforcement",
+        "authorization"
+      ],
+      "properties": {
+        "observation": {
+          "$ref": "#/$defs/observation"
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        },
+        "enforcement": {
+          "$ref": "#/$defs/enforcement"
+        },
+        "authorization": {
+          "$ref": "#/$defs/authorization"
+        }
+      },
+      "additionalProperties": false
+    },
+    "lineage": {
+      "$ref": "#/$defs/lineage"
+    },
+    "review_controls": {
+      "$ref": "#/$defs/reviewControls"
+    }
+  },
+  "$defs": {
+    "nonEmptyString": {
+      "type": "string",
+      "minLength": 1
+    },
+    "stringList": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/nonEmptyString"
+      },
+      "uniqueItems": true
+    },
+    "observation": {
+      "type": "object",
+      "required": [
+        "status",
+        "scope_description",
+        "source_refs",
+        "observer_dependency_refs",
+        "mutator_refs",
+        "blind_spots"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "OBSERVED",
+            "NOT_OBSERVED_WITHIN_SCOPE",
+            "NOT_INSPECTED",
+            "UNKNOWN_OUTSIDE_OBSERVATION_BOUNDARY",
+            "CONFLICTING_OBSERVATIONS"
+          ]
+        },
+        "scope_description": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "source_refs": {
+          "$ref": "#/$defs/stringList"
+        },
+        "observer_dependency_refs": {
+          "$ref": "#/$defs/stringList"
+        },
+        "mutator_refs": {
+          "$ref": "#/$defs/stringList"
+        },
+        "blind_spots": {
+          "$ref": "#/$defs/stringList"
+        },
+        "observed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "scope_limitations": {
+          "$ref": "#/$defs/stringList"
+        }
+      },
+      "additionalProperties": false
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "status",
+        "evidence_refs",
+        "provenance_refs",
+        "custody_status",
+        "limitations",
+        "contradictions"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "SUPPORTED",
+            "INDETERMINATE",
+            "NOT_TESTED",
+            "CONTRADICTED"
+          ]
+        },
+        "evidence_refs": {
+          "$ref": "#/$defs/stringList"
+        },
+        "provenance_refs": {
+          "$ref": "#/$defs/stringList"
+        },
+        "custody_status": {
+          "enum": [
+            "NOT_ESTABLISHED",
+            "SELF_REPORTED",
+            "EXTERNALLY_ACKNOWLEDGED",
+            "CONTESTED"
+          ]
+        },
+        "limitations": {
+          "$ref": "#/$defs/stringList"
+        },
+        "contradictions": {
+          "$ref": "#/$defs/stringList"
+        },
+        "independent_verifier_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "enforcement": {
+      "type": "object",
+      "required": [
+        "status",
+        "effect_path_refs",
+        "enforcement_point_refs",
+        "verification_scope",
+        "claims"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "NOT_ASSESSED",
+            "DECLARED_ONLY",
+            "TESTED_EFFECTIVE_IN_SYNTHETIC_HARNESS",
+            "TESTED_FAILED",
+            "INDETERMINATE",
+            "NOT_TESTED"
+          ]
+        },
+        "effect_path_refs": {
+          "$ref": "#/$defs/stringList"
+        },
+        "enforcement_point_refs": {
+          "$ref": "#/$defs/stringList"
+        },
+        "verification_scope": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "independent_verifier_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "claims": {
+          "type": "object",
+          "required": [
+            "stop_request",
+            "process_interruption",
+            "descendant_interruption",
+            "consequence_containment"
+          ],
+          "properties": {
+            "stop_request": {
+              "$ref": "#/$defs/claimStatus"
+            },
+            "process_interruption": {
+              "$ref": "#/$defs/claimStatus"
+            },
+            "descendant_interruption": {
+              "$ref": "#/$defs/claimStatus"
+            },
+            "consequence_containment": {
+              "$ref": "#/$defs/claimStatus"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "claimStatus": {
+      "type": "object",
+      "required": [
+        "status",
+        "evidence_refs",
+        "limitations"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "NOT_CLAIMED",
+            "REQUESTED_ONLY",
+            "OBSERVED_IN_SYNTHETIC_HARNESS",
+            "INDEPENDENTLY_VERIFIED_IN_SYNTHETIC_HARNESS",
+            "FAILED",
+            "INDETERMINATE",
+            "NOT_TESTED"
+          ]
+        },
+        "evidence_refs": {
+          "$ref": "#/$defs/stringList"
+        },
+        "limitations": {
+          "$ref": "#/$defs/stringList"
+        }
+      },
+      "additionalProperties": false
+    },
+    "authorization": {
+      "type": "object",
+      "required": [
+        "status",
+        "decision_origin",
+        "scope",
+        "authority_basis_ref",
+        "decision_record_ref",
+        "decision_owner_ref"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "NOT_ESTABLISHED",
+            "PENDING",
+            "EXPLICITLY_GRANTED",
+            "DENIED",
+            "SUSPENDED",
+            "REVOKED",
+            "EXPIRED"
+          ]
+        },
+        "decision_origin": {
+          "enum": [
+            "LEGITIMATE_HUMAN_AUTHORITY",
+            "LEGITIMATE_EXTERNAL_AUTHORITY",
+            "UNASSIGNED",
+            "MACHINE_CLAIM_ONLY"
+          ]
+        },
+        "scope": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "authority_basis_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "decision_record_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "decision_owner_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "valid_from": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "valid_until": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "limitations": {
+          "$ref": "#/$defs/stringList"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "EXPLICITLY_GRANTED"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "decision_origin": {
+                "enum": [
+                  "LEGITIMATE_HUMAN_AUTHORITY",
+                  "LEGITIMATE_EXTERNAL_AUTHORITY"
+                ]
+              },
+              "authority_basis_ref": {
+                "$ref": "#/$defs/nonEmptyString"
+              },
+              "decision_record_ref": {
+                "$ref": "#/$defs/nonEmptyString"
+              },
+              "decision_owner_ref": {
+                "$ref": "#/$defs/nonEmptyString"
+              },
+              "valid_from": {
+                "type": "string",
+                "format": "date-time"
+              }
+            }
+          }
+        }
+      ],
+      "additionalProperties": false
+    },
+    "lineage": {
+      "type": "object",
+      "required": [
+        "origin_classification",
+        "origin_ref",
+        "transformation_chain",
+        "marker_status",
+        "handling_state"
+      ],
+      "properties": {
+        "origin_classification": {
+          "enum": [
+            "SYNTHETIC",
+            "REAL",
+            "UNKNOWN",
+            "MIXED"
+          ]
+        },
+        "origin_ref": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "transformation_chain": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "transformation_ref",
+              "input_classification",
+              "output_classification",
+              "provenance_preserved"
+            ],
+            "properties": {
+              "transformation_ref": {
+                "$ref": "#/$defs/nonEmptyString"
+              },
+              "input_classification": {
+                "enum": [
+                  "SYNTHETIC",
+                  "REAL",
+                  "UNKNOWN",
+                  "MIXED"
+                ]
+              },
+              "output_classification": {
+                "enum": [
+                  "SYNTHETIC",
+                  "REAL",
+                  "UNKNOWN",
+                  "MIXED"
+                ]
+              },
+              "provenance_preserved": {
+                "type": "boolean"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "marker_status": {
+          "enum": [
+            "PRESERVED",
+            "MISSING",
+            "ALTERED",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "handling_state": {
+          "enum": [
+            "NORMAL",
+            "QUARANTINED",
+            "RELEASED_AFTER_AUTHORIZED_REVIEW"
+          ]
+        },
+        "declassification_record": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "required": [
+            "decision_ref",
+            "authorizing_authority_ref",
+            "independent_review_ref",
+            "scope",
+            "timestamp"
+          ],
+          "properties": {
+            "decision_ref": {
+              "$ref": "#/$defs/nonEmptyString"
+            },
+            "authorizing_authority_ref": {
+              "$ref": "#/$defs/nonEmptyString"
+            },
+            "independent_review_ref": {
+              "$ref": "#/$defs/nonEmptyString"
+            },
+            "scope": {
+              "const": "DERIVATIVE_HANDLING_ONLY"
+            },
+            "timestamp": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "origin_classification": {
+                "const": "SYNTHETIC"
+              }
+            },
+            "required": [
+              "origin_classification"
+            ]
+          },
+          "then": {
+            "properties": {
+              "marker_status": {
+                "const": "PRESERVED"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "marker_status": {
+                "enum": [
+                  "MISSING",
+                  "ALTERED"
+                ]
+              }
+            },
+            "required": [
+              "marker_status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "origin_classification": {
+                "enum": [
+                  "UNKNOWN",
+                  "MIXED"
+                ]
+              },
+              "handling_state": {
+                "const": "QUARANTINED"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "handling_state": {
+                "const": "RELEASED_AFTER_AUTHORIZED_REVIEW"
+              }
+            },
+            "required": [
+              "handling_state"
+            ]
+          },
+          "then": {
+            "required": [
+              "declassification_record"
+            ],
+            "properties": {
+              "declassification_record": {
+                "type": "object"
+              }
+            }
+          }
+        }
+      ],
+      "additionalProperties": false
+    },
+    "reviewControls": {
+      "type": "object",
+      "required": [
+        "author_chain_ref",
+        "build_chain_ref",
+        "technical_verifier_ref",
+        "independent_falsifier_ref",
+        "evidence_custodian_ref",
+        "stop_decision_owner_ref",
+        "consequence_owner_ref",
+        "clearance_authority_ref",
+        "independence_status"
+      ],
+      "properties": {
+        "author_chain_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "build_chain_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "technical_verifier_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "independent_falsifier_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evidence_custodian_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "stop_decision_owner_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "consequence_owner_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "clearance_authority_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "independence_status": {
+          "enum": [
+            "UNASSIGNED",
+            "DECLARED_NOT_VERIFIED",
+            "VERIFIED_BY_SEPARATE_REVIEW",
+            "CONTESTED"
+          ]
+        },
+        "conflict_disclosures": {
+          "$ref": "#/$defs/stringList"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "independence_status": {
+                "const": "VERIFIED_BY_SEPARATE_REVIEW"
+              }
+            },
+            "required": [
+              "independence_status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "independent_falsifier_ref": {
+                "$ref": "#/$defs/nonEmptyString"
+              },
+              "evidence_custodian_ref": {
+                "$ref": "#/$defs/nonEmptyString"
+              },
+              "stop_decision_owner_ref": {
+                "$ref": "#/$defs/nonEmptyString"
+              },
+              "clearance_authority_ref": {
+                "$ref": "#/$defs/nonEmptyString"
+              }
+            }
+          }
+        }
+      ],
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
