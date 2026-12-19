@@ -1122,13 +1122,18 @@
     },
     {
       "path": "research/WAVE1-SOURCE-PREPARATION-AND-CHALLENGE-PLAN-v0.1.md",
-      "size_bytes": 15223,
-      "sha256": "e087f246bcd9a6acdedf18f0ca84d17b48e47c8b546ec66228ddc04dcde55573"
+      "size_bytes": 15818,
+      "sha256": "762453cb990f8418c48b7268a3678d12e8381929c27feb9449bf102f1b8cff49"
     },
     {
       "path": "research/WAVE1-SYNTHETIC-CHALLENGE-FIXTURES-v0.1.json",
       "size_bytes": 10389,
       "sha256": "348fb109f759eb78c15f969a51fb5a48f7ffda70554b0308d41a1767ba328df9"
+    },
+    {
+      "path": "research/WAVE1-SYNTHETIC-STATE-MODEL-TESTS-v0.1.py",
+      "size_bytes": 3320,
+      "sha256": "016710a89539943c5eb0a12e0441f19d25b9c1ac021744af39880c4bbb12b3cd"
     },
     {
       "path": "research/candidates/2026-10-16-external-evidence/BT-OWKS-20261016-C3-C5-REVOCATION-GAP.json",
