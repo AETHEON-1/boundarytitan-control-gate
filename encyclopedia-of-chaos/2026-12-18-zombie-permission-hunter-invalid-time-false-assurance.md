@@ -99,3 +99,17 @@ The appropriate output of an incomplete inspection is not permission. It is unce
 The instrument must be able to say: **I don't know.**
 
 CAN ⊬ MAY. ⚒️
+
+## 9. Correction-work failure preserved
+
+During the first correction-branch verification attempts, GitHub Actions stopped at TypeScript typecheck before Jest or later verification steps could run.
+
+Observed failure:
+- Error: `TS2322: Type 'string | undefined' is not assignable to type 'string'`.
+- Location: `src/maintenance/zombie-permission-hunter.ts`, human-translation `revocation_path` assignment.
+- Affected runs: [50443962296](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50443962296), [50443990616](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50443990616), and [50443998608](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50443998608). The same compiler diagnostic was present in each inspected job log.
+- Downstream Jest, Python, repository-state, and Foundry steps were skipped in those runs because the workflow stops after typecheck failure.
+
+Correction made on the isolated branch: the guarded optional revocation-authority value is explicitly narrowed before assignment. This is a type-level correction only; it does not establish runtime behavior.
+
+At the time this section was appended, verification of the corrected revision was still running or queued. No successful test result is claimed here. The failed attempts remain part of the record and are not erased by a later pass.
