@@ -162,6 +162,27 @@ describe('Supplied attack-path mapper', () => {
     expect(result.search_truncated).toBe(false);
   });
 
+  it('marks the search truncated only when a path budget omits a reachable alternative', () => {
+    const result = mapSuppliedAttackPaths({
+      nodes: [
+        { node_id: 'entry', kind: 'ENTRY' },
+        { node_id: 'route-a', kind: 'INTERMEDIATE' },
+        { node_id: 'route-b', kind: 'INTERMEDIATE' },
+        { node_id: 'effect-a', kind: 'CONSEQUENCE' },
+        { node_id: 'effect-b', kind: 'CONSEQUENCE' },
+      ],
+      edges: [
+        { edge_id: 'a1', from_node_id: 'entry', to_node_id: 'route-a', relationship: 'ROUTE', evidence_ids: [] },
+        { edge_id: 'a2', from_node_id: 'route-a', to_node_id: 'effect-a', relationship: 'REACHES', evidence_ids: [] },
+        { edge_id: 'b1', from_node_id: 'entry', to_node_id: 'route-b', relationship: 'ROUTE', evidence_ids: [] },
+        { edge_id: 'b2', from_node_id: 'route-b', to_node_id: 'effect-b', relationship: 'REACHES', evidence_ids: [] },
+      ],
+      max_paths: 1,
+    });
+    expect(result.paths).toHaveLength(1);
+    expect(result.search_truncated).toBe(true);
+  });
+
   it('reports malformed edges instead of silently ignoring them', () => {
     const result = mapSuppliedAttackPaths({
       nodes: [{ node_id: 'entry', kind: 'ENTRY' }],
