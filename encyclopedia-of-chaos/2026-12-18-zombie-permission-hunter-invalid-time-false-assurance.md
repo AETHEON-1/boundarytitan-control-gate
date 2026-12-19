@@ -113,3 +113,13 @@ Observed failure:
 Correction made on the isolated branch: the guarded optional revocation-authority value is explicitly narrowed before assignment. This is a type-level correction only; it does not establish runtime behavior.
 
 At the time this section was appended, verification of the corrected revision was still running or queued. No successful test result is claimed here. The failed attempts remain part of the record and are not erased by a later pass.
+
+## 10. Manifest digest calculation error preserved
+
+While updating the current repository manifest, an initial local SHA-256 implementation produced an incorrect digest for this Encyclopedia file. The incorrect digest was committed in manifest update `945129109aa331de5f48d3e22e57523b35aab983`. A subsequent known-answer check against SHA-256("abc") and recomputation identified the calculation error. The manifest entry was corrected in commit `09194864ccd6cd12d6ed82aa3337111998254a8a`.
+
+**Impact established:** the manifest temporarily contained an incorrect digest for this one file on this isolated branch.  
+**Not established:** any change to the file content, any main-branch impact, or any deployment/operational consequence.  
+**Disposition:** correction committed; final repository-state verification remains pending.
+
+The erroneous intermediate manifest commit is preserved in branch history. This note does not erase it.
