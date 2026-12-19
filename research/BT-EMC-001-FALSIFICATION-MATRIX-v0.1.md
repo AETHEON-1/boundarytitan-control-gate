@@ -399,3 +399,16 @@ Until those questions are independently reviewed, the candidate transition contr
 - Operational authority: NONE ESTABLISHED.
 
 No further state promotion is permitted by this artifact.
+
+
+## 15. Independent specialist handoff
+
+The consolidated review package is recorded in [BT-EMC-001 Independent Specialist Handoff v0.1](BT-EMC-001-INDEPENDENT-SPECIALIST-HANDOFF-v0.1.md).
+
+**Handoff state:** PREPARED | NOT ASSIGNED | NOT SENT.  
+**Review status:** PENDING.  
+**Execution status:** EMC-F01 through EMC-F20 remain NOT EXECUTED.
+
+The handoff consolidates seven specialist disciplines, the 20-case challenge set, source-review leads, baseline identities, required response format, evidence-custody requirements, and authority restrictions. It does not certify the architecture or authorize specialist dispatch, physical work, merge, deployment, or release.
+
+The handoff is an additive companion artifact on this research branch. It does not modify PR #280 or any frozen baseline.
