@@ -99,3 +99,7 @@ Required fixture assertions:
 
 **Disposition remains YELLOW | PREPARATION ONLY.**  
 **CAN ⊬ MAY.**
+
+## Synthetic harness check
+
+The separate synthetic state-model harness `research/WAVE1-SYNTHETIC-STATE-MODEL-TESTS-v0.1.py` was executed locally with Python's standard-library unittest runner: **7 passed, 0 failed**. These tests validate the harness's own modeled invariants (fresh grant positive control, no capability-only authorization, child revocation, recovery without authorization, and distinct stop/interruption/consequence-containment states). They do **not** import, execute, test, or establish any property of the 15 upstream repositories. All upstream targets remain `NOT_TESTED`.
