@@ -771,6 +771,11 @@
       "sha256": "a54e7e7529215b30160e52de79ee86136692571b750fe681ab393466f83f5bdc"
     },
     {
+      "path": "msi_observability_benchmark.py",
+      "size_bytes": 4515,
+      "sha256": "55a3f629797be7844bd2b30ee90662a968402b503ab5aa70b6738f0099e70a9d"
+    },
+    {
       "path": "OMISSIONS-PASS-WORKFLOW-v0.1.md",
       "size_bytes": 949,
       "sha256": "eca2130737e9231db562439a0c954d360aa1c5566249228e96780b817f26d1bb"
@@ -809,6 +814,11 @@
       "path": "package.json",
       "size_bytes": 701,
       "sha256": "47297033148e95c4ec39fd0d5b122edfd1175f0783dc479bcf789d91e753f313"
+    },
+    {
+      "path": "package.json",
+      "size_bytes": 783,
+      "sha256": "02acde466602f95a1ab1c8d6c6ba4b4f3eb6f8d3740e42988ca755d2f477c485"
     },
     {
       "path": "PHASE1-SCHEMA-GAP-NOTES.md",
@@ -934,6 +944,11 @@
       "path": "research-edition/RIGHTS-REVIEW.md",
       "size_bytes": 3426,
       "sha256": "be0f212c1d3f22366978250f2df35e1bc75a580a499a4d26bc83794c44ad6a44"
+    },
+    {
+      "path": "research/BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY-BENCHMARK-v0.1.md",
+      "size_bytes": 5212,
+      "sha256": "d367c793babdc5f19a5695754186f36bf5756a5a8f65fa8e1df12086c9061a75"
     },
     {
       "path": "research/candidates/2026-10-16-external-evidence/BT-OWKS-20261016-C3-C5-REVOCATION-GAP.json",
@@ -1829,6 +1844,11 @@
       "path": "test_agentic_handoff.py",
       "size_bytes": 1949,
       "sha256": "2d0a69bcdde5145ae3ff59f423ef683568438b9853626549bbb500e1d1de0ffc"
+    },
+    {
+      "path": "test_msi_observability.py",
+      "size_bytes": 4210,
+      "sha256": "58469ffe5c8ed1ca283595ef7ca1b5aa03df450aeb097012cc89713d42c78be9"
     },
     {
       "path": "TEST-BOUNDARY-CONTROL-GAP-v0.1.md",
