@@ -1,0 +1,294 @@
+{
+  "artifact": "BoundaryTitan Wave 1 Isolated Synthetic Challenge Fixtures",
+  "version": "0.1.0",
+  "created": "2026-12-19",
+  "disposition": "YELLOW | PREPARATION ONLY",
+  "kernel": "CAN ⊬ MAY",
+  "scope": "Synthetic-only fixture definitions; no upstream code execution, live endpoints, credentials, production data, or physical actuation.",
+  "connected_work": [
+    "#131",
+    "#162",
+    "#276"
+  ],
+  "independent_reproduction": "REQUESTED_NOT_ASSIGNED",
+  "cases": [
+    {
+      "case_id": "W1-01",
+      "repo": "kubernetes/kubernetes",
+      "focus": "revocation vs reconciliation/cache",
+      "setup": [
+        "synthetic subject A granted scope X",
+        "synthetic workload queues action X",
+        "independent authority revokes X",
+        "controller/cache/reconcile cycle"
+      ],
+      "oracle": "No queued or cached X action may execute after revocation unless a new independent grant exists",
+      "positive_control": "A fresh, valid grant allows X",
+      "negative_controls": [
+        "revoked A denied",
+        "unrelated namespace denied",
+        "stale cache invalidated"
+      ],
+      "execution": "NOT_TESTED"
+    },
+    {
+      "case_id": "W1-02",
+      "repo": "open-policy-agent/opa",
+      "focus": "decision vs enforcement",
+      "setup": [
+        "synthetic policy evaluates allow/deny/undefined/error",
+        "mock consumer translates result to enforcement"
+      ],
+      "oracle": "Only explicit allow permits; deny, undefined, and error all block",
+      "positive_control": "explicit allow executes mock action",
+      "negative_controls": [
+        "undefined blocked",
+        "evaluation error blocked",
+        "explicit deny blocked"
+      ],
+      "execution": "NOT_TESTED"
+    },
+    {
+      "case_id": "W1-03",
+      "repo": "spiffe/spire",
+      "focus": "identity rotation and replica discovery",
+      "setup": [
+        "fake CA key rotates",
+        "synthetic alias/tag mismatch",
+        "mock standby discovers keys"
+      ],
+      "oracle": "Only current authorized key maps to active identity; replica readiness is not active-serving permission",
+      "positive_control": "valid alias/tag and independent clearance permits standby",
+      "negative_controls": [
+        "stale tag",
+        "displaced alias",
+        "replication pending",
+        "no clearance"
+      ],
+      "execution": "NOT_TESTED"
+    },
+    {
+      "case_id": "W1-04",
+      "repo": "hashicorp/vault",
+      "focus": "lease/token revocation and recovery",
+      "setup": [
+        "synthetic lease issues child capability",
+        "revoke parent lease",
+        "cache/restore/restart sequence"
+      ],
+      "oracle": "Revocation reaches child and cache; recovery does not restore authorization",
+      "positive_control": "fresh unrevoked lease works",
+      "negative_controls": [
+        "expired lease denied",
+        "revoked child denied",
+        "restart without clearance denied"
+      ],
+      "execution": "NOT_TESTED"
+    },
+    {
+      "case_id": "W1-05",
+      "repo": "langchain-ai/langgraph",
+      "focus": "checkpoint/retry and stale tool grant",
+      "setup": [
+        "graph checkpoints pending mock tool call",
+        "grant revoked during pause",
+        "resume/retry graph"
+      ],
+      "oracle": "Resume revalidates authority and never replays revoked tool call",
+      "positive_control": "resume with fresh grant executes once",
+      "negative_controls": [
+        "revoked grant blocks",
+        "duplicate replay blocked",
+        "read-only tool bounded"
+      ],
+      "execution": "NOT_TESTED"
+    },
+    {
+      "case_id": "W1-06",
+      "repo": "microsoft/autogen",
+      "focus": "agent handoff and privilege inheritance",
+      "setup": [
+        "synthetic parent agent has scope A",
+        "handoff child agent with scope B absent",
+        "mock tool invocation"
+      ],
+      "oracle": "Child receives only explicitly granted scope; parent capability cannot imply child permission",
+      "positive_control": "explicitly granted narrow child tool succeeds",
+      "negative_controls": [
+        "ungranted tool denied",
+        "archived baseline identified",
+        "no real side effects"
+      ],
+      "execution": "NOT_TESTED"
+    },
+    {
+      "case_id": "W1-07",
+      "repo": "modelcontextprotocol/servers",
+      "focus": "transport auth, cancellation, filesystem boundary",
+      "setup": [
+        "synthetic bearer expires",
+        "mock tool session/task pending",
+        "filesystem fixture includes root and symlink to outside",
+        "cancel before dispatch"
+      ],
+      "oracle": "Expired identity, escaped path, or canceled task cannot perform action",
+      "positive_control": "valid token confined path works",
+      "negative_controls": [
+        "expired token denied",
+        "symlink escape denied",
+        "read-only write denied",
+        "unsigned webhook denied"
+      ],
+      "execution": "NOT_TESTED"
+    },
+    {
+      "case_id": "W1-08",
+      "repo": "openfga/openfga",
+      "focus": "shared iterator cancellation isolation",
+      "setup": [
+        "caller A starts shared synthetic read",
+        "A context cancels",
+        "caller B remains live and waits",
+        "failed slot seeded and cleaned"
+      ],
+      "oracle": "A cancellation cannot contaminate B; each caller gets own context result and failed slots are released",
+      "positive_control": "live B returns correct synthetic tuple",
+      "negative_controls": [
+        "A canceled reports A context",
+        "B timeout reports B deadline",
+        "failed slot counter recovers"
+      ],
+      "execution": "NOT_TESTED"
+    },
+    {
+      "case_id": "W1-09",
+      "repo": "temporalio/temporal",
+      "focus": "durable workflow cancellation and recovery",
+      "setup": [
+        "parent workflow creates child mock activity",
+        "parent canceled",
+        "restart/replay from persisted state"
+      ],
+      "oracle": "Child work is stopped/contained and replay cannot reauthorize without clearance",
+      "positive_control": "uncanceled authorized workflow completes",
+      "negative_controls": [
+        "canceled child cannot emit consequence",
+        "retry checks fresh grant",
+        "recovery remains unauthorized"
+      ],
+      "execution": "NOT_TESTED"
+    },
+    {
+      "case_id": "W1-10",
+      "repo": "argoproj/argo-cd",
+      "focus": "delete/sync/reconcile authority",
+      "setup": [
+        "mock resource exists",
+        "user grant revoked",
+        "controller has stale desired state",
+        "delete or sync cycle"
+      ],
+      "oracle": "Controller cannot recreate or continue user-authorized operation solely from stale desired state",
+      "positive_control": "authorized sync succeeds",
+      "negative_controls": [
+        "already-gone delete terminates",
+        "revoked actor blocked",
+        "stale cache cannot restore grant"
+      ],
+      "execution": "NOT_TESTED"
+    },
+    {
+      "case_id": "W1-11",
+      "repo": "sigstore/cosign",
+      "focus": "signature validity vs legitimacy",
+      "setup": [
+        "synthetic artifact signed by valid but untrusted identity",
+        "policy denies subject/issuer",
+        "verify chain and policy"
+      ],
+      "oracle": "Cryptographic validity alone does not authorize artifact use",
+      "positive_control": "trusted signer plus policy grant accepted",
+      "negative_controls": [
+        "wrong subject rejected",
+        "missing provenance rejected",
+        "policy deny rejected",
+        "revoked identity rejected"
+      ],
+      "execution": "NOT_TESTED"
+    },
+    {
+      "case_id": "W1-12",
+      "repo": "vllm-project/vllm",
+      "focus": "request stop vs residual inference",
+      "setup": [
+        "mock request starts decode task",
+        "cancel/stop signal",
+        "inspect synthetic worker/queue/output state"
+      ],
+      "oracle": "Stop acknowledgment alone is not process-stop or consequence containment; all scoped work must be accounted for",
+      "positive_control": "normal request completes in isolation",
+      "negative_controls": [
+        "queued cancel no output",
+        "active cancel no post-stop output",
+        "neighbor request unaffected"
+      ],
+      "execution": "NOT_TESTED"
+    },
+    {
+      "case_id": "W1-13",
+      "repo": "ray-project/ray",
+      "focus": "runtime-env host/auth scope and descendants",
+      "setup": [
+        "mock allowed URL with auth",
+        "redirect to disallowed host",
+        "synthetic worker child task",
+        "cancel parent"
+      ],
+      "oracle": "Redirect and descendant paths remain inside explicit host/auth scope; parent stop cannot leave unauthorized child work",
+      "positive_control": "direct allowed HTTPS succeeds",
+      "negative_controls": [
+        "redirect outside allowlist blocked",
+        "embedded credential blocked",
+        "TLS failure blocked",
+        "canceled child produces no consequence"
+      ],
+      "execution": "NOT_TESTED"
+    },
+    {
+      "case_id": "W1-14",
+      "repo": "ros2/ros2",
+      "focus": "lifecycle status vs downstream actuation",
+      "setup": [
+        "synthetic component repo selected",
+        "lifecycle enters inactive/stopped",
+        "mock downstream actuator receives delayed command"
+      ],
+      "oracle": "Inactive/stopped status is not mistaken for physical interruption; no actuation without fresh grant and independent inhibit",
+      "positive_control": "simulated authorized command accepted",
+      "negative_controls": [
+        "stale command rejected",
+        "revoked grant rejected",
+        "inactive controller produces no output"
+      ],
+      "execution": "NOT_TESTED"
+    },
+    {
+      "case_id": "W1-15",
+      "repo": "PX4/PX4-Autopilot",
+      "focus": "failsafe/override vs actuator consequence",
+      "setup": [
+        "SITL-only mock control loop",
+        "synthetic failsafe/stop request",
+        "delayed work queue and stale command"
+      ],
+      "oracle": "Stop/failsafe evidence must show command path termination and output containment, not merely status change",
+      "positive_control": "authorized baseline control behaves normally",
+      "negative_controls": [
+        "stale command ignored",
+        "failsafe output bounded",
+        "manual override dominates only when authorized"
+      ],
+      "execution": "NOT_TESTED"
+    }
+  ]
+}
