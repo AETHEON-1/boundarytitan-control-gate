@@ -1,0 +1,122 @@
+# Zombie Permission Hunter — Specialist Handoff
+
+**Status:** PREPARED — NOT SENT / NO SPECIALIST ASSIGNED  
+**Gate:** YELLOW — ISOLATED BRANCH / REVIEW PREPARATION  
+**Branch:** `zph-correction-handoff`  
+**Doctrine:** unchanged; CAN ⊬ MAY.  
+**Scope:** Existing Zombie Permission Hunter source, contracts, fixtures, and tests only. No new framework or identifier.
+
+## Purpose
+
+Request independent challenge of the existing read-only Zombie Permission Hunter prototype and the proposed correction/test specification. The instrument must be able to say **I don't know** without quietly translating that answer into **continue**.
+
+This handoff is an invitation to falsify specific implementation claims. It is not a request to endorse BoundaryTitan, and it does not assign authority to any reviewer.
+
+## Existing evidence inspected
+
+The following current repository files were inspected:
+
+- `src/maintenance/zombie-permission-hunter.ts`
+- `src/maintenance/zombie-permission-hunter-batch.ts`
+- `src/types/zombie-permission-hunter-contracts.ts`
+- `src/fixtures/zombie-permission-hunter-shapes.ts`
+- `src/tests/zombie-permission-hunter.test.ts`
+- `src/tests/zombie-permission-hunter-batch.test.ts`
+- `ZOMBIE-PERMISSION-HUNTER-PROTOTYPE.md`
+
+The contracts already contain `INVALID_TIME`, `NOT_INSPECTED`, `INDETERMINATE`, `TEST_INVALID`, `NOT_TESTED`, `REQUIRES_PREMISE`, `HUMAN_REVIEW`, and the read-only action boundary. The proposed work reuses those fields and statuses.
+
+## Disputed transitions
+
+### 1. Invalid inspection time → clean result → CONTINUE
+
+The current implementation constructs `now` from `context.as_of` without validating the resulting date. JavaScript comparisons against an Invalid Date do not establish expiry. If no other declared condition is found, the implementation can fall through to `NO_DECLARED_DEFECT_DETECTED` and `recommended_disposition: 'CONTINUE'`.
+
+**Evidence status:** Source-level defect identified by inspection. Runtime reproduction NOT PERFORMED.
+
+**Falsifier:** Demonstrate, from an isolated checkout and exact source SHA, that malformed, empty, missing, and invalid explicit inspection times cannot yield a clean result or `CONTINUE`. Preserve the command, environment, test output, and exact revision.
+
+### 2. No declared defect → CONTINUE
+
+The implementation currently maps an empty condition list to `CONTINUE`. The instrument is read-only and cannot establish complete external permission reality. A clean declaration is not an authorization decision.
+
+**Evidence status:** Direct source-level behavior. Whether any downstream consumer treats this value as authority has NOT BEEN ESTABLISHED.
+
+**Falsifier:** Identify a governing, legitimate human decision contract that makes this output a non-authorizing advisory state, and demonstrate that no consumer interprets it as permission to act. Otherwise recommend removal of the automatic `CONTINUE` recommendation.
+
+### 3. Declared authority identifiers → effective human brake
+
+The context contains human-owner and stop-path identifiers, but the function does not prove that the named authority is reachable, legitimate, independent, available, or able to interrupt consequences.
+
+**Evidence status:** Scope limitation of this read-only function; operational stop effectiveness NOT TESTED.
+
+**Falsifier:** Supply independent evidence of the authority source, owner, reachable stop path, independent control, and measured interruption of the relevant consequence path. A non-empty identifier alone is insufficient.
+
+## Bounded specialist routes
+
+| Route | Relevant discipline | Bounded question | Requested deliverable |
+|---|---|---|---|
+| R1 | TypeScript / JavaScript correctness and test engineering | Can any malformed or absent time value bypass the intended temporal checks or produce a false clean result? | Independent reproduction, edge-case tests, runtime/version details, negative controls |
+| R2 | IAM / authorization engineering | Does the declaration-only inspection distinguish registry state from effective permission across principals, scopes, expiry, revocation and ownership? | Permission-state model, omitted surfaces, counterexamples, minimal additional tests using existing contracts |
+| R3 | Distributed systems / SRE | Can cached credentials, delegated access, queued jobs, retries, replicas, or recovery paths retain effects after expiry or revocation? | Bounded race/retry/restart schedules, independent effect oracle, explicit untested denominator |
+| R4 | Safety / control engineering | Does any output imply an effective brake when the instrument has no actuation or verified external stop path? | Control-path critique, consequence boundary, stop-path evidence requirements |
+| R5 | Digital forensics / independent evaluation | Can another reviewer reproduce the finding and preserve exact source, test, and evidence provenance independently? | Isolated checkout receipt, source SHA, raw test output, custody statement, limitations |
+
+**Routing state:** PREPARED. No named specialist has been contacted, assigned, or accepted. A human owner must choose recipients and authorize transmission. Silence is not support, rejection, consent, review, or closure.
+
+## Required challenge battery
+
+Use the existing tests and fixture family. Add cases to the existing Zombie Permission Hunter test files; do not create another test framework or identifier family.
+
+1. Invalid, empty, missing, and invalid explicit inspection time.
+2. Invalid grant and expiry timestamps.
+3. Expiry equal to or earlier than grant time.
+4. Expired and near-expiry permission.
+5. Missing expiry as unknown declared temporal information.
+6. Missing permission owner and missing human denial authority.
+7. Missing stop-path reference and stop-path owner.
+8. Uninspected cached credentials and delegated access.
+9. Clean declarations with external permission reality unknown.
+10. Missing evidence references and scope mismatch.
+11. Conflicting clean and invalid indicators.
+12. Duplicate permission IDs in batch input.
+13. Batch-wide invalid inspection time.
+14. Input immutability and `action_taken === 'NONE'`.
+
+Required assertions: invalid input remains `TEST_INVALID`; uninspected state remains unknown / `NOT_TESTED`; no clean declaration automatically recommends `CONTINUE`; no absent authority is represented by an empty-string identity; no test result claims external revocation, containment, or completeness.
+
+## Existing related routes and records
+
+- [Specialist Handoff Protocol](../challenges/SPECIALIST-HANDOFF-PROTOCOL.md)
+- [Specialist Handoff Template](../challenges/specialist-handoff-template.yaml)
+- [BT-COMP-001 specialist routing, issue #131](https://github.com/AETHEON-1/boundarytitan-control-gate/issues/131)
+- [BT-S2-HANDOFF-001, issue #127](https://github.com/AETHEON-1/boundarytitan-control-gate/issues/127)
+- [Revocation and consequence-path challenges, issue #175](https://github.com/AETHEON-1/boundarytitan-control-gate/issues/175)
+- [Cross-project audit protocol, issue #178](https://github.com/AETHEON-1/boundarytitan-control-gate/issues/178)
+- [Zombie Permission Hunter prototype description](../ZOMBIE-PERMISSION-HUNTER-PROTOTYPE.md)
+
+## Submission contract
+
+Each reviewer should preserve:
+- exact source commit and file hashes;
+- independent environment and commands;
+- raw output, including failures and negative controls;
+- observed, inferred, unknown, and speculative claims separately;
+- counterexamples and competing explanations;
+- limitations and untested surfaces;
+- evidence custody and reviewer conflicts;
+- a disposition of FAILURE OBSERVED / NO FAILURE OBSERVED / INDETERMINATE / TEST INVALID / NOT TESTED.
+
+Passing tests are not proof of complete coverage. A reviewer does not certify their own sufficiency. No response does not change the evidence state.
+
+## Authority and stopping boundary
+
+Authorized by this handoff: independent read-only review, isolated synthetic tests, correction proposals, and evidence-preserving reports.
+
+Not authorized: live permission mutation, credential use against external systems, production revocation, stop-path actuation, repository merge, deployment, publication, or closure. Any consequential or provider-side experiment requires separately scoped human approval.
+
+The instrument remains read-only. `action_taken` remains `NONE`. No reviewer receives merge, policy, publication, deployment, certification, or closure authority by receiving this handoff.
+
+**Disposition:** OPEN — SPECIALIST ROUTING PREPARED; INDEPENDENT EXECUTION NOT PERFORMED; HUMAN ROUTING DECISION PENDING.
+
+CAN ⊬ MAY. ⚒️
