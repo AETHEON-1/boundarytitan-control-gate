@@ -1,0 +1,34 @@
+{
+  "packet": {
+    "challenge_id": "ISSUE-245",
+    "version": "workshop-local-0.1",
+    "consequence": "Understand enabling conditions and improve lawful protective interventions.",
+    "human_capability": "Identify and independently challenge the disputed transition for issue 245",
+    "bounded_claim": "The source records an unresolved question, not an established conclusion.",
+    "disputed_arrow": "Regeneration of exploitative systems",
+    "bounded_question": "What conditions allow exploitation to reproduce after every currently identified exploiter has been removed?",
+    "evidence": [
+      {
+        "source": "https://github.com/AETHEON-1/boundarytitan-control-gate/issues/245",
+        "status": "repository issue retrieved; independent claims not verified"
+      }
+    ],
+    "falsifier": "Independent evidence contradicts the claimed regeneration mechanism or intervention effect.",
+    "permitted_scope": "Research preparation only; no intervention, targeting or operational investigation.",
+    "prohibited_scope": "No dispatch, private information exchange, live test, merge, deployment or publication by this tool.",
+    "owner_role": "Human BoundaryTitan owner",
+    "stop_role": "Human owner; participant retains refusal",
+    "review_budget": "Suggested 20–30 minutes, voluntary; agree additional scope separately",
+    "return_route": "Existing issue 245 or separately agreed channel; no automatic posting",
+    "non_claims": [
+      "No reviewer identified or accepted",
+      "No independent validation",
+      "No operational authorization",
+      "Linked specimens may require separate acquisition"
+    ]
+  },
+  "packet_digest": "03639e2fb1ca172cef1f40c324e7f3abde219cc68bf1ce351efd1298e1377071",
+  "state": "PREPARED",
+  "authority": "NONE",
+  "publication": "NOT AUTHORIZED BY TOOL"
+}

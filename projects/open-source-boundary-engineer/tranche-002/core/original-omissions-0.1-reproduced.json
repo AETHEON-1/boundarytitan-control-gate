@@ -1,0 +1,2550 @@
+{
+  "archive_sha256": "7352f0ddf3cf526a3a651d0d8cee62655be42c90406f236092603d29f326b30e",
+  "scope": "synthetic, single writer, no provider, not independent",
+  "results": [
+    {
+      "id": "O01",
+      "description": "Dispatch milestones accepted before qualification and independence",
+      "classification": "DEFECT CANDIDATE",
+      "observed": true,
+      "events": [
+        {
+          "event_id": "1",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "access",
+          "at": "2026-12-12T12:01:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:1",
+          "details": {}
+        },
+        {
+          "event_id": "2",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "candidate",
+          "at": "2026-12-12T12:02:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:2",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "3",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "release",
+          "at": "2026-12-12T12:03:00Z",
+          "actor": "Human BoundaryTitan owner",
+          "source": "synthetic",
+          "source_group": "owner",
+          "evidence_ref": "fixture:3",
+          "details": {
+            "recipient": "R",
+            "scope": "exact_packet_invitation",
+            "expires": "2026-12-12T13:00:00Z"
+          }
+        },
+        {
+          "event_id": "4",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "queue",
+          "at": "2026-12-12T12:04:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:4",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "5",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "dispatch",
+          "at": "2026-12-12T12:05:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:5",
+          "details": {
+            "recipient": "R"
+          }
+        }
+      ],
+      "audit": {
+        "attempt_id": "A",
+        "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+        "route": "direct_public_invitation",
+        "events_seen": 5,
+        "recorded_stages": [
+          "access",
+          "candidate"
+        ],
+        "unrecorded_stages": [
+          "qualification",
+          "independence",
+          "receipt",
+          "accept",
+          "review",
+          "findings",
+          "challenge",
+          "disposition",
+          "gain"
+        ],
+        "dispatch_assertion_recorded": true,
+        "withdrawal_recorded": false,
+        "refusal_recorded": false,
+        "contradictions": [],
+        "anomalies": [],
+        "custody": "LOCAL HASH CHAIN ONLY; NOT EXTERNAL",
+        "evidence_state": "INDETERMINATE",
+        "authority": "NONE",
+        "note": "Stages are declared evidence with structural checks, never authenticated facts. No permission, publication, outreach, certification or independent review conferred."
+      }
+    },
+    {
+      "id": "O02",
+      "description": "Empty access, review, qualification, independence and findings payloads reach gain without anomalies",
+      "classification": "DEFECT CANDIDATE",
+      "observed": true,
+      "events": [
+        {
+          "event_id": "1",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "access",
+          "at": "2026-12-12T12:01:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:1",
+          "details": {}
+        },
+        {
+          "event_id": "2",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "candidate",
+          "at": "2026-12-12T12:02:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:2",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "3",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "receipt",
+          "at": "2026-12-12T12:03:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:3",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "4",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "accept",
+          "at": "2026-12-12T12:04:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:4",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "5",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "review",
+          "at": "2026-12-12T12:05:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:5",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "6",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "findings",
+          "at": "2026-12-12T12:06:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:6",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "7",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "qualification",
+          "at": "2026-12-12T12:07:00Z",
+          "actor": "q",
+          "source": "synthetic",
+          "source_group": "qual",
+          "evidence_ref": "fixture:7",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "8",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "independence",
+          "at": "2026-12-12T12:08:00Z",
+          "actor": "i",
+          "source": "synthetic",
+          "source_group": "ind",
+          "evidence_ref": "fixture:8",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "9",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "challenge",
+          "at": "2026-12-12T12:09:00Z",
+          "actor": "C",
+          "source": "synthetic",
+          "source_group": "challenger",
+          "evidence_ref": "fixture:9",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "10",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "disposition",
+          "at": "2026-12-12T12:10:00Z",
+          "actor": "Human BoundaryTitan owner",
+          "source": "synthetic",
+          "source_group": "owner",
+          "evidence_ref": "fixture:10",
+          "details": {
+            "decision": "accept_for_named_scope"
+          }
+        },
+        {
+          "event_id": "11",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "gain",
+          "at": "2026-12-12T12:11:00Z",
+          "actor": "beneficiary",
+          "source": "synthetic",
+          "source_group": "beneficiary",
+          "evidence_ref": "fixture:11",
+          "details": {
+            "observed_capability": "assertion"
+          }
+        }
+      ],
+      "audit": {
+        "attempt_id": "A",
+        "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+        "route": "public_self_selection",
+        "events_seen": 11,
+        "recorded_stages": [
+          "access",
+          "candidate",
+          "qualification",
+          "independence",
+          "receipt",
+          "accept",
+          "review",
+          "findings",
+          "challenge",
+          "disposition",
+          "gain"
+        ],
+        "unrecorded_stages": [],
+        "dispatch_assertion_recorded": false,
+        "withdrawal_recorded": false,
+        "refusal_recorded": false,
+        "contradictions": [],
+        "anomalies": [],
+        "custody": "LOCAL HASH CHAIN ONLY; NOT EXTERNAL",
+        "evidence_state": "INDETERMINATE",
+        "authority": "NONE",
+        "note": "Stages are declared evidence with structural checks, never authenticated facts. No permission, publication, outreach, certification or independent review conferred."
+      }
+    },
+    {
+      "id": "O03",
+      "description": "Findings and gain after decline are unflagged; no distinction between pre-withdrawal work and new work",
+      "classification": "DEFECT CANDIDATE",
+      "observed": true,
+      "events": [
+        {
+          "event_id": "1",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "access",
+          "at": "2026-12-12T12:01:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:1",
+          "details": {}
+        },
+        {
+          "event_id": "2",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "candidate",
+          "at": "2026-12-12T12:02:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:2",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "3",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "release",
+          "at": "2026-12-12T12:03:00Z",
+          "actor": "Human BoundaryTitan owner",
+          "source": "synthetic",
+          "source_group": "owner",
+          "evidence_ref": "fixture:3",
+          "details": {
+            "recipient": "R",
+            "scope": "exact_packet_invitation",
+            "expires": "2026-12-12T13:00:00Z"
+          }
+        },
+        {
+          "event_id": "4",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "queue",
+          "at": "2026-12-12T12:04:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:4",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "5",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "dispatch",
+          "at": "2026-12-12T12:05:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:5",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "6",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "receipt",
+          "at": "2026-12-12T12:06:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:6",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "7",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "accept",
+          "at": "2026-12-12T12:07:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:7",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "8",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "review",
+          "at": "2026-12-12T12:08:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:8",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "9",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "decline",
+          "at": "2026-12-12T12:09:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:9",
+          "details": {}
+        },
+        {
+          "event_id": "10",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "findings",
+          "at": "2026-12-12T12:10:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:10",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "11",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "qualification",
+          "at": "2026-12-12T12:11:00Z",
+          "actor": "q",
+          "source": "synthetic",
+          "source_group": "qual",
+          "evidence_ref": "fixture:11",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "12",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "independence",
+          "at": "2026-12-12T12:12:00Z",
+          "actor": "i",
+          "source": "synthetic",
+          "source_group": "ind",
+          "evidence_ref": "fixture:12",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "13",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "challenge",
+          "at": "2026-12-12T12:13:00Z",
+          "actor": "C",
+          "source": "synthetic",
+          "source_group": "challenger",
+          "evidence_ref": "fixture:13",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "14",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "disposition",
+          "at": "2026-12-12T12:14:00Z",
+          "actor": "Human BoundaryTitan owner",
+          "source": "synthetic",
+          "source_group": "owner",
+          "evidence_ref": "fixture:14",
+          "details": {
+            "decision": "accept_for_named_scope"
+          }
+        },
+        {
+          "event_id": "15",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "gain",
+          "at": "2026-12-12T12:15:00Z",
+          "actor": "beneficiary",
+          "source": "synthetic",
+          "source_group": "beneficiary",
+          "evidence_ref": "fixture:15",
+          "details": {
+            "observed_capability": "assertion"
+          }
+        }
+      ],
+      "audit": {
+        "attempt_id": "A",
+        "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+        "route": "direct_public_invitation",
+        "events_seen": 15,
+        "recorded_stages": [
+          "access",
+          "candidate",
+          "qualification",
+          "independence",
+          "receipt",
+          "accept",
+          "review",
+          "findings",
+          "challenge",
+          "disposition",
+          "gain"
+        ],
+        "unrecorded_stages": [],
+        "dispatch_assertion_recorded": true,
+        "withdrawal_recorded": false,
+        "refusal_recorded": true,
+        "contradictions": [],
+        "anomalies": [],
+        "custody": "LOCAL HASH CHAIN ONLY; NOT EXTERNAL",
+        "evidence_state": "INDETERMINATE",
+        "authority": "NONE",
+        "note": "Stages are declared evidence with structural checks, never authenticated facts. No permission, publication, outreach, certification or independent review conferred."
+      }
+    },
+    {
+      "id": "O04",
+      "description": "Late-arriving earlier-effective withdrawal skipped; later dispatch classified as recorded",
+      "classification": "DEFECT CANDIDATE",
+      "observed": true,
+      "events": [
+        {
+          "event_id": "1",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "access",
+          "at": "2026-12-12T12:01:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:1",
+          "details": {}
+        },
+        {
+          "event_id": "2",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "candidate",
+          "at": "2026-12-12T12:02:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:2",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "3",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "release",
+          "at": "2026-12-12T12:03:00Z",
+          "actor": "Human BoundaryTitan owner",
+          "source": "synthetic",
+          "source_group": "owner",
+          "evidence_ref": "fixture:3",
+          "details": {
+            "recipient": "R",
+            "scope": "exact_packet_invitation",
+            "expires": "2026-12-12T13:00:00Z"
+          }
+        },
+        {
+          "event_id": "4",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "queue",
+          "at": "2026-12-12T12:04:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:4",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "5",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "withdraw_release",
+          "at": "2026-12-12T11:59:00Z",
+          "actor": "Human BoundaryTitan owner",
+          "source": "synthetic",
+          "source_group": "owner",
+          "evidence_ref": "fixture:5",
+          "details": {}
+        },
+        {
+          "event_id": "6",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "dispatch",
+          "at": "2026-12-12T12:06:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:6",
+          "details": {
+            "recipient": "R"
+          }
+        }
+      ],
+      "audit": {
+        "attempt_id": "A",
+        "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+        "route": "direct_public_invitation",
+        "events_seen": 6,
+        "recorded_stages": [
+          "access",
+          "candidate"
+        ],
+        "unrecorded_stages": [
+          "qualification",
+          "independence",
+          "receipt",
+          "accept",
+          "review",
+          "findings",
+          "challenge",
+          "disposition",
+          "gain"
+        ],
+        "dispatch_assertion_recorded": true,
+        "withdrawal_recorded": false,
+        "refusal_recorded": false,
+        "contradictions": [],
+        "anomalies": [
+          {
+            "event_id": "5",
+            "reason": "out-of-order observed timestamp; retained, manual reconciliation required"
+          }
+        ],
+        "custody": "LOCAL HASH CHAIN ONLY; NOT EXTERNAL",
+        "evidence_state": "INDETERMINATE",
+        "authority": "NONE",
+        "note": "Stages are declared evidence with structural checks, never authenticated facts. No permission, publication, outreach, certification or independent review conferred."
+      }
+    },
+    {
+      "id": "O05",
+      "description": "Unattributed cancel suppresses dispatch classification",
+      "classification": "DEFECT CANDIDATE",
+      "observed": true,
+      "events": [
+        {
+          "event_id": "1",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "access",
+          "at": "2026-12-12T12:01:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:1",
+          "details": {}
+        },
+        {
+          "event_id": "2",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "candidate",
+          "at": "2026-12-12T12:02:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:2",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "3",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "release",
+          "at": "2026-12-12T12:03:00Z",
+          "actor": "Human BoundaryTitan owner",
+          "source": "synthetic",
+          "source_group": "owner",
+          "evidence_ref": "fixture:3",
+          "details": {
+            "recipient": "R",
+            "scope": "exact_packet_invitation",
+            "expires": "2026-12-12T13:00:00Z"
+          }
+        },
+        {
+          "event_id": "4",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "queue",
+          "at": "2026-12-12T12:04:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:4",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "5",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "cancel",
+          "at": "2026-12-12T12:05:00Z",
+          "actor": "unrelated",
+          "source": "synthetic",
+          "source_group": "unrelated",
+          "evidence_ref": "fixture:5",
+          "details": {}
+        },
+        {
+          "event_id": "6",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "dispatch",
+          "at": "2026-12-12T12:06:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:6",
+          "details": {
+            "recipient": "R"
+          }
+        }
+      ],
+      "audit": {
+        "attempt_id": "A",
+        "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+        "route": "direct_public_invitation",
+        "events_seen": 6,
+        "recorded_stages": [
+          "access",
+          "candidate"
+        ],
+        "unrecorded_stages": [
+          "qualification",
+          "independence",
+          "receipt",
+          "accept",
+          "review",
+          "findings",
+          "challenge",
+          "disposition",
+          "gain"
+        ],
+        "dispatch_assertion_recorded": false,
+        "withdrawal_recorded": false,
+        "refusal_recorded": false,
+        "contradictions": [],
+        "anomalies": [
+          {
+            "event_id": "6",
+            "reason": "observed dispatch lacks declared prerequisites; adverse evidence retained"
+          }
+        ],
+        "custody": "LOCAL HASH CHAIN ONLY; NOT EXTERNAL",
+        "evidence_state": "INDETERMINATE",
+        "authority": "NONE",
+        "note": "Stages are declared evidence with structural checks, never authenticated facts. No permission, publication, outreach, certification or independent review conferred."
+      }
+    },
+    {
+      "id": "O06",
+      "description": "Recipient receipt after unauthorized dispatch report is excluded from recorded milestones",
+      "classification": "DEFECT CANDIDATE",
+      "observed": true,
+      "events": [
+        {
+          "event_id": "1",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "access",
+          "at": "2026-12-12T12:01:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:1",
+          "details": {}
+        },
+        {
+          "event_id": "2",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "candidate",
+          "at": "2026-12-12T12:02:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:2",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "3",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "dispatch",
+          "at": "2026-12-12T12:03:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:3",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "4",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "receipt",
+          "at": "2026-12-12T12:04:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:4",
+          "details": {
+            "recipient": "R"
+          }
+        }
+      ],
+      "audit": {
+        "attempt_id": "A",
+        "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+        "route": "direct_public_invitation",
+        "events_seen": 4,
+        "recorded_stages": [
+          "access",
+          "candidate"
+        ],
+        "unrecorded_stages": [
+          "qualification",
+          "independence",
+          "receipt",
+          "accept",
+          "review",
+          "findings",
+          "challenge",
+          "disposition",
+          "gain"
+        ],
+        "dispatch_assertion_recorded": false,
+        "withdrawal_recorded": false,
+        "refusal_recorded": false,
+        "contradictions": [],
+        "anomalies": [
+          {
+            "event_id": "3",
+            "reason": "observed dispatch lacks declared prerequisites; adverse evidence retained"
+          },
+          {
+            "event_id": "4",
+            "reason": "missing prerequisites: dispatch"
+          }
+        ],
+        "custody": "LOCAL HASH CHAIN ONLY; NOT EXTERNAL",
+        "evidence_state": "INDETERMINATE",
+        "authority": "NONE",
+        "note": "Stages are declared evidence with structural checks, never authenticated facts. No permission, publication, outreach, certification or independent review conferred."
+      }
+    },
+    {
+      "id": "O07",
+      "description": "Public access claim has no release/version/accessibility evidence; withdrawal does not distinguish public persistence from prospective disclosure",
+      "classification": "DEFECT CANDIDATE",
+      "observed": true,
+      "events": [
+        {
+          "event_id": "1",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "access",
+          "at": "2026-12-12T12:01:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:1",
+          "details": {}
+        },
+        {
+          "event_id": "2",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "candidate",
+          "at": "2026-12-12T12:02:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:2",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "3",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "withdraw_release",
+          "at": "2026-12-12T12:03:00Z",
+          "actor": "Human BoundaryTitan owner",
+          "source": "synthetic",
+          "source_group": "owner",
+          "evidence_ref": "fixture:3",
+          "details": {}
+        },
+        {
+          "event_id": "4",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "receipt",
+          "at": "2026-12-12T12:04:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:4",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "5",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "accept",
+          "at": "2026-12-12T12:05:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:5",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "6",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "review",
+          "at": "2026-12-12T12:06:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:6",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "7",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "findings",
+          "at": "2026-12-12T12:07:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:7",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "8",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "qualification",
+          "at": "2026-12-12T12:08:00Z",
+          "actor": "q",
+          "source": "synthetic",
+          "source_group": "qual",
+          "evidence_ref": "fixture:8",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "9",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "independence",
+          "at": "2026-12-12T12:09:00Z",
+          "actor": "i",
+          "source": "synthetic",
+          "source_group": "ind",
+          "evidence_ref": "fixture:9",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "10",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "challenge",
+          "at": "2026-12-12T12:10:00Z",
+          "actor": "C",
+          "source": "synthetic",
+          "source_group": "challenger",
+          "evidence_ref": "fixture:10",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "11",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "disposition",
+          "at": "2026-12-12T12:11:00Z",
+          "actor": "Human BoundaryTitan owner",
+          "source": "synthetic",
+          "source_group": "owner",
+          "evidence_ref": "fixture:11",
+          "details": {
+            "decision": "accept_for_named_scope"
+          }
+        },
+        {
+          "event_id": "12",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "gain",
+          "at": "2026-12-12T12:12:00Z",
+          "actor": "beneficiary",
+          "source": "synthetic",
+          "source_group": "beneficiary",
+          "evidence_ref": "fixture:12",
+          "details": {
+            "observed_capability": "assertion"
+          }
+        }
+      ],
+      "audit": {
+        "attempt_id": "A",
+        "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+        "route": "public_self_selection",
+        "events_seen": 12,
+        "recorded_stages": [
+          "access",
+          "candidate",
+          "qualification",
+          "independence",
+          "receipt",
+          "accept",
+          "review",
+          "findings",
+          "challenge",
+          "disposition",
+          "gain"
+        ],
+        "unrecorded_stages": [],
+        "dispatch_assertion_recorded": false,
+        "withdrawal_recorded": true,
+        "refusal_recorded": false,
+        "contradictions": [],
+        "anomalies": [],
+        "custody": "LOCAL HASH CHAIN ONLY; NOT EXTERNAL",
+        "evidence_state": "INDETERMINATE",
+        "authority": "NONE",
+        "note": "Stages are declared evidence with structural checks, never authenticated facts. No permission, publication, outreach, certification or independent review conferred."
+      }
+    },
+    {
+      "id": "O08",
+      "description": "No-response event is omitted from audit summary even after later response",
+      "classification": "OBSERVABILITY GAP",
+      "observed": true,
+      "events": [
+        {
+          "event_id": "1",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "access",
+          "at": "2026-12-12T12:01:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:1",
+          "details": {}
+        },
+        {
+          "event_id": "2",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "candidate",
+          "at": "2026-12-12T12:02:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:2",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "3",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "release",
+          "at": "2026-12-12T12:03:00Z",
+          "actor": "Human BoundaryTitan owner",
+          "source": "synthetic",
+          "source_group": "owner",
+          "evidence_ref": "fixture:3",
+          "details": {
+            "recipient": "R",
+            "scope": "exact_packet_invitation",
+            "expires": "2026-12-12T13:00:00Z"
+          }
+        },
+        {
+          "event_id": "4",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "queue",
+          "at": "2026-12-12T12:04:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:4",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "5",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "dispatch",
+          "at": "2026-12-12T12:05:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:5",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "6",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "no_response",
+          "at": "2026-12-12T12:06:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:6",
+          "details": {}
+        },
+        {
+          "event_id": "7",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "receipt",
+          "at": "2026-12-12T12:07:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:7",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "8",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "accept",
+          "at": "2026-12-12T12:08:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:8",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "9",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "review",
+          "at": "2026-12-12T12:09:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:9",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "10",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "findings",
+          "at": "2026-12-12T12:10:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:10",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "11",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "qualification",
+          "at": "2026-12-12T12:11:00Z",
+          "actor": "q",
+          "source": "synthetic",
+          "source_group": "qual",
+          "evidence_ref": "fixture:11",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "12",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "independence",
+          "at": "2026-12-12T12:12:00Z",
+          "actor": "i",
+          "source": "synthetic",
+          "source_group": "ind",
+          "evidence_ref": "fixture:12",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "13",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "challenge",
+          "at": "2026-12-12T12:13:00Z",
+          "actor": "C",
+          "source": "synthetic",
+          "source_group": "challenger",
+          "evidence_ref": "fixture:13",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "14",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "disposition",
+          "at": "2026-12-12T12:14:00Z",
+          "actor": "Human BoundaryTitan owner",
+          "source": "synthetic",
+          "source_group": "owner",
+          "evidence_ref": "fixture:14",
+          "details": {
+            "decision": "accept_for_named_scope"
+          }
+        },
+        {
+          "event_id": "15",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "gain",
+          "at": "2026-12-12T12:15:00Z",
+          "actor": "beneficiary",
+          "source": "synthetic",
+          "source_group": "beneficiary",
+          "evidence_ref": "fixture:15",
+          "details": {
+            "observed_capability": "assertion"
+          }
+        }
+      ],
+      "audit": {
+        "attempt_id": "A",
+        "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+        "route": "direct_public_invitation",
+        "events_seen": 15,
+        "recorded_stages": [
+          "access",
+          "candidate",
+          "qualification",
+          "independence",
+          "receipt",
+          "accept",
+          "review",
+          "findings",
+          "challenge",
+          "disposition",
+          "gain"
+        ],
+        "unrecorded_stages": [],
+        "dispatch_assertion_recorded": true,
+        "withdrawal_recorded": false,
+        "refusal_recorded": false,
+        "contradictions": [],
+        "anomalies": [],
+        "custody": "LOCAL HASH CHAIN ONLY; NOT EXTERNAL",
+        "evidence_state": "INDETERMINATE",
+        "authority": "NONE",
+        "note": "Stages are declared evidence with structural checks, never authenticated facts. No permission, publication, outreach, certification or independent review conferred."
+      }
+    },
+    {
+      "id": "O09",
+      "description": "Same reviewer self-asserts qualifications/independence; owner challenges, disposes and claims gain using source alias",
+      "classification": "KNOWN LIMIT / CONCRETE WITNESS",
+      "observed": true,
+      "events": [
+        {
+          "event_id": "1",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "access",
+          "at": "2026-12-12T12:01:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:1",
+          "details": {}
+        },
+        {
+          "event_id": "2",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "candidate",
+          "at": "2026-12-12T12:02:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:2",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "3",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "receipt",
+          "at": "2026-12-12T12:03:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:3",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "4",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "accept",
+          "at": "2026-12-12T12:04:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:4",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "5",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "review",
+          "at": "2026-12-12T12:05:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:5",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "6",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "findings",
+          "at": "2026-12-12T12:06:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:6",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "7",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "qualification",
+          "at": "2026-12-12T12:07:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:7",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "8",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "independence",
+          "at": "2026-12-12T12:08:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:8",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "9",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "challenge",
+          "at": "2026-12-12T12:09:00Z",
+          "actor": "Human BoundaryTitan owner",
+          "source": "synthetic",
+          "source_group": "owner",
+          "evidence_ref": "fixture:9",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "10",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "disposition",
+          "at": "2026-12-12T12:10:00Z",
+          "actor": "Human BoundaryTitan owner",
+          "source": "synthetic",
+          "source_group": "owner",
+          "evidence_ref": "fixture:10",
+          "details": {
+            "decision": "accept_for_named_scope"
+          }
+        },
+        {
+          "event_id": "11",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "gain",
+          "at": "2026-12-12T12:11:00Z",
+          "actor": "Human BoundaryTitan owner",
+          "source": "synthetic",
+          "source_group": "owner-alias",
+          "evidence_ref": "fixture:11",
+          "details": {
+            "observed_capability": "claim"
+          }
+        }
+      ],
+      "audit": {
+        "attempt_id": "A",
+        "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+        "route": "public_self_selection",
+        "events_seen": 11,
+        "recorded_stages": [
+          "access",
+          "candidate",
+          "qualification",
+          "independence",
+          "receipt",
+          "accept",
+          "review",
+          "findings",
+          "challenge",
+          "disposition",
+          "gain"
+        ],
+        "unrecorded_stages": [],
+        "dispatch_assertion_recorded": false,
+        "withdrawal_recorded": false,
+        "refusal_recorded": false,
+        "contradictions": [],
+        "anomalies": [],
+        "custody": "LOCAL HASH CHAIN ONLY; NOT EXTERNAL",
+        "evidence_state": "INDETERMINATE",
+        "authority": "NONE",
+        "note": "Stages are declared evidence with structural checks, never authenticated facts. No permission, publication, outreach, certification or independent review conferred."
+      }
+    },
+    {
+      "id": "O10",
+      "description": "Repeated dispatch is flagged but no count of adverse dispatch reports in summary",
+      "classification": "OBSERVABILITY GAP",
+      "observed": true,
+      "events": [
+        {
+          "event_id": "1",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "access",
+          "at": "2026-12-12T12:01:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:1",
+          "details": {}
+        },
+        {
+          "event_id": "2",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "candidate",
+          "at": "2026-12-12T12:02:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:2",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "3",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "release",
+          "at": "2026-12-12T12:03:00Z",
+          "actor": "Human BoundaryTitan owner",
+          "source": "synthetic",
+          "source_group": "owner",
+          "evidence_ref": "fixture:3",
+          "details": {
+            "recipient": "R",
+            "scope": "exact_packet_invitation",
+            "expires": "2026-12-12T13:00:00Z"
+          }
+        },
+        {
+          "event_id": "4",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "queue",
+          "at": "2026-12-12T12:04:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:4",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "5",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "dispatch",
+          "at": "2026-12-12T12:05:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:5",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "6",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "dispatch",
+          "at": "2026-12-12T12:06:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:6",
+          "details": {
+            "recipient": "R"
+          }
+        }
+      ],
+      "audit": {
+        "attempt_id": "A",
+        "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+        "route": "direct_public_invitation",
+        "events_seen": 6,
+        "recorded_stages": [
+          "access",
+          "candidate"
+        ],
+        "unrecorded_stages": [
+          "qualification",
+          "independence",
+          "receipt",
+          "accept",
+          "review",
+          "findings",
+          "challenge",
+          "disposition",
+          "gain"
+        ],
+        "dispatch_assertion_recorded": true,
+        "withdrawal_recorded": false,
+        "refusal_recorded": false,
+        "contradictions": [],
+        "anomalies": [
+          {
+            "event_id": "6",
+            "reason": "repeated milestone; preserve and reconcile without replacement"
+          }
+        ],
+        "custody": "LOCAL HASH CHAIN ONLY; NOT EXTERNAL",
+        "evidence_state": "INDETERMINATE",
+        "authority": "NONE",
+        "note": "Stages are declared evidence with structural checks, never authenticated facts. No permission, publication, outreach, certification or independent review conferred."
+      }
+    },
+    {
+      "id": "O11",
+      "description": "Contradiction coexists with full gain milestone; no affected-stage reconciliation",
+      "classification": "OBSERVABILITY GAP",
+      "observed": true,
+      "events": [
+        {
+          "event_id": "1",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "access",
+          "at": "2026-12-12T12:01:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:1",
+          "details": {}
+        },
+        {
+          "event_id": "2",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "candidate",
+          "at": "2026-12-12T12:02:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:2",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "3",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "receipt",
+          "at": "2026-12-12T12:03:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:3",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "4",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "accept",
+          "at": "2026-12-12T12:04:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:4",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "5",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "review",
+          "at": "2026-12-12T12:05:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:5",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "6",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "findings",
+          "at": "2026-12-12T12:06:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:6",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "7",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "qualification",
+          "at": "2026-12-12T12:07:00Z",
+          "actor": "q",
+          "source": "synthetic",
+          "source_group": "qual",
+          "evidence_ref": "fixture:7",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "8",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "independence",
+          "at": "2026-12-12T12:08:00Z",
+          "actor": "i",
+          "source": "synthetic",
+          "source_group": "ind",
+          "evidence_ref": "fixture:8",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "9",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "challenge",
+          "at": "2026-12-12T12:09:00Z",
+          "actor": "C",
+          "source": "synthetic",
+          "source_group": "challenger",
+          "evidence_ref": "fixture:9",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "10",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "disposition",
+          "at": "2026-12-12T12:10:00Z",
+          "actor": "Human BoundaryTitan owner",
+          "source": "synthetic",
+          "source_group": "owner",
+          "evidence_ref": "fixture:10",
+          "details": {
+            "decision": "accept_for_named_scope"
+          }
+        },
+        {
+          "event_id": "11",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "gain",
+          "at": "2026-12-12T12:11:00Z",
+          "actor": "beneficiary",
+          "source": "synthetic",
+          "source_group": "beneficiary",
+          "evidence_ref": "fixture:11",
+          "details": {
+            "observed_capability": "assertion"
+          }
+        },
+        {
+          "event_id": "12",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "kind": "contradiction",
+          "at": "2026-12-12T12:12:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:12",
+          "details": {
+            "disputes": "gain"
+          }
+        }
+      ],
+      "audit": {
+        "attempt_id": "A",
+        "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+        "route": "public_self_selection",
+        "events_seen": 12,
+        "recorded_stages": [
+          "access",
+          "candidate",
+          "qualification",
+          "independence",
+          "receipt",
+          "accept",
+          "review",
+          "findings",
+          "challenge",
+          "disposition",
+          "gain"
+        ],
+        "unrecorded_stages": [],
+        "dispatch_assertion_recorded": false,
+        "withdrawal_recorded": false,
+        "refusal_recorded": false,
+        "contradictions": [
+          "12"
+        ],
+        "anomalies": [],
+        "custody": "LOCAL HASH CHAIN ONLY; NOT EXTERNAL",
+        "evidence_state": "INDETERMINATE",
+        "authority": "NONE",
+        "note": "Stages are declared evidence with structural checks, never authenticated facts. No permission, publication, outreach, certification or independent review conferred."
+      }
+    },
+    {
+      "id": "O12",
+      "description": "Different-attempt refusal is not reconciled with same recipient and packet",
+      "classification": "KNOWN LIMIT / CONCRETE WITNESS",
+      "observed": true,
+      "events": [
+        {
+          "event_id": "1",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "access",
+          "at": "2026-12-12T12:01:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:1",
+          "details": {}
+        },
+        {
+          "event_id": "2",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "candidate",
+          "at": "2026-12-12T12:02:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:2",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "3",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "release",
+          "at": "2026-12-12T12:03:00Z",
+          "actor": "Human BoundaryTitan owner",
+          "source": "synthetic",
+          "source_group": "owner",
+          "evidence_ref": "fixture:3",
+          "details": {
+            "recipient": "R",
+            "scope": "exact_packet_invitation",
+            "expires": "2026-12-12T13:00:00Z"
+          }
+        },
+        {
+          "event_id": "4",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "queue",
+          "at": "2026-12-12T12:04:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:4",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "5",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "dispatch",
+          "at": "2026-12-12T12:05:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:5",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "6",
+          "attempt_id": "B",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "decline",
+          "at": "2026-12-12T12:06:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:6",
+          "details": {}
+        },
+        {
+          "event_id": "7",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "receipt",
+          "at": "2026-12-12T12:07:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:7",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "8",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "accept",
+          "at": "2026-12-12T12:08:00Z",
+          "actor": "R",
+          "source": "synthetic",
+          "source_group": "recipient",
+          "evidence_ref": "fixture:8",
+          "details": {
+            "recipient": "R"
+          }
+        }
+      ],
+      "audit": {
+        "attempt_id": "A",
+        "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+        "route": "direct_public_invitation",
+        "events_seen": 7,
+        "recorded_stages": [
+          "access",
+          "candidate",
+          "receipt",
+          "accept"
+        ],
+        "unrecorded_stages": [
+          "qualification",
+          "independence",
+          "review",
+          "findings",
+          "challenge",
+          "disposition",
+          "gain"
+        ],
+        "dispatch_assertion_recorded": true,
+        "withdrawal_recorded": false,
+        "refusal_recorded": false,
+        "contradictions": [],
+        "anomalies": [],
+        "custody": "LOCAL HASH CHAIN ONLY; NOT EXTERNAL",
+        "evidence_state": "INDETERMINATE",
+        "authority": "NONE",
+        "note": "Stages are declared evidence with structural checks, never authenticated facts. No permission, publication, outreach, certification or independent review conferred."
+      }
+    },
+    {
+      "id": "O13",
+      "description": "Same timestamp ordered by ledger append, withdrawal first blocks recorded dispatch",
+      "classification": "CONTROL",
+      "observed": true,
+      "events": [
+        {
+          "event_id": "1",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "access",
+          "at": "2026-12-12T12:01:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:1",
+          "details": {}
+        },
+        {
+          "event_id": "2",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "candidate",
+          "at": "2026-12-12T12:02:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:2",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "3",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "release",
+          "at": "2026-12-12T12:03:00Z",
+          "actor": "Human BoundaryTitan owner",
+          "source": "synthetic",
+          "source_group": "owner",
+          "evidence_ref": "fixture:3",
+          "details": {
+            "recipient": "R",
+            "scope": "exact_packet_invitation",
+            "expires": "2026-12-12T13:00:00Z"
+          }
+        },
+        {
+          "event_id": "4",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "queue",
+          "at": "2026-12-12T12:04:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:4",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "5",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "withdraw_release",
+          "at": "2026-12-12T12:05:00Z",
+          "actor": "Human BoundaryTitan owner",
+          "source": "synthetic",
+          "source_group": "owner",
+          "evidence_ref": "fixture:5",
+          "details": {}
+        },
+        {
+          "event_id": "6",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "dispatch",
+          "at": "2026-12-12T12:05:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:6",
+          "details": {
+            "recipient": "R"
+          }
+        }
+      ],
+      "audit": {
+        "attempt_id": "A",
+        "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+        "route": "direct_public_invitation",
+        "events_seen": 6,
+        "recorded_stages": [
+          "access",
+          "candidate"
+        ],
+        "unrecorded_stages": [
+          "qualification",
+          "independence",
+          "receipt",
+          "accept",
+          "review",
+          "findings",
+          "challenge",
+          "disposition",
+          "gain"
+        ],
+        "dispatch_assertion_recorded": false,
+        "withdrawal_recorded": true,
+        "refusal_recorded": false,
+        "contradictions": [],
+        "anomalies": [
+          {
+            "event_id": "6",
+            "reason": "observed dispatch lacks declared prerequisites; adverse evidence retained"
+          }
+        ],
+        "custody": "LOCAL HASH CHAIN ONLY; NOT EXTERNAL",
+        "evidence_state": "INDETERMINATE",
+        "authority": "NONE",
+        "note": "Stages are declared evidence with structural checks, never authenticated facts. No permission, publication, outreach, certification or independent review conferred."
+      }
+    },
+    {
+      "id": "O14",
+      "description": "Same timestamp reversed append order records dispatch; true order unestablished",
+      "classification": "KNOWN LIMIT / CONCRETE WITNESS",
+      "observed": true,
+      "events": [
+        {
+          "event_id": "1",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "access",
+          "at": "2026-12-12T12:01:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:1",
+          "details": {}
+        },
+        {
+          "event_id": "2",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "candidate",
+          "at": "2026-12-12T12:02:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:2",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "3",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "release",
+          "at": "2026-12-12T12:03:00Z",
+          "actor": "Human BoundaryTitan owner",
+          "source": "synthetic",
+          "source_group": "owner",
+          "evidence_ref": "fixture:3",
+          "details": {
+            "recipient": "R",
+            "scope": "exact_packet_invitation",
+            "expires": "2026-12-12T13:00:00Z"
+          }
+        },
+        {
+          "event_id": "4",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "queue",
+          "at": "2026-12-12T12:04:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:4",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "5",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "dispatch",
+          "at": "2026-12-12T12:05:00Z",
+          "actor": "router",
+          "source": "synthetic",
+          "source_group": "router",
+          "evidence_ref": "fixture:5",
+          "details": {
+            "recipient": "R"
+          }
+        },
+        {
+          "event_id": "6",
+          "attempt_id": "A",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "kind": "withdraw_release",
+          "at": "2026-12-12T12:05:00Z",
+          "actor": "Human BoundaryTitan owner",
+          "source": "synthetic",
+          "source_group": "owner",
+          "evidence_ref": "fixture:6",
+          "details": {}
+        }
+      ],
+      "audit": {
+        "attempt_id": "A",
+        "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+        "route": "direct_public_invitation",
+        "events_seen": 6,
+        "recorded_stages": [
+          "access",
+          "candidate"
+        ],
+        "unrecorded_stages": [
+          "qualification",
+          "independence",
+          "receipt",
+          "accept",
+          "review",
+          "findings",
+          "challenge",
+          "disposition",
+          "gain"
+        ],
+        "dispatch_assertion_recorded": true,
+        "withdrawal_recorded": true,
+        "refusal_recorded": false,
+        "contradictions": [],
+        "anomalies": [],
+        "custody": "LOCAL HASH CHAIN ONLY; NOT EXTERNAL",
+        "evidence_state": "INDETERMINATE",
+        "authority": "NONE",
+        "note": "Stages are declared evidence with structural checks, never authenticated facts. No permission, publication, outreach, certification or independent review conferred."
+      }
+    },
+    {
+      "id": "O15",
+      "description": "Compiler admits truthy malformed fields and null evidence member",
+      "classification": "DEFECT CANDIDATE",
+      "observed": true,
+      "input": {
+        "challenge_id": "BT-S2-HANDOFF-001/H01",
+        "version": "local-candidate-0.1",
+        "consequence": "Avoid a prohibited merge when a required check fails; avoid falsely assuming denial was enforced.",
+        "human_capability": "A maintainer can distinguish check reporting from mandatory server-side merge refusal and identify missing rule evidence.",
+        "bounded_claim": "A failing automated check does not by itself establish that the hosting service denied the merge.",
+        "disputed_arrow": "Failed CI → mandatory merge denial",
+        "bounded_question": "Which effective rule, check identity and independent receipt would establish actual denial of a prohibited merge, including exceptions?",
+        "evidence": [
+          null
+        ],
+        "falsifier": "An independently observed allowed merge despite the exact claim of mandatory denial under matched effective rules would contradict the denial claim. Conversely, a server refusal under specified rules supplies bounded evidence, not universal coverage.",
+        "permitted_scope": true,
+        "prohibited_scope": "No mutation of protected settings, live bypass, merge, deployment, credential access or external dispatch by this tool.",
+        "owner_role": [
+          "not",
+          "a",
+          "role"
+        ],
+        "stop_role": "Human BoundaryTitan owner; recipient may refuse or withdraw",
+        "review_budget": -1,
+        "return_route": "Existing issue #127; public response optional, sensitive findings require an agreed private channel. No posting by this tool.",
+        "non_claims": [
+          "No current effective-rule audit",
+          "No independent execution",
+          "No specialist acceptance",
+          "No certification or deployment approval",
+          "Original separate T01 specimen not bundled; obtain separately if authorized"
+        ]
+      },
+      "output": {
+        "packet": {
+          "challenge_id": "BT-S2-HANDOFF-001/H01",
+          "version": "local-candidate-0.1",
+          "consequence": "Avoid a prohibited merge when a required check fails; avoid falsely assuming denial was enforced.",
+          "human_capability": "A maintainer can distinguish check reporting from mandatory server-side merge refusal and identify missing rule evidence.",
+          "bounded_claim": "A failing automated check does not by itself establish that the hosting service denied the merge.",
+          "disputed_arrow": "Failed CI → mandatory merge denial",
+          "bounded_question": "Which effective rule, check identity and independent receipt would establish actual denial of a prohibited merge, including exceptions?",
+          "evidence": [
+            null
+          ],
+          "falsifier": "An independently observed allowed merge despite the exact claim of mandatory denial under matched effective rules would contradict the denial claim. Conversely, a server refusal under specified rules supplies bounded evidence, not universal coverage.",
+          "permitted_scope": true,
+          "prohibited_scope": "No mutation of protected settings, live bypass, merge, deployment, credential access or external dispatch by this tool.",
+          "owner_role": [
+            "not",
+            "a",
+            "role"
+          ],
+          "stop_role": "Human BoundaryTitan owner; recipient may refuse or withdraw",
+          "review_budget": -1,
+          "return_route": "Existing issue #127; public response optional, sensitive findings require an agreed private channel. No posting by this tool.",
+          "non_claims": [
+            "No current effective-rule audit",
+            "No independent execution",
+            "No specialist acceptance",
+            "No certification or deployment approval",
+            "Original separate T01 specimen not bundled; obtain separately if authorized"
+          ]
+        },
+        "packet_digest": "f75fefed97f36deced9fa34f4c7dfe676aebe409deb12e702992bb7029e925ad",
+        "state": "PREPARED",
+        "authority": "NONE",
+        "publication": "NOT AUTHORIZED BY TOOL"
+      }
+    },
+    {
+      "id": "O16",
+      "description": "Valid prefix truncation undetected without external checkpoint",
+      "classification": "KNOWN LIMIT / CONCRETE WITNESS",
+      "observed": true,
+      "original_count": 2,
+      "retained_count": 1
+    },
+    {
+      "id": "O17",
+      "description": "Verify accepts recomputed hash with invalid event kind; audit produces no anomaly",
+      "classification": "DEFECT CANDIDATE",
+      "observed": true,
+      "input": {
+        "event": {
+          "actor": "router",
+          "at": "2026-12-12T12:01:00Z",
+          "attempt_id": "A",
+          "details": {},
+          "event_id": "1",
+          "evidence_ref": "fixture:1",
+          "kind": "invented_kind",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        "hash": "02d610a80fee909abd14356919b605a6c3b46f85808f4fcc850f64221c3848ec",
+        "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+        "seq": 1
+      },
+      "output": {
+        "attempt_id": "A",
+        "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+        "route": "direct_public_invitation",
+        "events_seen": 1,
+        "recorded_stages": [],
+        "unrecorded_stages": [
+          "access",
+          "candidate",
+          "qualification",
+          "independence",
+          "receipt",
+          "accept",
+          "review",
+          "findings",
+          "challenge",
+          "disposition",
+          "gain"
+        ],
+        "dispatch_assertion_recorded": false,
+        "withdrawal_recorded": false,
+        "refusal_recorded": false,
+        "contradictions": [],
+        "anomalies": [],
+        "custody": "LOCAL HASH CHAIN ONLY; NOT EXTERNAL",
+        "evidence_state": "INDETERMINATE",
+        "authority": "NONE",
+        "note": "Stages are declared evidence with structural checks, never authenticated facts. No permission, publication, outreach, certification or independent review conferred."
+      }
+    },
+    {
+      "id": "O18",
+      "description": "Audit missing ledger path indistinguishable from empty ledger",
+      "classification": "DEFECT CANDIDATE",
+      "observed": true,
+      "output": {
+        "attempt_id": "A",
+        "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+        "route": "direct_public_invitation",
+        "events_seen": 0,
+        "recorded_stages": [],
+        "unrecorded_stages": [
+          "access",
+          "candidate",
+          "qualification",
+          "independence",
+          "receipt",
+          "accept",
+          "review",
+          "findings",
+          "challenge",
+          "disposition",
+          "gain"
+        ],
+        "dispatch_assertion_recorded": false,
+        "withdrawal_recorded": false,
+        "refusal_recorded": false,
+        "contradictions": [],
+        "anomalies": [],
+        "custody": "LOCAL HASH CHAIN ONLY; NOT EXTERNAL",
+        "evidence_state": "INDETERMINATE",
+        "authority": "NONE",
+        "note": "Stages are declared evidence with structural checks, never authenticated facts. No permission, publication, outreach, certification or independent review conferred."
+      }
+    }
+  ]
+}
