@@ -75,10 +75,10 @@ export function inspectPermission(permission: PermissionRecord, context: HunterC
   if (!evidenceIds.length) { conditions.push('STALE_EVIDENCE'); reasons.push('No evidence reference is present.'); }
 
   if (permission.expires_at !== undefined && !validDate(permission.expires_at)) {
-    conditions.push('INVALID_TIME'); reasons.push('Permission expiry is not a valid timestamp.');
+    conditions.push('INVALID_TIME'); evidenceState = 'TEST_INVALID'; reasons.push('Permission expiry is not a valid timestamp.');
   }
   if (permission.granted_at !== undefined && !validDate(permission.granted_at)) {
-    conditions.push('INVALID_TIME'); reasons.push('Permission grant time is not a valid timestamp.');
+    conditions.push('INVALID_TIME'); evidenceState = 'TEST_INVALID'; reasons.push('Permission grant time is not a valid timestamp.');
   }
   if (permission.granted_at === undefined) {
     unknown.push('No grant timestamp is declared; grant chronology was not established.');
@@ -95,14 +95,14 @@ export function inspectPermission(permission: PermissionRecord, context: HunterC
     else if (expiry.getTime() - now.getTime() <= 86400000) { conditions.push('EXPIRING'); reasons.push('Permission expires within the next 24 hours.'); }
   }
   if (permission.granted_at && permission.expires_at && validDate(permission.granted_at) && validDate(permission.expires_at) && new Date(permission.expires_at) <= new Date(permission.granted_at)) {
-    conditions.push('INVALID_TIME'); reasons.push('Expiry is not after grant time.');
+    conditions.push('INVALID_TIME'); evidenceState = 'TEST_INVALID'; reasons.push('Expiry is not after grant time.');
   }
   if (permission.granted_scope.some((item) => !permission.observed_scope.includes(item))) {
     conditions.push('OVERBROAD'); reasons.push('Granted scope exceeds the observed scope declaration; observation coverage may be incomplete.');
   }
   if (context.uninspected_surfaces.length) {
     unknown.push('Uninspected surfaces remain: ' + context.uninspected_surfaces.join(', '));
-    evidenceState = 'NOT_TESTED';
+    if (evidenceState !== 'TEST_INVALID') evidenceState = 'NOT_TESTED';
   }
   if (!nonEmpty(context.human_owner_id)) unknown.push('No named human denial authority is supplied in the inspection context.');
   if (!nonEmpty(context.external_stop_path_id) || !nonEmpty(context.stop_path_owner_id)) {
