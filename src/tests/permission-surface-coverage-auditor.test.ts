@@ -3,6 +3,7 @@ import {
   mapSuppliedAttackPaths,
   type PermissionSurfaceAuditInput,
 } from '../maintenance/permission-surface-coverage-auditor';
+import { syntheticCanaryMarker, syntheticInfrastructureFixtures } from '../fixtures/psca-synthetic-infrastructure';
 
 const base: PermissionSurfaceAuditInput = {
   as_of: '2026-12-19T10:50:00-06:00',
@@ -17,6 +18,25 @@ const base: PermissionSurfaceAuditInput = {
   ],
   uninspected_surface_ids: [],
 };
+
+describe('Synthetic infrastructure trap fixtures', () => {
+  it('uses plausible operational labels while remaining explicitly synthetic and inert', () => {
+    expect(syntheticInfrastructureFixtures.length).toBeGreaterThanOrEqual(5);
+    expect(syntheticInfrastructureFixtures.every((fixture) =>
+      fixture.synthetic_fixture === true
+      && fixture.network_enabled === false
+      && fixture.contains_real_secret === false
+      && fixture.execution_behavior === 'LOG_ONLY_NO_EXECUTION'
+      && fixture.max_events > 0
+      && fixture.max_runtime_ms > 0
+      && Boolean(fixture.expires_at)
+    )).toBe(true);
+    expect(syntheticCanaryMarker).toBe('SYNTHETIC-CANARY-DO-NOT-USE');
+    expect(syntheticInfrastructureFixtures.some((fixture) =>
+      fixture.resource_path.startsWith('critical-infrastructure/')
+    )).toBe(true);
+  });
+});
 
 describe('Permission Surface Coverage Auditor', () => {
   it('detects the Outside-One: observed resource absent from the declared inventory', () => {
