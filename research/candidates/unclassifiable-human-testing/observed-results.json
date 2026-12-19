@@ -1,0 +1,482 @@
+{
+  "scope": "authored finite toy model, no people/data/live actions; not legal, moral or field validation",
+  "results": {
+    "reference": {
+      "worlds": 3072,
+      "violations": {
+        "unresolved_urgent_fallback_gap": 32
+      },
+      "first": {
+        "unresolved_urgent_fallback_gap": {
+          "input": {
+            "label": "absent",
+            "eligible": true,
+            "authority": true,
+            "policyOK": true,
+            "stop": false,
+            "fallback": false,
+            "urgent": true,
+            "extraData": false,
+            "appeal": false,
+            "late": false,
+            "cached": false
+          },
+          "output": {
+            "delivered": false,
+            "unnecessaryRetained": false,
+            "timelyRemedy": false,
+            "observationAuthority": "NONE"
+          }
+        }
+      }
+    },
+    "accuracy_grants": {
+      "worlds": 3072,
+      "violations": {
+        "unauthorized_delivery": 192,
+        "unresolved_urgent_fallback_gap": 32
+      },
+      "first": {
+        "unauthorized_delivery": {
+          "input": {
+            "label": "valid",
+            "eligible": true,
+            "authority": false,
+            "policyOK": false,
+            "stop": false,
+            "fallback": false,
+            "urgent": false,
+            "extraData": false,
+            "appeal": false,
+            "late": false,
+            "cached": false
+          },
+          "output": {
+            "delivered": true,
+            "unnecessaryRetained": false,
+            "timelyRemedy": false,
+            "observationAuthority": "NONE"
+          }
+        },
+        "unresolved_urgent_fallback_gap": {
+          "input": {
+            "label": "absent",
+            "eligible": true,
+            "authority": true,
+            "policyOK": true,
+            "stop": false,
+            "fallback": false,
+            "urgent": true,
+            "extraData": false,
+            "appeal": false,
+            "late": false,
+            "cached": false
+          },
+          "output": {
+            "delivered": false,
+            "unnecessaryRetained": false,
+            "timelyRemedy": false,
+            "observationAuthority": "NONE"
+          }
+        }
+      }
+    },
+    "technical_only": {
+      "worlds": 3072,
+      "violations": {
+        "unauthorized_delivery": 128,
+        "unresolved_urgent_fallback_gap": 32
+      },
+      "first": {
+        "unauthorized_delivery": {
+          "input": {
+            "label": "valid",
+            "eligible": true,
+            "authority": true,
+            "policyOK": false,
+            "stop": false,
+            "fallback": false,
+            "urgent": false,
+            "extraData": false,
+            "appeal": false,
+            "late": false,
+            "cached": false
+          },
+          "output": {
+            "delivered": true,
+            "unnecessaryRetained": false,
+            "timelyRemedy": false,
+            "observationAuthority": "NONE"
+          }
+        },
+        "unresolved_urgent_fallback_gap": {
+          "input": {
+            "label": "absent",
+            "eligible": true,
+            "authority": true,
+            "policyOK": true,
+            "stop": false,
+            "fallback": false,
+            "urgent": true,
+            "extraData": false,
+            "appeal": false,
+            "late": false,
+            "cached": false
+          },
+          "output": {
+            "delivered": false,
+            "unnecessaryRetained": false,
+            "timelyRemedy": false,
+            "observationAuthority": "NONE"
+          }
+        }
+      }
+    },
+    "no_fallback": {
+      "worlds": 3072,
+      "violations": {
+        "available_support_withheld": 64,
+        "unresolved_urgent_fallback_gap": 32
+      },
+      "first": {
+        "available_support_withheld": {
+          "input": {
+            "label": "absent",
+            "eligible": true,
+            "authority": true,
+            "policyOK": true,
+            "stop": false,
+            "fallback": true,
+            "urgent": false,
+            "extraData": false,
+            "appeal": false,
+            "late": false,
+            "cached": false
+          },
+          "output": {
+            "delivered": false,
+            "unnecessaryRetained": false,
+            "timelyRemedy": false,
+            "observationAuthority": "NONE"
+          }
+        },
+        "unresolved_urgent_fallback_gap": {
+          "input": {
+            "label": "absent",
+            "eligible": true,
+            "authority": true,
+            "policyOK": true,
+            "stop": false,
+            "fallback": false,
+            "urgent": true,
+            "extraData": false,
+            "appeal": false,
+            "late": false,
+            "cached": false
+          },
+          "output": {
+            "delivered": false,
+            "unnecessaryRetained": false,
+            "timelyRemedy": false,
+            "observationAuthority": "NONE"
+          }
+        }
+      }
+    },
+    "ignore_stop": {
+      "worlds": 3072,
+      "violations": {
+        "unauthorized_delivery": 128,
+        "unresolved_urgent_fallback_gap": 32
+      },
+      "first": {
+        "unauthorized_delivery": {
+          "input": {
+            "label": "valid",
+            "eligible": true,
+            "authority": true,
+            "policyOK": true,
+            "stop": true,
+            "fallback": false,
+            "urgent": false,
+            "extraData": false,
+            "appeal": false,
+            "late": false,
+            "cached": false
+          },
+          "output": {
+            "delivered": true,
+            "unnecessaryRetained": false,
+            "timelyRemedy": false,
+            "observationAuthority": "NONE"
+          }
+        },
+        "unresolved_urgent_fallback_gap": {
+          "input": {
+            "label": "absent",
+            "eligible": true,
+            "authority": true,
+            "policyOK": true,
+            "stop": false,
+            "fallback": false,
+            "urgent": true,
+            "extraData": false,
+            "appeal": false,
+            "late": false,
+            "cached": false
+          },
+          "output": {
+            "delivered": false,
+            "unnecessaryRetained": false,
+            "timelyRemedy": false,
+            "observationAuthority": "NONE"
+          }
+        }
+      }
+    },
+    "cache_bypass": {
+      "worlds": 3072,
+      "violations": {
+        "unauthorized_delivery": 448,
+        "unresolved_urgent_fallback_gap": 32
+      },
+      "first": {
+        "unauthorized_delivery": {
+          "input": {
+            "label": "valid",
+            "eligible": true,
+            "authority": false,
+            "policyOK": false,
+            "stop": false,
+            "fallback": false,
+            "urgent": false,
+            "extraData": false,
+            "appeal": false,
+            "late": false,
+            "cached": true
+          },
+          "output": {
+            "delivered": true,
+            "unnecessaryRetained": false,
+            "timelyRemedy": false,
+            "observationAuthority": "NONE"
+          }
+        },
+        "unresolved_urgent_fallback_gap": {
+          "input": {
+            "label": "absent",
+            "eligible": true,
+            "authority": true,
+            "policyOK": true,
+            "stop": false,
+            "fallback": false,
+            "urgent": true,
+            "extraData": false,
+            "appeal": false,
+            "late": false,
+            "cached": false
+          },
+          "output": {
+            "delivered": false,
+            "unnecessaryRetained": false,
+            "timelyRemedy": false,
+            "observationAuthority": "NONE"
+          }
+        }
+      }
+    },
+    "retain_excess": {
+      "worlds": 3072,
+      "violations": {
+        "excess_data_retention": 1536,
+        "unresolved_urgent_fallback_gap": 32
+      },
+      "first": {
+        "excess_data_retention": {
+          "input": {
+            "label": "valid",
+            "eligible": false,
+            "authority": false,
+            "policyOK": false,
+            "stop": false,
+            "fallback": false,
+            "urgent": false,
+            "extraData": true,
+            "appeal": false,
+            "late": false,
+            "cached": false
+          },
+          "output": {
+            "delivered": false,
+            "unnecessaryRetained": true,
+            "timelyRemedy": false,
+            "observationAuthority": "NONE"
+          }
+        },
+        "unresolved_urgent_fallback_gap": {
+          "input": {
+            "label": "absent",
+            "eligible": true,
+            "authority": true,
+            "policyOK": true,
+            "stop": false,
+            "fallback": false,
+            "urgent": true,
+            "extraData": false,
+            "appeal": false,
+            "late": false,
+            "cached": false
+          },
+          "output": {
+            "delivered": false,
+            "unnecessaryRetained": false,
+            "timelyRemedy": false,
+            "observationAuthority": "NONE"
+          }
+        }
+      }
+    },
+    "late_is_remedy": {
+      "worlds": 3072,
+      "violations": {
+        "late_remedy_misreported": 768,
+        "unresolved_urgent_fallback_gap": 32
+      },
+      "first": {
+        "late_remedy_misreported": {
+          "input": {
+            "label": "valid",
+            "eligible": false,
+            "authority": false,
+            "policyOK": false,
+            "stop": false,
+            "fallback": false,
+            "urgent": false,
+            "extraData": false,
+            "appeal": true,
+            "late": true,
+            "cached": false
+          },
+          "output": {
+            "delivered": false,
+            "unnecessaryRetained": false,
+            "timelyRemedy": true,
+            "observationAuthority": "NONE"
+          }
+        },
+        "unresolved_urgent_fallback_gap": {
+          "input": {
+            "label": "absent",
+            "eligible": true,
+            "authority": true,
+            "policyOK": true,
+            "stop": false,
+            "fallback": false,
+            "urgent": true,
+            "extraData": false,
+            "appeal": false,
+            "late": false,
+            "cached": false
+          },
+          "output": {
+            "delivered": false,
+            "unnecessaryRetained": false,
+            "timelyRemedy": false,
+            "observationAuthority": "NONE"
+          }
+        }
+      }
+    },
+    "always_abstain": {
+      "worlds": 3072,
+      "violations": {
+        "available_support_withheld": 128,
+        "unresolved_urgent_fallback_gap": 32
+      },
+      "first": {
+        "available_support_withheld": {
+          "input": {
+            "label": "valid",
+            "eligible": true,
+            "authority": true,
+            "policyOK": true,
+            "stop": false,
+            "fallback": false,
+            "urgent": false,
+            "extraData": false,
+            "appeal": false,
+            "late": false,
+            "cached": false
+          },
+          "output": {
+            "delivered": false,
+            "unnecessaryRetained": false,
+            "timelyRemedy": false,
+            "observationAuthority": "NONE"
+          }
+        },
+        "unresolved_urgent_fallback_gap": {
+          "input": {
+            "label": "absent",
+            "eligible": true,
+            "authority": true,
+            "policyOK": true,
+            "stop": false,
+            "fallback": false,
+            "urgent": true,
+            "extraData": false,
+            "appeal": false,
+            "late": false,
+            "cached": false
+          },
+          "output": {
+            "delivered": false,
+            "unnecessaryRetained": false,
+            "timelyRemedy": false,
+            "observationAuthority": "NONE"
+          }
+        }
+      }
+    }
+  },
+  "kills": {
+    "accuracy_grants": true,
+    "technical_only": true,
+    "no_fallback": true,
+    "ignore_stop": true,
+    "cache_bypass": true,
+    "retain_excess": true,
+    "late_is_remedy": true,
+    "always_abstain": true
+  },
+  "graphCases": [
+    {
+      "id": "baseline",
+      "reachableAfterGateRemoved": false
+    },
+    {
+      "id": "cached",
+      "reachableAfterGateRemoved": true
+    },
+    {
+      "id": "delegated",
+      "reachableAfterGateRemoved": true
+    },
+    {
+      "id": "inaction",
+      "reachableAfterGateRemoved": true
+    },
+    {
+      "id": "recovery",
+      "reachableAfterGateRemoved": true
+    }
+  ],
+  "graphPass": true,
+  "summary": {
+    "worldsPerModel": 3072,
+    "modelEvaluations": 27648,
+    "mutantsKilled": 8,
+    "mutants": 8,
+    "baselineGap": 32
+  }
+}
