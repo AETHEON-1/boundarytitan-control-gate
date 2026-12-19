@@ -137,3 +137,36 @@ Correction behavior:
 - No state mutation, revocation, actuation, authorization, certification, or closure is added.
 
 The earlier CI failures and manifest-reconciliation errors are preserved in the linked Encyclopedia of Chaos record. CI success is not independent reproduction or specialist review. The handoff remains PREPARED; no specialists have been contacted, assigned, or accepted.
+
+
+## Findings for specialist review — 2026-12-18
+
+This section consolidates the observed findings for reviewers. It does not replace the source-level analysis or claim independent validation.
+
+### Findings established in the correction work
+
+1. **Invalid inspection-time handling was unsafe in the pre-correction implementation.** The source constructed a JavaScript Date without validating it. Invalid Date comparisons do not establish whether a permission is expired. With no other declared condition, the old path could produce `NO_DECLARED_DEFECT_DETECTED` and recommend `CONTINUE`. This was a source-level finding; do not overstate it as a production incident or proof that a downstream system acted on the value.
+2. **A clean declaration was being given an unsafe disposition.** An empty list of declared defects is not proof that all permission surfaces were inspected, nor is it an authorization decision. The correction changes the recommendation to `HUMAN_REVIEW`; it does not grant or deny permission.
+3. **Time and chronology uncertainty must remain visible.** The correction handles invalid or missing inspection time as `INVALID_TIME` / `TEST_INVALID` / `HUMAN_REVIEW`; malformed grant/expiry values and expiry-before-grant chronology remain invalid evidence rather than silently passing temporal checks. Missing temporal bounds and uninspected surfaces remain uncertainty.
+4. **Declared ownership is not effective authority.** An absent human denial authority is not represented as an empty-string identity. A declared stop-path identifier or owner does not demonstrate reachability, independence, or physical consequence interruption.
+5. **The prototype remains read-only.** The correction preserves `action_taken: NONE`. It does not mutate permissions, revoke credentials, actuate a stop path, authorize resumption, certify completeness, or close a consequence path.
+
+### Verification and preserved failures
+
+The correction branch's final CI run and the draft PR validation passed: TypeScript typecheck; Jest 36 suites / 125 tests; Python handoff tests 3; repository-state manifest verification; and pinned Foundry synthetic reproduction. See [branch workflow 50444339798](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50444339798) and [draft PR workflow 50444389954](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50444389954).
+
+Earlier failures remain part of the evidence: TypeScript narrowing errors (`TS2322`) in intermediate runs, followed by repository-manifest verification failures caused by stale or incorrect digests after edits. The affected revisions and digest corrections are recorded in the Encyclopedia of Chaos entry. These are not to be erased or summarized as if the work passed on the first attempt.
+
+### Questions specialists must still answer
+
+- Can an independent reviewer reproduce the original invalid-time false-assurance path against the exact pre-correction revision, and independently verify the correction against the exact corrected revision?
+- Do any consumers treat `NO_DECLARED_DEFECT_DETECTED`, `HUMAN_REVIEW`, or other output fields as permission to proceed?
+- Which real permission surfaces are outside the prototype's declared inputs, including caches, delegated credentials, queues, retries, replicas, and recovery paths?
+- What independent oracle demonstrates that revocation took effect across those surfaces?
+- Who owns the consequence path, who can interrupt it, and what evidence demonstrates that the interruption actually works?
+
+### Review disposition
+
+**YELLOW | DRAFT REVIEW | NO MERGE.** CI is green for the tested branch state. Independent reproduction and specialist review remain pending. Live revocation, external permission-state inspection, effective stop-path interruption, and operational consequence containment remain NOT TESTED. No specialist contact or assignment is implied by this note. No merge, deployment, publication, or closure is authorized by this handoff.
+
+CAN ⊬ MAY.
