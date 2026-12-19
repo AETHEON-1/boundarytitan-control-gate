@@ -1954,6 +1954,21 @@
       "path": "ZOMBIE-PERMISSION-HUNTER-PROTOTYPE.md",
       "size_bytes": 1166,
       "sha256": "d4daf315fc853377c65fcf7c94e6631858631edb33b4a08e9c52fcc4cf224294"
+    },
+    {
+      "path": "src/workflows/msi-observability-benchmark.ts",
+      "size_bytes": 4826,
+      "sha256": "37cd7e3b0cd0f04074971ff9969f3a7401b1834604793321e414b64e95d40e5f"
+    },
+    {
+      "path": "src/tests/msi-observability-benchmark.test.ts",
+      "size_bytes": 3497,
+      "sha256": "3464a11996e6dd132ac46cbb14c0a05d33b1b9a8586c15c76bd5a8497bcbecce"
+    },
+    {
+      "path": "research/BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY-BENCHMARK-v0.1.md",
+      "size_bytes": 4515,
+      "sha256": "dd3dd60f57edece172b30ae3fb1201b24b561a4a7ef23bddf63cc2a80b6d67bb"
     }
   ]
 }
