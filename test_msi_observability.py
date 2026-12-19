@@ -91,10 +91,40 @@ class MsiObservabilityBenchmarkTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             score_estimate(self.reference, wrong)
 
-    def test_negative_energy_is_rejected(self):
-        wrong = self.estimate("MSI", paths=set(), energy_out=-1)
-        with self.assertRaises(ValueError):
-            score_estimate(self.reference, wrong)
+    def test_negative_input_or_output_is_rejected(self):
+        for wrong in (
+            self.estimate("MSI", paths=set(), energy_in=-1),
+            self.estimate("MSI", paths=set(), energy_out=-1),
+        ):
+            with self.assertRaises(ValueError):
+                score_estimate(self.reference, wrong)
+
+    def test_negative_stored_delta_is_valid_for_discharge(self):
+        discharged = ReferenceLedger(
+            scenario_id="discharge",
+            energy_in=20.0,
+            energy_out=30.0,
+            stored_delta=-10.0,
+            path_ids=frozenset({"input", "output", "battery-discharge"}),
+        )
+        estimate = ArmEstimate(
+            arm="MSI", scenario_id="discharge", energy_in=20.0,
+            energy_out=30.0, stored_delta=-10.0,
+            identified_paths=discharged.path_ids,
+        )
+        self.assertEqual(score_estimate(discharged, estimate).weighted_error, 0.0)
+
+    def test_channel_errors_cannot_cancel_inside_balance(self):
+        estimate = self.estimate(
+            "BROAD", paths=self.reference.path_ids,
+            unavailable={"thermal-sensor"},
+            energy_in=110.0, energy_out=80.0, stored_delta=20.0,
+        )
+        result = score_estimate(self.reference, estimate)
+        self.assertEqual(result.balance_error, 0.0)
+        self.assertEqual(result.energy_in_error, 10.0)
+        self.assertEqual(result.energy_out_error, 10.0)
+        self.assertEqual(result.weighted_error, 20.0)
 
     def test_inverted_uncertainty_interval_is_rejected(self):
         wrong = self.estimate("MSI", paths=set(), interval=(11.0, 9.0))
