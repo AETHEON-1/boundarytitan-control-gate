@@ -1116,6 +1116,21 @@
       "sha256": "d367c793babdc5f19a5695754186f36bf5756a5a8f65fa8e1df12086c9061a75"
     },
     {
+      "path": "research/GLOBAL-REPOSITORY-CHALLENGE-REGISTRY-v0.1.json",
+      "size_bytes": 24037,
+      "sha256": "59dc176aee1379c6c23f256f5b9e246ef35e1ba9beff1d3d4f751d1adeb03538"
+    },
+    {
+      "path": "research/WAVE1-SOURCE-PREPARATION-AND-CHALLENGE-PLAN-v0.1.md",
+      "size_bytes": 15223,
+      "sha256": "e087f246bcd9a6acdedf18f0ca84d17b48e47c8b546ec66228ddc04dcde55573"
+    },
+    {
+      "path": "research/WAVE1-SYNTHETIC-CHALLENGE-FIXTURES-v0.1.json",
+      "size_bytes": 10389,
+      "sha256": "348fb109f759eb78c15f969a51fb5a48f7ffda70554b0308d41a1767ba328df9"
+    },
+    {
       "path": "research/candidates/2026-10-16-external-evidence/BT-OWKS-20261016-C3-C5-REVOCATION-GAP.json",
       "size_bytes": 2124,
       "sha256": "5afceae5834d854c4a2927dd27e5a2a290dff662fe53a72d1d46c8ad672b1961"
@@ -1979,11 +1994,6 @@
       "path": "workshops/fr001/specialist-matrix.md",
       "size_bytes": 3544,
       "sha256": "04af76ac35aa8dae99fc58ded97fd6d0846278abc7fda8fdf6a7d30eb27d7ffe"
-    },
-    {
-      "path": "research/GLOBAL-REPOSITORY-CHALLENGE-REGISTRY-v0.1.json",
-      "size_bytes": 24037,
-      "sha256": "59dc176aee1379c6c23f256f5b9e246ef35e1ba9beff1d3d4f751d1adeb03538"
     }
   ]
 }
