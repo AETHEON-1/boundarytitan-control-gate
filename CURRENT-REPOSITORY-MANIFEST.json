@@ -1361,6 +1361,11 @@
       "sha256": "0e24eda57b3d36683d75b83997dcdd4e18dd77854e546bbcd56854625b1f9aea"
     },
     {
+      "path": "src/fixtures/psca-synthetic-infrastructure.ts",
+      "size_bytes": 3164,
+      "sha256": "25b4c42568e27a9581bf9448670160e0c0b51f31d73e9e1a92af6ab82b60770d"
+    },
+    {
       "path": "src/fixtures/review-surface-shapes.ts",
       "size_bytes": 752,
       "sha256": "49f47c058f5fd7182dd1fd856b1c83b4d554e94192767d8362c0fc1212033ae2"
@@ -1522,8 +1527,8 @@
     },
     {
       "path": "src/tests/permission-surface-coverage-auditor.test.ts",
-      "size_bytes": 9872,
-      "sha256": "693a9c9d3c9369b21b3d0d15d589c325de5a2e64b0fc0b2e20e07632988aa944"
+      "size_bytes": 10833,
+      "sha256": "bca93b0d76d831a1707708e767514e500cb6fc1a7b7fdcc6f8a2ea8ad6b58148"
     },
     {
       "path": "src/tests/review-surface.test.ts",
