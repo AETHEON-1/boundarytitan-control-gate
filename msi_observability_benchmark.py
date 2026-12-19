@@ -86,6 +86,7 @@ def score_estimate(
     unsupported = estimate.identified_paths - reference.path_ids
     false_completeness = estimate.claims_complete and (
         bool(missed)
+        or bool(unsupported)
         or bool(reference.unavailable_channels - estimate.declared_unavailable)
         or balance_error > balance_tolerance
     )
@@ -122,6 +123,15 @@ def compare_arms(scores: Iterable[ScenarioScore]) -> dict[str, object]:
         raise ValueError("comparison requires exactly two distinct arms")
     if any(not items for items in by_arm.values()):
         raise ValueError("each arm requires at least one scored scenario")
+    scenario_sets = {}
+    for arm, items in by_arm.items():
+        ids = [item.scenario_id for item in items]
+        if len(ids) != len(set(ids)):
+            raise ValueError(f"duplicate scenario score for arm {arm}")
+        scenario_sets[arm] = set(ids)
+    arm_names = list(scenario_sets)
+    if scenario_sets[arm_names[0]] != scenario_sets[arm_names[1]]:
+        raise ValueError("arms must be scored on the same paired scenario set")
     totals = {arm: sum(x.weighted_error for x in items) for arm, items in by_arm.items()}
     ordered = sorted(totals, key=totals.get)
     if abs(totals[ordered[0]] - totals[ordered[1]]) <= 1e-12:
