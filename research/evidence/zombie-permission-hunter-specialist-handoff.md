@@ -120,3 +120,20 @@ The instrument remains read-only. `action_taken` remains `NONE`. No reviewer rec
 **Disposition:** OPEN — SPECIALIST ROUTING PREPARED; INDEPENDENT EXECUTION NOT PERFORMED; HUMAN ROUTING DECISION PENDING.
 
 CAN ⊬ MAY. ⚒️
+
+## Correction-branch implementation snapshot
+
+A candidate correction and adversarial tests have now been implemented on the isolated branch. This is a review candidate, not a merged change.
+
+Verified CI evidence: [run 50444251455](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50444251455), head `84068b69004b89ab1b3591abe0e4863014100abc`: TypeScript typecheck PASS; Jest 36/36 suites and 125/125 tests PASS; Python handoff tests 3/3 PASS; current repository manifest verification PASS; pinned Foundry synthetic reproduction PASS.
+
+Correction behavior:
+- Invalid or missing inspection time returns `INVALID_TIME` / `TEST_INVALID` / `HUMAN_REVIEW`.
+- Invalid grant/expiry chronology is preserved as invalid evidence.
+- `NO_DECLARED_DEFECT_DETECTED` no longer maps to `CONTINUE`; the read-only instrument recommends human review.
+- Missing temporal bounds and uninspected surfaces remain explicit uncertainty.
+- Empty or absent human denial authority does not populate `who_can_still_say_no`.
+- Stop-path identifiers are not treated as evidence of stop effectiveness.
+- No state mutation, revocation, actuation, authorization, certification, or closure is added.
+
+The earlier CI failures and manifest-reconciliation errors are preserved in the linked Encyclopedia of Chaos record. CI success is not independent reproduction or specialist review. The handoff remains PREPARED; no specialists have been contacted, assigned, or accepted.
