@@ -164,9 +164,9 @@ This confirms the frozen candidate itself was not changed between the two inspec
 
 ### 7.3 Robotics stopping boundary
 
-**NOT YET PINNED / NOT COMPARED.**
+**PINNED AND FILE-HASH COMPARED; SEMANTIC INDEPENDENCE NOT ESTABLISHED.**
 
-The exact canonical robotics artifact, version, and relevant interface contracts must be identified from the repository before EMC-F13, EMC-F14, or any composition test is implemented. Do not guess the path or infer a baseline from an issue title. Until pinned, those tests remain design-only and baseline-dependent.
+The canonical robotics documents, implementation contracts, and selected tests were identified and hash-compared between `main` and the matrix branch. The exact artifacts and source-level findings are recorded in Section 11. This closes file identity comparison only. EMC-F13 and EMC-F14 remain design-only because the inspected baseline does not define a cross-lane arbiter or dual-latch precedence contract. No robotics artifact was modified.
 
 ### 7.4 PR #280 preservation snapshot
 
