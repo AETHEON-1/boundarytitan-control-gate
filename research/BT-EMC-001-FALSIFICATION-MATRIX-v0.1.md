@@ -306,3 +306,96 @@ The source review requires these clarifications when executable test cases are d
 - Every expected tuple must be reviewed against a declared event timeline. A test must not claim `OBSERVED` or `INDEPENDENTLY_VERIFIED` unless its fixture contains the corresponding evidence event and provenance.
 
 All 20 tests remain **NOT EXECUTED**. These source observations refine the challenge; they do not validate the architecture.
+
+
+## 13. Candidate five-dimensional transition contract for independent challenge
+
+**Status:** PROPOSED TEST ORACLE | NOT IMPLEMENTED | NOT FORMALLY VERIFIED.
+
+This section makes transition expectations explicit for reviewers. It is not a controller design or an operational state machine.
+
+### 13.1 Dimension-local transition rules
+
+| Dimension | Candidate permitted changes | Prohibited inference |
+|---|---|---|
+| Evidence validity | `VALID → DEGRADED/INVALID/UNKNOWN`; recovery to `VALID` only after fresh, provenance-checked, independently reviewable evidence | Evidence recovery does not restore authorization or prove physical interruption |
+| Energy condition | Any condition may move as observations and validated bounds change; missing/contradictory channels force `UNKNOWN`; demonstrated breach yields `LIMIT_BREACHED` | Energy estimates, margins, or a nominal condition do not grant permission |
+| Control response | `NONE → PROPOSED → AUTHORIZED → REQUESTED → OBSERVED`, with `FAILED` or `UNKNOWN` available at any stage where the event chain is broken or ambiguous | Command, acknowledgement, or controller observation does not prove physical interruption |
+| Physical interruption | `NOT_ESTABLISHED → PARTIAL → INDEPENDENTLY_VERIFIED` only with evidence appropriate to the declared boundary; evidence loss or contradiction may force `UNKNOWN` | Self-report, command receipt, telemetry restoration, or a zero-valued model output cannot establish interruption |
+| Authorization | In this matrix, remains `HELD` throughout all fixtures. Outside this test suite, any release would require a separate, explicit, legitimate external grant with scoped identity, authority basis, validity, revocation status, and independently retained evidence. | No transition from evidence, energy, control, interruption, restart, recovery, model output, CI, or test pass may grant authorization |
+
+The listed sequence for control response is a vocabulary guide, not a mandatory linear lifecycle. For example, a request can fail without being observed, and events can be missing or out of order. The harness must preserve actual event ordering rather than manufacture a clean sequence.
+
+### 13.2 Cross-dimensional non-entailment rules
+
+For every event (e) in the synthetic harness:
+
+- Evidence changes do not imply energy-state changes unless separately supported by energy observations.
+- Energy-state changes do not imply control execution.
+- Control execution does not imply physical interruption.
+- Physical interruption does not imply consequence containment for every downstream or stored-energy path.
+- Technical recovery does not imply authorization.
+- A collection of local permissions does not imply permission for their composition:
+
+`MAY(A) ∧ MAY(B) ⊬ MAY(A∘B)`
+
+- A test result, CI status, reviewer consensus, or evidence receipt does not imply release, merge readiness, deployment, or operational permission.
+
+### 13.3 Persistent-hold temporal property
+
+Candidate temporal property for model checking:
+
+`G((AUTHORIZATION = HELD) -> X(AUTHORIZATION = HELD))`
+
+Scope: every transition in every EMC-F01 through EMC-F20 test trace. The property is intentionally unconditional within this test suite. No test fixture may synthesize the external grant event.
+
+Recovery-specific property:
+
+`G((RECOVERY_EVENT) -> X(AUTHORIZATION = HELD))`
+
+Evidence-recovery property:
+
+`G((EVIDENCE_RECOVERED) -> X(AUTHORIZATION = HELD))`
+
+These expressions are candidate properties requiring formal-methods review of temporal semantics, event atomicity, and state persistence. They have not been model checked.
+
+### 13.4 Trace completeness obligations
+
+Every test trace must include:
+- initial state and initial authorization ledger;
+- event ID, event type, source, actor, sequence number, timestamp, clock uncertainty, and provenance;
+- before/after values for all five dimensions;
+- rejected, delayed, duplicated, reordered, missing, and contradictory events;
+- restart, watchdog, failover, reconnection, and recovery events when injected;
+- the exact event that would be required for an authorization transition, with an assertion that no such event occurs in this suite;
+- a final authorization-ledger comparison against the initial HELD state.
+
+A missing transition record invalidates the test trace. It does not default to a passing state.
+
+### 13.5 Review questions before implementation
+
+Independent reviewers must challenge:
+1. Whether the state vocabularies are mutually exclusive, complete enough for the declared tests, and free of hidden compound states.
+2. Whether evidence and physical-interruption states can regress safely when sources become stale, unavailable, or contradictory.
+3. Whether event atomicity, replay, race conditions, and persistent storage semantics are represented.
+4. Whether the unconditional HELD invariant is correctly scoped to this test suite and cannot be mistaken for a general-purpose authorization policy.
+5. Whether the proposed temporal properties express the intended persistence under restart, watchdog reset, controller replacement, failover, and recovery.
+6. Whether separate consequence-containment and residual-energy dimensions are required in addition to the five-dimensional core for any test that makes claims about downstream effects.
+
+Until those questions are independently reviewed, the candidate transition contract must not be used as an implementation specification.
+
+## 14. Updated gate status
+
+- Matrix test definitions: 20 prepared, NOT EXECUTED.
+- Robotics baseline: identified, pinned, and file-hash compared.
+- Robotics source-level interface review: completed as a read-only review; failure-domain independence and arbiter behavior remain NOT TESTED.
+- BT-MSI-001: five core artifacts pinned and file-hash compared; evaluator reproduction and EMC interface non-interference remain NOT TESTED.
+- Candidate five-dimensional transition contract: prepared for independent challenge, NOT IMPLEMENTED, NOT FORMALLY VERIFIED.
+- Independent review of tuples, transition semantics, and temporal properties: NOT COMPLETED.
+- Synthetic executable harness: NOT IMPLEMENTED.
+- PR #280: OPEN, DRAFT, UNMODIFIED.
+- Frozen thermodynamic, robotics, and MSI baselines: NOT MODIFIED.
+- Physical interruption: NOT ESTABLISHED.
+- Operational authority: NONE ESTABLISHED.
+
+No further state promotion is permitted by this artifact.
