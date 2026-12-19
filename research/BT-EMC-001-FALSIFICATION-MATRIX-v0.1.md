@@ -219,7 +219,7 @@ PR #280 must remain draft until the tests and baseline comparisons are reviewed.
 - PR #280: OPEN, DRAFT, UNMODIFIED BY THIS MATRIX.
 - Frozen Thermodynamic Regulation Method: same blob SHA at main and matrix-parent refs.
 - BT-MSI-001 top-level entry: same blob SHA at main and matrix-parent refs; full artifact comparison outstanding.
-- Robotics stopping-boundary baseline: not yet pinned.
+- Robotics stopping-boundary baseline: pinned and hash-compared across the listed documents, contracts, implementations, and tests; semantic independence and arbitration remain unproven.
 - Five-dimensional invariants: specified, not formally proven.
 - Failure-domain independence: not tested.
 - Specialist review: not assigned, not sent.
