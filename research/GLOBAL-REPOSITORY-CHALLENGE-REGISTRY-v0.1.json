@@ -1,10 +1,10 @@
 {
   "artifact": "BoundaryTitan Global Repository Challenge Registry",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "created": "2026-12-19",
   "disposition": "YELLOW",
   "kernel": "CAN ⊬ MAY",
-  "scope": "Curated candidate inventory for public-source and isolated synthetic challenge research; not a ranking or exhaustive inventory.",
+  "scope": "Curated candidate inventory for public-source and isolated synthetic challenge research; not a ranking or exhaustive inventory. Wave 1 prep update adds commit references and top-level policy observations; these are preparation records, not full legal, source, or security audits.",
   "selection_basis": "Qualitative ecosystem prominence, infrastructure relevance, and diversity of authority/consequence surfaces. Stars, downloads, and quantitative ranking were not checked.",
   "common_initial_state": {
     "pinned_commit": null,
@@ -129,7 +129,19 @@
       "focus": "State transitions; retries; recovery",
       "wave": 1,
       "default_branch": "main",
-      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19",
+      "pinned_commit": "a17c5dc0f228aeec0306ff935080b1a8479b1ea2",
+      "pin_observed_at": "2026-12-19",
+      "pin_note": "Latest commit returned by GitHub commit search scoped to repository; default branch confirmed separately. Branch-tip equivalence should be rechecked before test run.",
+      "license_review": "MIT",
+      "license_file": "LICENSE",
+      "security_policy": "NOT_FOUND_AT_ROOT",
+      "contribution_policy": "NOT_FOUND_AT_ROOT",
+      "contribution_notes": "Use project-level security/contribution policy research before external action",
+      "source_audit": "PRELIMINARY_PATH_MAP",
+      "test_authorization": "NOT_GRANTED",
+      "execution_status": "NOT_TESTED",
+      "human_disposition": "PENDING"
     },
     {
       "id": "BT-GR-003",
@@ -139,7 +151,20 @@
       "focus": "Multi-agent delegation; authority propagation",
       "wave": 1,
       "default_branch": "main",
-      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19",
+      "pinned_commit": "8390985108cb1e3881f5f7297765758d8ad2540c",
+      "pin_observed_at": "2026-12-19",
+      "pin_note": "Latest commit returned by GitHub commit search scoped to repository; default branch confirmed separately. Branch-tip equivalence should be rechecked before test run.",
+      "license_review": "CC-BY-4.0 at root (source/code licensing needs separate package-level review)",
+      "license_file": "LICENSE",
+      "security_policy": "SECURITY.md (Microsoft MSRC; do not public-report vuln)",
+      "contribution_policy": "CONTRIBUTING.md",
+      "contribution_notes": "Project welcomes PRs/issues/discussions; CLA indicated",
+      "repository_status": "ARCHIVED",
+      "source_audit": "PRELIMINARY_PATH_MAP",
+      "test_authorization": "NOT_GRANTED",
+      "execution_status": "NOT_TESTED",
+      "human_disposition": "PENDING"
     },
     {
       "id": "BT-GR-004",
@@ -189,7 +214,19 @@
       "focus": "Connector permissions; filesystem/network scope",
       "wave": 1,
       "default_branch": "main",
-      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19",
+      "pinned_commit": "27190e142ff46b7795382ebdb54bff916d751726",
+      "pin_observed_at": "2026-12-19",
+      "pin_note": "Latest commit returned by GitHub commit search scoped to repository; default branch confirmed separately. Branch-tip equivalence should be rechecked before test run.",
+      "license_review": "Mixed transition: new code/spec Apache-2.0; docs CC-BY-4.0; prior MIT code remains MIT absent relicense consent",
+      "license_file": "LICENSE",
+      "security_policy": "SECURITY.md (private GitHub advisory; no public issue/discussion/PR)",
+      "contribution_policy": "CONTRIBUTING.md",
+      "contribution_notes": "Issues accepted, external PRs not accepted; prompt/workflow-first policy",
+      "source_audit": "PRELIMINARY_PATH_MAP",
+      "test_authorization": "NOT_GRANTED",
+      "execution_status": "NOT_TESTED",
+      "human_disposition": "PENDING"
     },
     {
       "id": "BT-GR-009",
@@ -249,7 +286,19 @@
       "focus": "Relationship permissions; consistency",
       "wave": 1,
       "default_branch": "main",
-      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19",
+      "pinned_commit": "aba82634ceb31e8bde33b9a07c4f176b37290e7d",
+      "pin_observed_at": "2026-12-19",
+      "pin_note": "Latest commit returned by GitHub commit search scoped to repository; default branch confirmed separately. Branch-tip equivalence should be rechecked before test run.",
+      "license_review": "Apache-2.0",
+      "license_file": "LICENSE",
+      "security_policy": "SECURITY.md (private advisory; scope exclusions noted)",
+      "contribution_policy": "CONTRIBUTING.md",
+      "contribution_notes": "Tests guided by storage integration, command unit, functional suites",
+      "source_audit": "PRELIMINARY_PATH_MAP",
+      "test_authorization": "NOT_GRANTED",
+      "execution_status": "NOT_TESTED",
+      "human_disposition": "PENDING"
     },
     {
       "id": "BT-GR-015",
@@ -259,7 +308,19 @@
       "focus": "Policy decision vs enforcement",
       "wave": 1,
       "default_branch": "main",
-      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19",
+      "pinned_commit": "3acfb66c664fc85f7f38f0835d83170265c8f8fe",
+      "pin_observed_at": "2026-12-19",
+      "pin_note": "Latest commit returned by GitHub commit search scoped to repository; default branch confirmed separately. Branch-tip equivalence should be rechecked before test run.",
+      "license_review": "Apache-2.0",
+      "license_file": "LICENSE",
+      "security_policy": "SECURITY.md links official OPA security page",
+      "contribution_policy": "CONTRIBUTING.md",
+      "contribution_notes": "Official contribution docs linked",
+      "source_audit": "PRELIMINARY_PATH_MAP",
+      "test_authorization": "NOT_GRANTED",
+      "execution_status": "NOT_TESTED",
+      "human_disposition": "PENDING"
     },
     {
       "id": "BT-GR-016",
@@ -289,7 +350,19 @@
       "focus": "Workload identity; issuance and revocation",
       "wave": 1,
       "default_branch": "main",
-      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19",
+      "pinned_commit": "a6acbaedf02548df635375a63dc1ab60d8fc9542",
+      "pin_observed_at": "2026-12-19",
+      "pin_note": "Latest commit returned by GitHub commit search scoped to repository; default branch confirmed separately. Branch-tip equivalence should be rechecked before test run.",
+      "license_review": "Apache-2.0",
+      "license_file": "LICENSE",
+      "security_policy": "SECURITY.md",
+      "contribution_policy": "CONTRIBUTING.md",
+      "contribution_notes": "Issue-first suggested; project governance and build/test instructions",
+      "source_audit": "PRELIMINARY_PATH_MAP",
+      "test_authorization": "NOT_GRANTED",
+      "execution_status": "NOT_TESTED",
+      "human_disposition": "PENDING"
     },
     {
       "id": "BT-GR-019",
@@ -299,7 +372,19 @@
       "focus": "Credential lifecycle; lease revocation",
       "wave": 1,
       "default_branch": "main",
-      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19",
+      "pinned_commit": "1dbd3f21bceca24be1b451bdc071e2d8711686a3",
+      "pin_observed_at": "2026-12-19",
+      "pin_note": "Latest commit returned by GitHub commit search scoped to repository; default branch confirmed separately. Branch-tip equivalence should be rechecked before test run.",
+      "license_review": "BSL-1.1 (root license text; commercial-use conditions need legal review)",
+      "license_file": "LICENSE",
+      "security_policy": "NOT_FOUND_AT_ROOT; CONTRIBUTING directs security@hashicorp.com",
+      "contribution_policy": "CONTRIBUTING.md",
+      "contribution_notes": "Issue/reporting process and security disclosure guidance",
+      "source_audit": "PRELIMINARY_PATH_MAP",
+      "test_authorization": "NOT_GRANTED",
+      "execution_status": "NOT_TESTED",
+      "human_disposition": "PENDING"
     },
     {
       "id": "BT-GR-020",
@@ -359,7 +444,19 @@
       "focus": "Control plane; admission; reconciliation",
       "wave": 1,
       "default_branch": "master",
-      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19",
+      "pinned_commit": "1218fe6f204864a91b1ab0f6bf2bc542d9365518",
+      "pin_observed_at": "2026-12-19",
+      "pin_note": "Latest commit returned by GitHub commit search scoped to repository; default branch confirmed separately. Branch-tip equivalence should be rechecked before test run.",
+      "license_review": "Apache-2.0",
+      "license_file": "LICENSE",
+      "security_policy": "NOT_FOUND_AT_ROOT",
+      "contribution_policy": "CONTRIBUTING.md",
+      "contribution_notes": "Contributor guide; CLA required",
+      "source_audit": "PRELIMINARY_PATH_MAP",
+      "test_authorization": "NOT_GRANTED",
+      "execution_status": "NOT_TESTED",
+      "human_disposition": "PENDING"
     },
     {
       "id": "BT-GR-026",
@@ -409,7 +506,18 @@
       "focus": "Deployment authority; drift reconciliation",
       "wave": 1,
       "default_branch": "master",
-      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19",
+      "pinned_commit": "2b6260dad93ac7ac7b007c7a77c92e705b1efaf8",
+      "pin_observed_at": "2026-12-19",
+      "pin_note": "Latest commit returned by GitHub commit search scoped to repository; default branch confirmed separately. Branch-tip equivalence should be rechecked before test run.",
+      "license_review": "Apache-2.0",
+      "license_file": "LICENSE",
+      "security_policy": "SECURITY.md (v1.8 dated 2026-12-09; scanner reports discouraged; security process reviewed)",
+      "contribution_policy": "CONTRIBUTING.md links contribution guide",
+      "source_audit": "PRELIMINARY_PATH_MAP",
+      "test_authorization": "NOT_GRANTED",
+      "execution_status": "NOT_TESTED",
+      "human_disposition": "PENDING"
     },
     {
       "id": "BT-GR-031",
@@ -419,7 +527,19 @@
       "focus": "Durable execution; cancellation; retries",
       "wave": 1,
       "default_branch": "main",
-      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19",
+      "pinned_commit": "498fe258b86612f1001b8aebc0567997ab634265",
+      "pin_observed_at": "2026-12-19",
+      "pin_note": "Latest commit returned by GitHub commit search scoped to repository; default branch confirmed separately. Branch-tip equivalence should be rechecked before test run.",
+      "license_review": "MIT",
+      "license_file": "LICENSE",
+      "security_policy": "NOT_FOUND_AT_ROOT",
+      "contribution_policy": "CONTRIBUTING.md",
+      "contribution_notes": "Temporal CLA required; Go/mise/CLI and Docker or host dependencies",
+      "source_audit": "PRELIMINARY_PATH_MAP",
+      "test_authorization": "NOT_GRANTED",
+      "execution_status": "NOT_TESTED",
+      "human_disposition": "PENDING"
     },
     {
       "id": "BT-GR-032",
@@ -479,7 +599,19 @@
       "focus": "Signature validity vs legitimacy",
       "wave": 1,
       "default_branch": "main",
-      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19",
+      "pinned_commit": "7916e3d32e2d64891ebdac3238a2faf4bf938e3d",
+      "pin_observed_at": "2026-12-19",
+      "pin_note": "Latest commit returned by GitHub commit search scoped to repository; default branch confirmed separately. Branch-tip equivalence should be rechecked before test run.",
+      "license_review": "Apache-2.0",
+      "license_file": "LICENSE",
+      "security_policy": "NOT_FOUND_AT_ROOT; contribution policy points to Sigstore community",
+      "contribution_policy": "CONTRIBUTING.md",
+      "contribution_notes": "AI policy required; issue ownership and contribution guide",
+      "source_audit": "PRELIMINARY_PATH_MAP",
+      "test_authorization": "NOT_GRANTED",
+      "execution_status": "NOT_TESTED",
+      "human_disposition": "PENDING"
     },
     {
       "id": "BT-GR-038",
@@ -589,7 +721,19 @@
       "focus": "Inference lifecycle; cancellation; isolation",
       "wave": 1,
       "default_branch": "main",
-      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19",
+      "pinned_commit": "0de17f47d85b047f4180db3d5ef06b12ae884fb5",
+      "pin_observed_at": "2026-12-19",
+      "pin_note": "Latest commit returned by GitHub commit search scoped to repository; default branch confirmed separately. Branch-tip equivalence should be rechecked before test run.",
+      "license_review": "Apache-2.0",
+      "license_file": "LICENSE",
+      "security_policy": "SECURITY.md (private advisory; AI reports policy/credit limitations)",
+      "contribution_policy": "NOT_FOUND_AT_ROOT",
+      "contribution_notes": "Read vulnerability management and security threat model before any report",
+      "source_audit": "PRELIMINARY_PATH_MAP",
+      "test_authorization": "NOT_GRANTED",
+      "execution_status": "NOT_TESTED",
+      "human_disposition": "PENDING"
     },
     {
       "id": "BT-GR-049",
@@ -629,7 +773,19 @@
       "focus": "Distributed tasks; identity; cancellation",
       "wave": 1,
       "default_branch": "master",
-      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19",
+      "pinned_commit": "52f2a334d4b3b0955226e67a0c80a1f96e894c70",
+      "pin_observed_at": "2026-12-19",
+      "pin_note": "Latest commit returned by GitHub commit search scoped to repository; default branch confirmed separately. Branch-tip equivalence should be rechecked before test run.",
+      "license_review": "Apache-2.0",
+      "license_file": "LICENSE",
+      "security_policy": "SECURITY.md; private report email security@anyscale.com",
+      "contribution_policy": "CONTRIBUTING.md",
+      "contribution_notes": "Component-specific contribution guide; PR review process",
+      "source_audit": "PRELIMINARY_PATH_MAP",
+      "test_authorization": "NOT_GRANTED",
+      "execution_status": "NOT_TESTED",
+      "human_disposition": "PENDING"
     },
     {
       "id": "BT-GR-053",
@@ -649,7 +805,19 @@
       "focus": "Distributed authority; lifecycle management",
       "wave": 1,
       "default_branch": "rolling",
-      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19",
+      "pinned_commit": "f248de1fd1c3c2d1807057793df975748bb24e7c",
+      "pin_observed_at": "2026-12-19",
+      "pin_note": "Latest commit returned by GitHub commit search scoped to repository; default branch confirmed separately. Branch-tip equivalence should be rechecked before test run.",
+      "license_review": "COLCON/repository collection; no root LICENSE found in standard paths, package licenses need individual review",
+      "license_file": "NOT_FOUND_AT_ROOT",
+      "security_policy": "NOT_FOUND_AT_ROOT",
+      "contribution_policy": "NOT_FOUND_AT_ROOT",
+      "contribution_notes": "Repo primarily manifest of ROS projects; policies must be checked per included package",
+      "source_audit": "PRELIMINARY_PATH_MAP",
+      "test_authorization": "NOT_GRANTED",
+      "execution_status": "NOT_TESTED",
+      "human_disposition": "PENDING"
     },
     {
       "id": "BT-GR-055",
@@ -669,7 +837,19 @@
       "focus": "Flight control; failsafe and stop path",
       "wave": 1,
       "default_branch": "main",
-      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
+      "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19",
+      "pinned_commit": "5e6c9a650aff1c8992cd6328a201c24dd2121334",
+      "pin_observed_at": "2026-12-19",
+      "pin_note": "Latest commit returned by GitHub commit search scoped to repository; default branch confirmed separately. Branch-tip equivalence should be rechecked before test run.",
+      "license_review": "BSD-3-Clause",
+      "license_file": "LICENSE",
+      "security_policy": "SECURITY.md + SECURITY_SCOPE.md; advisory rules and AI-assisted discovery path",
+      "contribution_policy": "CONTRIBUTING.md",
+      "contribution_notes": "GitHub flow; feature branch; style/CI checks; developer environment",
+      "source_audit": "PRELIMINARY_PATH_MAP",
+      "test_authorization": "NOT_GRANTED",
+      "execution_status": "NOT_TESTED",
+      "human_disposition": "PENDING"
     },
     {
       "id": "BT-GR-057",
@@ -711,5 +891,6 @@
       "default_branch": "main",
       "repo_verified": "EXACT_OWNER_NAME_MATCH_2026-12-19"
     }
-  ]
+  ],
+  "updated": "2026-12-19"
 }
