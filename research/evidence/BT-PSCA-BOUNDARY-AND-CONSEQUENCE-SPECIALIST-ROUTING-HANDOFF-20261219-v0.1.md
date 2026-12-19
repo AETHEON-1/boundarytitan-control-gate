@@ -194,3 +194,21 @@ Disclosure is limited to public handoff/repository materials and recipient-speci
 No recipient has accepted a review. No independent reviewer, custodian or stop/falsification decision owner is assigned. Issue #146 remains HOLD. No issue disposition, merge, release, deployment or recorder status is changed.
 
 **Disposition remains YELLOW | PREPARATION ONLY. CAN ⊬ MAY.**
+
+
+---
+
+## 9. Additive execution correction — 2026-12-19
+
+Subsequent explicit human approval authorized the four designated public organizational/community routes. The earlier statements in this handoff that no transmission had occurred describe the historical preparation state and are superseded prospectively by the delivery receipt. They are not deleted.
+
+Verified sends:
+- Trail of Bits: Gmail sent-message ID `1a28f573fd2fe498`, to `info@trailofbits.com`. No acknowledgment verified.
+- NCC Group DFIR: Gmail sent-message ID `1a28f59b8f131716`, to `cyberenquiries@nccgroup.com`. The UK NCSC official directory independently lists this as an NCC Group point of contact. No acknowledgment verified.
+- CNCF TAG Security and Compliance: Gmail sent-message ID `1a28f59ebbd62445`, to the public group address `cncf-tag-security-and-compliance@lists.cncf.io`. The official CNCF TAG page and public mailing-list directory confirm the route. The message is a public-list disclosure limited to public repository URLs, review questions and stated limitations. No acknowledgment verified.
+
+OpenSSF remains prepared but not transmitted. The public AI/ML Security WG route is established, but no postable mailing-list address or verified subscribed route has yet been established; the prior GitHub issue attempt returned HTTP 403 and created no issue.
+
+The review branch's latest bounded-verification runs failed at repository state verification. Typecheck, Jest and Python handoff tests passed; repository state verification failed; the pinned Foundry reproduction was skipped. The manifest requires reconciliation and another run. No CI-green claim is made.
+
+**No recipient acceptance, independent review, custody assignment or stop/falsification authority is established. Issue #146 remains HOLD. YELLOW | PREPARATION ONLY. CAN ⊬ MAY.**
