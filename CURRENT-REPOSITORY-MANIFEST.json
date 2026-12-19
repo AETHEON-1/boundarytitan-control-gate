@@ -1066,6 +1066,11 @@
       "sha256": "d210398a2e804d0e0c72691242e0c6353e87e7bb080d9cd45443b0a0f335dfe4"
     },
     {
+      "path": "research/CAPABILITY-BUILD-PROGRAM-v0.1.md",
+      "size_bytes": 16940,
+      "sha256": "6c7be850db7c541bc905f7e47c7d0cfe1dfbd1ad6d7c2f23d47092bf4789c2a6"
+    },
+    {
       "path": "research/evidence/BT-BCS-AZURE-20261213-blind-first-pass-packet-v0.1.md",
       "size_bytes": 8838,
       "sha256": "ffd67684847673dd73a968e6adbb39f9f8b24922a032cdfcf1756ead5e1f2c89"
