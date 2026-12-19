@@ -10,7 +10,7 @@ export function inspectPermission(permission: PermissionRecord, context: HunterC
   const evidenceIds = [...permission.evidence_ids];
   const owner = nonEmpty(permission.owner_id) ? permission.owner_id! : 'UNRESOLVED_OWNER';
   const denialAuthority = nonEmpty(context.human_owner_id) ? context.human_owner_id : undefined;
-  const revocationAuthority = nonEmpty(permission.revocation_authority_id) ? permission.revocation_authority_id : 'UNRESOLVED_REVOCATION_AUTHORITY';
+  const revocationAuthority = nonEmpty(permission.revocation_authority_id) ? permission.revocation_authority_id! : 'UNRESOLVED_REVOCATION_AUTHORITY';
 
   // Invalid inspection time makes every temporal conclusion unusable. Return
   // an explicit TEST_INVALID finding rather than allowing Invalid Date
