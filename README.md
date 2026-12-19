@@ -101,3 +101,8 @@ This staged addition does not alter the historical RC1 state, frozen doctrine or
 ## Start using the research edition
 
 The Open Workshop preparation was integrated at 41e2ea797026dee06ad28057b99e14f3f5ec1b5b. [Reproduce the tested Foundry distribution](research-edition/REPRODUCE.md) · [Check licensing scope](LICENSE-SCOPE.json) · [Browse all indexed research branches](research-edition/INDEX.md). The original RC1 wording above describes historical package state, not this later main integration. No official release or deployment is implied.
+
+
+## BT-MSI-001 — Minimum Sufficient Intelligence and Independent Consequence Observability
+
+[Top-level benchmark entry](BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY.md) · [Research protocol](research/BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY-BENCHMARK-v0.1.md) · [Specialist handoff](BT-MSI-001-SPECIALIST-HANDOFF-v0.1.md). Synthetic evaluator only; empirical comparison and physical validation remain unperformed. YELLOW.
