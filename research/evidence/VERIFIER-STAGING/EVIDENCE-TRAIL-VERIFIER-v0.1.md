@@ -35,7 +35,7 @@ Fourteen synthetic specification tests in an isolated Python harness matched exp
 - PARTIAL: inaccessible source; missing repository reference; persisted without readback; missing run identity; empty facts; unknown chronology.
 - FAIL: duplicate source identity; invalid state token; chronology inversion; readback claim contradicted by retrieval.
 
-These are specification-level tests, not production implementation tests.
+These are specification-level tests, not production implementation tests. The harness source and full output were not persisted in the repository; independent reproduction is NOT PERFORMED.
 
 ## Activation gate
 Implement separately; add executable schema/tests; independently reproduce; prove read-only behavior and stable packet retrieval; reconcile exact repository references; obtain explicit human approval. The automation platform has no confirmed inactive-draft creation control. This document is not an automation task.
