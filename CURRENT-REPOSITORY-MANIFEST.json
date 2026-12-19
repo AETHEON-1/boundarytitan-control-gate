@@ -1336,6 +1336,11 @@
       "sha256": "b7e4285fe0097f93f59d2ad828d3b608103b33119f5167268b854461d89307d5"
     },
     {
+      "path": "research/evidence/VERIFIER-STAGING/EVIDENCE-TRAIL-VERIFIER-v0.1.md",
+      "size_bytes": 2868,
+      "sha256": "55ed6b42981bbb48dc1d0c0e957c026230d81beb406353eae10d3db0f5714ea3"
+    },
+    {
       "path": "research/quora-lane/RESPONSE-RECONCILIATION-v0.1.md",
       "size_bytes": 4067,
       "sha256": "77abaf043739d9ae7e94b3d24e18596e3dbb354e4abd6eae000bf8837c66003f"
