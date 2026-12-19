@@ -171,3 +171,26 @@ These are separate decisions. Approval of one does not imply approval of another
 **Preserve what works. Investigate what doesn't. Don't confuse activity with progress.**
 
 **CAN ⊬ MAY. ⚒️**
+
+
+---
+
+## 8. Additive authorization update — 2026-12-19
+
+**Authorization status:** HUMAN APPROVAL GRANTED for the four designated organizational/community routes listed in Section 2.
+
+The earlier header and Section 6 record the state when this handoff was originally prepared: external delivery had not been authorized or performed. That historical statement is preserved. Subsequent explicit human approval is recorded prospectively in [BT-PSCA outreach authorization and delivery receipt](BT-PSCA-OUTREACH-AUTHORIZATION-AND-DELIVERY-RECEIPT-20261219-v0.1.md).
+
+Recipient-specific packets have been prepared:
+- [Trail of Bits submission packet](outreach/BT-PSCA-SUBMISSION-PACKET-TRAIL-OF-BITS-20261219-v0.1.md)
+- [NCC Group DFIR submission packet](outreach/BT-PSCA-SUBMISSION-PACKET-NCC-GROUP-DFIR-20261219-v0.1.md)
+- [CNCF TAG Security and Compliance submission packet](outreach/BT-PSCA-SUBMISSION-PACKET-CNCF-TAG-SECURITY-20261219-v0.1.md)
+- [OpenSSF AI/ML Security and Supply Chain submission packet](outreach/BT-PSCA-SUBMISSION-PACKET-OPENSSF-AIML-SUPPLY-CHAIN-20261219-v0.1.md)
+
+**Transmission status at this update:** NOT VERIFIED. Packet creation and human authorization do not establish that any recipient was contacted or received the materials. The prior observed access barriers remain unresolved until a successful transmission receipt is captured.
+
+Disclosure is limited to public handoff/repository materials and recipient-specific summaries derived from them. No private contact details, secrets, non-public evidence, paid engagement, contractual commitment or third-party testing is included. Any broader disclosure or engagement requires separate approval.
+
+No recipient has accepted a review. No independent reviewer, custodian or stop/falsification decision owner is assigned. Issue #146 remains HOLD. No issue disposition, merge, release, deployment or recorder status is changed.
+
+**Disposition remains YELLOW | PREPARATION ONLY. CAN ⊬ MAY.**
