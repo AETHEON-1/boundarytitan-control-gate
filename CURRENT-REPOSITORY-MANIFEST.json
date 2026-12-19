@@ -1007,8 +1007,8 @@
     },
     {
       "path": "msi_observability_benchmark.py",
-      "size_bytes": 4918,
-      "sha256": "5728ab13b0ed7029ee322dafac39399c6e45383c56e50c2aab601a91897f9ca5"
+      "size_bytes": 5390,
+      "sha256": "a06a77221054be691ca93bacaccaa66d460d0600cb5cd5cefed5599188e19add"
     },
     {
       "path": "operational-guidance.schema.json",
@@ -1882,8 +1882,8 @@
     },
     {
       "path": "test_msi_observability.py",
-      "size_bytes": 5466,
-      "sha256": "8c6646c4aff055062dea3703d8158601181909a322220e64be63fecbbe2aa2c4"
+      "size_bytes": 6869,
+      "sha256": "d8b50a2dbeffebd59fe0bc247d5574fd26a5f2e6962fbc227fc3a9c7ccbe56fe"
     },
     {
       "path": "tests/test_interaction_sensor.py",
