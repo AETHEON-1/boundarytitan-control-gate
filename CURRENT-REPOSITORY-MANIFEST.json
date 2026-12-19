@@ -1563,12 +1563,12 @@
     {
       "path": "src/tests/zombie-permission-hunter-batch.test.ts",
       "size_bytes": 2382,
-      "sha256": "e335b369e8f30694b4a50acf6bbdc6ff8608a16f016b7855c069b1f4fca3efa4"
+      "sha256": "fba593f823acafcf6dcc9a2a62a3e8c77edf22923cb8ad569e31ab2cea6fe6db"
     },
     {
       "path": "src/tests/zombie-permission-hunter.test.ts",
       "size_bytes": 5471,
-      "sha256": "964df11cb7f5e641a785e7e161233262455a7cf3455080a24d57ee3d349e9b06"
+      "sha256": "b0e05775029eff1a8bdf3916fe4d669e44de551aae606f0792fcf6c3b9a6bfd1"
     },
     {
       "path": "src/types/action-authority-evidence-packet.ts",
