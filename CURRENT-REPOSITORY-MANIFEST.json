@@ -958,7 +958,7 @@
     {
       "path": "research/BT-PSCA-OUTSIDE-ONE-AND-ATTACK-PATH-MAPPING-v0.1.md",
       "size_bytes": 9741,
-      "sha256": "c477fc1aea0931c26363250d9bc3cebf3fb3b6b5938673c88dded4f3054ee9c6"
+      "sha256": "99f24b78a099d54eb0867d6f8edf05172b10385e6f295528ec3c4f24f451fee7"
     },
     {
       "path": "research/candidates/2026-10-16-external-evidence/BT-OWKS-20261016-C3-C5-REVOCATION-GAP.json",
@@ -1168,7 +1168,7 @@
     {
       "path": "research/evidence/BT-PUC-06-REVIEWER-CONTESTABILITY-SPECIALIST-HANDOFF-20261219-v0.1.md",
       "size_bytes": 28161,
-      "sha256": "e8383349bb84b34db9cdbcef42997e673868e1fc89486c787d2be343dc78ab4f"
+      "sha256": "6a9706c402d994b6cf98d5537defbd086954a1b8fb3694494a7b74879b9be618"
     },
     {
       "path": "research/evidence/BT-SCI-2026-001-mitochondrial-71THz.md",
@@ -1393,7 +1393,7 @@
     {
       "path": "src/maintenance/permission-surface-coverage-auditor.ts",
       "size_bytes": 11042,
-      "sha256": "2f620396b61eeed9d7d165dbe8f2366447b6447599bf972c530b7bf8ffadebf5"
+      "sha256": "40650bd462f3455fb52f07afa9b0b7389a353f2ef8ce9e809724172d470f0b51"
     },
     {
       "path": "src/maintenance/zombie-permission-hunter-batch.ts",
@@ -1523,7 +1523,7 @@
     {
       "path": "src/tests/permission-surface-coverage-auditor.test.ts",
       "size_bytes": 9872,
-      "sha256": "0b4a479ba6ccf79a7af52883ea88c1b8843b6012255fd8265df548d55aa2c8dd"
+      "sha256": "693a9c9d3c9369b21b3d0d15d589c325de5a2e64b0fc0b2e20e07632988aa944"
     },
     {
       "path": "src/tests/review-surface.test.ts",
