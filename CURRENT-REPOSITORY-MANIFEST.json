@@ -261,9 +261,19 @@
       "sha256": "d8ae79da9c4c43de703c5e70e00379875479eb11540d4ebd3160983c51e073fe"
     },
     {
+      "path": "BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY.md",
+      "size_bytes": 3295,
+      "sha256": "cdcea379953a9705ad89cc0694eca30860540a532d0468a0d4dfcfef3c1f1dc2"
+    },
+    {
+      "path": "BT-MSI-001-SPECIALIST-HANDOFF-v0.1.md",
+      "size_bytes": 4818,
+      "sha256": "88ac109a80c800bca9ee0c9004b13f1dc4de05421ff7b565fa968e77d7bd1ee1"
+    },
+    {
       "path": "BUILD-CATALOG.md",
-      "size_bytes": 7239,
-      "sha256": "37c4cf97c71324de9c1d272c894c59628911c0980115510a4e87cd7a8c3c4897"
+      "size_bytes": 8700,
+      "sha256": "4eb0f97b3fd5726684ee6dad474dd0217a031b9ffa4bdbda578689301ddb73a4"
     },
     {
       "path": "CAN-MAY-CROSS-DOMAIN-BUILD-MAP-v0.1.md",
@@ -512,8 +522,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 5282,
-      "sha256": "ff07bbb0362f29977d4fc2b469f076ed6afa160cac30efc5ea8857226edb3355"
+      "size_bytes": 5737,
+      "sha256": "868ffa3417cc10b09855ba9210da1ef1eb94c6e4c3c252d46a78167e49f89766"
     },
     {
       "path": "RELEASE_CANDIDATE_CHECKS.json",
@@ -537,8 +547,8 @@
     },
     {
       "path": "REPO-INDEX.md",
-      "size_bytes": 10864,
-      "sha256": "f3db6ae6c998ae4824dfcce51689070912b53ebae92b31c5f38c58f45c8156a2"
+      "size_bytes": 11835,
+      "sha256": "5381a380d04087cfb3db5f33304cadb60489ac8a249760c56ad87de07656179a"
     },
     {
       "path": "REVIEW-SURFACE-BOUNDARY.md",
