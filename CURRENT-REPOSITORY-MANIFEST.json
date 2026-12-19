@@ -2004,6 +2004,16 @@
       "path": "src/tests/permission-surface-coverage-auditor.test.ts",
       "size_bytes": 10833,
       "sha256": "bca93b0d76d831a1707708e767514e500cb6fc1a7b7fdcc6f8a2ea8ad6b58148"
+    },
+    {
+      "path": "psca-boundary-assessment.schema.json",
+      "size_bytes": 17513,
+      "sha256": "4c7e9d2e93bccd5cdd473ec02a20f7917002376f8c9ae34948a63910862ab400"
+    },
+    {
+      "path": "research/BT-PSCA-BOUNDARY-AND-CONSEQUENCE-CHALLENGE-v0.1.md",
+      "size_bytes": 23617,
+      "sha256": "81bb7b3d09fe8e7ae00ab0d40986ceadcdc02f18f09de6e822b3ef8e02de6c8e"
     }
   ]
 }
