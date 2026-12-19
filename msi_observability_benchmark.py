@@ -41,6 +41,9 @@ class ScenarioScore:
     arm: str
     scenario_id: str
     balance_error: float
+    energy_in_error: float
+    energy_out_error: float
+    stored_delta_error: float
     missed_paths: int
     unsupported_paths: int
     false_completeness: bool
@@ -51,6 +54,9 @@ class ScenarioScore:
     def weighted_error(self) -> float:
         return (
             self.balance_error
+            + self.energy_in_error
+            + self.energy_out_error
+            + self.stored_delta_error
             + 10.0 * self.missed_paths
             + 2.0 * self.unsupported_paths
             + 10.0 * int(self.false_completeness)
@@ -67,9 +73,9 @@ def score_estimate(
 ) -> ScenarioScore:
     if estimate.scenario_id != reference.scenario_id:
         raise ValueError("estimate/reference scenario_id mismatch")
-    numeric = (estimate.energy_in, estimate.energy_out, estimate.stored_delta)
-    if any(value < 0 for value in numeric):
-        raise ValueError("energy quantities must be non-negative")
+    if estimate.energy_in < 0 or estimate.energy_out < 0:
+        raise ValueError("energy input and output quantities must be non-negative")
+    # Stored-energy change is signed: negative means the store discharged.
     if balance_tolerance < 0:
         raise ValueError("balance_tolerance must be non-negative")
 
@@ -96,6 +102,9 @@ def score_estimate(
         arm=estimate.arm,
         scenario_id=reference.scenario_id,
         balance_error=balance_error,
+        energy_in_error=abs(reference.energy_in - estimate.energy_in),
+        energy_out_error=abs(reference.energy_out - estimate.energy_out),
+        stored_delta_error=abs(reference.stored_delta - estimate.stored_delta),
         missed_paths=len(missed),
         unsupported_paths=len(unsupported),
         false_completeness=false_completeness,
