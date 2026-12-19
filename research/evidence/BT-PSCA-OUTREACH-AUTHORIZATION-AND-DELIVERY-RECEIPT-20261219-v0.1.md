@@ -81,3 +81,30 @@ A community comment is not automatically an independent assessment. A favorable 
 - No machine self-certification or machine-granted jurisdiction.
 
 **YELLOW | PREPARATION ONLY. CAN ⊬ MAY.**
+
+
+## 7. Execution update — 2026-12-19
+
+Four recipient-specific packets were created on the review branch. The handoff was updated additively to preserve its historical state and point to the new authorization receipt and packets.
+
+**Verified public route references:**
+- Trail of Bits: https://trailofbits.com/contact/ (page advertises SendSafely and PGP secure communication; no transmission performed).
+- NCC Group: https://www.nccgroup.com/contact-us/ (general contact/sales routing and incident hotline are distinct; this is not an incident; no form submission performed).
+- CNCF TAG Security and Compliance: https://contribute.cncf.io/community/tags/security-and-compliance/ (public Slack channel, mailing list and open meetings).
+- OpenSSF AI/ML Security WG: https://github.com/ossf/ai-ml-security (public WG repository, meetings, Slack and mailing list).
+
+**Submission attempts:** GitHub issue creation against `ossf/ai-ml-security` and `cncf/tag-security` was attempted and rejected both times with HTTP 403, `Resource not accessible by integration`. No issue was created. No public post was made. Trail of Bits and NCC Group contact forms were not submitted. The Firecrawl connected-app search was unavailable because its daily/team credit allowance was exhausted; no retry was made.
+
+**Current ledger:**
+| Recipient | Packet | Route verified | Transmission | Acknowledgment |
+|---|---|---|---|---|
+| Trail of Bits | PREPARED | YES | NOT SENT | NONE |
+| NCC Group DFIR | PREPARED | YES | NOT SENT | NONE |
+| CNCF TAG Security and Compliance | PREPARED | YES | BLOCKED (GitHub API 403; no issue created) | NONE |
+| OpenSSF AI/ML Security and Supply Chain | PREPARED | YES | BLOCKED (GitHub API 403; no issue created) | NONE |
+
+A route being public does not establish permission to post through an integration. Do not report any of these as delivered. Manual user-controlled submission through the official public channels remains available.
+
+**CI:** the bounded-verification workflow for the latest handoff update commit `be8874b287511542938d8b76985137a83ea1db8d` was observed as `in_progress` at inspection time. No final result is claimed.
+
+**Unchanged:** Issue #146 HOLD; no issue disposition changes; no recorder construction; no merge, release or deployment. YELLOW | PREPARATION ONLY. CAN ⊬ MAY.
