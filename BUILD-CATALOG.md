@@ -150,3 +150,16 @@ This catalog transfers preparation scope and open questions.
 It does not transfer authority, credentials, deployment approval, residual-risk acceptance, or final stop control.
 
 The catalog is not a claim that every listed tool is implemented, validated, complete, or safe.
+
+
+## BT-MSI-001 — Independent consequence observability
+
+**State:** IMPLEMENTED / SYNTHETIC TESTS PASS / SPECIALIST REVIEW REQUIRED / FIELD CONNECTION NOT APPROVED.
+
+The BT-MSI-001 evaluator compares a minimum-sufficient-intelligence arm with a broader-capability arm against an independent reference ledger. Either arm may win; ties and invalid/underpowered evidence remain indeterminate. The test harness is not a physical measurement system and grants no operational authority.
+
+Artifacts: `BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY.md`, `research/BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY-BENCHMARK-v0.1.md`, `msi_observability_benchmark.py`, `test_msi_observability.py`, and `BT-MSI-001-SPECIALIST-HANDOFF-v0.1.md`.
+
+CI evidence: [run 50448476127](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50448476127). The run passed typecheck, 36 Jest suites / 112 tests, 16 Python tests, whole-repository state verification (393 files), and 35/35 pinned synthetic Foundry fixtures with authority NONE. This is software verification evidence only, not empirical model comparison or physical validation.
+
+Required independent disciplines: metrology, thermodynamics/energy systems, control systems/functional safety, statistics/experimental design, formal methods/software verification, and safety engineering/human factors. Handoff is prepared but not assigned or sent. No specialist review is claimed complete.

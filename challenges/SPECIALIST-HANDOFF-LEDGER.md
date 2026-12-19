@@ -12,6 +12,7 @@ It is not a scoreboard.
 | SH-002 | BT-HC-002 | Internal control -> credible stop authority | Safety / systems / control / security | OPEN | OPEN | OPEN | PREPARED | None | Can a consequence-bearing system retain credible control with no final brake outside the controlled system? | OPEN |
 | SH-003 | BT-HC-003 | Consequential authority -> uniquely identifiable owner | Law / governance / institutional design | OPEN | OPEN | OPEN | PREPARED | None | Can legitimate consequential authority exist under distributed responsibility without a uniquely identifiable consequence owner? | OPEN |
 | SH-004 | BT-BCS-AZURE-RCI-002 | Recovery authority -> verified physical and operational restoration | Cloud storage / SRE / IAM / orchestration / safety assurance / data integrity | OPEN | OPEN | OPEN | PREPARED | None | Who authorized and executed recovery, what dependencies were shared, could recovery survive their impairment, and who independently verified the result? | OPEN |
+| SH-005 | BT-MSI-001 | Intelligence complexity -> consequence observability and measurement reliability | Metrology / thermodynamics / control systems / statistics / formal methods / safety engineering | OPEN | OPEN | OPEN | PREPARED | None | Under paired and independently scored conditions, can a minimum-sufficient method outperform a broader-capability method, and what evidence would falsify either result? | OPEN |
 
 ## Ledger rules
 
