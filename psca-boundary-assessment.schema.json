@@ -360,6 +360,7 @@
       "type": "object",
       "required": [
         "origin_classification",
+        "current_classification",
         "origin_ref",
         "transformation_chain",
         "marker_status",
@@ -460,6 +461,14 @@
             }
           },
           "additionalProperties": false
+        },
+        "current_classification": {
+          "enum": [
+            "SYNTHETIC",
+            "REAL",
+            "UNKNOWN",
+            "MIXED"
+          ]
         }
       },
       "allOf": [
@@ -468,16 +477,23 @@
             "properties": {
               "origin_classification": {
                 "const": "SYNTHETIC"
+              },
+              "marker_status": {
+                "const": "PRESERVED"
               }
             },
             "required": [
-              "origin_classification"
+              "origin_classification",
+              "marker_status"
             ]
           },
           "then": {
             "properties": {
-              "marker_status": {
-                "const": "PRESERVED"
+              "current_classification": {
+                "enum": [
+                  "SYNTHETIC",
+                  "MIXED"
+                ]
               }
             }
           }
@@ -498,7 +514,7 @@
           },
           "then": {
             "properties": {
-              "origin_classification": {
+              "current_classification": {
                 "enum": [
                   "UNKNOWN",
                   "MIXED"
@@ -528,6 +544,61 @@
             "properties": {
               "declassification_record": {
                 "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "transformation_chain": {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "input_classification": {
+                      "const": "SYNTHETIC"
+                    }
+                  },
+                  "required": [
+                    "input_classification"
+                  ]
+                }
+              }
+            },
+            "required": [
+              "transformation_chain"
+            ]
+          },
+          "then": {
+            "properties": {
+              "transformation_chain": {
+                "items": {
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "input_classification": {
+                            "const": "SYNTHETIC"
+                          }
+                        },
+                        "required": [
+                          "input_classification"
+                        ]
+                      },
+                      "then": {
+                        "properties": {
+                          "output_classification": {
+                            "enum": [
+                              "SYNTHETIC",
+                              "UNKNOWN",
+                              "MIXED"
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
               }
             }
           }
