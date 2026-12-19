@@ -1377,8 +1377,8 @@
     },
     {
       "path": "src/maintenance/zombie-permission-hunter.ts",
-      "size_bytes": 10011,
-      "sha256": "1ba75c36a0c967fc6792d5ab638546c4c7bd97a0010905c04d9f3282bc3f9826"
+      "size_bytes": 10012,
+      "sha256": "b7b4d77b5659ef46bd2ffea8108b7eb01c5e3b3c1e547e8af14c5e41fe976df8"
     },
     {
       "path": "src/review/review-surface.ts",
