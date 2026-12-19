@@ -264,16 +264,16 @@ export function mapSuppliedAttackPaths(input: AttackPathAuditInput): AttackPathA
       const nextVisited = new Set(visited);
       nextVisited.add(edge.to_node_id);
       walk(edge.to_node_id, [...nodePath, edge.to_node_id], [...edgePath, edge.edge_id], nextVisited);
-      if (findings.length >= maxPaths) {
-        searchTruncated = true;
-        return;
-      }
     }
   };
 
-  for (const entry of entries) {
+  for (let index = 0; index < entries.length; index += 1) {
+    const entry = entries[index];
     walk(entry.node_id, [entry.node_id], [], new Set([entry.node_id]));
-    if (findings.length >= maxPaths) break;
+    if (findings.length >= maxPaths) {
+      if (index < entries.length - 1) searchTruncated = true;
+      break;
+    }
   }
 
   return {
