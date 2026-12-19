@@ -1337,8 +1337,8 @@
     },
     {
       "path": "research/evidence/VERIFIER-STAGING/EVIDENCE-TRAIL-VERIFIER-v0.1.md",
-      "size_bytes": 2752,
-      "sha256": "9a0a3712d1da4a90c889dbcb85dd8d109106247c8b6ed34260b64f412601575e"
+      "size_bytes": 2868,
+      "sha256": "55ed6b42981bbb48dc1d0c0e957c026230d81beb406353eae10d3db0f5714ea3"
     },
     {
       "path": "research/quora-lane/RESPONSE-RECONCILIATION-v0.1.md",
