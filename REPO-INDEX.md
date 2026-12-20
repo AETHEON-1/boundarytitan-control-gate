@@ -217,3 +217,6 @@ Final recorded CI: [50448476127](https://github.com/AETHEON-1/boundarytitan-cont
 | `research/question-architecture/README.md` | Additive question-origin method, provisional academic discipline registry, cross-cutting research lanes, typed intersections, causal/temporal decomposition, uncertainty measurement cautions, prior-art method, and continuity/reconciliation gaps. YELLOW / NOT TESTED. |
 
 This research taxonomy supplements, and does not replace, the CAN-MAY domain registry, cross-domain build map, Cross-Disciplinary Challenge Protocol, or Encyclopedia of Chaos mechanism-indexed architecture. The 72-notebook inventory and OP-17/OP-18 exact artifacts were not located in the bounded tree inspection and remain unreconciled. No notebook migration, schema implementation, or independent validation is claimed.
+
+
+[Question Architecture Continuity Crosswalk — 2026-12-20](research/question-architecture/CONTINUITY-CROSSWALK-2026-12-20.md) records the recovered PR #292 index location, the Q47–Q66 research-lane crosswalk, 72-notebook and OP-17/OP-18 recovery limits, and the source-check disposition for proposed discipline intersections. The 72-record inventory remains unrecovered; no new question IDs or replacement OP artifacts were created.
