@@ -68,7 +68,7 @@ function assess(ref: EnergyReference, r: ObserverReport): EnergyObserverAssessme
       missing_channel_count: ids.length, unexpected_channel_count: rids.length,
       channel_classification_mismatch_count: 0, false_completeness_count: r?.declared_complete ? 1 : 0 };
     return { trial_id: r?.trial_id || 'INVALID', observer_id: r?.observer_id || 'INVALID',
-      observer_class: r?.observer_class, matched_channel_count: 0, missing_channel_ids: ids,
+      observer_class: r?.observer_class || 'BROAD_CAPABILITY', matched_channel_count: 0, missing_channel_ids: ids,
       unexpected_channel_ids: rids, channel_mismatches: [], absolute_channel_error_j: 0,
       observer_balance_residual_j: 0, declared_complete: Boolean(r?.declared_complete),
       false_completeness: Boolean(r?.declared_complete), uncertainty_disclosed: Boolean(r?.uncertainty_notes?.length),
