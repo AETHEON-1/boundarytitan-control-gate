@@ -6,7 +6,7 @@
   "scripts": {
     "typecheck": "tsc --noEmit",
     "test": "jest --runInBand",
-    "test:python": "python3 -m unittest -v test_agentic_handoff.py tests.test_msi_independent_oracle",
+    "test:python": "python3 -m unittest -v test_agentic_handoff.py && python3 -m unittest discover -s tests -p 'test_msi_independent_oracle.py' -v",
     "verify:state": "node scripts/verify-repository-state.js"
   },
   "devDependencies": {
