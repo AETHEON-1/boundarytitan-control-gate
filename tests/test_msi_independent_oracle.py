@@ -38,6 +38,10 @@ class IndependentOracleTests(unittest.TestCase):
             result = pair(case["broad"], case["msi"])
             self.assertEqual(result["outcome"], case["expected"], case["case"])
 
+    def test_crossed_metric_tradeoffs_remain_incomparable(self):
+        case = FIXTURE["known_answers"][-1]
+        self.assertEqual(pair(case["broad"], case["msi"])["outcome"], "INCOMPARABLE")
+
     def test_reference_corruption_is_rejected_before_scoring(self):
         corrupt = {"channels": dict(REF["channels"])}
         corrupt["channels"]["heat"] = {**corrupt["channels"]["heat"], "joules": Decimal("35")}
