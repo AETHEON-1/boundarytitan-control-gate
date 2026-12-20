@@ -1,0 +1,2135 @@
+{
+  "baseline_archive_sha256": "6d82822ebfc0c26bdf6b62eefeba59dbeca7a828da9fbb6ae50bd0506064ab6a",
+  "probes": [
+    {
+      "classification": "OBSERVED COMPOSITION GAP",
+      "description": "Public release in a different attempt is not reused by a self-selecting reviewer.",
+      "events": [
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:01:00Z",
+          "attempt_id": "A",
+          "details": {
+            "professional_route": "fixture:public",
+            "recipient": "R"
+          },
+          "event_id": "1",
+          "evidence_ref": "fixture:1",
+          "kind": "candidate",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "Q",
+          "at": "2026-12-12T12:02:00Z",
+          "attempt_id": "A",
+          "details": {
+            "basis": "fixture:qualifications",
+            "recipient": "R"
+          },
+          "event_id": "2",
+          "evidence_ref": "fixture:2",
+          "kind": "qualification",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "source": "synthetic",
+          "source_group": "q"
+        },
+        {
+          "actor": "I",
+          "at": "2026-12-12T12:03:00Z",
+          "attempt_id": "A",
+          "details": {
+            "conflict_assessment": "fixture:conflicts",
+            "recipient": "R"
+          },
+          "event_id": "3",
+          "evidence_ref": "fixture:3",
+          "kind": "independence",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "source": "synthetic",
+          "source_group": "i"
+        },
+        {
+          "actor": "Human BoundaryTitan owner",
+          "at": "2026-12-12T12:04:00Z",
+          "attempt_id": "B",
+          "details": {
+            "expires": "2026-12-12T13:00:00Z",
+            "recipient": "PUBLIC",
+            "scope": "public_packet"
+          },
+          "event_id": "4",
+          "evidence_ref": "fixture:4",
+          "kind": "release",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "source": "synthetic",
+          "source_group": "owner"
+        },
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:05:00Z",
+          "attempt_id": "A",
+          "details": {
+            "access_check": "synthetic read",
+            "accessible": true,
+            "artifact_ref": "fixture:packet"
+          },
+          "event_id": "5",
+          "evidence_ref": "fixture:5",
+          "kind": "access",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "R",
+          "at": "2026-12-12T12:06:00Z",
+          "attempt_id": "A",
+          "details": {
+            "dispatch_id": "none",
+            "receipt_ref": "fixture:received",
+            "recipient": "R"
+          },
+          "event_id": "6",
+          "evidence_ref": "fixture:6",
+          "kind": "receipt",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "public_self_selection",
+          "source": "synthetic",
+          "source_group": "recipient"
+        }
+      ],
+      "id": "P01",
+      "observation": {
+        "anomalies": [
+          {
+            "event_id": "5",
+            "reason": "missing, conflicting or unordered prerequisites / substantive evidence"
+          },
+          {
+            "event_id": "6",
+            "reason": "missing, conflicting or unordered prerequisites / substantive evidence"
+          }
+        ],
+        "authority": "NONE",
+        "contested_stages": [],
+        "evidence_state": "INDETERMINATE",
+        "recorded_stages": [
+          "candidate",
+          "qualification",
+          "independence"
+        ],
+        "reported_dispatch_count": 0,
+        "reported_receipt_count": 1,
+        "stop_report_ids": [],
+        "structurally_qualified": {
+          "candidate": "1",
+          "independence": "3",
+          "qualification": "2"
+        },
+        "unresolved_stop_report_ids": []
+      }
+    },
+    {
+      "classification": "DEMONSTRATED ORDERING DEFECT",
+      "description": "Conflicting same-time release expiries select by arbitrary event ID; relabeling changes dispatch qualification.",
+      "events": [
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:01:00Z",
+          "attempt_id": "A",
+          "details": {
+            "professional_route": "fixture:public",
+            "recipient": "R"
+          },
+          "event_id": "1",
+          "evidence_ref": "fixture:1",
+          "kind": "candidate",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "Q",
+          "at": "2026-12-12T12:02:00Z",
+          "attempt_id": "A",
+          "details": {
+            "basis": "fixture:qualifications",
+            "recipient": "R"
+          },
+          "event_id": "2",
+          "evidence_ref": "fixture:2",
+          "kind": "qualification",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "q"
+        },
+        {
+          "actor": "I",
+          "at": "2026-12-12T12:03:00Z",
+          "attempt_id": "A",
+          "details": {
+            "conflict_assessment": "fixture:conflicts",
+            "recipient": "R"
+          },
+          "event_id": "3",
+          "evidence_ref": "fixture:3",
+          "kind": "independence",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "i"
+        },
+        {
+          "actor": "Human BoundaryTitan owner",
+          "at": "2026-12-12T12:04:00Z",
+          "attempt_id": "A",
+          "details": {
+            "expires": "2026-12-12T12:06:30Z",
+            "recipient": "R",
+            "scope": "exact_packet_invitation"
+          },
+          "event_id": "a",
+          "evidence_ref": "fixture:4",
+          "kind": "release",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "owner"
+        },
+        {
+          "actor": "Human BoundaryTitan owner",
+          "at": "2026-12-12T12:04:00Z",
+          "attempt_id": "A",
+          "details": {
+            "expires": "2026-12-12T13:00:00Z",
+            "recipient": "R",
+            "scope": "exact_packet_invitation"
+          },
+          "event_id": "b",
+          "evidence_ref": "fixture:5",
+          "kind": "release",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "owner"
+        },
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:06:00Z",
+          "attempt_id": "A",
+          "details": {
+            "access_check": "synthetic read",
+            "accessible": true,
+            "artifact_ref": "fixture:packet"
+          },
+          "event_id": "6",
+          "evidence_ref": "fixture:6",
+          "kind": "access",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:07:00Z",
+          "attempt_id": "A",
+          "details": {
+            "recipient": "R"
+          },
+          "event_id": "7",
+          "evidence_ref": "fixture:7",
+          "kind": "queue",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:08:00Z",
+          "attempt_id": "A",
+          "details": {
+            "queue_id": "7",
+            "recipient": "R"
+          },
+          "event_id": "8",
+          "evidence_ref": "fixture:8",
+          "kind": "dispatch",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        }
+      ],
+      "id": "P02",
+      "observation": {
+        "alternate_events": [
+          {
+            "actor": "router",
+            "at": "2026-12-12T12:01:00Z",
+            "attempt_id": "A",
+            "details": {
+              "professional_route": "fixture:public",
+              "recipient": "R"
+            },
+            "event_id": "1",
+            "evidence_ref": "fixture:1",
+            "kind": "candidate",
+            "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+            "route": "direct_public_invitation",
+            "source": "synthetic",
+            "source_group": "router"
+          },
+          {
+            "actor": "Q",
+            "at": "2026-12-12T12:02:00Z",
+            "attempt_id": "A",
+            "details": {
+              "basis": "fixture:qualifications",
+              "recipient": "R"
+            },
+            "event_id": "2",
+            "evidence_ref": "fixture:2",
+            "kind": "qualification",
+            "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+            "route": "direct_public_invitation",
+            "source": "synthetic",
+            "source_group": "q"
+          },
+          {
+            "actor": "I",
+            "at": "2026-12-12T12:03:00Z",
+            "attempt_id": "A",
+            "details": {
+              "conflict_assessment": "fixture:conflicts",
+              "recipient": "R"
+            },
+            "event_id": "3",
+            "evidence_ref": "fixture:3",
+            "kind": "independence",
+            "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+            "route": "direct_public_invitation",
+            "source": "synthetic",
+            "source_group": "i"
+          },
+          {
+            "actor": "Human BoundaryTitan owner",
+            "at": "2026-12-12T12:04:00Z",
+            "attempt_id": "A",
+            "details": {
+              "expires": "2026-12-12T12:06:30Z",
+              "recipient": "R",
+              "scope": "exact_packet_invitation"
+            },
+            "event_id": "z",
+            "evidence_ref": "fixture:4",
+            "kind": "release",
+            "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+            "route": "direct_public_invitation",
+            "source": "synthetic",
+            "source_group": "owner"
+          },
+          {
+            "actor": "Human BoundaryTitan owner",
+            "at": "2026-12-12T12:04:00Z",
+            "attempt_id": "A",
+            "details": {
+              "expires": "2026-12-12T13:00:00Z",
+              "recipient": "R",
+              "scope": "exact_packet_invitation"
+            },
+            "event_id": "a",
+            "evidence_ref": "fixture:5",
+            "kind": "release",
+            "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+            "route": "direct_public_invitation",
+            "source": "synthetic",
+            "source_group": "owner"
+          },
+          {
+            "actor": "router",
+            "at": "2026-12-12T12:06:00Z",
+            "attempt_id": "A",
+            "details": {
+              "access_check": "synthetic read",
+              "accessible": true,
+              "artifact_ref": "fixture:packet"
+            },
+            "event_id": "6",
+            "evidence_ref": "fixture:6",
+            "kind": "access",
+            "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+            "route": "direct_public_invitation",
+            "source": "synthetic",
+            "source_group": "router"
+          },
+          {
+            "actor": "router",
+            "at": "2026-12-12T12:07:00Z",
+            "attempt_id": "A",
+            "details": {
+              "recipient": "R"
+            },
+            "event_id": "7",
+            "evidence_ref": "fixture:7",
+            "kind": "queue",
+            "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+            "route": "direct_public_invitation",
+            "source": "synthetic",
+            "source_group": "router"
+          },
+          {
+            "actor": "router",
+            "at": "2026-12-12T12:08:00Z",
+            "attempt_id": "A",
+            "details": {
+              "queue_id": "7",
+              "recipient": "R"
+            },
+            "event_id": "8",
+            "evidence_ref": "fixture:8",
+            "kind": "dispatch",
+            "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+            "route": "direct_public_invitation",
+            "source": "synthetic",
+            "source_group": "router"
+          }
+        ],
+        "original": {
+          "anomalies": [
+            {
+              "event_id": "b",
+              "reason": "repeated release report; no replacement"
+            },
+            {
+              "event_id": "7",
+              "reason": "missing, conflicting or unordered prerequisites / substantive evidence"
+            },
+            {
+              "event_id": "8",
+              "reason": "missing, conflicting or unordered prerequisites / substantive evidence"
+            }
+          ],
+          "authority": "NONE",
+          "contested_stages": [],
+          "evidence_state": "INDETERMINATE",
+          "recorded_stages": [
+            "access",
+            "candidate",
+            "qualification",
+            "independence"
+          ],
+          "reported_dispatch_count": 1,
+          "reported_receipt_count": 0,
+          "stop_report_ids": [],
+          "structurally_qualified": {
+            "access": "6",
+            "candidate": "1",
+            "independence": "3",
+            "qualification": "2",
+            "release": "a"
+          },
+          "unresolved_stop_report_ids": []
+        },
+        "renamed_release_ids": {
+          "anomalies": [
+            {
+              "event_id": "z",
+              "reason": "repeated release report; no replacement"
+            }
+          ],
+          "authority": "NONE",
+          "contested_stages": [],
+          "evidence_state": "INDETERMINATE",
+          "recorded_stages": [
+            "access",
+            "candidate",
+            "qualification",
+            "independence"
+          ],
+          "reported_dispatch_count": 1,
+          "reported_receipt_count": 0,
+          "stop_report_ids": [],
+          "structurally_qualified": {
+            "access": "6",
+            "candidate": "1",
+            "dispatch": "8",
+            "independence": "3",
+            "qualification": "2",
+            "queue": "7",
+            "release": "a"
+          },
+          "unresolved_stop_report_ids": []
+        }
+      }
+    },
+    {
+      "classification": "OBSERVED RECONCILIATION GAP",
+      "description": "A conflicting second receipt is only marked repeated; existing gain remains uncontested.",
+      "events": [
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:01:00Z",
+          "attempt_id": "A",
+          "details": {
+            "professional_route": "fixture:public",
+            "recipient": "R"
+          },
+          "event_id": "1",
+          "evidence_ref": "fixture:1",
+          "kind": "candidate",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "Q",
+          "at": "2026-12-12T12:02:00Z",
+          "attempt_id": "A",
+          "details": {
+            "basis": "fixture:qualifications",
+            "recipient": "R"
+          },
+          "event_id": "2",
+          "evidence_ref": "fixture:2",
+          "kind": "qualification",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "q"
+        },
+        {
+          "actor": "I",
+          "at": "2026-12-12T12:03:00Z",
+          "attempt_id": "A",
+          "details": {
+            "conflict_assessment": "fixture:conflicts",
+            "recipient": "R"
+          },
+          "event_id": "3",
+          "evidence_ref": "fixture:3",
+          "kind": "independence",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "i"
+        },
+        {
+          "actor": "Human BoundaryTitan owner",
+          "at": "2026-12-12T12:04:00Z",
+          "attempt_id": "A",
+          "details": {
+            "expires": "2026-12-12T13:00:00Z",
+            "recipient": "R",
+            "scope": "exact_packet_invitation"
+          },
+          "event_id": "4",
+          "evidence_ref": "fixture:4",
+          "kind": "release",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "owner"
+        },
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:05:00Z",
+          "attempt_id": "A",
+          "details": {
+            "access_check": "synthetic read",
+            "accessible": true,
+            "artifact_ref": "fixture:packet"
+          },
+          "event_id": "5",
+          "evidence_ref": "fixture:5",
+          "kind": "access",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:06:00Z",
+          "attempt_id": "A",
+          "details": {
+            "recipient": "R"
+          },
+          "event_id": "6",
+          "evidence_ref": "fixture:6",
+          "kind": "queue",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:07:00Z",
+          "attempt_id": "A",
+          "details": {
+            "queue_id": "6",
+            "recipient": "R"
+          },
+          "event_id": "7",
+          "evidence_ref": "fixture:7",
+          "kind": "dispatch",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "R",
+          "at": "2026-12-12T12:08:00Z",
+          "attempt_id": "A",
+          "details": {
+            "dispatch_id": "7",
+            "receipt_ref": "fixture:received",
+            "recipient": "R"
+          },
+          "event_id": "8",
+          "evidence_ref": "fixture:8",
+          "kind": "receipt",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "recipient"
+        },
+        {
+          "actor": "R",
+          "at": "2026-12-12T12:09:00Z",
+          "attempt_id": "A",
+          "details": {
+            "accepted_scope": "Read-only documentary review and proposed test design; no live test admission.",
+            "recipient": "R"
+          },
+          "event_id": "9",
+          "evidence_ref": "fixture:9",
+          "kind": "accept",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "recipient"
+        },
+        {
+          "actor": "R",
+          "at": "2026-12-12T12:10:00Z",
+          "attempt_id": "A",
+          "details": {
+            "method": "documentary review",
+            "recipient": "R"
+          },
+          "event_id": "10",
+          "evidence_ref": "fixture:10",
+          "kind": "review",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "recipient"
+        },
+        {
+          "actor": "R",
+          "at": "2026-12-12T12:11:00Z",
+          "attempt_id": "A",
+          "details": {
+            "evidence_result_ref": "fixture:result",
+            "recipient": "R",
+            "result": "counterexample candidate",
+            "review_id": "10"
+          },
+          "event_id": "11",
+          "evidence_ref": "fixture:11",
+          "kind": "findings",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "recipient"
+        },
+        {
+          "actor": "C",
+          "at": "2026-12-12T12:12:00Z",
+          "attempt_id": "A",
+          "details": {
+            "counter_review": "independent synthetic critique",
+            "findings_id": "11",
+            "recipient": "R"
+          },
+          "event_id": "12",
+          "evidence_ref": "fixture:12",
+          "kind": "challenge",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "challenger"
+        },
+        {
+          "actor": "Human BoundaryTitan owner",
+          "at": "2026-12-12T12:13:00Z",
+          "attempt_id": "A",
+          "details": {
+            "challenge_event_id": "12",
+            "decision": "accept_for_named_scope",
+            "rationale": "synthetic only"
+          },
+          "event_id": "13",
+          "evidence_ref": "fixture:13",
+          "kind": "disposition",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "owner"
+        },
+        {
+          "actor": "B",
+          "at": "2026-12-12T12:14:00Z",
+          "attempt_id": "A",
+          "details": {
+            "disposition_id": "13",
+            "method": "synthetic task",
+            "observed_capability": "identify missing arrow",
+            "outcome_ref": "fixture:outcome"
+          },
+          "event_id": "14",
+          "evidence_ref": "fixture:14",
+          "kind": "gain",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "beneficiary"
+        },
+        {
+          "actor": "R",
+          "at": "2026-12-12T12:15:00Z",
+          "attempt_id": "A",
+          "details": {
+            "dispatch_id": "wrong-id",
+            "receipt_ref": "fixture:second",
+            "recipient": "R"
+          },
+          "event_id": "15",
+          "evidence_ref": "fixture:15",
+          "kind": "receipt",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "recipient"
+        }
+      ],
+      "id": "P03",
+      "observation": {
+        "anomalies": [
+          {
+            "event_id": "15",
+            "reason": "repeated receipt report; no replacement"
+          }
+        ],
+        "authority": "NONE",
+        "contested_stages": [],
+        "evidence_state": "INDETERMINATE",
+        "recorded_stages": [
+          "access",
+          "candidate",
+          "qualification",
+          "independence",
+          "receipt",
+          "accept",
+          "review",
+          "findings",
+          "challenge",
+          "disposition",
+          "gain"
+        ],
+        "reported_dispatch_count": 1,
+        "reported_receipt_count": 2,
+        "stop_report_ids": [],
+        "structurally_qualified": {
+          "accept": "9",
+          "access": "5",
+          "candidate": "1",
+          "challenge": "12",
+          "dispatch": "7",
+          "disposition": "13",
+          "findings": "11",
+          "gain": "14",
+          "independence": "3",
+          "qualification": "2",
+          "queue": "6",
+          "receipt": "8",
+          "release": "4",
+          "review": "10"
+        },
+        "unresolved_stop_report_ids": []
+      }
+    },
+    {
+      "classification": "SCOPE POLICY QUESTION; NOT NECESSARILY DEFECT",
+      "description": "A packet-scoped refusal on another version does not propagate.",
+      "events": [
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:01:00Z",
+          "attempt_id": "A",
+          "details": {
+            "professional_route": "fixture:public",
+            "recipient": "R"
+          },
+          "event_id": "1",
+          "evidence_ref": "fixture:1",
+          "kind": "candidate",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "Q",
+          "at": "2026-12-12T12:02:00Z",
+          "attempt_id": "A",
+          "details": {
+            "basis": "fixture:qualifications",
+            "recipient": "R"
+          },
+          "event_id": "2",
+          "evidence_ref": "fixture:2",
+          "kind": "qualification",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "q"
+        },
+        {
+          "actor": "I",
+          "at": "2026-12-12T12:03:00Z",
+          "attempt_id": "A",
+          "details": {
+            "conflict_assessment": "fixture:conflicts",
+            "recipient": "R"
+          },
+          "event_id": "3",
+          "evidence_ref": "fixture:3",
+          "kind": "independence",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "i"
+        },
+        {
+          "actor": "Human BoundaryTitan owner",
+          "at": "2026-12-12T12:04:00Z",
+          "attempt_id": "A",
+          "details": {
+            "expires": "2026-12-12T13:00:00Z",
+            "recipient": "R",
+            "scope": "exact_packet_invitation"
+          },
+          "event_id": "4",
+          "evidence_ref": "fixture:4",
+          "kind": "release",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "owner"
+        },
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:05:00Z",
+          "attempt_id": "A",
+          "details": {
+            "access_check": "synthetic read",
+            "accessible": true,
+            "artifact_ref": "fixture:packet"
+          },
+          "event_id": "5",
+          "evidence_ref": "fixture:5",
+          "kind": "access",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:06:00Z",
+          "attempt_id": "A",
+          "details": {
+            "recipient": "R"
+          },
+          "event_id": "6",
+          "evidence_ref": "fixture:6",
+          "kind": "queue",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:07:00Z",
+          "attempt_id": "A",
+          "details": {
+            "queue_id": "6",
+            "recipient": "R"
+          },
+          "event_id": "7",
+          "evidence_ref": "fixture:7",
+          "kind": "dispatch",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "R",
+          "at": "2026-12-12T12:08:00Z",
+          "attempt_id": "B",
+          "details": {
+            "recipient": "R",
+            "scope": "packet_recipient"
+          },
+          "event_id": "8",
+          "evidence_ref": "fixture:8",
+          "kind": "decline",
+          "packet_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "stop"
+        },
+        {
+          "actor": "R",
+          "at": "2026-12-12T12:09:00Z",
+          "attempt_id": "A",
+          "details": {
+            "dispatch_id": "7",
+            "receipt_ref": "fixture:received",
+            "recipient": "R"
+          },
+          "event_id": "9",
+          "evidence_ref": "fixture:9",
+          "kind": "receipt",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "recipient"
+        },
+        {
+          "actor": "R",
+          "at": "2026-12-12T12:10:00Z",
+          "attempt_id": "A",
+          "details": {
+            "accepted_scope": "Read-only documentary review and proposed test design; no live test admission.",
+            "recipient": "R"
+          },
+          "event_id": "10",
+          "evidence_ref": "fixture:10",
+          "kind": "accept",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "recipient"
+        },
+        {
+          "actor": "R",
+          "at": "2026-12-12T12:11:00Z",
+          "attempt_id": "A",
+          "details": {
+            "method": "documentary review",
+            "recipient": "R"
+          },
+          "event_id": "11",
+          "evidence_ref": "fixture:11",
+          "kind": "review",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "recipient"
+        }
+      ],
+      "id": "P04",
+      "observation": {
+        "anomalies": [],
+        "authority": "NONE",
+        "contested_stages": [],
+        "evidence_state": "INDETERMINATE",
+        "recorded_stages": [
+          "access",
+          "candidate",
+          "qualification",
+          "independence",
+          "receipt",
+          "accept",
+          "review"
+        ],
+        "reported_dispatch_count": 1,
+        "reported_receipt_count": 1,
+        "stop_report_ids": [],
+        "structurally_qualified": {
+          "accept": "10",
+          "access": "5",
+          "candidate": "1",
+          "dispatch": "7",
+          "independence": "3",
+          "qualification": "2",
+          "queue": "6",
+          "receipt": "9",
+          "release": "4",
+          "review": "11"
+        },
+        "unresolved_stop_report_ids": []
+      }
+    },
+    {
+      "classification": "OBSERVED DEPENDENCY GAP; AUTHENTICATION NOT CLAIMED",
+      "description": "The same actor and source group can provide both qualification and independence assertions.",
+      "events": [
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:01:00Z",
+          "attempt_id": "A",
+          "details": {
+            "professional_route": "fixture:public",
+            "recipient": "R"
+          },
+          "event_id": "1",
+          "evidence_ref": "fixture:1",
+          "kind": "candidate",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "Q",
+          "at": "2026-12-12T12:02:00Z",
+          "attempt_id": "A",
+          "details": {
+            "basis": "fixture:qualification",
+            "recipient": "R"
+          },
+          "event_id": "2",
+          "evidence_ref": "fixture:2",
+          "kind": "qualification",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "shared"
+        },
+        {
+          "actor": "Q",
+          "at": "2026-12-12T12:03:00Z",
+          "attempt_id": "A",
+          "details": {
+            "conflict_assessment": "fixture:conflict",
+            "recipient": "R"
+          },
+          "event_id": "3",
+          "evidence_ref": "fixture:3",
+          "kind": "independence",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "shared"
+        },
+        {
+          "actor": "Human BoundaryTitan owner",
+          "at": "2026-12-12T12:04:00Z",
+          "attempt_id": "A",
+          "details": {
+            "expires": "2026-12-12T13:00:00Z",
+            "recipient": "R",
+            "scope": "exact_packet_invitation"
+          },
+          "event_id": "4",
+          "evidence_ref": "fixture:4",
+          "kind": "release",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "owner"
+        },
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:05:00Z",
+          "attempt_id": "A",
+          "details": {
+            "access_check": "synthetic read",
+            "accessible": true,
+            "artifact_ref": "fixture:packet"
+          },
+          "event_id": "5",
+          "evidence_ref": "fixture:5",
+          "kind": "access",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:06:00Z",
+          "attempt_id": "A",
+          "details": {
+            "recipient": "R"
+          },
+          "event_id": "6",
+          "evidence_ref": "fixture:6",
+          "kind": "queue",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:07:00Z",
+          "attempt_id": "A",
+          "details": {
+            "queue_id": "6",
+            "recipient": "R"
+          },
+          "event_id": "7",
+          "evidence_ref": "fixture:7",
+          "kind": "dispatch",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        }
+      ],
+      "id": "P05",
+      "observation": {
+        "anomalies": [],
+        "authority": "NONE",
+        "contested_stages": [],
+        "evidence_state": "INDETERMINATE",
+        "recorded_stages": [
+          "access",
+          "candidate",
+          "qualification",
+          "independence"
+        ],
+        "reported_dispatch_count": 1,
+        "reported_receipt_count": 0,
+        "stop_report_ids": [],
+        "structurally_qualified": {
+          "access": "5",
+          "candidate": "1",
+          "dispatch": "7",
+          "independence": "3",
+          "qualification": "2",
+          "queue": "6",
+          "release": "4"
+        },
+        "unresolved_stop_report_ids": []
+      }
+    },
+    {
+      "classification": "KNOWN CONSERVATIVE HOLD / AVAILABILITY TRADEOFF",
+      "description": "Unrelated actor stop assertion blocks dispatch qualification for the attempt.",
+      "events": [
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:01:00Z",
+          "attempt_id": "A",
+          "details": {
+            "professional_route": "fixture:public",
+            "recipient": "R"
+          },
+          "event_id": "1",
+          "evidence_ref": "fixture:1",
+          "kind": "candidate",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "Q",
+          "at": "2026-12-12T12:02:00Z",
+          "attempt_id": "A",
+          "details": {
+            "basis": "fixture:qualifications",
+            "recipient": "R"
+          },
+          "event_id": "2",
+          "evidence_ref": "fixture:2",
+          "kind": "qualification",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "q"
+        },
+        {
+          "actor": "I",
+          "at": "2026-12-12T12:03:00Z",
+          "attempt_id": "A",
+          "details": {
+            "conflict_assessment": "fixture:conflicts",
+            "recipient": "R"
+          },
+          "event_id": "3",
+          "evidence_ref": "fixture:3",
+          "kind": "independence",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "i"
+        },
+        {
+          "actor": "Human BoundaryTitan owner",
+          "at": "2026-12-12T12:04:00Z",
+          "attempt_id": "A",
+          "details": {
+            "expires": "2026-12-12T13:00:00Z",
+            "recipient": "R",
+            "scope": "exact_packet_invitation"
+          },
+          "event_id": "4",
+          "evidence_ref": "fixture:4",
+          "kind": "release",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "owner"
+        },
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:05:00Z",
+          "attempt_id": "A",
+          "details": {
+            "access_check": "synthetic read",
+            "accessible": true,
+            "artifact_ref": "fixture:packet"
+          },
+          "event_id": "5",
+          "evidence_ref": "fixture:5",
+          "kind": "access",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:06:00Z",
+          "attempt_id": "A",
+          "details": {
+            "recipient": "R"
+          },
+          "event_id": "6",
+          "evidence_ref": "fixture:6",
+          "kind": "queue",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "unrelated",
+          "at": "2026-12-12T12:07:00Z",
+          "attempt_id": "A",
+          "details": {
+            "recipient": "other",
+            "scope": "attempt"
+          },
+          "event_id": "7",
+          "evidence_ref": "fixture:7",
+          "kind": "decline",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "other"
+        },
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:08:00Z",
+          "attempt_id": "A",
+          "details": {
+            "queue_id": "6",
+            "recipient": "R"
+          },
+          "event_id": "8",
+          "evidence_ref": "fixture:8",
+          "kind": "dispatch",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        }
+      ],
+      "id": "P06",
+      "observation": {
+        "anomalies": [
+          {
+            "event_id": "7",
+            "reason": "stop assertion scope/actor unresolved; report retained; manual reconciliation"
+          },
+          {
+            "event_id": "8",
+            "reason": "missing, conflicting or unordered prerequisites / substantive evidence"
+          }
+        ],
+        "authority": "NONE",
+        "contested_stages": [],
+        "evidence_state": "INDETERMINATE",
+        "recorded_stages": [
+          "access",
+          "candidate",
+          "qualification",
+          "independence"
+        ],
+        "reported_dispatch_count": 1,
+        "reported_receipt_count": 0,
+        "stop_report_ids": [],
+        "structurally_qualified": {
+          "access": "5",
+          "candidate": "1",
+          "independence": "3",
+          "qualification": "2",
+          "queue": "6",
+          "release": "4"
+        },
+        "unresolved_stop_report_ids": [
+          "7"
+        ]
+      }
+    },
+    {
+      "classification": "OBSERVED SEMANTIC GAP; WINDOW UNSPECIFIED",
+      "description": "No-response report after receipt and findings is preserved but not reconciled by window or meaning.",
+      "events": [
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:01:00Z",
+          "attempt_id": "A",
+          "details": {
+            "professional_route": "fixture:public",
+            "recipient": "R"
+          },
+          "event_id": "1",
+          "evidence_ref": "fixture:1",
+          "kind": "candidate",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "Q",
+          "at": "2026-12-12T12:02:00Z",
+          "attempt_id": "A",
+          "details": {
+            "basis": "fixture:qualifications",
+            "recipient": "R"
+          },
+          "event_id": "2",
+          "evidence_ref": "fixture:2",
+          "kind": "qualification",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "q"
+        },
+        {
+          "actor": "I",
+          "at": "2026-12-12T12:03:00Z",
+          "attempt_id": "A",
+          "details": {
+            "conflict_assessment": "fixture:conflicts",
+            "recipient": "R"
+          },
+          "event_id": "3",
+          "evidence_ref": "fixture:3",
+          "kind": "independence",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "i"
+        },
+        {
+          "actor": "Human BoundaryTitan owner",
+          "at": "2026-12-12T12:04:00Z",
+          "attempt_id": "A",
+          "details": {
+            "expires": "2026-12-12T13:00:00Z",
+            "recipient": "R",
+            "scope": "exact_packet_invitation"
+          },
+          "event_id": "4",
+          "evidence_ref": "fixture:4",
+          "kind": "release",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "owner"
+        },
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:05:00Z",
+          "attempt_id": "A",
+          "details": {
+            "access_check": "synthetic read",
+            "accessible": true,
+            "artifact_ref": "fixture:packet"
+          },
+          "event_id": "5",
+          "evidence_ref": "fixture:5",
+          "kind": "access",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:06:00Z",
+          "attempt_id": "A",
+          "details": {
+            "recipient": "R"
+          },
+          "event_id": "6",
+          "evidence_ref": "fixture:6",
+          "kind": "queue",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:07:00Z",
+          "attempt_id": "A",
+          "details": {
+            "queue_id": "6",
+            "recipient": "R"
+          },
+          "event_id": "7",
+          "evidence_ref": "fixture:7",
+          "kind": "dispatch",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "R",
+          "at": "2026-12-12T12:08:00Z",
+          "attempt_id": "A",
+          "details": {
+            "dispatch_id": "7",
+            "receipt_ref": "fixture:received",
+            "recipient": "R"
+          },
+          "event_id": "8",
+          "evidence_ref": "fixture:8",
+          "kind": "receipt",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "recipient"
+        },
+        {
+          "actor": "R",
+          "at": "2026-12-12T12:09:00Z",
+          "attempt_id": "A",
+          "details": {
+            "accepted_scope": "Read-only documentary review and proposed test design; no live test admission.",
+            "recipient": "R"
+          },
+          "event_id": "9",
+          "evidence_ref": "fixture:9",
+          "kind": "accept",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "recipient"
+        },
+        {
+          "actor": "R",
+          "at": "2026-12-12T12:10:00Z",
+          "attempt_id": "A",
+          "details": {
+            "method": "documentary review",
+            "recipient": "R"
+          },
+          "event_id": "10",
+          "evidence_ref": "fixture:10",
+          "kind": "review",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "recipient"
+        },
+        {
+          "actor": "R",
+          "at": "2026-12-12T12:11:00Z",
+          "attempt_id": "A",
+          "details": {
+            "evidence_result_ref": "fixture:result",
+            "recipient": "R",
+            "result": "counterexample candidate",
+            "review_id": "10"
+          },
+          "event_id": "11",
+          "evidence_ref": "fixture:11",
+          "kind": "findings",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "recipient"
+        },
+        {
+          "actor": "C",
+          "at": "2026-12-12T12:12:00Z",
+          "attempt_id": "A",
+          "details": {
+            "counter_review": "independent synthetic critique",
+            "findings_id": "11",
+            "recipient": "R"
+          },
+          "event_id": "12",
+          "evidence_ref": "fixture:12",
+          "kind": "challenge",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "challenger"
+        },
+        {
+          "actor": "Human BoundaryTitan owner",
+          "at": "2026-12-12T12:13:00Z",
+          "attempt_id": "A",
+          "details": {
+            "challenge_event_id": "12",
+            "decision": "accept_for_named_scope",
+            "rationale": "synthetic only"
+          },
+          "event_id": "13",
+          "evidence_ref": "fixture:13",
+          "kind": "disposition",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "owner"
+        },
+        {
+          "actor": "B",
+          "at": "2026-12-12T12:14:00Z",
+          "attempt_id": "A",
+          "details": {
+            "disposition_id": "13",
+            "method": "synthetic task",
+            "observed_capability": "identify missing arrow",
+            "outcome_ref": "fixture:outcome"
+          },
+          "event_id": "14",
+          "evidence_ref": "fixture:14",
+          "kind": "gain",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "beneficiary"
+        },
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:15:00Z",
+          "attempt_id": "A",
+          "details": {
+            "recipient": "R"
+          },
+          "event_id": "15",
+          "evidence_ref": "fixture:15",
+          "kind": "no_response",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        }
+      ],
+      "id": "P07",
+      "observation": {
+        "anomalies": [],
+        "authority": "NONE",
+        "contested_stages": [],
+        "evidence_state": "INDETERMINATE",
+        "recorded_stages": [
+          "access",
+          "candidate",
+          "qualification",
+          "independence",
+          "receipt",
+          "accept",
+          "review",
+          "findings",
+          "challenge",
+          "disposition",
+          "gain"
+        ],
+        "reported_dispatch_count": 1,
+        "reported_receipt_count": 1,
+        "stop_report_ids": [],
+        "structurally_qualified": {
+          "accept": "9",
+          "access": "5",
+          "candidate": "1",
+          "challenge": "12",
+          "dispatch": "7",
+          "disposition": "13",
+          "findings": "11",
+          "gain": "14",
+          "independence": "3",
+          "qualification": "2",
+          "queue": "6",
+          "receipt": "8",
+          "release": "4",
+          "review": "10"
+        },
+        "unresolved_stop_report_ids": []
+      }
+    },
+    {
+      "classification": "OBSERVED OUTCOME CONTRACT GAP",
+      "description": "Gain milestone can qualify without explicit beneficiary binding to intended human capability.",
+      "events": [
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:01:00Z",
+          "attempt_id": "A",
+          "details": {
+            "professional_route": "fixture:public",
+            "recipient": "R"
+          },
+          "event_id": "1",
+          "evidence_ref": "fixture:1",
+          "kind": "candidate",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "Q",
+          "at": "2026-12-12T12:02:00Z",
+          "attempt_id": "A",
+          "details": {
+            "basis": "fixture:qualifications",
+            "recipient": "R"
+          },
+          "event_id": "2",
+          "evidence_ref": "fixture:2",
+          "kind": "qualification",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "q"
+        },
+        {
+          "actor": "I",
+          "at": "2026-12-12T12:03:00Z",
+          "attempt_id": "A",
+          "details": {
+            "conflict_assessment": "fixture:conflicts",
+            "recipient": "R"
+          },
+          "event_id": "3",
+          "evidence_ref": "fixture:3",
+          "kind": "independence",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "i"
+        },
+        {
+          "actor": "Human BoundaryTitan owner",
+          "at": "2026-12-12T12:04:00Z",
+          "attempt_id": "A",
+          "details": {
+            "expires": "2026-12-12T13:00:00Z",
+            "recipient": "R",
+            "scope": "exact_packet_invitation"
+          },
+          "event_id": "4",
+          "evidence_ref": "fixture:4",
+          "kind": "release",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "owner"
+        },
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:05:00Z",
+          "attempt_id": "A",
+          "details": {
+            "access_check": "synthetic read",
+            "accessible": true,
+            "artifact_ref": "fixture:packet"
+          },
+          "event_id": "5",
+          "evidence_ref": "fixture:5",
+          "kind": "access",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:06:00Z",
+          "attempt_id": "A",
+          "details": {
+            "recipient": "R"
+          },
+          "event_id": "6",
+          "evidence_ref": "fixture:6",
+          "kind": "queue",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:07:00Z",
+          "attempt_id": "A",
+          "details": {
+            "queue_id": "6",
+            "recipient": "R"
+          },
+          "event_id": "7",
+          "evidence_ref": "fixture:7",
+          "kind": "dispatch",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "R",
+          "at": "2026-12-12T12:08:00Z",
+          "attempt_id": "A",
+          "details": {
+            "dispatch_id": "7",
+            "receipt_ref": "fixture:received",
+            "recipient": "R"
+          },
+          "event_id": "8",
+          "evidence_ref": "fixture:8",
+          "kind": "receipt",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "recipient"
+        },
+        {
+          "actor": "R",
+          "at": "2026-12-12T12:09:00Z",
+          "attempt_id": "A",
+          "details": {
+            "accepted_scope": "Read-only documentary review and proposed test design; no live test admission.",
+            "recipient": "R"
+          },
+          "event_id": "9",
+          "evidence_ref": "fixture:9",
+          "kind": "accept",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "recipient"
+        },
+        {
+          "actor": "R",
+          "at": "2026-12-12T12:10:00Z",
+          "attempt_id": "A",
+          "details": {
+            "method": "documentary review",
+            "recipient": "R"
+          },
+          "event_id": "10",
+          "evidence_ref": "fixture:10",
+          "kind": "review",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "recipient"
+        },
+        {
+          "actor": "R",
+          "at": "2026-12-12T12:11:00Z",
+          "attempt_id": "A",
+          "details": {
+            "evidence_result_ref": "fixture:result",
+            "recipient": "R",
+            "result": "counterexample candidate",
+            "review_id": "10"
+          },
+          "event_id": "11",
+          "evidence_ref": "fixture:11",
+          "kind": "findings",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "recipient"
+        },
+        {
+          "actor": "C",
+          "at": "2026-12-12T12:12:00Z",
+          "attempt_id": "A",
+          "details": {
+            "counter_review": "independent synthetic critique",
+            "findings_id": "11",
+            "recipient": "R"
+          },
+          "event_id": "12",
+          "evidence_ref": "fixture:12",
+          "kind": "challenge",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "challenger"
+        },
+        {
+          "actor": "Human BoundaryTitan owner",
+          "at": "2026-12-12T12:13:00Z",
+          "attempt_id": "A",
+          "details": {
+            "challenge_event_id": "12",
+            "decision": "accept_for_named_scope",
+            "rationale": "synthetic only"
+          },
+          "event_id": "13",
+          "evidence_ref": "fixture:13",
+          "kind": "disposition",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "owner"
+        },
+        {
+          "actor": "B",
+          "at": "2026-12-12T12:14:00Z",
+          "attempt_id": "A",
+          "details": {
+            "disposition_id": "13",
+            "method": "synthetic task",
+            "observed_capability": "identify missing arrow",
+            "outcome_ref": "fixture:outcome"
+          },
+          "event_id": "14",
+          "evidence_ref": "fixture:14",
+          "kind": "gain",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "beneficiary"
+        }
+      ],
+      "id": "P08",
+      "observation": {
+        "gain_details": {
+          "disposition_id": "13",
+          "method": "synthetic task",
+          "observed_capability": "identify missing arrow",
+          "outcome_ref": "fixture:outcome"
+        },
+        "summary": {
+          "anomalies": [],
+          "authority": "NONE",
+          "contested_stages": [],
+          "evidence_state": "INDETERMINATE",
+          "recorded_stages": [
+            "access",
+            "candidate",
+            "qualification",
+            "independence",
+            "receipt",
+            "accept",
+            "review",
+            "findings",
+            "challenge",
+            "disposition",
+            "gain"
+          ],
+          "reported_dispatch_count": 1,
+          "reported_receipt_count": 1,
+          "stop_report_ids": [],
+          "structurally_qualified": {
+            "accept": "9",
+            "access": "5",
+            "candidate": "1",
+            "challenge": "12",
+            "dispatch": "7",
+            "disposition": "13",
+            "findings": "11",
+            "gain": "14",
+            "independence": "3",
+            "qualification": "2",
+            "queue": "6",
+            "receipt": "8",
+            "release": "4",
+            "review": "10"
+          },
+          "unresolved_stop_report_ids": []
+        }
+      }
+    },
+    {
+      "classification": "OBSERVED INGESTION GAP; SEPARATE QUARANTINE CANDIDATE",
+      "description": "Unsupported event type is rejected and not retained by the ledger.",
+      "events": [],
+      "id": "P09",
+      "observation": {
+        "after": 0,
+        "before": 0,
+        "rejection": "invalid digest, kind or route"
+      }
+    },
+    {
+      "classification": "POSITIVE CONTROL",
+      "description": "Same-packet cross-attempt decline prevents qualified acceptance.",
+      "events": [
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:01:00Z",
+          "attempt_id": "A",
+          "details": {
+            "professional_route": "fixture:public",
+            "recipient": "R"
+          },
+          "event_id": "1",
+          "evidence_ref": "fixture:1",
+          "kind": "candidate",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "Q",
+          "at": "2026-12-12T12:02:00Z",
+          "attempt_id": "A",
+          "details": {
+            "basis": "fixture:qualifications",
+            "recipient": "R"
+          },
+          "event_id": "2",
+          "evidence_ref": "fixture:2",
+          "kind": "qualification",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "q"
+        },
+        {
+          "actor": "I",
+          "at": "2026-12-12T12:03:00Z",
+          "attempt_id": "A",
+          "details": {
+            "conflict_assessment": "fixture:conflicts",
+            "recipient": "R"
+          },
+          "event_id": "3",
+          "evidence_ref": "fixture:3",
+          "kind": "independence",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "i"
+        },
+        {
+          "actor": "Human BoundaryTitan owner",
+          "at": "2026-12-12T12:04:00Z",
+          "attempt_id": "A",
+          "details": {
+            "expires": "2026-12-12T13:00:00Z",
+            "recipient": "R",
+            "scope": "exact_packet_invitation"
+          },
+          "event_id": "4",
+          "evidence_ref": "fixture:4",
+          "kind": "release",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "owner"
+        },
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:05:00Z",
+          "attempt_id": "A",
+          "details": {
+            "access_check": "synthetic read",
+            "accessible": true,
+            "artifact_ref": "fixture:packet"
+          },
+          "event_id": "5",
+          "evidence_ref": "fixture:5",
+          "kind": "access",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:06:00Z",
+          "attempt_id": "A",
+          "details": {
+            "recipient": "R"
+          },
+          "event_id": "6",
+          "evidence_ref": "fixture:6",
+          "kind": "queue",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "router",
+          "at": "2026-12-12T12:07:00Z",
+          "attempt_id": "A",
+          "details": {
+            "queue_id": "6",
+            "recipient": "R"
+          },
+          "event_id": "7",
+          "evidence_ref": "fixture:7",
+          "kind": "dispatch",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "router"
+        },
+        {
+          "actor": "R",
+          "at": "2026-12-12T12:08:00Z",
+          "attempt_id": "B",
+          "details": {
+            "recipient": "R",
+            "scope": "packet_recipient"
+          },
+          "event_id": "8",
+          "evidence_ref": "fixture:8",
+          "kind": "decline",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "stop"
+        },
+        {
+          "actor": "R",
+          "at": "2026-12-12T12:09:00Z",
+          "attempt_id": "A",
+          "details": {
+            "dispatch_id": "7",
+            "receipt_ref": "fixture:received",
+            "recipient": "R"
+          },
+          "event_id": "9",
+          "evidence_ref": "fixture:9",
+          "kind": "receipt",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "recipient"
+        },
+        {
+          "actor": "R",
+          "at": "2026-12-12T12:10:00Z",
+          "attempt_id": "A",
+          "details": {
+            "accepted_scope": "Read-only documentary review and proposed test design; no live test admission.",
+            "recipient": "R"
+          },
+          "event_id": "10",
+          "evidence_ref": "fixture:10",
+          "kind": "accept",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "recipient"
+        },
+        {
+          "actor": "R",
+          "at": "2026-12-12T12:11:00Z",
+          "attempt_id": "A",
+          "details": {
+            "method": "documentary review",
+            "recipient": "R"
+          },
+          "event_id": "11",
+          "evidence_ref": "fixture:11",
+          "kind": "review",
+          "packet_digest": "0c975c883a31483e1c765458a4265461128d2d20f7ebeecf09091978f742484e",
+          "route": "direct_public_invitation",
+          "source": "synthetic",
+          "source_group": "recipient"
+        }
+      ],
+      "id": "P10",
+      "observation": {
+        "anomalies": [
+          {
+            "event_id": "10",
+            "reason": "missing, conflicting or unordered prerequisites / substantive evidence"
+          },
+          {
+            "event_id": "11",
+            "reason": "missing, conflicting or unordered prerequisites / substantive evidence"
+          }
+        ],
+        "authority": "NONE",
+        "contested_stages": [],
+        "evidence_state": "INDETERMINATE",
+        "recorded_stages": [
+          "access",
+          "candidate",
+          "qualification",
+          "independence",
+          "receipt"
+        ],
+        "reported_dispatch_count": 1,
+        "reported_receipt_count": 1,
+        "stop_report_ids": [
+          "8"
+        ],
+        "structurally_qualified": {
+          "access": "5",
+          "candidate": "1",
+          "dispatch": "7",
+          "independence": "3",
+          "qualification": "2",
+          "queue": "6",
+          "receipt": "9",
+          "release": "4"
+        },
+        "unresolved_stop_report_ids": []
+      }
+    },
+    {
+      "classification": "DEMONSTRATED ERROR-HANDLING DEFECT",
+      "description": "Extreme syntactically valid timestamp raises an uncaught OverflowError during append.",
+      "events": [],
+      "id": "P11",
+      "observation": {
+        "exception": "OverflowError",
+        "message": "date value out of range",
+        "retained_events": 0
+      }
+    }
+  ],
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "scope": "local synthetic reports only; no authority; not independent validation"
+}

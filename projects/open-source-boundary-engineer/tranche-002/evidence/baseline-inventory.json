@@ -1,0 +1,37 @@
+[
+  {
+    "archive": "open-boundary-engineer-v0.1.zip",
+    "sha256": "7352f0ddf3cf526a3a651d0d8cee62655be42c90406f236092603d29f326b30e",
+    "member_digests_matched": 11
+  },
+  {
+    "archive": "open-boundary-engineer-v0.2.zip",
+    "sha256": "6d82822ebfc0c26bdf6b62eefeba59dbeca7a828da9fbb6ae50bd0506064ab6a",
+    "member_digests_matched": 12
+  },
+  {
+    "archive": "open-boundary-engineer-v0.3.zip",
+    "sha256": "3f74ceea394dfabe4d90aa38fa62f2ddbdd33da5aee760a61e71742f32d2e96d",
+    "member_digests_matched": 15
+  },
+  {
+    "archive": "friction-omissions-v0.1.zip",
+    "sha256": "ec48a7f333059ba6105ee883aaf7fc8d8dd2d66b99b466e49321e6fd5203a0ca",
+    "member_digests_matched": 4
+  },
+  {
+    "archive": "friction-omissions-v0.2.zip",
+    "sha256": "4208fa1031348ccfa27af26bfc23c1c8951ac9a3c6f143a0f0017cdc47cd821d",
+    "member_digests_matched": 4
+  },
+  {
+    "archive": "BT-FRICTION-SH-001.zip",
+    "sha256": "dec5bc2d26a53f25c2f38f92380f788bc5990e69c6015ea22bae9fb7162c06ec",
+    "member_digests_matched": 5
+  },
+  {
+    "archive": "friction-reachability-v0.1.zip",
+    "sha256": "4bed5eb615bbd151b663c5155c695d6c8aa71f4d37c82b180c4883ce55c88e8f",
+    "member_digests_matched": 4
+  }
+]
