@@ -1987,8 +1987,8 @@
     },
     {
       "path": "research/BT-MSI-001-INDEPENDENT-ORACLE-v0.3.md",
-      "size_bytes": 4659,
-      "sha256": "b67a350ec397cda1617246691c09c8fee44574a6da376984c97a53f660bb039b"
+      "size_bytes": 5583,
+      "sha256": "6d8be390558ca2d789777f7000c31b5bb8f8557409d3624250f09d0cab9e25ee"
     },
     {
       "path": "src/tests/msi-independent-known-answer.test.ts",
