@@ -361,9 +361,10 @@ No notebook migration, taxonomy completeness review, schema implementation, retr
 - Intersection examples: **PROVISIONAL / SOURCE CHECK REQUIRED**
 - Question ancestry method: **PROPOSED METHOD**
 - Randomness and uncertainty metrics: **CANDIDATE METHODS / DOMAIN-SPECIFIC**
-- Existing repository crosswalk: **PARTIAL**
-- 72-notebook inventory: **NOT LOCATED IN BOUNDED TREE INSPECTION**
-- OP-17 / OP-18 exact artifacts: **NOT LOCATED IN BOUNDED TREE INSPECTION**
+- Existing repository crosswalk: **PARTIAL; PR #292 index LOCATED ON REVIEW BRANCH; ISSUE #158 Q47–Q66 CROSSWALKED**
+- 72-notebook inventory: **NOT LOCATED / NOT RECONCILED; REPORTED BASELINE RETAINED**
+- OP-17 / OP-18 exact artifacts: **NOT LOCATED / NOT RECONCILED; INTENDED DESCRIPTIONS RETAINED**
+- 15 proposed discipline intersections: **PUBLIC-SOURCE CHECK PERFORMED; SCOPE QUALIFICATIONS REQUIRED**
 - Schema, executable index, tests, and migration: **NOT IMPLEMENTED**
 - Independent review: **NOT PERFORMED**
 
