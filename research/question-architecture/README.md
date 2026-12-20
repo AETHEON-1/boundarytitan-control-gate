@@ -36,7 +36,7 @@ This specification extends the existing architecture rather than replacing it.
 
 ### Reconciliation gaps preserved
 
-A subsequent continuity pass located the existing Cross-Disciplinary Notebook Index v0.1 on PR #292's review branch. It is an open-world navigation aid, not the 72-notebook inventory, and remains unmerged. The question crosswalk and recovery disposition are recorded in [CONTINUITY-CROSSWALK-2026-12-20.md](CONTINUITY-CROSSWALK-2026-12-20.md). Issue #158 Q47–Q66 is cross-referenced by provisional RQ lane tags without changing original wording or status. The 15 proposed discipline intersections received a bounded public-source check; subfield scope qualifications are recorded in the crosswalk.
+A subsequent continuity pass located the existing Cross-Disciplinary Notebook Index v0.1 on PR #292's review branch. It is an open-world navigation aid, not the 72-notebook inventory, and remains unmerged. The question crosswalk and recovery disposition are recorded in [CONTINUITY-CROSSWALK-2026-12-20.md](CONTINUITY-CROSSWALK-2026-12-20.md). Issue #158 Q47–Q66 is cross-referenced by provisional RQ lane tags without changing original wording or status. The initial 15 proposed discipline intersections received a bounded public-source check; an additional 20 named fields/programs/centers were source-checked in [PRIOR-ART-INTERSECTIONS-EXPANSION-2026-12-20.md](PRIOR-ART-INTERSECTIONS-EXPANSION-2026-12-20.md). Both scans qualify subfield scope and do not establish bibliometric prevalence or mechanism equivalence.
 
 
 
@@ -296,38 +296,18 @@ The following terms may be used as plain-language research labels where helpful.
 
 Before adopting any term into the repository glossary, search for established terminology and document why an additional term is necessary. Prefer an existing precise term where it fits.
 
-## 12. Question record: minimum fields
+## 12. Machine-readable design and retrieval tooling: DEFERRED
 
-A future machine-readable record may use this minimum structure. This is a proposed schema outline, not an implemented JSON schema.
+No machine-readable registry, retrieval index, executable schema, migration plan, or field-level data model is designed in this pass.
 
-| Field | Requirement |
-|---|---|
-| question_id | Stable identifier; never recycle |
-| original_question | Exact source wording |
-| normalized_question | Optional clarified wording; never replaces original |
-| origin_type | Observation, contradiction, consequence, theory, need, language limit, or UNKNOWN |
-| origin_source | Source and provenance, or UNKNOWN |
-| ancestry | Linked predecessor questions, concepts, and evidence with relationship type |
-| discipline_tags | One or more D01–D19, or UNCLASSIFIED |
-| research_lane_tags | One or more RQ01–RQ13 |
-| method_tags | Methods actually used or proposed |
-| assumptions | Explicit and implicit premises |
-| vocabulary | Ambiguous, domain-specific, or provisional terms |
-| scope | System, population, scale, place, conditions, time range |
-| causal_map | Supported, proposed, and unknown arrows kept distinct |
-| temporal_map | Event, detection, decision, intervention, and effect timing |
-| observation_boundary | Instrument, resolution, blind spots, missing data |
-| model_boundary | Variables, assumptions, exclusions, known limits |
-| uncertainty | Competing explanations and unresolved residuals |
-| falsifiers | Observations that would weaken or contradict the claim |
-| intersections | Typed relationships with source-level records |
-| prior_art | Sources and search limitations |
-| evidence_state | NOT TESTED, INDETERMINATE, FAILED, or ESTABLISHED, scoped to the claim |
-| disposition | Human-reviewed routing or hold decision; not machine self-approval |
-| reopening_conditions | New evidence, counterexample, source recovery, or changed context |
+This work remains blocked until:
+1. the authoritative 72-record notebook inventory and original identifiers are recovered;
+2. exact OP-17 and OP-18 source artifacts and versions are recovered;
+3. the recovered notebook records are reconciled against the existing Cross-Disciplinary Notebook Index, Issue #158 Q47–Q66, and relevant existing repository lanes;
+4. duplicate identities, provenance gaps, disputed relationships, and source conflicts are recorded.
 
-Do not force every field to be populated. Use UNKNOWN, NOT TESTED, NOT APPLICABLE with reason, or PENDING. Do not infer evidence status from a category label.
-
+Until then, do not create placeholder records, infer IDs, normalize original wording, or define a new record schema. The existing provisional discipline and RQ labels remain navigation-only and do not establish canonical identifiers.
+ 
 ## 13. Operating rules
 
 1. Preserve the original question and its source lineage.
