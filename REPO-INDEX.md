@@ -208,3 +208,12 @@ This index is an inventory and navigation aid. It is not a certification, releas
 | `BT-MSI-001-SPECIALIST-HANDOFF-v0.1.md` | Prepared role-based independent challenge request; not assigned or sent |
 
 Final recorded CI: [50448476127](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50448476127). Synthetic-only verification. Empirical comparison, independent specialist reproduction, and physical validation are not established.
+
+
+## Question architecture and cross-disciplinary research
+
+| File | Role |
+|---|---|
+| `research/question-architecture/README.md` | Additive question-origin method, provisional academic discipline registry, cross-cutting research lanes, typed intersections, causal/temporal decomposition, uncertainty measurement cautions, prior-art method, and continuity/reconciliation gaps. YELLOW / NOT TESTED. |
+
+This research taxonomy supplements, and does not replace, the CAN-MAY domain registry, cross-domain build map, Cross-Disciplinary Challenge Protocol, or Encyclopedia of Chaos mechanism-indexed architecture. The 72-notebook inventory and OP-17/OP-18 exact artifacts were not located in the bounded tree inspection and remain unreconciled. No notebook migration, schema implementation, or independent validation is claimed.
