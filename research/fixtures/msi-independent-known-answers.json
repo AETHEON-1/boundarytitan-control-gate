@@ -137,6 +137,46 @@
         ]
       ],
       "expected": "BROAD_DOMINATES"
+    },
+    {
+      "case": "crossed-tradeoff-is-incomparable",
+      "broad": [
+        [
+          "supply",
+          "100"
+        ],
+        [
+          "useful",
+          "60"
+        ],
+        [
+          "heat",
+          "29"
+        ],
+        [
+          "stored",
+          "11"
+        ]
+      ],
+      "msi": [
+        [
+          "supply",
+          "100"
+        ],
+        [
+          "useful",
+          "60"
+        ],
+        [
+          "heat",
+          "29"
+        ],
+        [
+          "stored",
+          "10"
+        ]
+      ],
+      "expected": "INCOMPARABLE"
     }
   ]
 }
