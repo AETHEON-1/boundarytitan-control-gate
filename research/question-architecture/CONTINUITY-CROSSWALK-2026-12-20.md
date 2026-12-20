@@ -164,7 +164,7 @@ This pass checked the proposed examples against public university, professional-
 
 ### Source-check conclusion
 
-The 15 candidate relationships have credible source support as named intersections or subfields. The strongest corrections are scope-related:
+The initial 15 candidate relationships have credible source support as named intersections or subfields. A second bounded scan adds twenty further named fields, programs, centers, and research approaches in [PRIOR-ART-INTERSECTIONS-EXPANSION-2026-12-20.md](PRIOR-ART-INTERSECTIONS-EXPANSION-2026-12-20.md). These 35 examples are source-checked existence examples, not a complete taxonomy or a bibliometric frequency measure. The strongest corrections are scope-related:
 
 1. “COMMON” should mean a sustained, recognizable intersection for the specified topic, not that all work in both parent disciplines routinely intersects.
 2. Several examples are better represented as **CONDITIONAL across parent disciplines, COMMON within a named subfield**.
