@@ -777,8 +777,8 @@
     },
     {
       "path": "encyclopedia-of-chaos/entries/EOC-20261220-REPO-STATE-VERIFIER-FAILURE-v0.1.json",
-      "size_bytes": 5802,
-      "sha256": "84251541c756b29acc6dcbdda3fc5491859ab185787eb72d5f63fe074ce96931"
+      "size_bytes": 8936,
+      "sha256": "04b8d34ca4171a0ec9383b524d62bcd9423c05f41fccc168892cf211916a28fa"
     },
     {
       "path": "evaluation-record.schema.json",
