@@ -56,7 +56,7 @@ https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6a724858f7db25c81487
 
 **Official UK Parliament reference:**  
 The written answer dated 2 November 2026 refers to the technical report published by AISI on 4 August and describes it as containing details of detection, containment, response, and notification timelines. It is an official reference to the report, not a substitute copy of the report.  
-https://questions-statements.parliament.uk/
+https://questions-statements.parliament.uk/written-questions/detail/2026-10-27/38609/
 
 ### 3.2 Retrieval observations available at handoff preparation
 
