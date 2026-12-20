@@ -1,5 +1,5 @@
-import {runMsiObservabilityBenchmark,type EnergyReference,type ObserverReport} from '../workflows/msi-observability-benchmark';
-const channels = [
+import {runMsiObservabilityBenchmark,type EnergyReference,type ObserverReport,type EnergyChannel} from '../workflows/msi-observability-benchmark';
+const channels: EnergyChannel[] = [
  {id:'supply',joules:100,kind:'INPUT' as const,unit:'J'},
  {id:'useful',joules:60,kind:'OUTPUT' as const,unit:'J'},
  {id:'heat',joules:30,kind:'OUTPUT' as const,unit:'J'},
