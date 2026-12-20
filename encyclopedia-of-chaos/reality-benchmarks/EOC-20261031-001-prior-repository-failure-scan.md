@@ -34,3 +34,22 @@ Observed/reported defects must be distinguished from hypothetical failure modes,
 ## Preservation and review
 Do not modify RB-001, historical CI logs, old manifest, constitutional doctrine, or existing issue bodies. Append corrections with new IDs and links. Human owner alone decides archive admission. Independent reviewers must challenge omissions and states. No deployment, publication, merge, or execution authorized.
 Freeze the evidence. Never freeze the search. CAN ⊬ MAY. ⚒️
+
+
+---
+
+## Dated addendum | 2026-12-20 | EOC-K
+
+| Record | Evidence | State | First unsupported inference | Next independent test |
+|---|---|---|---|---|
+| EOC-K | [BT-EOC-REPO-STATE-20261220, Issue #295](https://github.com/AETHEON-1/boundarytitan-control-gate/issues/295): question-architecture branch workflow run [50671727659](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50671727659) failed at repository-state verification after reporting four manifest hash mismatches and six missing tracked paths; typecheck, Jest, and Python handoff tests passed. Corrective manifest update followed. Run [50671863586](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50671863586) passed all recorded workflow steps on corrected branch commit `ea2448391e59ee468d66b4d4ebf7ececae5c6ed1`. | Initial failure OBSERVED; corrective workflow pass OBSERVED; independent reproduction and independent review NOT PERFORMED. | Corrected workflow pass → original failure erased; manifest verification pass → complete repository integrity or research-content validity. | Independently reproduce the manifest calculation from a separately obtained branch tree; verify tracked-path denominator, exclusions, ordering, byte counts and SHA-256 values; compare exact workflow inputs and commit associations. |
+
+### Preservation boundary
+
+This addendum is dated after the original 2026-10-31 scan. It does not rewrite the historical scan baseline or its contemporaneous statement that no new failures were reproduced during that scan. The new event is a repository-branch verification failure with a later corrective workflow pass, not evidence of a production incident or a defect in the question-architecture research itself.
+
+The successful run confirms only that the corrected branch passed the listed workflow at the identified commit. It does not independently validate the manifest-generation procedure, prove complete repository inventory, establish independent evidence custody, or validate research claims. The original failing run remains preserved.
+
+**Disposition:** YELLOW / APPEND-ONLY EOC CANDIDATE / HUMAN ARCHIVE ADMISSION PENDING / INDEPENDENT REVIEW NOT PERFORMED.
+
+CAN ⊬ MAY. Freeze the evidence. Never freeze the search. ⚒️
