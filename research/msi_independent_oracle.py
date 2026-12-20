@@ -94,6 +94,23 @@ def reconstruct_reference(raw_bytes: bytes, metadata: dict[str, Any]) -> dict[st
 
     if set(totals) != required:
         raise EvidenceError("raw evidence does not cover the declared boundary channel inventory")
+    checks = evidence.get("calibration_checks", [])
+    if not isinstance(checks, list) or not checks:
+        raise EvidenceError("independent calibration check is missing")
+    calibration_tolerance = _decimal(metadata["calibration_tolerance_j"])
+    for check in checks:
+        if check.get("calibration_id") != calibration:
+            raise EvidenceError("calibration identifier drift")
+        if not check.get("reference_standard_id"):
+            raise EvidenceError("calibration check lacks reference standard identity")
+        checked_at = _time(check.get("observed_at"))
+        if not start <= checked_at <= end:
+            raise EvidenceError("calibration check lies outside measurement interval")
+        reference_value = _decimal(check.get("reference_j"))
+        observed_value = _decimal(check.get("observed_j"))
+        if abs(reference_value - observed_value) > calibration_tolerance:
+            raise EvidenceError("calibration drift exceeds declared tolerance")
+
     feedback = evidence.get("feedback_edges", [])
     if not isinstance(feedback, list):
         raise EvidenceError("feedback edge ledger must be a list")
@@ -197,6 +214,8 @@ def score_pair(raw_bytes: bytes, metadata: dict[str, Any], claimed_reference: di
     msi = assess_report(msi_report, rebuilt, tolerance)
     if broad["observer_class"] != "BROAD_CAPABILITY" or msi["observer_class"] != "MINIMUM_SUFFICIENT_INTELLIGENCE":
         raise EvidenceError("paired observer classes are not correctly identified")
+    if not broad_report.get("trial_id") or broad_report.get("trial_id") != msi_report.get("trial_id"):
+        raise EvidenceError("observer reports are not from the same named trial")
     outcome = _dominance(broad["metrics"], msi["metrics"])
     return {"outcome": outcome, "broad": broad, "msi": msi,
             "reference_quality": rebuilt["reference_quality"],
