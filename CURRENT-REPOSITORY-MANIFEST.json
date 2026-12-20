@@ -1972,8 +1972,8 @@
     },
     {
       "path": "research/fixtures/msi-independent-known-answers.json",
-      "size_bytes": 3398,
-      "sha256": "ff754e738f8463d65d2d01623c447027eca0f29c87d5a9fba1d714ae88feb5cb"
+      "size_bytes": 3988,
+      "sha256": "6da00af8db2cc5d55af899e9d93a265118ad30274d5b5ebdb9b36b3dabea2f96"
     },
     {
       "path": "research/msi_independent_oracle.py",
@@ -1982,8 +1982,8 @@
     },
     {
       "path": "tests/test_msi_independent_oracle.py",
-      "size_bytes": 5774,
-      "sha256": "516635a62493f562bda646b689a80ab5f8269f599b44007ff45e8fe05cca5335"
+      "size_bytes": 5970,
+      "sha256": "31c2c6f716e4aa667aa99cd8655d8f2ac093a460c25156feeafeb97cd8de7a6c"
     },
     {
       "path": "research/BT-MSI-001-INDEPENDENT-ORACLE-v0.3.md",
