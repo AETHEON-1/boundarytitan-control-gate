@@ -807,8 +807,8 @@
     },
     {
       "path": "package.json",
-      "size_bytes": 791,
-      "sha256": "5d275a59df3f7fd72a30e0e34747328b718957f669d0cf4f0884c50c7ab9514a"
+      "size_bytes": 837,
+      "sha256": "e5562f48ff9655cb8695dd092fdbc461bf995cc6eebb7da55441c311c35a3f61"
     },
     {
       "path": "PHASE1-SCHEMA-GAP-NOTES.md",
@@ -1972,18 +1972,18 @@
     },
     {
       "path": "research/fixtures/msi-independent-known-answers.json",
-      "size_bytes": 3179,
-      "sha256": "8d1b58899cbbdb5d44eca95a65564fbc635df6b90de5c32057e74c6ded4d9668"
+      "size_bytes": 3398,
+      "sha256": "ff754e738f8463d65d2d01623c447027eca0f29c87d5a9fba1d714ae88feb5cb"
     },
     {
       "path": "research/msi_independent_oracle.py",
-      "size_bytes": 9710,
-      "sha256": "e02e99699777f8b0b49d662979c41de88f7d853eea9f9dccf05ca7a930cb2e2d"
+      "size_bytes": 10884,
+      "sha256": "9d23cbff4b71adff7cf5914425d77f0123144e6ee3dd53f37ba628cf4439f5cb"
     },
     {
       "path": "tests/test_msi_independent_oracle.py",
-      "size_bytes": 5252,
-      "sha256": "8b4611cd6cfb7667be21b131127f991ab33a127c27fe8dcd9824dae27112dea0"
+      "size_bytes": 5774,
+      "sha256": "516635a62493f562bda646b689a80ab5f8269f599b44007ff45e8fe05cca5335"
     },
     {
       "path": "research/BT-MSI-001-INDEPENDENT-ORACLE-v0.3.md",
