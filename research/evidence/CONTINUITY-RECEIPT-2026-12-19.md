@@ -86,7 +86,18 @@ At receipt creation:
 
 Do not upgrade any status based on repository placement or PR creation.
 
-## 7. Known limitations and reopening triggers
+## 7. Post-placement addendum
+
+- Six research artifacts were committed to the working branch.
+- README and BUILD-CATALOG navigation were updated.
+- The current-tree manifest was reconciled against exact fetched branch contents: 402 tracked-file entries, with certification and deployment authority remaining false.
+- Draft review PR: #292. It remains open and unmerged.
+- Automatic repository verification run observed for final manifest commit: run 50575107377. At the last inspection it remained IN PROGRESS; no conclusion is claimed.
+- Earlier per-commit CI failures occurred while the multi-file package was incomplete and the manifest had not yet been reconciled. Preserve these as intermediate failures; they are not silently erased.
+
+The GitHub API reported the final push workflow and draft PR creation timestamps on 2026-12-20, later than this receipt's 2026-12-19 date and the conversation's current date. This is an unresolved chronology anomaly. The timestamps are recorded as returned and are not normalized.
+
+## 8. Known limitations and reopening triggers
 
 Reopen this package if:
 - the original 50+51 RSI/RSA question artifact is recovered;
@@ -97,7 +108,7 @@ Reopen this package if:
 - an independent reviewer identifies a missing source, broken link, or unsupported claim;
 - a human owner changes scope or authorizes a separately bounded next step.
 
-## 8. Final boundary
+## 9. Final boundary
 
 This receipt records what was inspected and prepared. It does not certify completeness, correctness, safety, independence, implementation, or operational readiness.
 
