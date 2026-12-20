@@ -137,8 +137,8 @@
     },
     {
       "path": "19-TRACEABILITY-LEDGER.md",
-      "size_bytes": 1192,
-      "sha256": "0a2fdb519064a9c87f7652a696392185325c066ed23cd882fd67dc8cd3aa26b5"
+      "size_bytes": 5597,
+      "sha256": "e8c7694c9cb169a75ce86a80ccfdb0ef1d67fe897025d1445723fca83103d938"
     },
     {
       "path": "20-BREAK-PASS-REPORT.md",
@@ -852,8 +852,8 @@
     },
     {
       "path": "encyclopedia-of-chaos/2026-12-18-main-verify-1581-six-manifest-omissions.md",
-      "size_bytes": 11502,
-      "sha256": "e69ca45b29de4acd9712745139cea9f63672a9f035980cd13971d1e50b3127c9"
+      "size_bytes": 14116,
+      "sha256": "6982811bc2c08d34c395de28b46d554dfd5288444bbb2f39ce0e41c86cf2ee24"
     },
     {
       "path": "encyclopedia-of-chaos/2026-12-18-repository-integrity-failure-series-and-verifier-challenge.md",
@@ -1321,6 +1321,11 @@
       "sha256": "0effb6ab37ae0767d8ad5be811cfb80f783cb2e0e0230a52303c53ef574e80c8"
     },
     {
+      "path": "research/evidence/BT-PUC-06-REVIEWER-CONTESTABILITY-SPECIALIST-HANDOFF-20261219-v0.1.md",
+      "size_bytes": 28161,
+      "sha256": "6a9706c402d994b6cf98d5537defbd086954a1b8fb3694494a7b74879b9be618"
+    },
+    {
       "path": "research/evidence/BT-SCI-2026-001-mitochondrial-71THz.md",
       "size_bytes": 3074,
       "sha256": "ef7fccced7ea0d43be8a0d8d20f6ff0f10d027b9e2117e2b9649260ade92adf6"
@@ -1364,6 +1369,11 @@
       "path": "research/repository-integrity/MANIFEST-FAILURE-REPAIR-20261019.md",
       "size_bytes": 3177,
       "sha256": "ae8dfed4c64aa77d0d19bdba5a94b89cd4fe787f9d6d8e58a69a214c845daf80"
+    },
+    {
+      "path": "research/specifications/CR-01-FOUNDATION-SPEC-v0.1.md",
+      "size_bytes": 28418,
+      "sha256": "1f486b8e05356330e5ff00bd8dcced587595271ee9f7ff9878446d54933f701e"
     },
     {
       "path": "scripts/interaction_sensor.py",

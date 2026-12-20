@@ -155,3 +155,38 @@ A next bounded experiment would compare the current in-repository manifest with 
 - The current record preserves failures, intermediate successes, and the synthetic limitation without promoting the gate.
 
 The correct disposition remains YELLOW. Preserve the evidence; do not convert a clean comparison into a claim of independent integrity.
+
+
+## 13. December 19, 2026 recurrence: main runs #1762 and #1763
+
+Two later main-branch workflow runs reproduced repository-state verification failures. These observations are appended as separate run records; they do not replace the December 18 chronology above.
+
+### Run #1762
+
+- **Run:** [#1762](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50540470007)
+- **Commit:** `8805e494084581744e8e431a9a80e9e90a4e511d`
+- **Observed result:** workflow FAILURE at `Verify repository state`.
+- **Repository-state diagnostic:** two tracked paths absent from `CURRENT-REPOSITORY-MANIFEST.json`:
+  1. `research/evidence/BT-PUC-06-REVIEWER-CONTESTABILITY-SPECIALIST-HANDOFF-20261219-v0.1.md`
+  2. `research/specifications/CR-01-FOUNDATION-SPEC-v0.1.md`
+- **Earlier checks:** TypeScript typecheck PASS; Jest PASS; Python tests PASS.
+- **Foundry synthetic reproduction:** SKIPPED.
+
+### Run #1763
+
+- **Run:** [#1763](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50540484494)
+- **Commit:** `0e2cc9eca2cad63f5afc33f9c66e35096511f919` (main head at the time of this reconciliation).
+- **Observed result:** workflow FAILURE at `Verify repository state`.
+- **Repository-state diagnostics:** the same two omitted paths listed under #1762, plus size/digest drift for `19-TRACEABILITY-LEDGER.md`.
+- **Earlier checks:** TypeScript typecheck PASS; Jest PASS; Python tests PASS.
+- **Foundry synthetic reproduction:** SKIPPED.
+
+### Reconciliation and limits
+
+The recursive tree comparison at the recorded main head returned 397 non-manifest file blobs; the manifest contained 395 file entries. The two paths above account for the observed count difference. The ledger's manifest entry recorded 1,192 bytes and digest `0a2fdb519064a9c87f7652a696392185325c066ed23cd882fd67dc8cd3aa26b5`, which did not match the current file bytes. This review branch updates the manifest from the exact retrieved UTF-8 content and appends this failure record.
+
+The proximate verifier diagnostics are documented. The complete human/process cause of the recurrence is not established. No deliberate bypass, malicious modification, unauthorized consequence, or production runtime failure is inferred. The repository-state verifier remains an in-repository consistency check, not independent custody.
+
+This append preserves the failures. It does not assert that the proposed correction has passed CI, that the inventory is independently complete, or that any review, hold, release, merge, or deployment condition is satisfied. Independent review remains outstanding. The status remains YELLOW.
+
+**CAN ⊬ MAY. ⚒**
