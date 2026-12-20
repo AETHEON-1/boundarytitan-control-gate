@@ -57,3 +57,10 @@ No reviewer request, publication, merge, deployment, physical test, live-system 
 The benchmark must be able to indict both the observer and its measuring instrument. Neither implementation is the final judge.
 
 CAN ⊬ MAY.
+
+
+## Independence boundary and residual common-mode risk
+
+The Python oracle and TypeScript benchmark are separate executable implementations. The known-answer cases were hand-derived separately from either implementation and both implementations are tested against the same explicit expected labels. However, this work was not independently authored or reviewed by an external specialist. Both implementations intentionally share the v0.2 metric definitions, channel taxonomy, balance convention, and declared boundary assumptions. They can therefore agree and still be wrong for the same reason. Fixture agreement is not empirical validation, independent custody, or proof that the physical reference is complete.
+
+A reviewer-generated fixture pack, independently sourced raw evidence, and a challenge to the shared metric definitions remain outstanding. Do not describe this preparation as independent human verification.
