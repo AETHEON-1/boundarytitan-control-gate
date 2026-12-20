@@ -36,6 +36,10 @@ This specification extends the existing architecture rather than replacing it.
 
 ### Reconciliation gaps preserved
 
+A subsequent continuity pass located the existing Cross-Disciplinary Notebook Index v0.1 on PR #292's review branch. It is an open-world navigation aid, not the 72-notebook inventory, and remains unmerged. The question crosswalk and recovery disposition are recorded in [CONTINUITY-CROSSWALK-2026-12-20.md](CONTINUITY-CROSSWALK-2026-12-20.md). Issue #158 Q47–Q66 is cross-referenced by provisional RQ lane tags without changing original wording or status. The 15 proposed discipline intersections received a bounded public-source check; subfield scope qualifications are recorded in the crosswalk.
+
+
+
 - A dedicated, consolidated question-origin and discipline/intersection registry was not located in the current repository tree before this addition.
 - A 72-notebook inventory was not located by the bounded repository-tree inspection. Its existence and contents are **NOT RECONCILED** here. No notebook was migrated, counted, or marked audited.
 - OP-17 (question-generation architecture) and OP-18 (typed World Model relations) are retained as known reconciliation targets from prior project context, but exact repository artifacts were not located in this tree inspection. They are not recreated or assigned new identifiers here.
