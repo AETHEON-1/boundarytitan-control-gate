@@ -15,7 +15,7 @@ REF = reconstruct_reference(RAW, META)
 
 def report(observer_class, pairs, declared_complete=True):
     kinds = {"supply":"INPUT", "useful":"OUTPUT", "heat":"OUTPUT", "stored":"STORED_DELTA"}
-    return {"observer_class":observer_class, "declared_complete":declared_complete,
+    return {"observer_class":observer_class, "trial_id":"fixture-trial-1", "observer_id":"oracle-"+observer_class, "declared_complete":declared_complete,
             "channels":[{"id":key,"kind":kinds[key],"unit":"J","joules":value} for key,value in pairs]}
 
 
@@ -55,6 +55,14 @@ class IndependentOracleTests(unittest.TestCase):
             reconstruct_reference(altered, meta)
 
     def test_calibration_drift_is_rejected(self):
+        evidence = json.loads(RAW)
+        evidence["calibration_checks"][0]["observed_j"] = "100.5"
+        altered = json.dumps(evidence, sort_keys=True, separators=(",", ":")).encode()
+        meta = {**META, "raw_evidence_sha256": canonical_digest(altered)}
+        with self.assertRaisesRegex(EvidenceError, "calibration drift exceeds"):
+            reconstruct_reference(altered, meta)
+
+    def test_calibration_identity_drift_is_rejected(self):
         evidence = json.loads(RAW)
         evidence["events"][2]["calibration_id"] = "cal-drifted"
         altered = json.dumps(evidence, sort_keys=True, separators=(",", ":")).encode()
