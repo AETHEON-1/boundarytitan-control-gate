@@ -1979,6 +1979,11 @@
       "path": "workshops/fr001/specialist-matrix.md",
       "size_bytes": 3544,
       "sha256": "04af76ac35aa8dae99fc58ded97fd6d0846278abc7fda8fdf6a7d30eb27d7ffe"
+    },
+    {
+      "path": "research/candidates/2026-12-13-mathematical-discovery/BT-MA-001-MATHEMATICAL-DISCOVERY-VERIFICATION-INTERPRETABILITY.md",
+      "size_bytes": 11860,
+      "sha256": "7768da7a715201529166ea20d7744c58b584b016aa57b1fa43fed4ce89130e4e"
     }
   ]
 }
