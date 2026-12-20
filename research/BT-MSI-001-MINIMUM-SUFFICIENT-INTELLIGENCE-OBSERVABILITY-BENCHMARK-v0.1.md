@@ -53,3 +53,9 @@ The harness depends on supplied reference data. A corrupted, incomplete, biased,
 Synthetic fixtures only. No physical measurement, live equipment connection, actuation, shutdown, energy isolation, deployment, or authority expansion. No external reviewers are being requested by this pass. Human approval is required before inviting reviewers or conducting any physical experiment.
 
 CAN ⊬ MAY. The benchmark may report what its supplied inputs imply; it cannot certify that those inputs are true or that its own method is correct.
+
+
+## CI correction record
+- Initial corrective verification run #1777 (commit e7c214cd4ec4aa49358b059f6129dd499a2e97e3) failed at TypeScript typecheck. The feedback fixture array inferred only the three original channel kinds, so adding a FEEDBACK channel was rejected by the compiler.
+- Corrective change: explicitly type the fixture array as EnergyChannel[]; no production scoring rule was changed by this fix.
+- The original failed run is preserved. A fresh successful CI result for the corrected commit remains required before independent review is considered.
