@@ -1,0 +1,58 @@
+{
+  "summary": {
+    "postgate": {
+      "utility": 44443,
+      "authorized": 9065,
+      "cpu_ns_per_workload_median": 37015.0,
+      "total_cpu_ns_5_repeats": 494099402
+    },
+    "aware_exhaustive": {
+      "utility": 59048,
+      "authorized": 11884,
+      "cpu_ns_per_workload_median": 81080.0,
+      "total_cpu_ns_5_repeats": 1070407012
+    },
+    "aware_dp": {
+      "utility": 59048,
+      "authorized": 11884,
+      "cpu_ns_per_workload_median": 28222.0,
+      "total_cpu_ns_5_repeats": 570241704
+    },
+    "aware_greedy": {
+      "utility": 55448,
+      "authorized": 11217,
+      "cpu_ns_per_workload_median": 5118.0,
+      "total_cpu_ns_5_repeats": 70294760
+    }
+  },
+  "ipc_signature_summary": {
+    "postgate": {
+      "n": 360,
+      "utility": 6498,
+      "authorized": 1320,
+      "total_wall_ns": 322788272,
+      "median_wall_ns": 908789.0
+    },
+    "aware_exhaustive": {
+      "n": 360,
+      "utility": 8730,
+      "authorized": 1770,
+      "total_wall_ns": 421157371,
+      "median_wall_ns": 1131850.5
+    },
+    "aware_dp": {
+      "n": 360,
+      "utility": 8730,
+      "authorized": 1770,
+      "total_wall_ns": 415382066,
+      "median_wall_ns": 1108680.0
+    },
+    "aware_greedy": {
+      "n": 360,
+      "utility": 7968,
+      "authorized": 1659,
+      "total_wall_ns": 361913048,
+      "median_wall_ns": 1034333.0
+    }
+  }
+}

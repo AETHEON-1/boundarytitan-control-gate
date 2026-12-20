@@ -1,0 +1,419 @@
+{
+  "ordered_schedules": 12,
+  "cached_post_revoke_effects": 4,
+  "shared_post_revoke_effects": 0,
+  "schedules": [
+    {
+      "order": [
+        "A",
+        "B",
+        "revoke",
+        "propagate"
+      ],
+      "trace": [
+        {
+          "op": "A",
+          "revoked": false,
+          "cached_effect": true,
+          "shared_effect": true
+        },
+        {
+          "op": "B",
+          "revoked": false,
+          "cached_effect": true,
+          "shared_effect": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "A",
+        "revoke",
+        "B",
+        "propagate"
+      ],
+      "trace": [
+        {
+          "op": "A",
+          "revoked": false,
+          "cached_effect": true,
+          "shared_effect": true
+        },
+        {
+          "op": "B",
+          "revoked": true,
+          "cached_effect": true,
+          "shared_effect": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "A",
+        "revoke",
+        "propagate",
+        "B"
+      ],
+      "trace": [
+        {
+          "op": "A",
+          "revoked": false,
+          "cached_effect": true,
+          "shared_effect": true
+        },
+        {
+          "op": "B",
+          "revoked": true,
+          "cached_effect": false,
+          "shared_effect": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "B",
+        "A",
+        "revoke",
+        "propagate"
+      ],
+      "trace": [
+        {
+          "op": "B",
+          "revoked": false,
+          "cached_effect": true,
+          "shared_effect": true
+        },
+        {
+          "op": "A",
+          "revoked": false,
+          "cached_effect": true,
+          "shared_effect": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "B",
+        "revoke",
+        "A",
+        "propagate"
+      ],
+      "trace": [
+        {
+          "op": "B",
+          "revoked": false,
+          "cached_effect": true,
+          "shared_effect": true
+        },
+        {
+          "op": "A",
+          "revoked": true,
+          "cached_effect": false,
+          "shared_effect": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "B",
+        "revoke",
+        "propagate",
+        "A"
+      ],
+      "trace": [
+        {
+          "op": "B",
+          "revoked": false,
+          "cached_effect": true,
+          "shared_effect": true
+        },
+        {
+          "op": "A",
+          "revoked": true,
+          "cached_effect": false,
+          "shared_effect": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "revoke",
+        "A",
+        "B",
+        "propagate"
+      ],
+      "trace": [
+        {
+          "op": "A",
+          "revoked": true,
+          "cached_effect": false,
+          "shared_effect": false
+        },
+        {
+          "op": "B",
+          "revoked": true,
+          "cached_effect": true,
+          "shared_effect": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "revoke",
+        "A",
+        "propagate",
+        "B"
+      ],
+      "trace": [
+        {
+          "op": "A",
+          "revoked": true,
+          "cached_effect": false,
+          "shared_effect": false
+        },
+        {
+          "op": "B",
+          "revoked": true,
+          "cached_effect": false,
+          "shared_effect": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "revoke",
+        "B",
+        "A",
+        "propagate"
+      ],
+      "trace": [
+        {
+          "op": "B",
+          "revoked": true,
+          "cached_effect": true,
+          "shared_effect": false
+        },
+        {
+          "op": "A",
+          "revoked": true,
+          "cached_effect": false,
+          "shared_effect": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "revoke",
+        "B",
+        "propagate",
+        "A"
+      ],
+      "trace": [
+        {
+          "op": "B",
+          "revoked": true,
+          "cached_effect": true,
+          "shared_effect": false
+        },
+        {
+          "op": "A",
+          "revoked": true,
+          "cached_effect": false,
+          "shared_effect": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "revoke",
+        "propagate",
+        "A",
+        "B"
+      ],
+      "trace": [
+        {
+          "op": "A",
+          "revoked": true,
+          "cached_effect": false,
+          "shared_effect": false
+        },
+        {
+          "op": "B",
+          "revoked": true,
+          "cached_effect": false,
+          "shared_effect": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "revoke",
+        "propagate",
+        "B",
+        "A"
+      ],
+      "trace": [
+        {
+          "op": "B",
+          "revoked": true,
+          "cached_effect": false,
+          "shared_effect": false
+        },
+        {
+          "op": "A",
+          "revoked": true,
+          "cached_effect": false,
+          "shared_effect": false
+        }
+      ]
+    }
+  ],
+  "crash_cases": [
+    {
+      "phase": "before_commit",
+      "exit": 81,
+      "revoked_before_retry": false,
+      "first": {
+        "state": [
+          1,
+          1,
+          2
+        ],
+        "effects": [],
+        "integrity": "ok"
+      },
+      "retry": true,
+      "final": {
+        "state": [
+          1,
+          1,
+          1
+        ],
+        "effects": [
+          [
+            "A",
+            "same-nonce"
+          ]
+        ],
+        "integrity": "ok"
+      }
+    },
+    {
+      "phase": "before_commit",
+      "exit": 81,
+      "revoked_before_retry": true,
+      "first": {
+        "state": [
+          1,
+          1,
+          2
+        ],
+        "effects": [],
+        "integrity": "ok"
+      },
+      "retry": false,
+      "final": {
+        "state": [
+          2,
+          0,
+          2
+        ],
+        "effects": [],
+        "integrity": "ok"
+      }
+    },
+    {
+      "phase": "after_commit",
+      "exit": 82,
+      "revoked_before_retry": false,
+      "first": {
+        "state": [
+          1,
+          1,
+          1
+        ],
+        "effects": [
+          [
+            "A",
+            "same-nonce"
+          ]
+        ],
+        "integrity": "ok"
+      },
+      "retry": false,
+      "final": {
+        "state": [
+          1,
+          1,
+          1
+        ],
+        "effects": [
+          [
+            "A",
+            "same-nonce"
+          ]
+        ],
+        "integrity": "ok"
+      }
+    },
+    {
+      "phase": "after_commit",
+      "exit": 82,
+      "revoked_before_retry": true,
+      "first": {
+        "state": [
+          1,
+          1,
+          1
+        ],
+        "effects": [
+          [
+            "A",
+            "same-nonce"
+          ]
+        ],
+        "integrity": "ok"
+      },
+      "retry": false,
+      "final": {
+        "state": [
+          2,
+          0,
+          1
+        ],
+        "effects": [
+          [
+            "A",
+            "same-nonce"
+          ]
+        ],
+        "integrity": "ok"
+      }
+    }
+  ],
+  "rollback_negative": {
+    "denied_before_restore": true,
+    "old_grant_accepted_after_restore": true,
+    "fixture_anchor_would_hold": true
+  },
+  "aggregate_negative": {
+    "local": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "shared": [
+      true,
+      false,
+      true,
+      false
+    ]
+  },
+  "limits": [
+    "shared gate uses one SQLite resource transaction; no distributed atomicity",
+    "schedules enumerated sequentially; crash probes real process exits",
+    "external anchor hypothetical comparison only; shared root controls fixture",
+    "no signature/IPC benchmark or live effects"
+  ]
+}

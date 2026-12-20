@@ -1,0 +1,30 @@
+{
+  "ordered_schedules": 12,
+  "cached_post_revoke_effects": 4,
+  "shared_post_revoke_effects": 0,
+  "rollback_negative": {
+    "denied_before_restore": true,
+    "old_grant_accepted_after_restore": true,
+    "fixture_anchor_would_hold": true
+  },
+  "aggregate_negative": {
+    "local": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "shared": [
+      true,
+      false,
+      true,
+      false
+    ]
+  },
+  "limits": [
+    "shared gate uses one SQLite resource transaction; no distributed atomicity",
+    "schedules enumerated sequentially; crash probes real process exits",
+    "external anchor hypothetical comparison only; shared root controls fixture",
+    "no signature/IPC benchmark or live effects"
+  ]
+}

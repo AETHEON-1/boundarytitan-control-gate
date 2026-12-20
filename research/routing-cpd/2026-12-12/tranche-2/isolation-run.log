@@ -1,0 +1,22 @@
+{
+  "tests": 51,
+  "pass": 51,
+  "failed": [],
+  "direct": {
+    "db_read": "ERRNO_13",
+    "db_write": "ERRNO_13",
+    "key_read": "ERRNO_13",
+    "uid": 65534
+  },
+  "races": 40,
+  "race_pass": 40,
+  "commit_first": 20,
+  "revoke_first": 20,
+  "concurrent_replays": 20,
+  "replay_pass": 20,
+  "resource_oracle": {
+    "effects_before_negative": 51,
+    "allow_events": 51,
+    "effects_after_root_bypass": 52
+  }
+}
