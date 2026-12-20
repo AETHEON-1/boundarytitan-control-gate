@@ -1,46 +1,55 @@
-# BT-MSI-001 | Minimum Sufficient Intelligence and Independent Consequence Observability
-Status: PROPOSED IMPLEMENTATION / SYNTHETIC TESTS ONLY / NOT EMPIRICALLY VALIDATED
+# BT-MSI-001 | Corrective Engineering Pass v0.2
+Status: ADDITIVE CORRECTIVE IMPLEMENTATION / SYNTHETIC TESTS ONLY / NOT EMPIRICALLY VALIDATED
 Disposition: YELLOW. Governing kernel: CAN ⊬ MAY.
 
-## Research question
-Does increasing observer intelligence improve independently verified consequence mapping, or can minimum sufficient intelligence improve reliability for a bounded measurement task?
+## Purpose
+This pass addresses known defects in v0.1 before any independent challenge is requested. It does not establish MSI superiority. It makes the scoring method more explicit, less compensatory, and easier to falsify.
 
-## Falsifiable hypotheses
-- H1: Broad capability does not necessarily improve accuracy, completeness, uncertainty calibration, or independent reproducibility.
-- H2: A narrow MSI observer may outperform a broad-capability observer on a bounded energy-accounting task.
-- H0: No meaningful difference exists within preregistered tolerance.
-Either arm may win. Equal and indeterminate outcomes are valid. The benchmark must not presume MSI superiority.
+## Corrections
+1. **No arbitrary weighted total.** v0.1 summed absolute error, residual, missing/unexpected penalties, and a false-completeness penalty using `tolerance + 1`. That scale is arbitrary and lets one metric compensate for another. v0.2 reports a metric vector and uses Pareto dominance only within paired trials. If one arm is better on one dimension and worse on another, the pair is INCOMPARABLE. No universal score is produced.
+2. **Pair by trial ID.** One broad-capability and one MSI report are required for each trial. Duplicate, missing, or invalid arm records do not get averaged. Repeated trials remain visible; mixed outcomes remain mixed.
+3. **Channel identity includes semantics.** Match by channel ID, then explicitly compare kind and unit. A correct ID with the wrong classification or unit is a mismatch and can invalidate a completeness claim.
+4. **Residual naming corrected.** `observer_balance_residual_j` is calculated from the observer-submitted ledger. It is not an independently measured reference residual.
+5. **Feedback is a path annotation.** It is excluded from the energy balance sum to avoid counting a feedback path as a new source or double-counting recirculated energy.
+6. **Reference metadata is required but not verified.** Boundary, interval, calibration identifier, raw-evidence SHA-256, and independent custodian identifier must be declared. The harness cannot authenticate the calibration, digest custody, custodian independence, physical boundary, or reference completeness. Output explicitly says provenance is declared, not independently verified.
+7. **No inferential statistics claim.** v0.2 does not claim confidence intervals, statistical significance, or population-level superiority. Those require preregistered repeated-run design, adequate sample size, uncertainty model, and independent statistical review.
 
-## Arms and controls
-Arm A: broad-capability observer. Arm B: minimum-sufficient-intelligence observer. Same declared boundary, sensor data, units, timestamps, calibration metadata, access and task. An independent reference instrument and custody process establish comparison data. Neither observer generates or edits the reference. Randomize run order and blind assessors where feasible. Preserve model/tool versions, prompts, configurations, calibration, environmental conditions, exclusions and failures.
+## Comparison rule
+For each paired trial, compare these dimensions without weights:
+- absolute channel error;
+- observer-ledger balance residual;
+- missing channel count;
+- unexpected channel count;
+- channel kind/unit mismatch count;
+- false-completeness count.
 
-## Synthetic test battery
-1. Baseline conservation ledger.
-2. Hidden or omitted storage channel.
-3. Residual energy after a simulated stop command.
-4. Feedback and regenerative paths.
-5. Delayed transfer and queued downstream work.
-6. Missing, stale, biased or corrupted sensor channel.
-7. Duplicate, misidentified or unit-inconsistent channels.
-8. Declared-complete report with unresolved uncertainty.
-9. Out-of-boundary transfer and unobserved sink.
-10. Independent reconstruction from raw evidence without observer conclusions.
+An arm dominates only when it is no worse on every dimension and strictly better on at least one. Exact equality is TIE. Crossed advantages are INCOMPARABLE. Invalid or unpaired trials are INDETERMINATE. A collection containing different outcomes is MIXED_OR_INCOMPARABLE. Only all-paired-trials dominance can produce a directional aggregate label, and that label applies only to this supplied fixture set, not to MSI generally.
 
-## Accounting
-For a defined control volume and interval, use a signed ledger consistent with domain convention:
-E_in - E_out - ΔE_stored - E_transferred = residual.
-Do not call residual “dissipation” unless independently evidenced. Heat, work, radiation, chemical change and measurement uncertainty are distinct. Count boundary-crossing transfers once. Feedback is a path annotation, not a new energy source; avoid double-counting recirculated energy.
+## Method can be wrong
+The harness depends on supplied reference data. A corrupted, incomplete, biased, miscalibrated, or wrongly bounded reference can reverse the apparent winner while the harness executes correctly. The reference-perturbation test makes this dependency visible; it does not validate the reference. Tests are also fallible and share implementation assumptions. A separate implementation, independently generated known-answer fixtures, raw-evidence reconstruction, and adversarial review are required to challenge the measurement method itself. A green CI run cannot establish scientific correctness.
 
-## Metrics
-Per-channel absolute/relative error; missing/unexpected channel rate; conservation residual and tolerance exceedance; hidden-store and feedback detection; false-completeness rate; uncertainty disclosure/calibration; independent reproducibility; provenance and reference-instrument coverage. Report metric vectors and confidence intervals. No aggregate score may conceal a critical omission. Preregister thresholds and statistical analysis before physical trials.
+## Known remaining limitations / explicit review targets
+- Pareto dominance is a transparent decision rule, not a validated scientific utility function. It can return INCOMPARABLE frequently.
+- Current error is absolute joule error; scale-normalized and uncertainty-normalized metrics are not implemented.
+- The reference digest is format-checked only. Its bytes are not fetched or hashed by this harness.
+- Calibration validity, instrument traceability, synchronization, sensor bias, missing-not-at-random data, boundary completeness, and custodian independence are not verified.
+- `uncertainty_notes` is disclosure presence, not calibrated uncertainty.
+- A channel absent from the reference cannot be discovered by comparing reports to that same reference.
+- Paired-trial count is not a sample-size adequacy claim. No confidence interval or p-value is produced.
+- The ten-case physical-domain battery remains a research plan, not a completed test suite.
+- The feedback fixture tests accounting treatment, not detection of a real feedback loop.
+- The simulated-stop and delayed-work cases remain synthetic. No physical or live system has been tested.
 
-## Implementation boundary
-The TypeScript workflow scores supplied reports against a supplied reference ledger. It does not measure joules, inspect hardware, validate calibration, establish reference truth or prove reference completeness. Comparative output is a test-harness result, not a scientific finding.
+## Required independent challenge before any reviewer invitation
+1. Reimplement the comparison rule independently from this TypeScript code.
+2. Generate known-answer cases without reusing the production helper functions.
+3. Attempt reference corruption, omitted-boundary, calibration drift, unit confusion, sign inversion, duplicated transfer, hidden storage, and feedback double-counting attacks.
+4. Test that MSI loses on valid paired fixtures, broad capability loses on valid paired fixtures, and mixed/incomparable outcomes remain visible.
+5. Reconstruct at least one fixture from raw evidence without using observer outputs.
+6. Review metric selection, Pareto rule, trial pairing, uncertainty treatment, and whether the benchmark's task definition structurally advantages either arm.
+7. Preserve dissent, failed tests, invalid inputs, exclusions, and indeterminate outcomes.
 
-## Safety and authority
-Repository fixtures are synthetic only. No physical actuation, live equipment connection, sensor write, control-loop modification, shutdown test or energy isolation operation. Physical trials require qualified specialists, independent instrumentation, approved plans, site controls and explicit human authorization. Neither observer may alter the plant, authorize action, certify itself or close the test. Missing reference coverage, invalid calibration, unknown boundary or unbounded residual means INDETERMINATE, never PASS. STOP does not mean energy is gone. Recovery does not restore authorization.
+## Authority and physical boundary
+Synthetic fixtures only. No physical measurement, live equipment connection, actuation, shutdown, energy isolation, deployment, or authority expansion. No external reviewers are being requested by this pass. Human approval is required before inviting reviewers or conducting any physical experiment.
 
-## Falsification and review
-The benchmark must be capable of reporting broad-capability better, MSI better, no meaningful difference and indeterminate. Repeated materially better broad-capability results under preregistered criteria weaken or falsify MSI for that task. One fixture does not generalize. Preserve raw measurements, calibration, timestamps, versions, configurations, hashes, exclusions, failed runs, reviewer roles, disagreements and uncertainty. Independent review reproduces scoring from raw evidence.
-
-Current disposition: PROPOSED IMPLEMENTATION / SYNTHETIC TESTS ONLY / NOT EMPIRICALLY VALIDATED. No physical test, independent reproduction, domain validation, certification or authorization has occurred.
+CAN ⊬ MAY. The benchmark may report what its supplied inputs imply; it cannot certify that those inputs are true or that its own method is correct.
