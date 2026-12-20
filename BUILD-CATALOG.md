@@ -163,3 +163,40 @@ Artifacts: `BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY.md`, `resea
 CI evidence: [run 50448476127](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50448476127). The run passed typecheck, 36 Jest suites / 112 tests, 16 Python tests, whole-repository state verification (393 files), and 35/35 pinned synthetic Foundry fixtures with authority NONE. This is software verification evidence only, not empirical model comparison or physical validation.
 
 Required independent disciplines: metrology, thermodynamics/energy systems, control systems/functional safety, statistics/experimental design, formal methods/software verification, and safety engineering/human factors. Handoff is prepared but not assigned or sent. No specialist review is claimed complete.
+
+
+## Active Epistemic Challenge — proposed architecture integration
+
+**State:** PROPOSED / YELLOW / SPECIFICATION REQUIRED / NOT IMPLEMENTED / NOT TESTED.
+
+Architecture: research/specifications/ACTIVE-EPISTEMIC-CHALLENGE-v0.1.md  
+Omissions workflow extension: research/OMISSIONS-PASS-WORKFLOW-v0.2.md  
+Historical v0.1 omissions workflow remains unchanged.
+
+This integration reuses existing evidence, omissions, dissent, uncertainty, specialist-routing, countermodel, and self-inspection machinery. It does not create a parallel governance framework or certify epistemic completeness.
+
+### Epistemic discovery and self-challenge family
+
+Assumption Interrogator; Category Disruption; Missing-Question Generator; Method and Instrument Plurality; Shared-Blind-Spot Mapper; Epistemic Gatekeeping and Incentive Mapper; Historical Omission and Recovery Search; Countermodel and Falsifier Builder; Recursive Self-Inspection.
+
+These are catalog entries only. Each requires its own specification, schema, fixtures, static tests, break pass, specialist review, and human disposition before development or use beyond preparation.
+
+### Required epistemic challenge outputs
+
+- declared knowledge framework, version, and scope
+- assumptions and category boundaries examined
+- candidate missing questions and generation method
+- source, instrument, taxonomy, and evaluator dependencies
+- alternative methods and perspectives considered
+- countermodels, falsifiers, and negative evidence
+- unknown, unrepresentable, unobservable, disputed, and inaccessible states
+- inspected and uninspected surfaces
+- reviewer independence and conflicts, if known
+- owner or explicit UNASSIGNED
+- reopening condition
+- evidence state and bounded inference
+- human disposition record where a decision is required
+
+The recurring challenge is: **What is still keeping us from seeing?**
+
+No tool in this family may declare the discovery framework complete or convert a generated question into a fact, permission, or authority.
