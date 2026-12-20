@@ -1,0 +1,201 @@
+{
+  "version": "0.1",
+  "status": "original_entries_documentation_reviewed_not_operationally_tested",
+  "scope": "US-first",
+  "entries": [
+    {
+      "name": "OSC",
+      "url": "https://www.osc.gov/services/disclosure-of-wrongdoing/overview/",
+      "category": "Federal employee disclosures",
+      "verification_date": "2026-12-01",
+      "eligibility": "Eligible current/former federal executive branch employees and applicants; exclusions apply.",
+      "confidentiality": "Identity required for OSC disclosure process; limited exceptions to confidentiality; anonymous reports referred to IG. No classified material via standard portal.",
+      "deadline": "Agency report generally 60 days after referral, extensions possible; not a filing deadline.",
+      "remedy": "Agency investigation and correction; OSC review and transmission to President/Congress; separate retaliation process.",
+      "affiliation": false,
+      "sources": [
+        "https://www.osc.gov/services/disclosure-of-wrongdoing/process/",
+        "https://www.osc.gov/services/disclosure-of-wrongdoing/confidentiality/",
+        "https://www.osc.gov/services/disclosure-of-wrongdoing/fileclaim/",
+        "https://www.osc.gov/services/disclosure-of-wrongdoing/faq/"
+      ],
+      "verification_status": "official_documentation_reviewed_not_operationally_tested"
+    },
+    {
+      "name": "Oversight.gov",
+      "url": "https://www.oversight.gov/about/inspectors-general",
+      "category": "Federal IG routing",
+      "verification_date": "2026-12-01",
+      "eligibility": "Agency-specific IG jurisdiction; employees and others may report fraud or abuse.",
+      "confidentiality": "IG hotlines accept confidential information; individual channel limits require verification.",
+      "deadline": null,
+      "remedy": "Independent investigation, reports and referrals; operational intervention authority not established.",
+      "affiliation": false,
+      "sources": [
+        "https://www.oversight.gov/about/inspectors-general"
+      ],
+      "verification_status": "official_documentation_reviewed_not_operationally_tested"
+    },
+    {
+      "name": "SEC",
+      "url": "https://www.sec.gov/enforcement-litigation/whistleblower-program/information-about-submitting-whistleblower-tip",
+      "category": "Securities",
+      "verification_date": "2026-12-01",
+      "eligibility": "Individuals reporting possible federal securities violations; award conditions separate.",
+      "confidentiality": "Statutory exceptions apply; anonymous award applicants require attorney representation.",
+      "deadline": "Timely direct SEC submission required for award eligibility; case-specific deadlines require counsel.",
+      "remedy": "SEC enforcement; qualifying retaliation claims may be brought in federal court.",
+      "affiliation": false,
+      "sources": [
+        "https://www.sec.gov/enforcement-litigation/whistleblower-program/whistleblower-protections",
+        "https://www.sec.gov/enforcement-litigation/whistleblower-program/whistleblower-frequently-asked-questions"
+      ],
+      "verification_status": "official_documentation_reviewed_not_operationally_tested"
+    },
+    {
+      "name": "OSHA",
+      "url": "https://www.whistleblowers.gov/complaint_page",
+      "category": "Retaliation",
+      "verification_date": "2026-12-01",
+      "eligibility": "Employees alleging retaliation under OSHA-administered statutes; state plan and statute-specific coverage.",
+      "confidentiality": "Retaliation complaint cannot be anonymous; employer notified if investigated.",
+      "deadline": "Some statutes require filing within 30 days of communicated adverse action; consult statute-specific table immediately.",
+      "remedy": "Retaliation process separate from hazard reporting; specific relief depends on statute.",
+      "affiliation": false,
+      "sources": [
+        "https://www.whistleblowers.gov/retaliation_by_subject",
+        "https://www.whistleblowers.gov/whistleblower-retaliation-rights",
+        "https://www.osha.gov/whistleblower/wbcomplaint"
+      ],
+      "verification_status": "official_documentation_reviewed_not_operationally_tested"
+    },
+    {
+      "name": "National Whistleblower Center",
+      "url": "https://www.whistleblowers.org/find-a-whisteblower-attorney/",
+      "category": "Support",
+      "verification_date": "2026-12-01",
+      "eligibility": null,
+      "confidentiality": null,
+      "deadline": null,
+      "remedy": null,
+      "affiliation": false,
+      "verification_status": "official_documentation_reviewed_not_operationally_tested",
+      "notes": "Free referral via independent Fund; no representation until written agreement; continue seeking counsel.",
+      "sources": [
+        "https://www.whistleblowers.org/find-a-whisteblower-attorney/"
+      ]
+    },
+    {
+      "name": "Government Accountability Project",
+      "url": "https://whistleblower.org/how-to-request-assistance/",
+      "category": "Legal/advocacy",
+      "verification_date": "2026-12-01",
+      "eligibility": null,
+      "confidentiality": null,
+      "deadline": null,
+      "remedy": null,
+      "affiliation": false,
+      "verification_status": "official_documentation_reviewed_not_operationally_tested",
+      "notes": "Public-interest cases; review may take a month; deadlines continue; no documents at initial intake; representation not guaranteed.",
+      "sources": [
+        "https://whistleblower.org/how-to-request-assistance/"
+      ]
+    },
+    {
+      "name": "The Signals Network",
+      "url": "https://thesignalsnetwork.org/whistleblower-protection-program/",
+      "category": "Support/journalism",
+      "verification_date": "2026-12-01",
+      "eligibility": "Work-related public-interest disclosures, contemplated or made; US and international; case-by-case.",
+      "confidentiality": "Organization distinguishes legal-advice privilege from other confidential communications.",
+      "deadline": null,
+      "remedy": "Free tailored support, not guaranteed; no enforcement authority established.",
+      "affiliation": false,
+      "verification_status": "official_documentation_reviewed_not_operationally_tested",
+      "notes": "Verify current contact instructions directly; no reliance on assistance in advance.",
+      "sources": [
+        "https://thesignalsnetwork.org/whistleblower-protection-program/"
+      ]
+    },
+    {
+      "name": "POGO",
+      "url": "https://www.pogo.org/whistleblower-resources",
+      "category": "Oversight",
+      "verification_date": "2026-12-01",
+      "eligibility": null,
+      "confidentiality": null,
+      "deadline": null,
+      "remedy": null,
+      "affiliation": false,
+      "verification_status": "official_documentation_reviewed_not_operationally_tested",
+      "notes": "Federal accountability resources and tips; no legal representation.",
+      "sources": [
+        "https://www.pogo.org/whistleblower-resources"
+      ]
+    },
+    {
+      "name": "RCFP",
+      "url": "https://www.rcfp.org/legal-hotline/",
+      "category": "Press legal resources",
+      "verification_date": "2026-12-01",
+      "eligibility": null,
+      "confidentiality": null,
+      "deadline": null,
+      "remedy": null,
+      "affiliation": false,
+      "verification_status": "official_documentation_reviewed_not_operationally_tested",
+      "notes": "Journalists/media lawyers; excludes employment and contract matters; no confidential material via hotline; no attorney-client relationship.",
+      "sources": [
+        "https://www.rcfp.org/legal-hotline/"
+      ]
+    },
+    {
+      "name": "SecureDrop",
+      "url": "https://securedrop.org/directory/",
+      "category": "Newsroom directory",
+      "verification_date": "2026-12-01",
+      "eligibility": null,
+      "confidentiality": null,
+      "deadline": null,
+      "remedy": null,
+      "affiliation": false,
+      "verification_status": "official_documentation_reviewed_not_operationally_tested",
+      "notes": "Newsroom directory, not regulator or legal filing; verify newsroom instructions and threat model; anonymity not guaranteed.",
+      "sources": [
+        "https://securedrop.org/directory/"
+      ]
+    },
+    {
+      "name": "Freedom of the Press Foundation",
+      "url": "https://freedom.press/digisec/blog/source-protection/",
+      "category": "Digital security",
+      "verification_date": "2026-12-01",
+      "eligibility": null,
+      "confidentiality": null,
+      "deadline": null,
+      "remedy": null,
+      "affiliation": false,
+      "verification_status": "official_documentation_reviewed_not_operationally_tested",
+      "notes": "Journalist source-protection education; no enforcement authority.",
+      "sources": [
+        "https://freedom.press/digisec/blog/source-protection/"
+      ]
+    },
+    {
+      "name": "EFF",
+      "url": "https://www.eff.org/pages/legal-assistance",
+      "category": "Digital rights",
+      "verification_date": "2026-12-01",
+      "eligibility": "Selective digital civil liberties cases with broader legal impact; not general employment counsel.",
+      "confidentiality": "EFF states counsel-seeking communications are privileged; referral list may include adverse counsel; specify information not to share.",
+      "deadline": null,
+      "remedy": "Possible representation or referral; cooperating attorneys not screened by EFF; no guarantee.",
+      "affiliation": false,
+      "verification_status": "official_documentation_reviewed_not_operationally_tested",
+      "notes": "Independently evaluate referred counsel.",
+      "sources": [
+        "https://www.eff.org/pages/legal-assistance"
+      ]
+    }
+  ]
+}
