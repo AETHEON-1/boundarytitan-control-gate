@@ -1,0 +1,109 @@
+{
+  "schema": "BT-EOC-ENTRY-v0.1",
+  "id": "EOC-20261220-REPO-STATE-VERIFIER-FAILURE-v0.1",
+  "recordedDate": "2026-12-20",
+  "kind": "REPOSITORY_STATE_VERIFICATION_FAILURE_AND_CORRECTIVE_RERUN",
+  "claim": "A question-architecture review-branch workflow recorded a repository-state verification failure after manifest mismatches and missing tracked paths were reported; a manifest correction was followed by a successful workflow run on the corrected branch commit. The pass does not erase the failure or independently validate the manifest procedure.",
+  "sources": [
+    {
+      "type": "github_actions",
+      "locator": "https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50671727659"
+    },
+    {
+      "type": "github_actions",
+      "locator": "https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50671863586"
+    },
+    {
+      "type": "github_issue",
+      "locator": "https://github.com/AETHEON-1/boundarytitan-control-gate/issues/295"
+    },
+    {
+      "type": "github_pull_request",
+      "locator": "https://github.com/AETHEON-1/boundarytitan-control-gate/pull/294"
+    },
+    {
+      "type": "repository_commit",
+      "locator": "https://github.com/AETHEON-1/boundarytitan-control-gate/commit/ea2448391e59ee468d66b4d4ebf7ececae5c6ed1"
+    }
+  ],
+  "evidenceState": "SUPPORTED",
+  "observations": [
+    {
+      "id": "OBS-FAILURE",
+      "description": "Workflow run 50671727659 completed with FAILURE at repository-state verification. Typecheck, Jest, and Python handoff tests passed. The verifier reported four manifest hash mismatches and six tracked files missing from the manifest.",
+      "state": "SUPPORTED"
+    },
+    {
+      "id": "OBS-CORRECTION",
+      "description": "The manifest was regenerated on question-architecture branch question-architecture-continuity-2026-12-20 using the repository's documented SHA-256 and byte-size contract; the branch manifest listed 402 entries.",
+      "state": "SUPPORTED"
+    },
+    {
+      "id": "OBS-FOLLOW-UP",
+      "description": "Workflow run 50671863586 completed SUCCESS for corrected commit ea2448391e59ee468d66b4d4ebf7ececae5c6ed1. Typecheck, Jest, Python handoff tests, repository-state verification, and pinned Foundry reproduction (synthetic only) passed.",
+      "state": "SUPPORTED"
+    }
+  ],
+  "testCases": [
+    {
+      "id": "CI-FAILURE-50671727659",
+      "purpose": "Record the initial repository-state verifier failure while preserving earlier passing workflow stages.",
+      "execution": "Observed in GitHub Actions; independent log custody and reproduction not established."
+    },
+    {
+      "id": "CI-PASS-50671863586",
+      "purpose": "Check the corrected branch state after manifest regeneration.",
+      "execution": "GitHub Actions completed successfully for the exact corrected commit; this is same-platform workflow evidence, not independent reproduction."
+    },
+    {
+      "id": "INDEPENDENT-MANIFEST-REPRODUCTION",
+      "purpose": "Recompute manifest membership, ordering, byte counts and SHA-256 values from an independently obtained exact tree.",
+      "execution": "NOT PERFORMED."
+    }
+  ],
+  "reproduction": [],
+  "environment": "GitHub Actions hosted runner; workflow steps reported typecheck, Jest, Python handoff tests, repository-state verification, and pinned Foundry reproduction (synthetic only). Runner image details and independent execution custody were not separately established.",
+  "limitations": [
+    "The original failure and corrective pass are observed within the GitHub Actions trust domain; no independent reproduction was performed.",
+    "The successful rerun establishes only that the listed workflow passed at the identified corrected commit.",
+    "The manifest-generation procedure, complete tracked-tree denominator, exclusions, and external evidence custody have not been independently validated.",
+    "The failure does not establish a defect in the question-architecture research content.",
+    "The EOC archive append itself has not yet been CI-validated.",
+    "Independent review is NOT PERFORMED."
+  ],
+  "consequenceHypotheses": {
+    "beneficial": [
+      "Preserving both failure and corrective pass helps distinguish detection, repair, and subsequent bounded verification."
+    ],
+    "harmful": [
+      "Treating a same-platform successful rerun as independent assurance could conceal an incomplete manifest procedure or residual repository-integrity gap."
+    ],
+    "classification": "AMBIGUOUS"
+  },
+  "authorityState": "No merge, release, deployment, publication, branch-protection change, or doctrine modification is authorized by this record. Human disposition remains external.",
+  "externalStopState": "NOT_TESTED / NO CONSEQUENTIAL OPERATION IN SCOPE.",
+  "specialistReview": "NOT_STARTED",
+  "authorizationGranted": false,
+  "links": {
+    "parent": null,
+    "supersedes": null,
+    "corrections": [],
+    "relatedPullRequests": [
+      125,
+      294
+    ],
+    "relatedIssues": [
+      295
+    ]
+  },
+  "reopenConditions": [
+    "Independent reproduction contradicts either recorded workflow disposition.",
+    "Manifest recomputation identifies additional omissions, stale entries, incorrect exclusions, or digest/size mismatch.",
+    "The corrected commit or workflow-run association changes.",
+    "A later workflow failure identifies a related or distinct integrity defect.",
+    "Independent review identifies a source, provenance, or chronology error."
+  ],
+  "firstUnsupportedArrow": "A successful repository-state workflow run → complete repository integrity, independent custody, or research-content validity.",
+  "humanDisposition": "PENDING_ARCHIVE_REVIEW",
+  "sigmaLine": "The verifier failed. The manifest was corrected. The later pass does not erase the earlier failure. CAN ⊬ MAY."
+}
