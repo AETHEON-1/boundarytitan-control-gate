@@ -163,3 +163,63 @@ If full tree verification cannot be run, state that limitation. Do not claim a c
 **No certification. No deployment authority. No automatic closure.**
 
 **CAN ⊬ MAY. Freeze the evidence. Never freeze the search.**
+
+
+## 10. Post-write read-back and CI addendum
+
+**Addendum prepared:** 2026-12-21  
+**Latest observed main base:** `154ba0852f8002fb0cdb5c0319612e40cfc59fea`  
+**Working branch:** `bounded-maintenance-reconciliation-2026-12-21`
+
+### 10.1 Final tree/manifest read-back before this addendum
+
+After adding the comparative audit and its source updates:
+- Branch tracked blobs excluding the self-referential manifest: 403.
+- Manifest entries: 403.
+- Missing paths: 0.
+- Extra paths: 0.
+
+The five originally omitted tracked files are present in the manifest. The stale `19-TRACEABILITY-LEDGER.md` SHA-256 was corrected. The comparative audit and this maintenance record are both included in the manifest.
+
+### 10.2 CI outcomes and preserved intermediate failures
+
+The following successful bounded-verification runs were observed:
+- Run `50914381089`, commit `a6e484c875ca60795209f70226c2b782910699a7`: PASS.
+- Run `50914494284`, commit `bb60274de6958bf3774ec3a08b87fa9526d3b529`: PASS.
+- Run `50914684349`, commit `12a090c8c6dc3e2e6dc6d0082c2873f5ccf8d443`: PASS.
+
+For run `50914684349`, the GitHub Actions job reported success. The corresponding workflow includes TypeScript typecheck, Jest, Python handoff tests, repository-state verification, and the synthetic Foundry package reproduction. The successful repository-state verifier reported 403 repository files and a matching current-tree ledger.
+
+Intermediate failures were preserved rather than erased:
+- Runs `50914360481` / `50914351133` failed at the repository-state verification step after the comparative report was added but before its manifest entry was updated.
+- Runs `50914476171` / `50914464934` likewise failed after the EIM1 report addendum was committed before the corresponding manifest digest update.
+- Runs `50914562475` / `50914553490` failed after the Daybreak clarification was committed before the manifest digest update.
+- Runs `50914668478` / `50914659111` failed after the CVP update was committed before the manifest digest update.
+
+In each of these intermediate states, typecheck, Jest, and Python handoff tests completed successfully; repository-state verification failed because the manifest had not yet been refreshed. Subsequent runs after the manifest update passed.
+
+The current final branch head after the latest OpenAI ZDR/monitoring and pricing-provenance addendum is `009099a56ab85de2c7fb1e7b471cb93931de703c`. Its bounded-verification workflow was queued at the time this addendum was prepared; final-head CI is therefore **PENDING**, not yet established.
+
+### 10.3 Limits retained
+
+- The successful CI runs establish repository checks for the specific tested commits, not independent safety verification.
+- The synthetic Foundry package reproduction is not execution of the five pinned upstream suites described in Issue #286.
+- Issue #286's five pinned upstream suites remain NOT EXECUTED in the inspected records.
+- Issue #287's isolated runner remains NOT PROVISIONED in the inspected records.
+- Independent reproduction remains NOT PERFORMED.
+- No live cyber test, vendor contact, merge, deployment, or branch-protection change occurred.
+
+### 10.4 Updated status
+
+| Item | Status |
+|---|---|
+| Baseline manifest omission and digest drift | ESTABLISHED |
+| Branch tree/manifest path reconciliation | PASS on observed read-back |
+| Manifest integrity CI | PASS on commits through `12a090c8c6dc3e2e6dc6d0082c2873f5ccf8d443` |
+| Latest final-head CI | PENDING |
+| Upstream pinned suites | NOT EXECUTED |
+| Independent reproduction | NOT PERFORMED |
+| Operational containment | NOT ESTABLISHED |
+| PR #303 | OPEN / DRAFT / UNMERGED |
+
+The audit record preserves the failures and corrections. No failure is silently rewritten as though it never occurred.
