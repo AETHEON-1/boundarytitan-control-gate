@@ -1,76 +1,81 @@
 # EC-OPS-20261221-001 | System-Wide GitHub Actions Failure Scan
 
-**Recorded:** 2026-12-21 (America/Chicago)  
+**Date:** 2026-12-21 (America/Chicago)  
 **Repository:** https://github.com/AETHEON-1/boundarytitan-control-gate  
-**Scope:** Read-only inventory of paginated GitHub Actions history and bounded inspection of representative job logs.  
+**Method:** Read-only paginated workflow-run inventory and bounded sample of job logs.  
 **Disposition:** PRESERVED / YELLOW â€” PREPARATION ONLY  
-**Root cause across the full population:** INDETERMINATE  
-**Independent review:** REQUIRED / NOT COMPLETE  
-**Operational changes during examination:** NONE
+**Root cause across population:** INDETERMINATE  
+**Independent review:** REQUIRED / NOT COMPLETE
 
-## 1. Inventory snapshot
+## Inventory
 
-The examination retrieved **2,315 workflow runs across 24 pages**:
+Retrieved 2,315 workflow runs across 24 pages: 1,447 failures (62.5%), 861 successes (37.2%), and 7 cancellations (0.3%). These are workflow-run counts, not unique defects, independent incidents, or root causes. Multiple event types and workflows may produce related runs.
 
-| Conclusion | Runs | Share |
-|---|---:|---:|
-| Failure | 1,447 | 62.5% |
-| Success | 861 | 37.2% |
-| Cancelled | 7 | 0.3% |
-| **Total** | **2,315** | **100%** |
+Failed runs by workflow:
 
-These are workflow-run counts, not unique defects, independent incidents, commits, or root causes. Multiple workflows and event types can produce related runs for one underlying change. Totals describe the returned snapshot and can change with later activity.
-
-## 2. Failed runs by workflow
-
-| Workflow | Failed runs |
+| Workflow | Failures |
 |---|---:|
 | bounded verification | 1,301 |
 | Encyclopedia of Chaos validation | 56 |
 | HTK inspection verification | 49 |
 | RSI isolated offline audit | 19 |
-| Boundary Encyclopedia bridge | 3 |
+| Boundary Engineering sandbox regression | 7 |
+| AGAT synthetic laboratory | 4 |
+| Task-to-Encyclopedia bridge | 3 |
 | Interaction sensor (read-only) | 2 |
 | bounded portability and native runner experiment | 2 |
 | Task delivery contract tests | 2 |
 | Offline research discovery | 2 |
 | **Total** | **1,447** |
 
-Workflow labels identify the workflow associated with a failed run. They do not establish one shared cause within a workflow.
+## Sampled evidence
 
-## 3. Dominant recurring signal: repository-state verification
+**Repository-state verification:** The bounded verification workflow runs `npm run verify:state` using `scripts/verify-repository-state.js` and `CURRENT-REPOSITORY-MANIFEST.json`. Sampled diagnostics included missing manifest entries and size/SHA-256 drift. These do not by themselves identify whether the cause is update sequencing, incomplete reconciliation, inventory assumptions, branch state, or verifier design.
 
-The bounded verification workflow invokes `npm run verify:state`, using `scripts/verify-repository-state.js` and `CURRENT-REPOSITORY-MANIFEST.json`. The verifier compares repository paths, byte sizes, and SHA-256 values with the manifest.
+Two recent `main` runs reported drift in `19-TRACEABILITY-LEDGER.md` and four missing manifest entries:
+- https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50848033968
+- https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50847840089
 
-Reported discrepancy classes include missing manifest entries for tracked files, size/digest drift, and manifest entries for paths absent from the enumerated repository set. The mismatch does not by itself establish whether the cause lies in manifest-generation sequencing, incomplete reconciliation, branch inheritance, inventory assumptions, or verifier design.
+**PR #300:** Three sampled runs failed repository-state verification:
+- https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50876290091
+- https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50876282957
+- https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50876276641
 
-Two recent `main` runs reported drift for `19-TRACEABILITY-LEDGER.md` and missing entries for four paths:
+In the inspected run, typecheck passed, Jest passed (36 suites / 112 tests), and Python handoff tests passed (16 tests); repository-state verification failed and the later synthetic Foundry step was skipped. This does not establish that PR #300's new record caused the manifest discrepancy; similar diagnostics appeared in sampled `main` runs.
 
-- [Run 50848033968](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50848033968)
-- [Run 50847840089](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50847840089)
+**Other distinct samples:**
+- EOC validation run 50672675892 passed sampled archive/adversarial checks, then failed manifest verification due to reported drift in `encyclopedia-of-chaos/entries/EOC-20261220-REPO-STATE-VERIFIER-FAILURE-v0.1.json`.
+- Node test run 38912389913 reported `SyntaxError: Unexpected reserved word` in `workshop/tsa-brakes/authority-crossing.adversarial.test.mjs`; SQLite reference tests passed.
+- Windows portability run 48822378557 failed at â€œReconstruct exact tracked bytes without Git metadataâ€ while Ubuntu/macOS passed; the native-runner job also failed. Run 48822742968 showed the Windows failure while macOS, Ubuntu, and native runner passed.
 
-Missing paths reported:
-- `research/backlog/continuity/BACKLOG-CONTINUITY-2026-12-22.md`
-- `research/evidence/BT-ACQ-UKAISI-2026-001-specialist-handoff-v0.1.md`
-- `research/evidence/BT-PUC-06-REVIEWER-CONTESTABILITY-SPECIALIST-HANDOFF-20261219-v0.1.md`
-- `research/specifications/CR-01-FOUNDATION-SPEC-v0.1.md`
+## Evidence limits
 
-Their cause is not assigned here.
+Observed: the inventory totals and workflow distribution above, recurring manifest discrepancies in sampled logs, and distinct sampled Node and Windows portability/native-runner failures.
 
-## 4. PR #300 sample
+Bounded inference: repository-state verification is the dominant recurring failure point in the returned population; more than one failure family exists.
 
-Three sampled runs associated with PR #300 failed repository-state verification:
+Not established: 1,447 unique defects; one root cause for all failures; individual inspection of every failed run; that the verifier is wholly correct or wholly defective; that PR #300 caused `main` discrepancies; production compromise, unauthorized physical consequence, deliberate bypass, or malicious activity; or independent verification of the full Actions history.
 
-- [Run 50876290091](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50876290091)
-- [Run 50876282957](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50876282957)
-- [Run 50876276641](https://github.com/AETHEON-X›İ[™\]][‹XÛÛ›ÛYØ]KØXİ[ÛœËÜ[œËÍLÍŒÍJB‚’[ˆH[œÜXİY[‹\TØÜš\\XÚXÚÈ\ÜÙY™\İ\ÜÙY
-ÍˆİZ]\ÈÈLLˆ\İÊK[™]Ûˆ[™Ù™ˆ\İÈ\ÜÙY
-Mˆ\İÊKˆ™\ÜÚ]ÜK\İ]H™\šYšXØ][Ûˆ˜Z[YÈH]\ˆŞ[]XÈ›İ[™H™\›ÙXİ[Ûˆİ\Ø\ÈÚÚ\Y‚‚•H]šY[˜ÙHÙ\È
-Š››İ
-Šˆ\İX›\Ú]ˆÌÌ	ÜÈ™]È\ÚXØ[Y[™\™ŞH™XÛÜ™Ø]\ÙYHX[šY™\İ\ØÜ™\[˜ŞKˆÚ[Z[\ˆXYÛ›ÜİXÜÈÙ\™H™\Ù[[ˆØ[\YXZ[˜[œËˆˆÌÌ	ÜÈØ[\YÒHİ]HØ\È˜Z[[™ÎÈ\ÈØØ[ˆXYH›ÈÛÜœ™Xİ[ÛˆÜˆY\™ÙK‚‚ˆÈÈKˆİ\ˆ\İ[˜İØ[\Y˜Z[\™H˜[Z[Y\Â‚‹H
-Š‘SĞÈ˜[Y][ÛŠŠˆÔ[ˆLÌÍNL—JÎ‹ËÙÚ]X‹˜ÛÛKĞQUSÓ‹LKØ›İ[™\]][‹XÛÛ›ÛYØ]KØXİ[ÛœËÜ[œËÍLÌÍNLŠH\ÜÙYØ[\Y\˜Ú]™K\™XÛÜ™ØY™\œØ\šX[ÚXÚÜË[ˆ˜Z[YX[šY™\İ™\šYšXØ][ÛˆYHÈ™\ÜYšY[ˆ[˜ŞXÛÜYXK[Ù‹XÚ[ÜËÙ[šY\ËÑSĞËLŒŒLŒŒT‘TËTÕUKU‘T’Q’QT‹QRST‘K]ŒŒKšœÛÛ˜ˆ\ÈÙ\È›İÚİÈ]\˜Ú]™H˜[Y][ÛˆÙÚXÈ˜Z[Y]ÈØ[\Y\İË‚‹H
-Š“›ÙH\İXÛÙH˜Z[\™NŠŠˆÔ[ˆÎLLŒÎNLL×JÎ‹ËÙÚ]X‹˜ÛÛKĞQUSÓ‹LKØ›İ[™\]][‹XÛÛ›ÛYØ]KØXİ[ÛœËÜ[œËÌÎLLŒÎNLLÊH™\ÜYŞ[^\œ›Üˆ[™^XİY™\Ù\™YÛÜ™[ˆÛÜšÜÚÜİØKXœ˜ZÙ\ËØ]]Üš]KXÜ›ÜÜÚ[™Ë˜Y™\œØ\šX[\İ›ZœØÈHÔS]H™Y™\™[˜ÙK]\İ›Øˆ\ÜÙYˆœ›ØY\ˆØ]\ÙHØ\È›İ\İX›\ÚY‚‹H
-Š•Ú[™İÜÈÜXš[]KÛ˜]]™H[›™\ŠŠˆÔ[ˆŒŒÍÎMM×JÎ‹ËÙÚ]X‹˜ÛÛKĞQUSÓ‹LKØ›İ[™\]][‹XÛÛ›ÛYØ]KØXİ[ÛœËÜ[œËÍŒŒÍÎMMÊHÚİÙYX[H[™XXÓÔÈÜXš[]H\ÜÚ[™ÈÚ[HÚ[™İÜÈ˜Z[Y]8 '™XÛÛœİXİ^Xİ˜XÚÙY]\ÈÚ]İ]Ú]Y]Y]x 'NÈH˜]]™K\[›™\ˆ›Øˆ[ÛÈ˜Z[YˆÔ[ˆŒÍMJÎ‹ËÙÚ]X‹˜ÛÛKĞQUSÓ‹LKØ›İ[™\]][‹XÛÛ›ÛYØ]KØXİ[ÛœËÜ[œËÍŒÍM
-HÚİÙYHØ[YHÚ[™İÜÈ˜Z[\™HÚ[HXXÓÔËX[K[™˜]]™H[›™\ˆ\ÜÙY‚‹H
-ŠØXÚH›İXÙNŠŠˆHØ[\YÙÈÛÛZ[™YœHØXÚH\È›İ›İ[™]HXİX[˜Z[[™Èİ\Ø\È™\ÜÚ]ÜK\İ]H™\šYšXØ][Û‹ˆHØXÚH›İXÙH\È›İÛ\ÜÚYšYY\ÈHØ]\ÙK‚‚ºøzwn‹§uªò9»®÷­ën®wŠ{ŞÚ+ÊÚ-j[Ü(®Gå£b²Úânëb¢zŞrêëŠx&jxŸzË]ŠÇ+z–§r'¬ŠzŞ¦·¬z{Z¶+Ş–ˆ,v+-Šw-±©©•çM¡×šÕ¢Ú0²š+µ¦â–+rşv­Š÷«ºyŞ­ö¢–êŞ±©İ¥«,Šx-Ê—œ…ç$%ë-jwOÊØh§v‡ßµë-±·Ÿ¢·«zš,ŠÚ+ÊËZµëŞ®'âq«b¢wÚŠWŠ{azÆ¦¦W=ôÒ»§‹§uçb÷«zw­êh²+h¯+-j×¯z¸Ÿ‰Æ­Š‰â²Ø^v‰¢©í­ç.®¸§ö¢–êŞ¦ˆ§¶)í…êŞ¶êçyÚh¦éZ¶*'šŠŞ¶§¢wŸj)n­çÚš)r{¬¶Ãhµë-i¹b²×;ºxª¹ç^}ç-²Šâ×©zw^Ø§r'^Û(êè¢×ºÇŸ¢¶¥•ö¢•çkº{"Ø¯‰Ûš–)ì¥ç-Š‰è}ëŞ¯'ÚŠW®éí…«m…ëŞ®'âz¸¬Â%—'(®·œ¶Šğ†‰eÉ×ŸyËb½ëajÓÑßMjëvØ^±©©•çfj)İŠÇ+z–§r'¬¦º¹Ëb¢w(ššèš+ºv®¶+‹7¦¬‰Æ¥r‰ìz«ÇzX›z¶­y¼©jË&jXœŠ‹¬iËb¾+r¢¸§uê^×§¶÷«‰øœjØ¨‡í…ç§¶*ŞËb¢{!ŠËh¯$áŠÌ±¦èºw^v)ïz{h¯&§vÆ¦¦W›jÇ–ˆÅ©¢«b¢yèµìajë-Š÷Ÿ¢·§²'+zøÂ‡Ş½êò}¨¥yÚîŸ³ëzÇ«½«b¢v§uØ¬¦‹"¶*'¨¥º·¢÷§¶Šòjwljjey×ÚŠ[«yö¦ŠX°ôDHDU11ŠËbÚŠ[«z·œ¢·ljw\¢ºŞrØ¨ÃÑ!TDh¢×ºÇšrº,²Ø^~ée¦Šn•«b¢rDÄDÂ1×©zw^ÚŞ¾'°DD!1©â}ë-­êZŠ³NLñäL5¨®Gå£
-Ş®éì4äÈ4„È11êà{÷^¦Z2™éíıéàŠw®)à¦º&¢Ø¨œs‹	ŞÆÚŞ¾'°².•ÚŞr‰ÜŠW­…éš'Ş²ØêÚ¶*'şê]j×¥‰÷œÉÉ^j¢Ë^Å§-r‰¦ŠÛÚŞ¦·¬z{Z¶+Şn¶§r¬Â¥zÇ©j¶­z\Å©¢)à¶¡×šÕ¢Ú0²š+µ¦â–+r}¨¥º·¬>·¬z»Ş¶©¢Ë"n)b·+ajÛaz÷«‰ø­×­yËl­æ¥Šw(È¬µéÜ‰ë-…«b¶Æ¬²é©¶*'²f²mè§r‰©•ë^¢¶è¶§v'ßz·§µÆ¬zÂÚµêì¹Ç²Çî–»§²k¬µ·«yÊ+uçZ²V­zºŞ²ém±ú+¶¢­ìZr×(šh­jw^ø«¢yÙèµ«+zÚèiËb½ç«jË«z‡Şj¹bz·ÚŠ[«zÏ¢÷«©Üyº.Ö«É8^­è"²×«ŠÆ§jø jØ¨V²z»aŠÊŞrŠİŠÆ›¢éİyØb²Ú+‰Æ¥iÇ(º{Mz+az¸¬iÇ«¶'âq«b¢z+jëa¢¸­ÊË«}§N¦iÈbçz-mëayø§jXîv¨~Ø^™§!Šw“…æ«r¯z·¦zfŞ®Ì!jØZ¦—§yÔáz· ŠË^®¥¦Ë¬~)İŠÓ^ŠØ^®­²ÚyÈ{Z¶+i®‹Ş°ZŞ{7­…ç¯‰×§qã^½êß­ç³zØ^±æ«r€4À
+This was a bounded inventory and sample-based log examination, not exhaustive forensic review.
+
+## Preservation and disposition
+
+- Failure inventory and sampled families: **PRESERVED**
+- Existing failures and corrections: **PRESERVE**
+- Full-population root cause: **INDETERMINATE**
+- Independent review: **REQUIRED**
+- Manifest repair: **NOT PERFORMED**
+- Workflow reruns: **NOT INITIATED**
+- Merge / deployment / engineering promotion: **HOLD**
+
+Next review: reconcile manifest-generation/update lifecycle against exact commits and representative branches; separately inspect Node and Windows portability failures. Preserve the possibility that the verifier detects real inconsistencies, its assumptions are incomplete, or both. Later successes must be recorded for their exact commit and environment, not used to erase earlier failures.
+
+The register is navigation; this is a bounded historical account. Neither certifies or authorizes.
+
+The machine cannot be the final judge of the machine.
+
+The archive remembers what happened. The register helps us find it. Neither gets to decide what it proves.
+
+Freeze the evidence. Never freeze the search.
+
+CAN âŠ¬ MAY. âš’ï¸
