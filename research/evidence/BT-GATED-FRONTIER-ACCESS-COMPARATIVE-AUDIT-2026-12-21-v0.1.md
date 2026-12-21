@@ -53,6 +53,14 @@ OpenAI describes Daybreak as a differentiated access program:
 
 The GPT-6.2 system card describes identity/trust review, intended-use review, stronger verification for Red, more precise organization controls, workflow-level user controls, and hardware-key security for individual access.
 
+The current Daybreak model-access matrix adds an important version distinction:
+- GPT-5.6 Cyber and GPT-6 Cyber are Red-tier specialized Cyber models.
+- GPT-6 Cyber is listed as eligible for Daybreak Red API organizations, while separate GPT-6 Cyber approval is required for Codex access.
+- GPT-6.2 Cyber requires separate approval even for Daybreak Red.
+- GPT-6.2 Astra/Sol and GPT-6.3 Astra are general-purpose models whose safeguard behavior differs by tier; Daybreak Blue does not reduce safeguards for the GPT-6.2 Astra/Sol models in the published table.
+
+Do not collapse the GPT-6 Cyber, GPT-6.2 Cyber, and GPT-Ada model designations. GPT-Ada is documented separately in the Voyager program and its GPT-6.3 Astra system-card addendum.
+
 OpenAI separately describes encryption of unreleased weights at rest and in transit, restricted personnel access, MFA, multi-party approval, detailed logging, and detections for unauthorized weight removal. These are weight and infrastructure security controls; do not treat them as proof of customer API key lifecycle or runtime revocation behavior.
 
 **Disposition:** Public access and authentication controls are documented. Exact credential expiry, revocation propagation, and downstream session/process cessation remain INDETERMINATE from the reviewed public sources.
