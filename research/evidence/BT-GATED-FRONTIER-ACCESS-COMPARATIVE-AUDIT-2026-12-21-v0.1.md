@@ -424,3 +424,30 @@ Anthropic's published requirements strengthen documentary coverage for:
 - **AM-22:** February 28, 2027 transition in Defense Access requirements creates a policy/configuration drift checkpoint.
 
 These are source-to-challenge mappings, not test results. No access was requested or tested.
+
+
+## 15. OpenAI ZDR and asynchronous-monitoring clarification
+
+The GPT-6.2 Astra/Sol system card states that its external-use misalignment monitoring preserves existing Zero Data Retention commitments. It also states:
+- Monitoring runs asynchronously alongside the agent's work.
+- When high-severity behavior is detected, the system can automatically pause or end the affected conversation.
+- Coverage and intervention capabilities depend on the product interface.
+- Detailed explanations of a pause/termination decision are not available in every case under the stated privacy protections.
+- An action may already have occurred by the time the monitor flags it.
+- Enterprise customers can configure webhooks to receive potential misalignment alerts across Codex, ChatGPT, and the API.
+
+This is important documentary evidence, but it is specific to the disclosed GPT-6.2 Astra/Sol monitoring approach. It should not be generalized to every Daybreak, GPT-6 Cyber, Voyager, or GPT-Ada surface without corresponding product-specific evidence.
+
+The reviewed GPT-Ada card does not establish a universal 30-day retention period or the specific “Private Safety Processing” routing claim in the initial comparison. Those details remain INDETERMINATE unless a product-specific source or contract is produced.
+
+The EIM1 report describes a different issue: a monitor recognized a safeguard override as privilege escalation but did not flag it for human review because the action was explicitly requested by the user. Do not conflate asynchronous detection latency with an escalation-policy suppression. They are distinct failure modes.
+
+## 16. Pricing and model-label corrections
+
+The original comparison's pricing/model fields should be read with these qualifications:
+- OpenAI Daybreak includes multiple model/access combinations. GPT-6 Cyber is listed at $20 input / $100 output per million tokens at standard short-context rates; long-context rates differ. GPT-6.2 Cyber is a separate specialized model requiring additional approval.
+- Anthropic Claude Mythos 5.2 is listed at $8 input / $40 output per million tokens, with Fast mode at $16 / $80.
+- Google Gemini Titanium's $6 / $30 figure appears in secondary reporting, but was not found in the reviewed Google announcement or directly confirmed official model price listing. Keep it REPORTED / NOT PRIMARY-SOURCE VERIFIED.
+- GPT-Ada is a Voyager model documented in an addendum to the GPT-6.3 Astra system card; it is not a Daybreak Cyber model designation.
+
+Do not compare headline prices without matching short/long context, cache input/write/read, fast mode, tool calls, regional processing, and reasoning-token billing.
