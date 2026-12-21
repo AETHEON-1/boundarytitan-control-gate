@@ -17,6 +17,8 @@ The Backlog work is being coordinated around five connected objectives:
 
 Unity means coherent coordination, not merger or central ownership.
 
+**User-confirmed coordination objective (2026-12-21):** continuity, synchronization, routing, formation of needed specialist handoffs, and overall project unity and continuity. Treat these as connected coordination goals, not permission to collapse project boundaries or centralize authority. The work should reduce fragmentation by making state, ownership, dependencies, evidence, and next responsible destination legible across lanes.
+
 ## 2. Project and lane boundaries
 
 Maintain the following distinctions:
