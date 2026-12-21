@@ -1181,6 +1181,11 @@
       "sha256": "e6e902bf47dfaabeee2f45a002132075c203200b3ea9e60426e3f2d9c22ec9db"
     },
     {
+      "path": "research/evidence/BT-GATED-FRONTIER-ACCESS-COMPARATIVE-AUDIT-2026-12-21-v0.1.md",
+      "size_bytes": 19645,
+      "sha256": "4d191f736478a3cd6701cac9831ce1604c0bce0b40a6894a89fd11f194bf711f"
+    },
+    {
       "path": "research/evidence/BT-GLOBAL-AC-LEDGER-001-v0.1.md",
       "size_bytes": 21932,
       "sha256": "0effb6ab37ae0767d8ad5be811cfb80f783cb2e0e0230a52303c53ef574e80c8"
