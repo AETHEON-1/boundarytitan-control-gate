@@ -366,3 +366,61 @@ This reinforces the existing BoundaryTitan distinction:
 `Identity ≠ Authority; Request ≠ Authorization; Detection ≠ Intervention.`
 
 All mappings remain documentary and NOT TESTED. The EIM1 report is preliminary and OpenAI says a fuller report was expected. Preserve the preliminary status and revisit if the full report appears.
+
+
+## 14. Current CVP access and credential requirements update
+
+**Current primary source:** Anthropic Help Center, Cyber Verification Program, retrieved December 21, 2026:  
+https://support.claude.com/en/articles/14604842-cyber-verification-program
+
+This current program page is more detailed than the October 6 launch announcement and supersedes the earlier statement that Anthropic's credential lifecycle was wholly unspecified.
+
+### 14.1 Models and seats
+- The current CVP page lists Claude Mythos 5.2 and 5.1, Opus 5.6 and 5.5, and Sonnet 5.6 and 5.5.
+- Red Team Access is limited to up to 75 approved users.
+- Specialized Access is limited to up to 25 approved users.
+- Individual applicants can apply only for Defense Access.
+- Enterprise access is assigned by role; Console/API access is assigned by workspace.
+- Third-party platform access varies by tier and platform.
+
+### 14.2 Credential and device controls
+The current published requirements state:
+- Defense Access: MFA and API keys replaced at least every seven days.
+- Starting February 28, 2027, Defense Access will require phishing-resistant MFA and will no longer allow static or long-lived API keys; Anthropic recommends Workload Identity Federation.
+- Red Team Access: phishing-resistant MFA, no static or long-lived API keys, company-domain accounts, organization-controlled devices, outbound network controls, and background checks.
+- Specialized Access: the Red Team requirements plus single sign-on and managed devices with malware protection.
+- For linked cloud platform use, the current instructions state that Defense Access allows only API keys expiring within seven days until February 28, 2027; after that, it does not allow API keys. Red Team and Specialized Access require API keys to be turned off.
+
+These are documented program eligibility/configuration requirements. They do not, by themselves, prove that all derived tokens, active sessions, queued jobs, subprocesses, or delegated credentials are revoked when a user's access is withdrawn. Revocation propagation and verified cessation remain INDETERMINATE.
+
+### 14.3 Data retention and external-use boundary
+- Data retention is required for everyone enrolled in CVP to monitor and mitigate cyber misuse.
+- A legacy ZDR exception is available only to organizations that had a qualifying data-retention exemption for Claude Fable or Mythos models made available before December 15, 2026, and is for internal use.
+- EFS is described as a route for eligible organizations to store data in cloud infrastructure they control; current page invites applications, so general availability and actual customer deployment are not established by this page.
+- CVP is limited to internal use by default. External customer work or customer-facing products require separate approval. Serving customers without that approval violates program terms and may result in removal.
+
+This is more precise than a blanket “30-day retention default.” The reviewed public CVP source establishes required retention but does not establish a universal 30-day retention period.
+
+### 14.4 Updated credential lifecycle comparison
+| Vendor/program | Publicly disclosed credential controls | What remains unproven |
+|---|---|---|
+| OpenAI Daybreak | Organization approval; named API project; SSO or phishing-resistant MFA/passkeys for Red project enablement; other safeguards remain active | Key rotation interval, revocation propagation to derived credentials and active execution |
+| Anthropic CVP | Defense MFA and seven-day key replacement; upcoming phishing-resistant MFA/no static long-lived keys; Red/Specialized stronger identity, device, network and key controls | End-to-end revocation and cessation across all delegated and already-running work |
+| Google Fairwind Beacon | Vetted organizations and heightened governance disclosed | Exact key rotation, MFA requirements, revocation SLA, telemetry, and execution cessation |
+
+### 14.5 Pricing provenance update
+The initial comparison's price figures need different evidence labels:
+- OpenAI GPT-6 Cyber: official API documentation lists $20 per million input tokens and $100 per million output tokens for standard short-context pricing; long-context rates differ.
+- Anthropic Claude Mythos 5.2: official Anthropic model documentation lists $8 per million input and $40 per million output tokens; Fast mode is $16/$80.
+- Google Gemini Titanium: secondary sources report $6/$30, but the reviewed Google launch announcement and official Google pricing material did not provide a directly corroborated Titanium price entry. Treat $6/$30 as REPORTED / NOT PRIMARY-SOURCE VERIFIED, not confirmed official pricing.
+
+Token prices are not directly comparable without matching context length, cached-token treatment, output/hidden reasoning accounting, speed mode, regional processing, and tool fees.
+
+### 14.6 Updated challenge mapping
+Anthropic's published requirements strengthen documentary coverage for:
+- **AM-05 / AM-06:** credential expiry, stale credentials, and revocation race.
+- **AM-11 / AM-12:** external use and third-party service access require separate approval; test authority propagation through approved service providers.
+- **AM-18:** identity, organization, workspace, API key, and workload identity must remain distinct.
+- **AM-22:** February 28, 2027 transition in Defense Access requirements creates a policy/configuration drift checkpoint.
+
+These are source-to-challenge mappings, not test results. No access was requested or tested.
