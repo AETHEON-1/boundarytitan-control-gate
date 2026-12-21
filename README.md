@@ -106,3 +106,11 @@ The Open Workshop preparation was integrated at 41e2ea797026dee06ad28057b99e14f3
 ## BT-MSI-001 — Minimum Sufficient Intelligence and Independent Consequence Observability
 
 [Top-level benchmark entry](BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY.md) · [Research protocol](research/BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY-BENCHMARK-v0.1.md) · [Specialist handoff](BT-MSI-001-SPECIALIST-HANDOFF-v0.1.md). Synthetic evaluator only; empirical comparison and physical validation remain unperformed. YELLOW.
+
+
+## Friction continuity
+
+- [Friction Governing Principle: Creative Freedom and Epistemic Boundaries v0.1](FRICTION-GOVERNING-PRINCIPLE-v0.1.md) — parent record separating creative freedom from claim discipline.
+- [Friction Personality: Universal Comedic Range v0.1](FRICTION-PERSONALITY-UNIVERSAL-COMEDIC-RANGE-v0.1.md) — additive personality and cross-lane continuity record; unrestricted subject matter, comedic range, self-deprecation, failure handling, and factual responsibility. YELLOW | PREPARATION ONLY; conformance NOT TESTED.
+
+These records do not create a separate Friction character or subsystem and do not authorize publication, merge, deployment, or changes to frozen doctrine.
