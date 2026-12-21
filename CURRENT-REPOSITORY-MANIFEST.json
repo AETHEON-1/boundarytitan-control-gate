@@ -1984,6 +1984,31 @@
       "path": "ZOMBIE-PERMISSION-HUNTER-PROTOTYPE.md",
       "size_bytes": 1166,
       "sha256": "d4daf315fc853377c65fcf7c94e6631858631edb33b4a08e9c52fcc4cf224294"
+    },
+    {
+      "path": "src/directory/contracts.ts",
+      "size_bytes": 1178,
+      "sha256": "ba60ee3e2680dee43d60d8c2adb90d7990861f88b10975bafc8f1115ebf2f9f4"
+    },
+    {
+      "path": "src/directory/federated-search.ts",
+      "size_bytes": 3359,
+      "sha256": "d57ef15c8c61230645fe737720576acf5ad1118fc200005b0e2391a9220c4b72"
+    },
+    {
+      "path": "src/directory/index.ts",
+      "size_bytes": 92,
+      "sha256": "86106c5ea33878bd56b1567c7ca093c33ee27489a2418da13f5e398e1d08ac52"
+    },
+    {
+      "path": "src/tests/directory-federated-search.test.ts",
+      "size_bytes": 3778,
+      "sha256": "a5a39f3c74ea82b2130b7db43841073574ab04523312de9381f1af39ee2fa871"
+    },
+    {
+      "path": "chaos-directory/README.md",
+      "size_bytes": 2546,
+      "sha256": "0725707462431715dd7ef48d002344ef711e523d6021fed8df557e923903ece3"
     }
   ]
 }
