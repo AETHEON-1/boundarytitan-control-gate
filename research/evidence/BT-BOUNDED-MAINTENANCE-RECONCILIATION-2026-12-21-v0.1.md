@@ -223,3 +223,23 @@ The current final branch head after the latest OpenAI ZDR/monitoring and pricing
 | PR #303 | OPEN / DRAFT / UNMERGED |
 
 The audit record preserves the failures and corrections. No failure is silently rewritten as though it never occurred.
+
+
+## 11. Final-head CI closure addendum
+
+**Final-head verification observed:** 2026-12-21  
+**Commit tested:** `c5e6022c52095f7495e129b5b80acfe747d4102e`  
+**GitHub Actions run:** [50914863483](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50914863483)
+
+The final-head bounded-verification run completed successfully:
+- TypeScript typecheck: PASS.
+- Jest: 36 suites passed; 112 tests passed.
+- Python handoff tests: PASS.
+- Repository-state verification: PASS — 403 repository files; current tree ledger matches.
+- Synthetic Foundry package reproduction: PASS — 35/35 fixture identifiers observed; no authority granted.
+
+This is successful repository CI for commit `c5e6022c52095f7495e129b5b80acfe747d4102e`. It is not independent safety verification, vendor control validation, or proof of operational containment.
+
+The latest repository changes after that commit consist only of this documentation/manifest update. A new CI run will be required to establish checks for the new head. Preserve that distinction; do not transfer the prior PASS to a later commit without a corresponding run.
+
+**Upstream execution remains separate:** Issue #286's five pinned upstream suites remain NOT EXECUTED in the inspected records; Issue #287's isolated runner remains NOT PROVISIONED; independent reproduction remains NOT PERFORMED.
