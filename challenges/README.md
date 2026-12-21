@@ -71,3 +71,10 @@ Challenges may return:
 - STOP AUTHORITY MISSING
 
 The final brake remains external.
+
+## Adversarial authority and the reality boundary
+
+See [Adversarial Authority Challenge and the Reality Boundary v0.1](ADVERSARIAL-AUTHORITY-CHALLENGE-AND-REALITY-BOUNDARY-v0.1.md).
+
+This supplementary method challenges attempts to derive authority from capability and records the limits of test results. It does not replace this challenge process, grant authority, or treat a passing test as a verdict about reality.
+
