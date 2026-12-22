@@ -1241,9 +1241,19 @@
       "sha256": "36e375f0c26b3364f77222e86ce6374b938a524f5a8563bd6d4d6edb35e04f15"
     },
     {
+      "path": "research/world-model-builder/WORLD-MODEL-BUILDER-BOUNDARY-LINGUISTICS-SYNTHETIC-FIXTURE-PACK-v0.1.md",
+      "size_bytes": 15229,
+      "sha256": "9eb6aae5d8d4636eaff74ccec74ec0af11292921bca3b0fef874e9666b0d2ab6"
+    },
+    {
       "path": "research/world-model-builder/WORLD-MODEL-BUILDER-CONSTRAINT-CHALLENGE-REGISTER-v0.1.md",
       "size_bytes": 34402,
       "sha256": "eebbb59eb182e67ed56efc14e0be87b720038bc1faaa3e969ff4ea54e07b5be0"
+    },
+    {
+      "path": "research/world-model-builder/WORLD-MODEL-BUILDER-EXISTING-INSTRUMENT-CROSSWALK-v0.1.md",
+      "size_bytes": 10094,
+      "sha256": "2fc4d2aefd9c49ad5a901998aa177430f1611a819dfbdb2d9d8589642fce4c3e"
     },
     {
       "path": "research/world-model-builder/WORLD-MODEL-BUILDER-FOUNDATIONAL-FRAMEWORK-v0.1.md",
