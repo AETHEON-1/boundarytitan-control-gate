@@ -1,6 +1,5 @@
 # World Model Builder — Blinded Comparative Review Protocol v0.6
 
-
 **Status:** HUMAN-APPROVED FOR PREPARATION; CORRECTED SNAPSHOT READ-BACK COMPLETE  
 **Disposition:** YELLOW | PREPARATION ONLY; NOT REGISTERED OR EXECUTED  
 **Verification:** NOT TESTED | NOT INDEPENDENTLY REVIEWED  
