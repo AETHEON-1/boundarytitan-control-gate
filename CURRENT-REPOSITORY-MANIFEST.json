@@ -1086,6 +1086,31 @@
       "sha256": "28352476bf95209ede145a657954c0a1a5ef7518446ec5de9ce2a465e9c0e669"
     },
     {
+      "path": "research/candidates/2026-12-13-general-composition-atlas-v0.1/COMPOSITION-TEST-PROTOCOL.md",
+      "size_bytes": 9715,
+      "sha256": "cd02e3e2a50e31cd8a46b3096ac245b6dfaa5277e4f29b0453a3a72cf42afbbf"
+    },
+    {
+      "path": "research/candidates/2026-12-13-general-composition-atlas-v0.1/CROSSWALK.tsv",
+      "size_bytes": 7910,
+      "sha256": "b0fe0f845c5b2bc1610a0ed98375e64539f152a671043ac19277a8794a4260a8"
+    },
+    {
+      "path": "research/candidates/2026-12-13-general-composition-atlas-v0.1/PROVENANCE-AND-GAPS.md",
+      "size_bytes": 7782,
+      "sha256": "e33eaa25c2137cf37c1f936d95d61e9c085991ee6f8540ca710e8a56f4c316fb"
+    },
+    {
+      "path": "research/candidates/2026-12-13-general-composition-atlas-v0.1/README.md",
+      "size_bytes": 9661,
+      "sha256": "9d3de9d3bc9b9ee3d9dddfcf80ecbf5c7215f76263a811fa5caab653d5e27c4e"
+    },
+    {
+      "path": "research/candidates/2026-12-13-general-composition-atlas-v0.1/SPECIALIST-HANDOFF.md",
+      "size_bytes": 5152,
+      "sha256": "a6c40ce6d6354eb6271486f29ed585fe9887388f43646222b7478cf9ccc4c1df"
+    },
+    {
       "path": "research/candidates/NSA-NSANET-OUTAGE-BT-HC-004-EVIDENCE-MAP-2026-11-20.md",
       "size_bytes": 10808,
       "sha256": "d210398a2e804d0e0c72691242e0c6353e87e7bb080d9cd45443b0a0f335dfe4"
