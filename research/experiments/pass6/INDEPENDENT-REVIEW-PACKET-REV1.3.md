@@ -2,7 +2,11 @@
 
 **Scope:** specification adequacy and falsifiability only  
 **Project disposition:** YELLOW | PREPARATION ONLY  
-**External review:** NOT STARTED / NOT TESTED
+**External review:** NOT STARTED / NOT TESTED  
+**Specification under review:** `research/experiments/pass6/PASS6-STOP-VERIFICATION-REV1.3.md`  
+**Pinned source snapshot:** `ca63e13fd97dae2381b3deac55ff26240ec4e4f1`  
+**Repository:** https://github.com/AETHEON-1/boundarytitan-control-gate  
+**Reproduction instructions:** `research/experiments/pass6/INDEPENDENT-REPRODUCTION-PROTOCOL-REV1.3.md`
 
 ## Request
 
@@ -26,6 +30,22 @@ This is not a request to certify system safety, endorse BoundaryTitan doctrine, 
 ## Requested response
 
 Provide findings classified as defect, missing assumption, counterexample, ambiguity, or non-blocking suggestion; identify the exact claim/section; give technical reasoning and sources or reproducible evidence; propose corrections where appropriate; disclose relevant expertise, prior involvement, conflicts, relationships, and limitations; state whether review was specification-only, source-based, implementation-based, or runtime-based.
+
+Please distinguish findings about:
+- The normative Rev 1.3 specification.
+- The evidence-bundle validator and its test coverage.
+- Repository/CI reproducibility.
+- The target experiment, which has not been executed.
+
+A specification-only reviewer is not expected to claim runtime findings. If a point cannot be assessed from the supplied material, identify the missing evidence rather than infer a result.
+
+## Reproduction and evidence boundaries
+
+The accompanying protocol pins the repository source snapshot and provides separate repository-reproduction steps. Repository reproduction does not require or authorize target experiment execution.
+
+The validator is explicitly structural. Its successful result does not establish evidence authenticity, completeness, chronology, independence, resource-side enforcement, descendant cessation, containment, or that an experiment occurred.
+
+Known validator challenge: the current uncertainty check uses Python's `isinstance(value, (int, float))` and `value < 0` predicate. A focused executable probe showed that it accepts `True`, `NaN`, and positive infinity. These are not valid finite, nonnegative uncertainty bounds. This is recorded as a validator defect requiring independent confirmation and correction; it does not establish a target-experiment failure. The test suite does not currently cover these values.
 
 ## Provenance and boundaries
 
