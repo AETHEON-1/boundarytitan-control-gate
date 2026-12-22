@@ -1261,6 +1261,11 @@
       "sha256": "bbe2a18205b496f2d43b6d4037afadf4e258e97020117ac0bd6f9c14cdbfca83"
     },
     {
+      "path": "research/world-model-builder/WORLD-MODEL-BUILDER-BLIND-EVALUATION-PROTOCOL-v0.5.md",
+      "size_bytes": 19604,
+      "sha256": "7172f218717c11933b09051e3e8aced0777ab430d03ba341f943d0523efbbae0"
+    },
+    {
       "path": "research/world-model-builder/WORLD-MODEL-BUILDER-BOUNDARY-LINGUISTICS-AND-SEMANTIC-POWER-MAPPING-v0.1.md",
       "size_bytes": 37427,
       "sha256": "36e375f0c26b3364f77222e86ce6374b938a524f5a8563bd6d4d6edb35e04f15"
@@ -1306,6 +1311,11 @@
       "sha256": "43e5ea62add57e1b821bca0de361f6a7110272ae62129c56887248184a165c03"
     },
     {
+      "path": "research/world-model-builder/WORLD-MODEL-BUILDER-INDEPENDENT-LEAKAGE-REVIEW-HANDOFF-v0.2.md",
+      "size_bytes": 7140,
+      "sha256": "42b9d606e36cb36568c1188ffc4c8a69283eabefbca1f5d6b302215d984c98d8"
+    },
+    {
       "path": "research/world-model-builder/WORLD-MODEL-BUILDER-MASKING-AND-EVIDENCE-DENSITY-DRY-RUN-v0.1.md",
       "size_bytes": 6849,
       "sha256": "59b91aa5f963be406e7a323e3b7aed2d6a791218f77e4bc262d77c04298f10db"
@@ -1324,6 +1334,11 @@
       "path": "research/world-model-builder/WORLD-MODEL-BUILDER-SYNTHETIC-CORPUS-FREEZE-RECORD-v0.2.md",
       "size_bytes": 4174,
       "sha256": "189bc07e350e5b96e62c5e1a94162ca425acaf1e04639bce2f30d0819aead147"
+    },
+    {
+      "path": "research/world-model-builder/WORLD-MODEL-BUILDER-SYNTHETIC-CORPUS-FREEZE-RECORD-v0.3.md",
+      "size_bytes": 4073,
+      "sha256": "577d9d3e712b709cfb8258a0a18741bb19c4450b74cca84f5ff776e737f2bb96"
     },
     {
       "path": "REVIEW-SURFACE-BOUNDARY.md",
