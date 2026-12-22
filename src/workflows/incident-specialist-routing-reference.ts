@@ -15,6 +15,7 @@ export interface IncidentEvidence {
 
 export interface IncidentRouteInput {
   safety: SafetyFlag;
+  establishedResponseChannel?: string;
   candidateLanes: string[];
   consequenceOwner?: string;
   externalStopAuthority?: string;
