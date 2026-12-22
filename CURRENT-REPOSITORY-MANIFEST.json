@@ -727,8 +727,8 @@
     },
     {
       "path": "INCIDENT-TO-SPECIALIST-ROUTING-WORKFLOW-v0.1.md",
-      "size_bytes": 16250,
-      "sha256": "5eb80227b4eb7d253e177892c01b9da2047d67136adf3e28cf42ed67ffe173d8"
+      "size_bytes": 17971,
+      "sha256": "f7e9e299cc12cb75eb3ae2228ed0603a11f4808e62670040270e53a4c5d60002"
     },
     {
       "path": "INQUISITION-ENGINE-WORKFLOW-v0.1.md",
@@ -1211,6 +1211,21 @@
       "sha256": "b7e4285fe0097f93f59d2ad828d3b608103b33119f5167268b854461d89307d5"
     },
     {
+      "path": "research/handoffs/synthetic/SYNTHETIC-HANDOFF-01-DISTRIBUTED-REVOCATION.md",
+      "size_bytes": 3221,
+      "sha256": "ca832d5f661dec8f2ae8141f20fddcbf5465bbacf343321f758d4ce1da37b59c"
+    },
+    {
+      "path": "research/handoffs/synthetic/SYNTHETIC-HANDOFF-02-CONFLICTING-STOP-EVIDENCE.md",
+      "size_bytes": 2981,
+      "sha256": "00a316b275b81f9f6f2f841a10828dc11d66d8add5a37016334b1f15b2fa7983"
+    },
+    {
+      "path": "research/handoffs/synthetic/SYNTHETIC-HANDOFF-03-REPOSITORY-MANIFEST-VERIFICATION.md",
+      "size_bytes": 2724,
+      "sha256": "ab48613a8b51c2be1329f6a2a896b50db6a13dbe140583dc7b7188eae1a1cb7b"
+    },
+    {
       "path": "research/quora-lane/RESPONSE-RECONCILIATION-v0.1.md",
       "size_bytes": 4067,
       "sha256": "77abaf043739d9ae7e94b3d24e18596e3dbb354e4abd6eae000bf8837c66003f"
@@ -1381,6 +1396,11 @@
       "sha256": "ab296f5835228c43e3a4c7c57ea417bcde6222fed0c1e2e137339527c736b427"
     },
     {
+      "path": "src/fixtures/incident-routing-fixtures.ts",
+      "size_bytes": 4738,
+      "sha256": "b5599a25306e6fc74e3bf2f2504ace6b90f4437e198dc1a344640fc3c0333ec6"
+    },
+    {
       "path": "src/fixtures/invalid-shapes.ts",
       "size_bytes": 1567,
       "sha256": "da8859696581b5352cddecc8633190a87cdf287be666a2b741e28cde9e43bdcd"
@@ -1524,6 +1544,11 @@
       "path": "src/tests/hostile-deconstruction.test.ts",
       "size_bytes": 1855,
       "sha256": "2a38d438f0d19b50740b7f98c252ec2655fb64a32a25b2fe5c478671a8f2260f"
+    },
+    {
+      "path": "src/tests/incident-specialist-routing.test.ts",
+      "size_bytes": 3739,
+      "sha256": "ea16484e9348877a9de29914b41380bb4bb5429d34a4469b0d0f5fa34e4b53d4"
     },
     {
       "path": "src/tests/inquisition-engine.test.ts",
@@ -1819,6 +1844,11 @@
       "path": "src/workflows/hostile-deconstruction.ts",
       "size_bytes": 3365,
       "sha256": "52a91eea28781aa48ed52c257b509ed5de662d48699728fcda3cc4021317bcdd"
+    },
+    {
+      "path": "src/workflows/incident-specialist-routing-reference.ts",
+      "size_bytes": 3529,
+      "sha256": "1e5d01a7ad7a312ce68de2e1eb3526155c6bcf7f5bbbc06aeda1714f28654306"
     },
     {
       "path": "src/workflows/inquisition-engine.ts",
