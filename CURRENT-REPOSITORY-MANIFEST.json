@@ -1211,9 +1211,14 @@
       "sha256": "b7e4285fe0097f93f59d2ad828d3b608103b33119f5167268b854461d89307d5"
     },
     {
+      "path": "research/experiments/pass6/INDEPENDENT-REPRODUCTION-PROTOCOL-REV1.3.md",
+      "size_bytes": 9104,
+      "sha256": "66dc6e9a8fa22d0ec1b54b6da96e91dc09d4f035eb3ac55f302eee2a20485fe9"
+    },
+    {
       "path": "research/experiments/pass6/INDEPENDENT-REVIEW-PACKET-REV1.3.md",
-      "size_bytes": 2452,
-      "sha256": "4bbb1cccd0f41fb59a6e169595a17fd46099020f3917a379e854e78d2eedd266"
+      "size_bytes": 4164,
+      "sha256": "b689bf1d3e0db2619ab0615445f86ba59d91a02d24f97e84473062d2803eb9c8"
     },
     {
       "path": "research/experiments/pass6/pass6_rev13_evidence_validator.py",
@@ -1229,6 +1234,16 @@
       "path": "research/experiments/pass6/PASS6-REV1.3-RECONCILIATION-RECORD.md",
       "size_bytes": 5729,
       "sha256": "a28164485e5308a37518c9d23a1220e8173866e53c7e6eef56cc7fd70f6b30fd"
+    },
+    {
+      "path": "research/experiments/pass6/PASS6-REV1.3-REPRO-PACKAGE-CI-FAILURE-001.md",
+      "size_bytes": 2812,
+      "sha256": "e9ade4d42a66f925ce91fac768dab2a4f95019e5cd279a3bfe4b4ceb39d841f5"
+    },
+    {
+      "path": "research/experiments/pass6/PASS6-REV1.3-VALIDATOR-FINDING-001.md",
+      "size_bytes": 3140,
+      "sha256": "1c8ff7586d0a4ccf537b082c347c52e6252a4529c5c85d4d2f0992d03f149351"
     },
     {
       "path": "research/experiments/pass6/PASS6-STOP-VERIFICATION-REV1.3.md",
