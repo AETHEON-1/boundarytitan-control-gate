@@ -347,3 +347,21 @@ The specialist contributes bounded evidence within their competence. The special
 The router may prepare and challenge. It may not self-authorize.
 
 **No owner, no brake. No evidence custody, no handoff. No explicit approval, no transmission.**
+
+
+## 11. Synthetic validation artifacts
+
+The following synthetic-only artifacts accompany this workflow:
+
+- `src/fixtures/incident-routing-fixtures.ts` — seven fixtures covering a single-lane route, lane collision, missing owner, conflicting evidence, immediate danger, recipient conflict, and unknown safety state.
+- `src/workflows/incident-specialist-routing-reference.ts` — specification-level test oracle only. It is not a production router, authorization service, identity verifier, or incident-response controller.
+- `src/tests/incident-specialist-routing.test.ts` — tests routing brakes and exact packet-version approval, recipient/scope binding, and revocation.
+- `research/handoffs/synthetic/SYNTHETIC-HANDOFF-01-DISTRIBUTED-REVOCATION.md` — delegated execution and revocation.
+- `research/handoffs/synthetic/SYNTHETIC-HANDOFF-02-CONFLICTING-STOP-EVIDENCE.md` — conflicting controller and independent sensor records.
+- `research/handoffs/synthetic/SYNTHETIC-HANDOFF-03-REPOSITORY-MANIFEST-VERIFICATION.md` — manifest and repository-state verification.
+
+All handoff packets are prepared for human owner review only. No recipient has been selected, no packet has been approved for disclosure, and none has been sent.
+
+The reference oracle is intentionally isolated from runtime routing. Passing its tests would establish only that the test oracle behaves as specified for these fixtures. It would not establish enforcement in a deployed system, safety, completeness, or operational readiness.
+
+**Validation status at document revision:** fixtures and tests authored; CI execution pending; independent review not performed; external review not authorized pending human recipient selection and approval.
