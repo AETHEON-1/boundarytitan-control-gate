@@ -61,3 +61,34 @@ The TypeScript and Python implementations are separate executable paths, but sha
 **Disposition at dispatch:** YELLOW | TWO SEPARATE INQUIRIES SENT | REVIEWER INDEPENDENCE UNVERIFIED | EVIDENCE PENDING | PR DRAFT HOLD
 
 **Governing invariant:** CAN ⊬ MAY.
+
+
+## 2026-12-21 — Delegated-execution revocation specialist inquiry
+
+**Workstream:** Authorization revocation across distributed and delegated execution.
+
+**Objective:** Obtain a narrow, independent technical examination of whether revocation dominates queued, delegated, asynchronous, and downstream execution after a task has already begun. The request seeks counterexamples and reproducible test design, not endorsement.
+
+### Inquiry 1 — Distributed-systems security / capability delegation
+
+- **Recipient:** Dr. Lluis Vilanova.
+- **Organization:** Imperial College London.
+- **Discipline sought:** Distributed-systems security, with a specific focus on capability-based authorization, delegation, and revocation semantics.
+- **Address used:** `vilanova@imperial.ac.uk`.
+- **Subject:** Independent technical review request: revocation in delegated distributed execution.
+- **Dispatch:** SENT, 2026-12-21.
+- **Message record:** Gmail sent message ID `1a29ac2d3ac5e775`; thread ID `1a29ac2d3ac5e775`.
+- **Requested focus:** (1) where authorization is checked relative to actual execution; (2) whether revocation reaches queued and delegated operations already in progress; and (3) what independent evidence can demonstrate that execution has stopped.
+- **Repository review entry point:** [PR #303](https://github.com/AETHEON-1/boundarytitan-control-gate/pull/303), open draft and unmerged at dispatch.
+- **Existing challenge mappings supplied:** AM-01 consequence-path bypass; AM-02 confused deputy; AM-13 local-permission composition; AM-20 brake dependency capture.
+- **Scope boundary stated:** Review only. No production access, live exploitation, deployment, repository changes, or operational action requested or authorized.
+- **Requested return:** A concrete counterexample, reproducible test design, evidence gap, and explicit statement of what cannot be established from available artifacts.
+- **Response state:** PENDING. No acknowledgement, evidence, review, or independent assessment established by this dispatch record.
+
+### Provenance and independence caveat
+
+The Gmail send operation returned a sent-message record with the recipient and message/thread identifiers above. This establishes dispatch through the connected mailbox, not delivery, receipt, acknowledgement, acceptance, availability, conflict-free status, or completion of review. The recipient's suitability is a routing rationale, not an institutional endorsement or verification of independence. Any subsequent reply or review must be recorded as a separate event with its own provenance.
+
+**Disposition at dispatch:** YELLOW | ONE SPECIALIST INQUIRY SENT | RESPONSE PENDING | INDEPENDENT REVIEW NOT ESTABLISHED | PR #303 DRAFT HOLD
+
+**Governing invariant:** CAN ⊬ MAY.
