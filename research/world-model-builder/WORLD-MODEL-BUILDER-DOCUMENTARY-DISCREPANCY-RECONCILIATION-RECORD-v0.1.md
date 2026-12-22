@@ -56,3 +56,12 @@ No reviewer contact, packet generation/distribution, randomization, evaluation, 
 
 **Freeze the evidence. Never freeze the search.**  
 **CAN ⊬ MAY.**
+
+
+## 7. Preserved initial v0.6 write/read-back discrepancy
+
+The first creation of Protocol v0.6 was committed as `1895bedee298236f17b4f0cf9c332eca27fc5f83`. Exact repository read-back found 20,416 UTF-8 bytes and SHA-256 `b3b90a2433c206532116a072ef35b0110e2bf088fee32fe81b9f78b93f183dcc`, while the prepared freeze/manifest values were 20,415 bytes and `a864857b75e506504e5d1320177f9ee98b1e0c11ee96c84522d5b8d4b3a9f109`. This was a real repository write/read-back mismatch and is retained in commit history.
+
+The cause was identified in the document-construction step: rebuilding the first line separately introduced one additional line-feed byte after the title. The file was corrected by replacing the title directly in the exact preserved Protocol v0.5 content and appending the version note without reconstructing the body. Corrected commit: `4bd88f221f531fae084daeb8d40a1370983a642e`. Subsequent exact read-back: 20,415 UTF-8 bytes; SHA-256 `a864857b75e506504e5d1320177f9ee98b1e0c11ee96c84522d5b8d4b3a9f109`.
+
+The initial mismatch is preserved, not treated as a successful verification. The corrected digest establishes byte identity only. It does not establish semantic correctness or evaluation validity.
