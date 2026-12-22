@@ -1251,6 +1251,11 @@
       "sha256": "e0d1a733762a8fbcdb7e0f9fe771f63dcafa7500461ea2f37de2303699d06c76"
     },
     {
+      "path": "research/world-model-builder/WORLD-MODEL-BUILDER-BLIND-EVALUATION-PROTOCOL-v0.3.md",
+      "size_bytes": 17267,
+      "sha256": "e725f56e8644bdd489f35afa389ed3cb1ef9f5ff9d49df36b425a365c044152f"
+    },
+    {
       "path": "research/world-model-builder/WORLD-MODEL-BUILDER-BOUNDARY-LINGUISTICS-AND-SEMANTIC-POWER-MAPPING-v0.1.md",
       "size_bytes": 37427,
       "sha256": "36e375f0c26b3364f77222e86ce6374b938a524f5a8563bd6d4d6edb35e04f15"
@@ -1288,7 +1293,7 @@
     {
       "path": "research/world-model-builder/WORLD-MODEL-BUILDER-SYNTHETIC-CORPUS-FREEZE-RECORD-v0.1.md",
       "size_bytes": 3497,
-      "sha256": "d11d7fec88ceed9bc0fe94bc5d164ed747b0e067cb3836342d50afdb1d4c953d"
+      "sha256": "233320e7bf91cb8cb79e917f742d004a9e095b44698ecb32988a002da4db7a7f"
     },
     {
       "path": "REVIEW-SURFACE-BOUNDARY.md",

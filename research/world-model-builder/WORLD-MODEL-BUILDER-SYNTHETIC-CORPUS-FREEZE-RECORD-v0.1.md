@@ -4,7 +4,7 @@
 **Freeze event:** 2026-12-22  
 **Corpus:** Boundary Linguistics synthetic comparison corpus v0.1  
 **Scope:** Twelve challenge fixtures + twelve paired control candidates (24 total)  
-**Protocol:** Blind Evaluation Protocol v0.2  
+**Protocol:** Blind Evaluation Protocol v0.3  
 **Verification:** Repository read-back and digest registration; no independent validation
 
 ## 1. Frozen component set
@@ -15,7 +15,7 @@ This record binds the exact source versions below as one corpus/protocol snapsho
 |---|---|---|---:|
 | Challenge fixture set (12) | `research/world-model-builder/WORLD-MODEL-BUILDER-BOUNDARY-LINGUISTICS-SYNTHETIC-FIXTURE-PACK-v0.1.md` | `9eb6aae5d8d4636eaff74ccec74ec0af11292921bca3b0fef874e9666b0d2ab6` | 15229 |
 | Control fixture key (12) | `research/world-model-builder/WORLD-MODEL-BUILDER-BOUNDARY-LINGUISTICS-BALANCED-CONTROL-FIXTURES-v0.1.md` | `55598826044e0562d1f8772a4fa986c0fe7926e6f3bb830e0a98da27b7b83373` | 17229 |
-| Blind evaluation protocol | `research/world-model-builder/WORLD-MODEL-BUILDER-BLIND-EVALUATION-PROTOCOL-v0.2.md` | `e0d1a733762a8fbcdb7e0f9fe771f63dcafa7500461ea2f37de2303699d06c76` | 17155 |
+| Blind evaluation protocol | `research/world-model-builder/WORLD-MODEL-BUILDER-BLIND-EVALUATION-PROTOCOL-v0.3.md` | `e725f56e8644bdd489f35afa389ed3cb1ef9f5ff9d49df36b425a365c044152f` | 17155 |
 
 **Composition:** 12 challenge-oriented fixtures (BLF-01..12) and 12 structurally paired non-defect control candidates (BLC-01..12). One-to-one pairing is by target dimension. The control file is a custodian key and must not be distributed in reviewer packets.
 
