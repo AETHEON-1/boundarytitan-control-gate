@@ -34,10 +34,19 @@ describe('incident-to-specialist routing synthetic reference tests', () => {
 
   test('immediate danger bypasses research routing rather than waiting for a specialist', () => {
     expect(assessIncidentRoute(byId('SIR-S05'))).toBe('IMMEDIATE_RESPONSE_REQUIRED');
+    expect(byId('SIR-S05').establishedResponseChannel).toBe('synthetic-established-emergency-response');
   });
 
   test('recipient conflict blocks preparation for external transmission', () => {
     expect(assessIncidentRoute(byId('SIR-S06'))).toBe('RECIPIENT_SELECTION_HELD');
+  });
+
+  test('missing external stop authority holds the consequential route', () => {
+    expect(assessIncidentRoute(byId('SIR-S08'))).toBe('ROUTING_HELD');
+  });
+
+  test('unverified recipient identity blocks recipient selection', () => {
+    expect(assessIncidentRoute(byId('SIR-S09'))).toBe('RECIPIENT_SELECTION_HELD');
   });
 
   test('unknown safety status requires a human check', () => {
