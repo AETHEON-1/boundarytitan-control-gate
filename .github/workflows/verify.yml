@@ -29,6 +29,8 @@ jobs:
         run: npm test -- --coverage=false
       - name: Run Python handoff tests
         run: npm run test:python
+      - name: Run Pass 6 Rev 1.3 evidence validator tests
+        run: python3 -m unittest -v research/experiments/pass6/test_pass6_rev13_evidence_validator.py
       - name: Verify repository state
         run: npm run verify:state
       - name: Reproduce pinned Foundry package (synthetic only)
