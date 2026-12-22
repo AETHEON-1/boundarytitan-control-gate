@@ -1263,7 +1263,7 @@
     {
       "path": "research/world-model-builder/WORLD-MODEL-BUILDER-BLIND-EVALUATION-PROTOCOL-v0.5.md",
       "size_bytes": 19604,
-      "sha256": "7172f218717c11933b09051e3e8aced0777ab430d03ba341f943d0523efbbae0"
+      "sha256": "47d39cecb9aa0037922ac9b8d48b35a0b5e5f6e883cf105907732a10749fbdcf"
     },
     {
       "path": "research/world-model-builder/WORLD-MODEL-BUILDER-BOUNDARY-LINGUISTICS-AND-SEMANTIC-POWER-MAPPING-v0.1.md",
@@ -1313,12 +1313,17 @@
     {
       "path": "research/world-model-builder/WORLD-MODEL-BUILDER-INDEPENDENT-LEAKAGE-REVIEW-HANDOFF-v0.2.md",
       "size_bytes": 7140,
-      "sha256": "42b9d606e36cb36568c1188ffc4c8a69283eabefbca1f5d6b302215d984c98d8"
+      "sha256": "052a4592b9c2e1ec1a73717a02720eb9ad78fdfae569803bd4347f4a52990edc"
     },
     {
       "path": "research/world-model-builder/WORLD-MODEL-BUILDER-INDEPENDENT-LEAKAGE-REVIEW-HANDOFF-v0.3.md",
       "size_bytes": 6207,
       "sha256": "9cd36700a9e2d3d5755d60cb92b11754887cb9ce3a7a1600d13f131515dbccf9"
+    },
+    {
+      "path": "research/world-model-builder/WORLD-MODEL-BUILDER-MANIFEST-DRIFT-INVESTIGATION-RECORD-v0.1.md",
+      "size_bytes": 5935,
+      "sha256": "1ce52ef5e554f4ebf78440289cee867a9dc79b5d0ae42b6aaf0711cdd3fdb3d2"
     },
     {
       "path": "research/world-model-builder/WORLD-MODEL-BUILDER-MASKING-AND-EVIDENCE-DENSITY-DRY-RUN-v0.1.md",
@@ -1343,7 +1348,7 @@
     {
       "path": "research/world-model-builder/WORLD-MODEL-BUILDER-SYNTHETIC-CORPUS-FREEZE-RECORD-v0.3.md",
       "size_bytes": 4073,
-      "sha256": "577d9d3e712b709cfb8258a0a18741bb19c4450b74cca84f5ff776e737f2bb96"
+      "sha256": "5495f1409893c1bd0817b5176f9d2150fd43a019cb44d288b03b0a37afec7f88"
     },
     {
       "path": "research/world-model-builder/WORLD-MODEL-BUILDER-SYNTHETIC-CORPUS-FREEZE-RECORD-v0.4.md",
