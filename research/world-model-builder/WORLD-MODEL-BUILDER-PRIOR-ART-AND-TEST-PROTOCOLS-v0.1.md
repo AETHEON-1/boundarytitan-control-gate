@@ -2,7 +2,7 @@
 
 **Status:** RESEARCH SUPPLEMENT / DRAFT  
 **Repository disposition:** YELLOW | PREPARATION / RESEARCH ONLY  
-**Verification:** SOURCE LINKS CHECKED AT PREPARATION; CONTENT NOT INDEPENDENTLY REVIEWED; TESTS NOT EXECUTED  
+**Verification:** SELECTED SOURCE PAGES CHECKED; BIBLIOGRAPHIC METADATA AND FULL-TEXT REVIEW INCOMPLETE; CONTENT NOT INDEPENDENTLY REVIEWED; TESTS NOT EXECUTED  
 **Parent artifacts:** [Foundational Framework v0.1](./WORLD-MODEL-BUILDER-FOUNDATIONAL-FRAMEWORK-v0.1.md) and [Constraint Challenge Register v0.1](./WORLD-MODEL-BUILDER-CONSTRAINT-CHALLENGE-REGISTER-v0.1.md).  
 **Authority:** Research and protocol preparation only. No implementation, consequential action, external publication, or reviewer approval is authorized by this document.  
 **Kernel:** CAN ⊬ MAY  
