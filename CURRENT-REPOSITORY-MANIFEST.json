@@ -1306,6 +1306,11 @@
       "sha256": "43e5ea62add57e1b821bca0de361f6a7110272ae62129c56887248184a165c03"
     },
     {
+      "path": "research/world-model-builder/WORLD-MODEL-BUILDER-MASKING-AND-EVIDENCE-DENSITY-DRY-RUN-v0.1.md",
+      "size_bytes": 6849,
+      "sha256": "59b91aa5f963be406e7a323e3b7aed2d6a791218f77e4bc262d77c04298f10db"
+    },
+    {
       "path": "research/world-model-builder/WORLD-MODEL-BUILDER-PRIOR-ART-AND-TEST-PROTOCOLS-v0.1.md",
       "size_bytes": 49344,
       "sha256": "a04f066e66744c3c89c758ba12ac85e02824991969a6f4db4841fdc156187743"
