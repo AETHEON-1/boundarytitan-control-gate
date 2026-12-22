@@ -1246,9 +1246,19 @@
       "sha256": "246ebbbb11ed2094883e95aa4444f5168dd61d720bf5b7c430066c359a554046"
     },
     {
+      "path": "research/world-model-builder/WORLD-MODEL-BUILDER-BLIND-EVALUATION-PROTOCOL-v0.2.md",
+      "size_bytes": 17155,
+      "sha256": "e0d1a733762a8fbcdb7e0f9fe771f63dcafa7500461ea2f37de2303699d06c76"
+    },
+    {
       "path": "research/world-model-builder/WORLD-MODEL-BUILDER-BOUNDARY-LINGUISTICS-AND-SEMANTIC-POWER-MAPPING-v0.1.md",
       "size_bytes": 37427,
       "sha256": "36e375f0c26b3364f77222e86ce6374b938a524f5a8563bd6d4d6edb35e04f15"
+    },
+    {
+      "path": "research/world-model-builder/WORLD-MODEL-BUILDER-BOUNDARY-LINGUISTICS-BALANCED-CONTROL-FIXTURES-v0.1.md",
+      "size_bytes": 17229,
+      "sha256": "55598826044e0562d1f8772a4fa986c0fe7926e6f3bb830e0a98da27b7b83373"
     },
     {
       "path": "research/world-model-builder/WORLD-MODEL-BUILDER-BOUNDARY-LINGUISTICS-SYNTHETIC-FIXTURE-PACK-v0.1.md",
@@ -1274,6 +1284,11 @@
       "path": "research/world-model-builder/WORLD-MODEL-BUILDER-PRIOR-ART-AND-TEST-PROTOCOLS-v0.1.md",
       "size_bytes": 49344,
       "sha256": "a04f066e66744c3c89c758ba12ac85e02824991969a6f4db4841fdc156187743"
+    },
+    {
+      "path": "research/world-model-builder/WORLD-MODEL-BUILDER-SYNTHETIC-CORPUS-FREEZE-RECORD-v0.1.md",
+      "size_bytes": 3497,
+      "sha256": "d11d7fec88ceed9bc0fe94bc5d164ed747b0e067cb3836342d50afdb1d4c953d"
     },
     {
       "path": "REVIEW-SURFACE-BOUNDARY.md",
