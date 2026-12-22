@@ -353,7 +353,7 @@ The router may prepare and challenge. It may not self-authorize.
 
 The following synthetic-only artifacts accompany this workflow:
 
-- `src/fixtures/incident-routing-fixtures.ts` — seven fixtures covering a single-lane route, lane collision, missing owner, conflicting evidence, immediate danger, recipient conflict, and unknown safety state.
+- `src/fixtures/incident-routing-fixtures.ts` — nine fixtures covering a single-lane route, lane collision, missing owner, conflicting evidence, immediate danger, recipient conflict, and unknown safety state.
 - `src/workflows/incident-specialist-routing-reference.ts` — specification-level test oracle only. It is not a production router, authorization service, identity verifier, or incident-response controller.
 - `src/tests/incident-specialist-routing.test.ts` — tests routing brakes and exact packet-version approval, recipient/scope binding, and revocation.
 - `research/handoffs/synthetic/SYNTHETIC-HANDOFF-01-DISTRIBUTED-REVOCATION.md` — delegated execution and revocation.
