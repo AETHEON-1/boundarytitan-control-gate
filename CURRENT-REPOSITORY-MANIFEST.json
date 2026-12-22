@@ -1241,6 +1241,11 @@
       "sha256": "7f0c509201f21e29c575225ba4670959e61c076a8b6871d4b2e6f3c112b57523"
     },
     {
+      "path": "research/world-model-builder/WORLD-MODEL-BUILDER-BLIND-EVALUATION-PROTOCOL-v0.1.md",
+      "size_bytes": 16715,
+      "sha256": "246ebbbb11ed2094883e95aa4444f5168dd61d720bf5b7c430066c359a554046"
+    },
+    {
       "path": "research/world-model-builder/WORLD-MODEL-BUILDER-BOUNDARY-LINGUISTICS-AND-SEMANTIC-POWER-MAPPING-v0.1.md",
       "size_bytes": 37427,
       "sha256": "36e375f0c26b3364f77222e86ce6374b938a524f5a8563bd6d4d6edb35e04f15"
