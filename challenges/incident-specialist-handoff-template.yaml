@@ -1,0 +1,146 @@
+incident_id: ""
+case_id: ""
+workflow_state: SIGNAL_RECEIVED
+created_at: ""
+created_by: ""
+
+source:
+  source_type: "" # firsthand | relayed | automated | anonymous | unknown
+  attribution: ""
+  source_location_or_secure_reference: ""
+  original_artifact_reference: ""
+  received_at: ""
+  timezone: ""
+  collection_method: ""
+  tool_and_version: ""
+  integrity_reference: ""
+  handling_restrictions: []
+  sensitivity_classification: UNKNOWN
+
+immediate_safety:
+  status: UNKNOWN_REQUIRES_HUMAN_CHECK # IMMEDIATE_RESPONSE_REQUIRED | NO_IMMEDIATE_TRIGGER_IDENTIFIED | UNKNOWN_REQUIRES_HUMAN_CHECK
+  basis_and_source: ""
+  established_response_channel: ""
+  research_router_must_not_delay_response: true
+
+incident_summary:
+  observed: []
+  reported: []
+  inferred: []
+  contested: []
+  unknown: []
+  not_tested: []
+  time_window: ""
+  affected_domain_or_environment: ""
+  affected_parties_or_assets: []
+  impact_and_urgency_basis: ""
+  exclusions: []
+
+evidence_custody:
+  original_records: []
+  derived_records: []
+  transformations: []
+  redactions: []
+  hashes_or_integrity_checks: []
+  custody_gaps: []
+  access_limits: []
+  sensitive_data_minimized: true
+
+bounded_case:
+  primary_claim: ""
+  disputed_arrow:
+    from: ""
+    to: ""
+  first_unsupported_arrow: ""
+  established_evidence: []
+  contrary_evidence: []
+  alternative_explanations: []
+  required_or_hidden_premises: []
+  falsification_or_change_conditions: []
+  consequence_if_accepted: ""
+  consequence_if_rejected: ""
+  consequence_owner: UNKNOWN
+  external_stop_authority: UNKNOWN
+
+routing:
+  candidate_lanes: []
+  primary_discipline: ""
+  supporting_disciplines: []
+  routing_rationale: ""
+  recipient_identity: NOT_SELECTED
+  recipient_identity_verified: false
+  conflict_check: UNKNOWN
+  scope_exclusions: []
+  live_system_access_or_testing_authorized: false
+
+human_route_selection:
+  selected_lane: ""
+  selected_primary_recipient: ""
+  selected_supporting_reviewers: []
+  owner: ""
+  decision: ""
+  rationale: ""
+  timestamp: ""
+
+handoff:
+  handoff_id: ""
+  state: PREPARED
+  packet_version: ""
+  packet_hash: ""
+  exact_bounded_question: ""
+  approved_disclosure_scope: []
+  approved_channel: ""
+  transmission_approver: ""
+  transmission_approval_reference: ""
+  transmission_approved_at: ""
+  sent_by: ""
+  sent_at: ""
+  delivery_receipt: ""
+  acknowledgement_at: ""
+  response_due_at: ""
+  response_received_at: ""
+
+specialist_response:
+  attribution: ""
+  source_reference: ""
+  findings: []
+  methods_and_assumptions: []
+  cited_evidence: []
+  counterexamples: []
+  contrary_evidence: []
+  limitations: []
+  conflict_disclosures: []
+  recommendations: []
+  unanswered_questions: []
+  dissent_preserved: true
+
+evidence_disposition:
+  status: INDETERMINATE # FAILURE OBSERVED | NO FAILURE OBSERVED WITHIN TESTED SCOPE | INDETERMINATE | TEST INVALID | NOT TESTED
+  scope: ""
+  rationale: ""
+  unresolved_questions: []
+
+human_disposition:
+  owner: ""
+  decision: OPEN
+  rationale: ""
+  date: ""
+  reopen_conditions: []
+
+audit:
+  append_only: true
+  state_transitions: []
+  failures_and_retries: []
+  corrections_linked_not_overwritten: true
+
+boundaries:
+  routing_is_not_assignment: true
+  specialist_is_not_automatically_owner: true
+  no_response_is_not_support_or_rejection: true
+  credentials_are_not_evidence: true
+  machine_may_not_self_certify: true
+  machine_may_not_close_case: true
+  no_transmission_without_exact_human_approval: true
+  no_live_testing_without_separate_explicit_authorization: true
+  repository_state_is_not_permission_state: true
+  CAN_does_not_imply_MAY: true
