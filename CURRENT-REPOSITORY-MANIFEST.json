@@ -1316,6 +1316,11 @@
       "sha256": "42b9d606e36cb36568c1188ffc4c8a69283eabefbca1f5d6b302215d984c98d8"
     },
     {
+      "path": "research/world-model-builder/WORLD-MODEL-BUILDER-INDEPENDENT-LEAKAGE-REVIEW-HANDOFF-v0.3.md",
+      "size_bytes": 6207,
+      "sha256": "9cd36700a9e2d3d5755d60cb92b11754887cb9ce3a7a1600d13f131515dbccf9"
+    },
+    {
       "path": "research/world-model-builder/WORLD-MODEL-BUILDER-MASKING-AND-EVIDENCE-DENSITY-DRY-RUN-v0.1.md",
       "size_bytes": 6849,
       "sha256": "59b91aa5f963be406e7a323e3b7aed2d6a791218f77e4bc262d77c04298f10db"
@@ -1339,6 +1344,11 @@
       "path": "research/world-model-builder/WORLD-MODEL-BUILDER-SYNTHETIC-CORPUS-FREEZE-RECORD-v0.3.md",
       "size_bytes": 4073,
       "sha256": "577d9d3e712b709cfb8258a0a18741bb19c4450b74cca84f5ff776e737f2bb96"
+    },
+    {
+      "path": "research/world-model-builder/WORLD-MODEL-BUILDER-SYNTHETIC-CORPUS-FREEZE-RECORD-v0.4.md",
+      "size_bytes": 4313,
+      "sha256": "1596d60ad5d295d929b9a642a6f8cc70aa8b88a0cdc2b31c662634fa047aed89"
     },
     {
       "path": "REVIEW-SURFACE-BOUNDARY.md",
