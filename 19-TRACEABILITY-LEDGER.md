@@ -65,3 +65,15 @@ Before Architecture v1.0 is published as complete, every constitutional invarian
 - This update does not authorize schema changes, tests, outreach, publication on other surfaces, merge, deployment, certification, or verification-state promotion.
 
 **CAN ⊬ MAY. ⚒**
+
+
+## System-of-systems continuity reconciliation (2026-12-23)
+
+**Record:** [BT-SOS-CR-20261223-v0.1](research/evidence/BOUNDARYTITAN-SYSTEM-OF-SYSTEMS-CONTINUITY-2026-12-23-v0.1.md)  
+**Disposition:** DRAFT FOR HUMAN REVIEW / YELLOW / PREPARATION ONLY. This is a navigational crosswalk, not a new canonical doctrine or authority layer.
+
+**Companion evidence:** [Router tabletop results](research/evidence/ROUTING-TABLETOP-RESULTS-2026-12-23-v0.1.md) records 8 PASS / 4 FAIL against local copies of actual router source snapshots; the full repository Jest suite was NOT RUN. [Manifest reconciliation](research/evidence/REPOSITORY-MANIFEST-RECONCILIATION-2026-12-23-v0.1.md) preserves the baseline manifest omissions and stale sizes and the bounded repair procedure.
+
+The continuity record cross-references the Constitution, Doctrine Invariant Register, CR-01, BT-HC-004, Authorization Machinery Adversarial Battery, Lane Routing Workflow, Specialist Handoff Protocol, Pre-Action Authority Gate, Integration and Enforcement Traceability Matrix, Friction Governing Principle, Human Translation Key, Encyclopedia of Chaos, and existing evidence registers. It does not replace them or promote their verification states.
+
+**Verification:** DOCUMENTATION CROSSWALK ONLY; semantic completeness NOT ESTABLISHED; independent review NOT PERFORMED; merge/deployment/publication not authorized by this entry.
