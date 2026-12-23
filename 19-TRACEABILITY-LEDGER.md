@@ -77,3 +77,39 @@ Before Architecture v1.0 is published as complete, every constitutional invarian
 The continuity record cross-references the Constitution, Doctrine Invariant Register, CR-01, BT-HC-004, Authorization Machinery Adversarial Battery, Lane Routing Workflow, Specialist Handoff Protocol, Pre-Action Authority Gate, Integration and Enforcement Traceability Matrix, Friction Governing Principle, Human Translation Key, Encyclopedia of Chaos, and existing evidence registers. It does not replace them or promote their verification states.
 
 **Verification:** DOCUMENTATION CROSSWALK ONLY; semantic completeness NOT ESTABLISHED; independent review NOT PERFORMED; merge/deployment/publication not authorized by this entry.
+
+
+## Universal invariant and wiring specification package (2026-12-23)
+
+**Branch:** `docs/universal-invariant-wiring-2026-12-23`  
+**Disposition:** DRAFT SPECIFICATION PACKAGE / YELLOW / PREPARATION ONLY  
+**Verification:** DOCUMENT PLACEMENT ONLY; TEST MATRIX NOT EXECUTED; INDEPENDENT REVIEW NOT PERFORMED.
+
+| Artifact | Relationship | Verification boundary |
+|---|---|---|
+| Universal Invariant and Wiring Specification v0.1 | Crosswalks twelve proposed invariant IDs and sixteen wiring topics to existing doctrine and components. | Does not amend doctrine or establish enforcement. |
+| Consequence Path Dominance Specification v0.1 | Extends BT-HC-004 path enumeration and dominance questions. | Graph completeness and path observations NOT ESTABLISHED. |
+| Universal Boundary Contract v0.1 | Common boundary record for cross-domain engineering. | Domain-specific implementation and tests NOT TESTED. |
+| Immutable Public Record Standard v0.1 | Extends CR-01 provenance and append-only history requirements. | Durable independent custody NOT ESTABLISHED. |
+| Invariant Violation Detection Specification v0.1 | Defines candidate violation records and separate state dimensions. | Detector implementation NOT ESTABLISHED. |
+| Three-Examiner Adversarial Protocol v0.1 | Defines blind-first machine review and independence records. | Three-examiner execution NOT PERFORMED; independence NOT ESTABLISHED. |
+| Universal Invariant Adversarial Test Matrix v0.1 | Lists 40 proposed adversarial cases. | TEST DESIGN ONLY; NOT RUN AS REPOSITORY-NATIVE SUITE. |
+| Universal Invariant Traceability Register v0.1 | Navigational crosswalk to existing components and evidence. | PARTIAL; semantic completeness NOT ESTABLISHED. |
+
+The router tabletop evidence remains in its separate 2026-12-23 evidence record: 8 PASS / 4 FAIL against local copies of actual router source snapshots; full repository Jest suite NOT RUN during that tabletop. No result is promoted by this placement.
+
+**No new runtime code, schema migration, external contact, publication, merge, deployment, or verification-state promotion is included. CAN ⊬ MAY.**
+
+
+## Encyclopedia of Chaos intake — PR #313 manifest digest repair (2026-12-23)
+
+**Record:** [EC-REPO-VERIFY-20261223-PR313](encyclopedia-of-chaos/2026-12-23-pr313-manifest-digest-repair-and-retest.md)  
+**Branch:** `docs/universal-invariant-wiring-2026-12-23`  
+**Final tested commit:** `76715ff8aa4820a47195ad1c259e59b31694173d`  
+**Disposition:** NARRATIVE FAILURE / CORRECTION RECORD; CANDIDATE CLASSIFICATION; YELLOW.
+
+The record preserves the initial ten-path manifest drift, the first corrective digest-generation error, and the corrected retest. Final configured workflow results: typecheck PASS; Jest 36/36 suites and 112/112 tests PASS; Python handoff tests 16 PASS; repository-state verification PASS with 414 repository files; synthetic Foundry reproduction PASS within authored fixture scope. PR #312 and PR #313 remain draft and unmerged.
+
+The proposed crosswalk to FM-014 (investigator-induced failure) remains HYPOTHESIS. The narrative record is not added to the EC-MIKA-001 machine-indexed candidate corpus; no mechanism registry change is made. Independent review NOT PERFORMED; three-examiner independence NOT ESTABLISHED; no runtime or deployment claim; no verification-state promotion.
+
+**CAN ⊬ MAY. Freeze the evidence. Never freeze the search.**
