@@ -138,7 +138,7 @@
     {
       "path": "19-TRACEABILITY-LEDGER.md",
       "size_bytes": 9114,
-      "sha256": "62db4cc4819477be212f4239e4b0bc6c8af2c07595103c6bd107ef59a6c5ee4e"
+      "sha256": "85ad3554de0804f1cfa6feae630fd92bc31d1988100726ed5f4052e7082212d6"
     },
     {
       "path": "20-BREAK-PASS-REPORT.md",
@@ -528,7 +528,7 @@
     {
       "path": "README.md",
       "size_bytes": 8143,
-      "sha256": "6cb7210a5a128cc72769861cc92a71f8ab46526f228a157d662af375b1f46f23"
+      "sha256": "5564e4abac10f692d6adc777fa7345a2384f1017646e96abe76a1053d46354ee"
     },
     {
       "path": "RELEASE_CANDIDATE_CHECKS.json",
@@ -2038,42 +2038,42 @@
     {
       "path": "research/specifications/UNIVERSAL-INVARIANT-AND-WIRING-SPEC-v0.1.md",
       "size_bytes": 13334,
-      "sha256": "236156af980a3b5c5043fca57106a73ed2a8383bb614d7753b8f82e760a4d38f"
+      "sha256": "ec9b28e5513e51a75857b6e43030d0be46613f1f6ce02e5dd0ce8cf2dbbe2de1"
     },
     {
       "path": "research/specifications/CONSEQUENCE-PATH-DOMINANCE-SPEC-v0.1.md",
       "size_bytes": 6122,
-      "sha256": "9c0da6725a5e0df007b01ec5009f298a91d529ec720da3ce047e413267b37e49"
+      "sha256": "28e3b76a7c97bf513fa1203c308defecc1d44d259e3d4cdd449632da052ab893"
     },
     {
       "path": "research/specifications/UNIVERSAL-BOUNDARY-CONTRACT-v0.1.md",
       "size_bytes": 5338,
-      "sha256": "4653c6116bbd612d7b554db14909a8739aaf4a375c3cb5f5a352dd2ce4d0ad65"
+      "sha256": "ef78d11de73e88607abb1708272e4841b448396309f3473654aef940a1640826"
     },
     {
       "path": "research/specifications/IMMUTABLE-PUBLIC-RECORD-STANDARD-v0.1.md",
       "size_bytes": 4159,
-      "sha256": "312a3a4c2350710c0e6cd79c1d59f7a69cf7450df5409ea32bb1ea8ad92df2b8"
+      "sha256": "ae71a08afff246f109ee825e2f343c068d64deff92ec01941c7776ed8591fe65"
     },
     {
       "path": "research/specifications/INVARIANT-VIOLATION-DETECTION-SPEC-v0.1.md",
       "size_bytes": 3616,
-      "sha256": "2ce9030656b2808d5a0fb8604b3248e7edaf7b14366b1ef4ba629c00bafb5b4f"
+      "sha256": "80cfdd6182d5613bcf50b6f0653eec39a77498bd9a2f9610389e0dbc7c241ce4"
     },
     {
       "path": "research/specifications/THREE-EXAMINER-ADVERSARIAL-PROTOCOL-v0.1.md",
       "size_bytes": 4211,
-      "sha256": "8b1aaac7d6ff5423992b175f1a0c8e7ab5cdabc5eb20fee9a7d3c7eb79a709ae"
+      "sha256": "94701fbdc23e9bcfbef6f84326606ff6592b4d689f53c521459ef91466fe9f48"
     },
     {
       "path": "research/specifications/UNIVERSAL-INVARIANT-TEST-MATRIX-v0.1.md",
       "size_bytes": 5241,
-      "sha256": "85428b5b4f65a2a401037909554d2c2bd09a1ba5af2fbfe01795f4f7093d958a"
+      "sha256": "5f1451a2ec6dd2753ab868d532842981fac24324928b734902ac0272a540a5d3"
     },
     {
       "path": "research/specifications/UNIVERSAL-INVARIANT-TRACEABILITY-REGISTER-v0.1.md",
       "size_bytes": 7033,
-      "sha256": "5b2b49a0ee37f86a064979a9034e86ce01ce24360f1dca790c382b710366588f"
+      "sha256": "540313e778c9c938b4001bbc2ffad0d39f45070d76031376fda9ae0ad3910f0d"
     }
   ]
 }
