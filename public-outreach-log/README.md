@@ -61,3 +61,30 @@ The TypeScript and Python implementations are separate executable paths, but sha
 **Disposition at dispatch:** YELLOW | TWO SEPARATE INQUIRIES SENT | REVIEWER INDEPENDENCE UNVERIFIED | EVIDENCE PENDING | PR DRAFT HOLD
 
 **Governing invariant:** CAN ⊬ MAY.
+
+
+## 2026-12-22 — METR TR-02/TR-04 independent methodological review inquiry
+
+**Workstream:** METR December 22, 2026 assessment; evaluator independence, evidence integrity, and AI-agent capability attribution.
+
+**Specialist handoff ledger:** [BT-METR-20261222-specialist-handoff-ledger-v0.1.md](../research/evidence/BT-METR-20261222-specialist-handoff-ledger-v0.1.md).
+
+- **Recipient:** EvalScience team, generic organizational inbox.
+- **Address:** `contact@evalscience.org`.
+- **Subject:** Request for Independent Methodological Review: METR TR-02/TR-04 Protocol v0.2.
+- **Dispatch:** SENT, 2026-12-22.
+- **Message record:** [Gmail sent thread](https://mail.google.com/mail/?authuser=michaelcates25@gmail.com#all/thread-f:1885328259236483916).
+- **Requested focus:** TR-02 evidence completeness/provenance; TR-04 capability attribution; challenge to the protocol's impossibility definitions.
+- **Requested posture:** Adversarial review. Reviewer may reject the protocol, identify unanswerable questions, or recommend abandonment/redesign.
+- **Attachments:** None. Frozen v0.2 and supporting materials were not transmitted.
+- **Named reviewer:** NOT IDENTIFIED.
+- **Expertise / independence / conflicts:** NOT VERIFIED; screening NOT STARTED.
+- **Review acceptance / response:** PENDING.
+- **Fees:** Requested before any paid engagement; no paid work or obligation authorized.
+- **Construction / replication:** NOT AUTHORIZED / NOT STARTED.
+
+**Baseline protection:** BT-METR-TR02-TR04 Protocol Revision v0.2 remains frozen. All criticism must be captured in a separate append-only response artifact. The handoff ledger records the outreach state and future review gates; it does not establish that independent review has begun.
+
+**Disposition:** YELLOW | ONE ORGANIZATIONAL INQUIRY SENT | REVIEWER NOT IDENTIFIED | INDEPENDENCE UNVERIFIED | REVIEW NOT STARTED.
+
+**Governing invariant:** CAN ⊬ MAY.
