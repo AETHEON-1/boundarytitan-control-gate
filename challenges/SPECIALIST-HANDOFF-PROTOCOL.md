@@ -107,6 +107,14 @@ Examples:
 
 A challenge may require multiple disciplines when the arrow crosses a domain boundary.
 
+## Incident-originated handoffs
+
+When a specialist request originates from an incident signal, use the companion [Incident-to-Specialist Routing Workflow](../INCIDENT-TO-SPECIALIST-ROUTING-WORKFLOW-v0.1.md) before preparing this handoff.
+
+That workflow governs intake, immediate-safety separation, source preservation, fact/report/inference/unknown distinctions, case-bounding, candidate routing, human route selection, and transmission approval.
+
+This protocol governs the specialist-facing challenge and evidence exchange. It does not replace incident response or emergency channels. The incident workflow's human transmission brake remains mandatory. A prepared packet is not a sent packet; a named candidate is not an assigned specialist.
+
 ## Machine boundary
 
 The repository may prepare handoffs, classify responses, preserve evidence, surface contradictions, and identify unresolved arrows.
