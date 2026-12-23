@@ -113,3 +113,19 @@ The Open Workshop preparation was integrated at 41e2ea797026dee06ad28057b99e14f3
 The current cross-system documentation map is [BoundaryTitan System-of-Systems Continuity Reconciliation v0.1](research/evidence/BOUNDARYTITAN-SYSTEM-OF-SYSTEMS-CONTINUITY-2026-12-23-v0.1.md). It links the existing doctrine, control architecture, Friction, Chaos Directory, Encyclopedia of Chaos, World Model Builder, Human Translation Key, Backlog, routing lanes, consequence-path challenges, and public continuity without replacing their source records.
 
 Companion evidence: [Lane Router Tabletop Results](research/evidence/ROUTING-TABLETOP-RESULTS-2026-12-23-v0.1.md) and [Repository Manifest Reconciliation](research/evidence/REPOSITORY-MANIFEST-RECONCILIATION-2026-12-23-v0.1.md). These are preparation/evidence records, not certification or deployment approval. See the branch and review history for exact synchronization status.
+
+
+## Universal invariant and wiring specification package (2026-12-23)
+
+Preparation-only follow-on package on branch `docs/universal-invariant-wiring-2026-12-23`:
+
+- [Universal Invariant and Wiring Specification](research/specifications/UNIVERSAL-INVARIANT-AND-WIRING-SPEC-v0.1.md)
+- [Consequence Path Dominance Specification](research/specifications/CONSEQUENCE-PATH-DOMINANCE-SPEC-v0.1.md)
+- [Universal Boundary Contract](research/specifications/UNIVERSAL-BOUNDARY-CONTRACT-v0.1.md)
+- [Immutable Public Record Standard](research/specifications/IMMUTABLE-PUBLIC-RECORD-STANDARD-v0.1.md)
+- [Invariant Violation Detection Specification](research/specifications/INVARIANT-VIOLATION-DETECTION-SPEC-v0.1.md)
+- [Three-Examiner Adversarial Protocol](research/specifications/THREE-EXAMINER-ADVERSARIAL-PROTOCOL-v0.1.md)
+- [Universal Invariant Adversarial Test Matrix](research/specifications/UNIVERSAL-INVARIANT-TEST-MATRIX-v0.1.md)
+- [Universal Invariant Traceability Register](research/specifications/UNIVERSAL-INVARIANT-TRACEABILITY-REGISTER-v0.1.md)
+
+These artifacts extend and cross-reference CR-01, the Doctrine Invariant Register, the existing integration matrix, BT-HC-004, the Lane Routing Workflow, the specialist handoff protocol, and the 2026-12-23 router tabletop evidence. They do not create runtime enforcement, authority, permission, certification, or deployment approval. The test matrix is a design artifact, not an executed repository-native suite. Three-examiner review has not been performed.

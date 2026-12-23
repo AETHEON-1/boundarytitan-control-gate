@@ -77,3 +77,25 @@ Before Architecture v1.0 is published as complete, every constitutional invarian
 The continuity record cross-references the Constitution, Doctrine Invariant Register, CR-01, BT-HC-004, Authorization Machinery Adversarial Battery, Lane Routing Workflow, Specialist Handoff Protocol, Pre-Action Authority Gate, Integration and Enforcement Traceability Matrix, Friction Governing Principle, Human Translation Key, Encyclopedia of Chaos, and existing evidence registers. It does not replace them or promote their verification states.
 
 **Verification:** DOCUMENTATION CROSSWALK ONLY; semantic completeness NOT ESTABLISHED; independent review NOT PERFORMED; merge/deployment/publication not authorized by this entry.
+
+
+## Universal invariant and wiring specification package (2026-12-23)
+
+**Branch:** `docs/universal-invariant-wiring-2026-12-23`  
+**Disposition:** DRAFT SPECIFICATION PACKAGE / YELLOW / PREPARATION ONLY  
+**Verification:** DOCUMENT PLACEMENT ONLY; TEST MATRIX NOT EXECUTED; INDEPENDENT REVIEW NOT PERFORMED.
+
+| Artifact | Relationship | Verification boundary |
+|---|---|---|
+| Universal Invariant and Wiring Specification v0.1 | Crosswalks twelve proposed invariant IDs and sixteen wiring topics to existing doctrine and components. | Does not amend doctrine or establish enforcement. |
+| Consequence Path Dominance Specification v0.1 | Extends BT-HC-004 path enumeration and dominance questions. | Graph completeness and path observations NOT ESTABLISHED. |
+| Universal Boundary Contract v0.1 | Common boundary record for cross-domain engineering. | Domain-specific implementation and tests NOT TESTED. |
+| Immutable Public Record Standard v0.1 | Extends CR-01 provenance and append-only history requirements. | Durable independent custody NOT ESTABLISHED. |
+| Invariant Violation Detection Specification v0.1 | Defines candidate violation records and separate state dimensions. | Detector implementation NOT ESTABLISHED. |
+| Three-Examiner Adversarial Protocol v0.1 | Defines blind-first machine review and independence records. | Three-examiner execution NOT PERFORMED; independence NOT ESTABLISHED. |
+| Universal Invariant Adversarial Test Matrix v0.1 | Lists 40 proposed adversarial cases. | TEST DESIGN ONLY; NOT RUN AS REPOSITORY-NATIVE SUITE. |
+| Universal Invariant Traceability Register v0.1 | Navigational crosswalk to existing components and evidence. | PARTIAL; semantic completeness NOT ESTABLISHED. |
+
+The router tabletop evidence remains in its separate 2026-12-23 evidence record: 8 PASS / 4 FAIL against local copies of actual router source snapshots; full repository Jest suite NOT RUN during that tabletop. No result is promoted by this placement.
+
+**No new runtime code, schema migration, external contact, publication, merge, deployment, or verification-state promotion is included. CAN ⊬ MAY.**
