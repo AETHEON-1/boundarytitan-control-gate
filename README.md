@@ -129,3 +129,8 @@ Preparation-only follow-on package on branch `docs/universal-invariant-wiring-20
 - [Universal Invariant Traceability Register](research/specifications/UNIVERSAL-INVARIANT-TRACEABILITY-REGISTER-v0.1.md)
 
 These artifacts extend and cross-reference CR-01, the Doctrine Invariant Register, the existing integration matrix, BT-HC-004, the Lane Routing Workflow, the specialist handoff protocol, and the 2026-12-23 router tabletop evidence. They do not create runtime enforcement, authority, permission, certification, or deployment approval. The test matrix is a design artifact, not an executed repository-native suite. Three-examiner review has not been performed.
+
+
+## Encyclopedia of Chaos intake: PR #313 manifest repair (2026-12-23)
+
+[Manifest digest repair failure and retest record](encyclopedia-of-chaos/2026-12-23-pr313-manifest-digest-repair-and-retest.md) preserves the initial ten-file manifest drift, the unsuccessful first digest correction, the corrected manifest, and the final passing workflow. The record is a narrative archive candidate only; it is not admitted to the separate EC-MIKA-001 machine-indexed candidate corpus, and no mechanism is promoted.
