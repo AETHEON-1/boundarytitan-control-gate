@@ -88,3 +88,75 @@ The TypeScript and Python implementations are separate executable paths, but sha
 **Disposition:** YELLOW | ONE ORGANIZATIONAL INQUIRY SENT | REVIEWER NOT IDENTIFIED | INDEPENDENCE UNVERIFIED | REVIEW NOT STARTED.
 
 **Governing invariant:** CAN ⊬ MAY.
+
+
+## 2026-12-23 — Pass 6 Rev 1.3 independent validator and reproducibility review invitations
+
+**Workstream:** Pass 6 Rev 1.3 validator reproduction; two separate independent-review lanes.
+
+**Frozen source baseline:** `ca63e13fd97dae2381b3deac55ff26240ec4e4f1`.
+
+**Purpose:** Seek two independent, conflict-disclosed reproductions, not endorsements. Review A addresses Python validator behavior. Review B addresses evidence provenance and reproducibility. The reviews are separate and neither reviewer is to receive the other's conclusions before submitting an initial assessment.
+
+### Invitation A — Python validation
+
+- **Candidate:** David R. MacIver.
+- **Address:** `david@drmaciver.com`.
+- **Subject:** Invitation to consider independent Python validation review | Pass 6 Rev 1.3.
+- **Dispatch:** SENT, 2026-12-23 03:04:02 UTC (Gmail SENT record).
+- **Gmail thread:** `1a2a0db177e82be7`.
+- **Requested focus:** Independently inspect and test the pinned Python CLI validator; assess bool/int handling, NaN, infinities, overflow, parser behavior, Python-version dependence, additional edge cases, counterexamples, and whether any consequence beyond structural acceptance is demonstrated.
+- **Packet:** `Pass6-Rev1.3-REVIEW-A-PYTHON-VALIDATION-DRAFT.md` (candidate-specific packet attached to invitation).
+- **Disclosure / availability / acceptance:** REQUESTED; NOT YET RECEIVED / NOT ESTABLISHED.
+- **Review work:** NOT AUTHORIZED TO START / NOT STARTED.
+
+### Invitation B — Software assurance and reproducibility
+
+- **Candidate:** Chris Lamb.
+- **Address:** `chris@chris-lamb.co.uk`.
+- **Subject:** Invitation to consider independent reproducibility review | Pass 6 Rev 1.3.
+- **Dispatch:** SENT, 2026-12-23 03:05:01 UTC (Gmail SENT record).
+- **Gmail thread:** `1a2a0dbfec3f3f8a`.
+- **Requested focus:** Independently verify pinned commit and Git blob identities; inspect reproduction package, manifest, inputs and raw outputs; recompute hashes; assess environment capture and reproducibility; distinguish source identity, execution reproduction, validator behavior, and target-experiment reproduction.
+- **Packet:** `Pass6-Rev1.3-REVIEW-B-REPRODUCIBILITY-DRAFT.md` (candidate-specific packet attached to invitation).
+- **Disclosure / availability / acceptance:** REQUESTED; NOT YET RECEIVED / NOT ESTABLISHED.
+- **Review work:** NOT AUTHORIZED TO START / NOT STARTED.
+
+### Common independence and conflict gate
+
+Both invitations request disclosure of:
+1. Current or prior personal, professional, institutional, financial, advisory, or other relationships with the project owner, repository authors/contributors, BoundaryTitan, or affiliated organizations.
+2. Prior involvement with this repository, project, design, testing, or related review.
+3. Actual, potential, or perceived conflicts, including employment, funding, consulting, or other interests.
+4. Relevant expertise limitations and constraints on independent assessment.
+5. Willingness, availability, conditions, and compensation expectations.
+
+No review work may begin until disclosures are received and assessed and a separate start authorization is issued. Acceptance alone does not authorize commencement. Public credentials and absence of matching email-search results do not establish independence. Decline or non-response is not evidence about the validator or project.
+
+### Separation and authority limits
+
+- Each reviewer must submit an initial assessment independently before receiving the other's conclusions.
+- Reviewers may reject the reported finding, challenge the reproduction record or protocol, and provide disconfirming evidence.
+- No source modification, correction implementation, target-experiment execution, production access, repository write, publication, merge, deployment, or baseline promotion is authorized by these invitations.
+- A third application-security review is conditional only: consider it if either initial review identifies a substantive security consequence beyond structural validator acceptance. No third reviewer has been approached.
+
+### Prior outreach context
+
+- Professor Palmieri: prior sent correspondence exists; no reply or acceptance established in the retrieved thread.
+- Dr. Lluis Vilanova: a separate December 22, 2026 Pass 6 Rev 1.3 reproduction inquiry is confirmed SENT in Gmail (thread `1a29b19a2775b1c2`, message `1a29b1c220f11a80`). This prior contact must be disclosed in any future routing assessment involving Vilanova.
+- A December 21 Vilanova entry in earlier outreach records has a different message identifier and remains unreconciled against the connected sent-mail search. Preserve that discrepancy; do not silently overwrite it.
+
+### Status at ledger entry
+
+- Candidate-specific packets: FROZEN as sent; packet content not changed by this ledger entry.
+- Invitations: TWO SENT; Gmail SENT labels verified. This records dispatch, not recipient receipt or acceptance.
+- Conflict disclosures: PENDING.
+- Reviewer independence: UNKNOWN.
+- Availability / acceptance: UNKNOWN / PENDING.
+- Review execution: NOT STARTED.
+- Independent reproductions: NOT ESTABLISHED.
+- Target-experiment reproduction: NOT TESTED.
+- Repository source or validator: UNCHANGED by the reviews or invitations.
+- Project disposition: YELLOW | PREPARATION ONLY.
+
+**Governing invariant:** CAN ⊬ MAY.
