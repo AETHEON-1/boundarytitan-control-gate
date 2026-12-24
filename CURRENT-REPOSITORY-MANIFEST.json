@@ -511,6 +511,11 @@
       "sha256": "074d2816158d7cca02bc0191aa1f01ca09b75d54c8e260b484cc72a4c393098b"
     },
     {
+      "path": "encyclopedia-of-chaos/2026-12-18-zombie-permission-hunter-invalid-time-false-assurance.md",
+      "size_bytes": 10170,
+      "sha256": "bf3474a54f1277a91c93bf7444306044b1e880277a2f9935b93e9ae56aa25a2a"
+    },
+    {
       "path": "encyclopedia-of-chaos/implementation/candidates.json",
       "size_bytes": 10488,
       "sha256": "420cb4dfe4c64050418cd478efb8396f8e6b61e0a3fe63ec814d05b1442db15d"
@@ -1181,6 +1186,11 @@
       "sha256": "b7e4285fe0097f93f59d2ad828d3b608103b33119f5167268b854461d89307d5"
     },
     {
+      "path": "research/evidence/zombie-permission-hunter-specialist-handoff.md",
+      "size_bytes": 14057,
+      "sha256": "e5859235388b1c40f5dfa7f4b5e872887a4e3e2b49f88e50f911b84d1f9aad62"
+    },
+    {
       "path": "research/quora-lane/RESPONSE-RECONCILIATION-v0.1.md",
       "size_bytes": 4067,
       "sha256": "77abaf043739d9ae7e94b3d24e18596e3dbb354e4abd6eae000bf8837c66003f"
@@ -1392,8 +1402,8 @@
     },
     {
       "path": "src/maintenance/zombie-permission-hunter.ts",
-      "size_bytes": 4994,
-      "sha256": "db01721ae3612889705c223609016854a4d0470b1288f42b059fa2699da4fc50"
+      "size_bytes": 10012,
+      "sha256": "b7b4d77b5659ef46bd2ffea8108b7eb01c5e3b3c1e547e8af14c5e41fe976df8"
     },
     {
       "path": "src/review/review-surface.ts",
@@ -1577,13 +1587,13 @@
     },
     {
       "path": "src/tests/zombie-permission-hunter-batch.test.ts",
-      "size_bytes": 1064,
-      "sha256": "3cd20143408f8e6cfebe5e1e31d37a28591f8fb2121ae5fc1e502b43537b11b6"
+      "size_bytes": 2382,
+      "sha256": "fba593f823acafcf6dcc9a2a62a3e8c77edf22923cb8ad569e31ab2cea6fe6db"
     },
     {
       "path": "src/tests/zombie-permission-hunter.test.ts",
-      "size_bytes": 1787,
-      "sha256": "0b7633decc37ee9ee0e0edd6aa33ef92584c34f98454fbcd9e3b7da1e89ac569"
+      "size_bytes": 5471,
+      "sha256": "b0e05775029eff1a8bdf3916fe4d669e44de551aae606f0792fcf6c3b9a6bfd1"
     },
     {
       "path": "src/types/action-authority-evidence-packet.ts",
@@ -1982,8 +1992,8 @@
     },
     {
       "path": "ZOMBIE-PERMISSION-HUNTER-PROTOTYPE.md",
-      "size_bytes": 1166,
-      "sha256": "d4daf315fc853377c65fcf7c94e6631858631edb33b4a08e9c52fcc4cf224294"
+      "size_bytes": 1908,
+      "sha256": "4f3852e9cd132093dfed367872cf244d7e03be36446125f8fc6c9e9f346eac76"
     }
   ]
 }
