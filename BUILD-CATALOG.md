@@ -163,3 +163,16 @@ Artifacts: `BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY.md`, `resea
 CI evidence: [run 50448476127](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50448476127). The run passed typecheck, 36 Jest suites / 112 tests, 16 Python tests, whole-repository state verification (393 files), and 35/35 pinned synthetic Foundry fixtures with authority NONE. This is software verification evidence only, not empirical model comparison or physical validation.
 
 Required independent disciplines: metrology, thermodynamics/energy systems, control systems/functional safety, statistics/experimental design, formal methods/software verification, and safety engineering/human factors. Handoff is prepared but not assigned or sent. No specialist review is claimed complete.
+
+## Research expansion and continuity package
+
+The following additive research records are preparation-only and do not create a new doctrine or implementation lane:
+
+- [Universal Architecture and Interface Contract v0.1](research/specifications/UNIVERSAL-ARCHITECTURE-AND-INTERFACE-CONTRACT-v0.1.md)
+- [RSI/RSA Paired Benchmark Specification v0.1](research/specifications/RSI-RSA-PAIRED-BENCHMARK-v0.1.md)
+- [Subtraction and Reuse Register v0.1](research/specifications/SUBTRACTION-AND-REUSE-REGISTER-v0.1.md)
+- [Open-Source Tool Evaluation Register v0.1](research/specifications/OPEN-SOURCE-TOOL-EVALUATION-REGISTER-v0.1.md)
+- [Cross-Disciplinary Notebook Index v0.1](research/CROSS-DISCIPLINARY-NOTEBOOK-INDEX-v0.1.md)
+- [Continuity Receipt — 2026-12-19](research/evidence/CONTINUITY-RECEIPT-2026-12-19.md)
+
+These records reuse the existing Constitution, Source Hierarchy, Domain Registry, Cross-Domain Build Map, Challenge Protocol, Sigma workflows, Build Catalog, and CR-01 foundation work. They do not replace those sources. All entries remain YELLOW / PREPARATION ONLY. No implementation, empirical execution, independent verification, merge, publication, or deployment is established.

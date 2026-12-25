@@ -106,3 +106,9 @@ The Open Workshop preparation was integrated at 41e2ea797026dee06ad28057b99e14f3
 ## BT-MSI-001 — Minimum Sufficient Intelligence and Independent Consequence Observability
 
 [Top-level benchmark entry](BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY.md) · [Research protocol](research/BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY-BENCHMARK-v0.1.md) · [Specialist handoff](BT-MSI-001-SPECIALIST-HANDOFF-v0.1.md). Synthetic evaluator only; empirical comparison and physical validation remain unperformed. YELLOW.
+
+## Research Expansion Package (2026-12-19)
+
+The additive preparation package is indexed in [the Cross-Disciplinary Notebook Index](research/CROSS-DISCIPLINARY-NOTEBOOK-INDEX-v0.1.md). Its specifications cover the [Universal Architecture and Interface Contract](research/specifications/UNIVERSAL-ARCHITECTURE-AND-INTERFACE-CONTRACT-v0.1.md), [RSI/RSA Paired Benchmark](research/specifications/RSI-RSA-PAIRED-BENCHMARK-v0.1.md), [Subtraction and Reuse Register](research/specifications/SUBTRACTION-AND-REUSE-REGISTER-v0.1.md), and [Open-Source Tool Evaluation Register](research/specifications/OPEN-SOURCE-TOOL-EVALUATION-REGISTER-v0.1.md). The dated [continuity receipt](research/evidence/CONTINUITY-RECEIPT-2026-12-19.md) records the bounded source inspection and unresolved limitations.
+
+All six artifacts are proposed research/preparation records. RSI/RSA has no empirical execution or independent reproduction; candidate tools are not adopted; the action vocabulary remains open; and no implementation, live testing, merge, publication, or deployment authority is implied.
