@@ -21,6 +21,16 @@
       "sha256": "19d055fcb7a7d1db0d79e1d250e716d979015be714a5c563c8d2e3ec08f9eb10"
     },
     {
+      "path": ".github/scripts/prepare-failure-routing.cjs",
+      "size_bytes": 5008,
+      "sha256": "69ffdaf1447318e8901495bdd35bbbb4d407b7bcfefb54bb63415641de75016d"
+    },
+    {
+      "path": ".github/workflows/failure-routing.yml",
+      "size_bytes": 961,
+      "sha256": "93a4f3bb3195ad28d000b2f5404c190904d5db1d80ee8f4b2fc1b3fcf741b3b5"
+    },
+    {
       "path": ".github/workflows/interaction-sensor.yml",
       "size_bytes": 1117,
       "sha256": "f859be9f8c74d04b4cd48ad36a6882f642681c3aa80dc1d2942ee731467be037"
@@ -1476,6 +1486,11 @@
       "sha256": "d0085c00d2a6ee500e4b2f0e78f84d816a7ca7375916964db8922186560b8184"
     },
     {
+      "path": "src/tests/failure-routing.test.ts",
+      "size_bytes": 2984,
+      "sha256": "e2e6530c5bfcd46bf554db5c56ee766feb125b92838bb0d90d83bc997bd8641a"
+    },
+    {
       "path": "src/tests/fifty-one-fifty-workflow.test.ts",
       "size_bytes": 2389,
       "sha256": "3c9f5364a47ba04a6e1db55e60eda09a69a2211e4538673a0e98bee5dfd798d5"
@@ -1661,6 +1676,11 @@
       "sha256": "1a70addd83b6b84ebfafb8bee3958f7e1d18b63516edb6e14b5ecac72f744d22"
     },
     {
+      "path": "src/types/failure-event-contracts.ts",
+      "size_bytes": 2894,
+      "sha256": "c6e186b00e0f0e2797a1bfa8c7dab7d58e9fbfa82fb895c1b0a6101d672beebb"
+    },
+    {
       "path": "src/types/fifty-one-fifty-contracts.ts",
       "size_bytes": 1388,
       "sha256": "730748501190e4018e0511bc6c11c113fcfbde282587a3b0173cabd0c7aadd8f"
@@ -1774,6 +1794,11 @@
       "path": "src/workflows/end-to-end-transparency.ts",
       "size_bytes": 3181,
       "sha256": "d5305f73fe349dac9c263ef7940796d2b5b628fb8ce01842f0634056e658271c"
+    },
+    {
+      "path": "src/workflows/failure-routing.ts",
+      "size_bytes": 2813,
+      "sha256": "776a7e1bf4f09ff0e83e1eae50ab9edb3a3a63995f4bd7209e8ee042718a16db"
     },
     {
       "path": "src/workflows/fifty-one-fifty.ts",
