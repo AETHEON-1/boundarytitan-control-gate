@@ -1392,8 +1392,8 @@
     },
     {
       "path": "src/index.ts",
-      "size_bytes": 1457,
-      "sha256": "404ea65e1d965b39f10fc9a59c88c655428f95cde1a9c08c89e59be462475668"
+      "size_bytes": 1778,
+      "sha256": "e1d5e1bfa90d70e61dd51dc4c17fd6ae5a53a04e6ee435a78c87d95094d6c8d8"
     },
     {
       "path": "src/maintenance/zombie-permission-hunter-batch.ts",
