@@ -105,7 +105,7 @@ fs.writeFileSync(output, JSON.stringify({
   source_workflow_run_id: runId,
   source_workflow_name: run.name || 'UNKNOWN',
   source_conclusion: run.conclusion || 'UNKNOWN',
-  generated_at: new Date().toISOString(),
+  source_updated_at: run.updated_at || run.created_at || 'UNKNOWN',
   packets
 }, null, 2) + '\n');
 console.log('Prepared ' + packets.length + ' failure routing packet(s). No issue mutation or remediation performed.');
