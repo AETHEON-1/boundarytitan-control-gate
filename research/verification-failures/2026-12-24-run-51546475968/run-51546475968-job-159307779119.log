@@ -1,0 +1,300 @@
+﻿2026-12-24T08:33:17.8623185Z Current runner version: '2.338.2'
+2026-12-24T08:33:17.8655758Z ##[group]Runner Image Provisioner
+2026-12-24T08:33:17.8656866Z Hosted Compute Agent
+2026-12-24T08:33:17.8657794Z Version: 20261207.648
+2026-12-24T08:33:17.8658871Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-24T08:33:17.8659942Z Build Date: 2026-12-07T12:11:09Z
+2026-12-24T08:33:17.8660933Z Worker ID: {a453d4f2-57e7-484a-bb01-755b1f916762}
+2026-12-24T08:33:17.8661899Z Region: eastus3
+2026-12-24T08:33:17.8662706Z Cloud: Azure
+2026-12-24T08:33:17.8663429Z ##[endgroup]
+2026-12-24T08:33:17.8665326Z ##[group]Operating System
+2026-12-24T08:33:17.8666189Z Ubuntu
+2026-12-24T08:33:17.8666912Z 26.04.1
+2026-12-24T08:33:17.8667626Z LTS
+2026-12-24T08:33:17.8668561Z ##[endgroup]
+2026-12-24T08:33:17.8669321Z ##[group]Runner Image
+2026-12-24T08:33:17.8670299Z Image: ubuntu-26.04
+2026-12-24T08:33:17.8671087Z Version: 20261214.36.1
+2026-12-24T08:33:17.8672761Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-24T08:33:17.8674789Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+2026-12-24T08:33:17.8676026Z ##[endgroup]
+2026-12-24T08:33:17.8677086Z ##[group]GITHUB_TOKEN Permissions
+2026-12-24T08:33:17.8679736Z Contents: read
+2026-12-24T08:33:17.8680312Z Metadata: read
+2026-12-24T08:33:17.8680899Z ##[endgroup]
+2026-12-24T08:33:17.8682926Z Secret source: Actions
+2026-12-24T08:33:17.8683871Z Cache mode: write
+2026-12-24T08:33:17.8684587Z Prepare workflow directory
+2026-12-24T08:33:17.9055531Z Prepare all required actions
+2026-12-24T08:33:17.9153965Z Getting action download info
+2026-12-24T08:33:18.2170165Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-24T08:33:18.3315911Z Download action repository 'actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+2026-12-24T08:33:18.5197372Z Complete job name: verify
+2026-12-24T08:33:18.6005097Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+2026-12-24T08:33:18.6006063Z with:
+2026-12-24T08:33:18.6006629Z   persist-credentials: false
+2026-12-24T08:33:18.6007278Z   repository: AETHEON-1/boundarytitan-control-gate
+2026-12-24T08:33:18.6011241Z   token: ***
+2026-12-24T08:33:18.6011787Z   ssh-strict: true
+2026-12-24T08:33:18.6012279Z   ssh-user: git
+2026-12-24T08:33:18.6012761Z   clean: true
+2026-12-24T08:33:18.6013279Z   sparse-checkout-cone-mode: true
+2026-12-24T08:33:18.6013878Z   fetch-depth: 1
+2026-12-24T08:33:18.6014385Z   fetch-tags: false
+2026-12-24T08:33:18.6014890Z   show-progress: true
+2026-12-24T08:33:18.6015431Z   lfs: false
+2026-12-24T08:33:18.6015912Z   submodules: false
+2026-12-24T08:33:18.6016445Z   set-safe-directory: true
+2026-12-24T08:33:18.6017017Z   allow-unsafe-pr-checkout: false
+2026-12-24T08:33:18.6017756Z ##[endgroup]
+2026-12-24T08:33:18.7077828Z Syncing repository: AETHEON-1/boundarytitan-control-gate
+2026-12-24T08:33:18.7081330Z ##[group]Getting Git version info
+2026-12-24T08:33:18.7082705Z Working directory is '/home/runner/work/boundarytitan-control-gate/boundarytitan-control-gate'
+2026-12-24T08:33:18.7084590Z [command]/usr/bin/git version
+2026-12-24T08:33:18.7085417Z git version 2.56.1
+2026-12-24T08:33:18.7087812Z ##[endgroup]
+2026-12-24T08:33:18.7094102Z Temporarily overriding HOME='/home/runner/work/_temp/4074cca5-e9ec-4395-ba95-5ff000448926' before making global git config changes
+2026-12-24T08:33:18.7096021Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-24T08:33:18.7097980Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/boundarytitan-control-gate/boundarytitan-control-gate
+2026-12-24T08:33:18.7118561Z Deleting the contents of '/home/runner/work/boundarytitan-control-gate/boundarytitan-control-gate'
+2026-12-24T08:33:18.7121134Z ##[group]Initializing the repository
+2026-12-24T08:33:18.7125907Z [command]/usr/bin/git init /home/runner/work/boundarytitan-control-gate/boundarytitan-control-gate
+2026-12-24T08:33:18.7235014Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-24T08:33:18.7236670Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-24T08:33:18.7237937Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-24T08:33:18.7238954Z hint: call:
+2026-12-24T08:33:18.7239899Z hint:
+2026-12-24T08:33:18.7240639Z hint: 	git config --global init.defaultBranch <name>
+2026-12-24T08:33:18.7241281Z hint:
+2026-12-24T08:33:18.7241924Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-24T08:33:18.7242999Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-24T08:33:18.7243981Z hint:
+2026-12-24T08:33:18.7244502Z hint: 	git branch -m <name>
+2026-12-24T08:33:18.7245060Z hint:
+2026-12-24T08:33:18.7245857Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-24T08:33:18.7249484Z Initialized empty Git repository in /home/runner/work/boundarytitan-control-gate/boundarytitan-control-gate/.git/
+2026-12-24T08:33:18.7261218Z [command]/usr/bin/git remote add origin https://github.com/AETHEON-1/boundarytitan-control-gate
+2026-12-24T08:33:18.7317656Z ##[endgroup]
+2026-12-24T08:33:18.7319330Z ##[group]Disabling automatic garbage collection
+2026-12-24T08:33:18.7321829Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-24T08:33:18.7378077Z ##[endgroup]
+2026-12-24T08:33:18.7379348Z ##[group]Setting up auth
+2026-12-24T08:33:18.7385106Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-24T08:33:18.7421465Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-24T08:33:18.7864607Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-24T08:33:18.7902086Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-24T08:33:18.8129973Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-24T08:33:18.8159265Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-24T08:33:18.8389483Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-24T08:33:18.8435218Z ##[endgroup]
+2026-12-24T08:33:18.8436609Z ##[group]Fetching the repository
+2026-12-24T08:33:18.8444583Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +887cec6b1508d576bc853b32e88c267f12ff874d:refs/remotes/pull/317/merge
+2026-12-24T08:33:19.1919396Z From https://github.com/AETHEON-1/boundarytitan-control-gate
+2026-12-24T08:33:19.1920981Z  * [new ref]         887cec6b1508d576bc853b32e88c267f12ff874d -> pull/317/merge
+2026-12-24T08:33:19.1923741Z ##[endgroup]
+2026-12-24T08:33:19.1925090Z ##[group]Determining the checkout info
+2026-12-24T08:33:19.1926768Z ##[endgroup]
+2026-12-24T08:33:19.1934074Z [command]/usr/bin/git sparse-checkout disable
+2026-12-24T08:33:19.1989028Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-24T08:33:19.2015227Z ##[group]Checking out the ref
+2026-12-24T08:33:19.2018546Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/317/merge
+2026-12-24T08:33:19.2247229Z Note: switching to 'refs/remotes/pull/317/merge'.
+2026-12-24T08:33:19.2248062Z 
+2026-12-24T08:33:19.2248787Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-24T08:33:19.2249790Z changes and commit them, and you can discard any commits you make in this
+2026-12-24T08:33:19.2250776Z state without impacting any branches by switching back to a branch.
+2026-12-24T08:33:19.2251659Z 
+2026-12-24T08:33:19.2252220Z If you want to create a new branch to retain commits you create, you may
+2026-12-24T08:33:19.2253538Z do so (now or later) by using -c with the switch command. Example:
+2026-12-24T08:33:19.2254243Z 
+2026-12-24T08:33:19.2254648Z   git switch -c <new-branch-name>
+2026-12-24T08:33:19.2255146Z 
+2026-12-24T08:33:19.2255441Z Or undo this operation with:
+2026-12-24T08:33:19.2255982Z 
+2026-12-24T08:33:19.2256260Z   git switch -
+2026-12-24T08:33:19.2256659Z 
+2026-12-24T08:33:19.2257245Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-24T08:33:19.2258114Z 
+2026-12-24T08:33:19.2259317Z HEAD is now at 887cec6 Merge 81d864a31249ccc0e2ccac3d3a9940f863565c31 into 0c7f757a2d3cad0ee73e4428f59c26a20cedc2ec
+2026-12-24T08:33:19.2262246Z ##[endgroup]
+2026-12-24T08:33:19.2297572Z [command]/usr/bin/git log -1 --format=%H
+2026-12-24T08:33:19.2317285Z 887cec6b1508d576bc853b32e88c267f12ff874d
+2026-12-24T08:33:19.2328674Z ##[group]Removing auth
+2026-12-24T08:33:19.2330897Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-24T08:33:19.2355926Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-24T08:33:19.2585549Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-24T08:33:19.2606698Z http.https://github.com/.extraheader
+2026-12-24T08:33:19.2613126Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-24T08:33:19.2643369Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-24T08:33:19.2865453Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-24T08:33:19.2894047Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-24T08:33:19.3102977Z ##[endgroup]
+2026-12-24T08:33:19.3457770Z ##[group]Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+2026-12-24T08:33:19.3459718Z with:
+2026-12-24T08:33:19.3460665Z   node-version: 24.22.1
+2026-12-24T08:33:19.3461750Z   cache: npm
+2026-12-24T08:33:19.3462674Z   always-auth: false
+2026-12-24T08:33:19.3463680Z   check-latest: false
+2026-12-24T08:33:19.3473161Z   token: ***
+2026-12-24T08:33:19.3474121Z ##[endgroup]
+2026-12-24T08:33:19.4871181Z Attempting to download 24.22.1...
+2026-12-24T08:33:19.4981304Z (node:2413) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-24T08:33:19.4987161Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-24T08:33:20.1241569Z Acquiring 24.22.1 - x64 from https://github.com/actions/node-versions/releases/download/24.22.1-39619001896/node-24.22.1-linux-x64.tar.gz
+2026-12-24T08:33:20.5058943Z Extracting ...
+2026-12-24T08:33:20.5154351Z [command]/usr/bin/tar xz --strip 1 --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/6783ce53-1e95-4d8f-802f-5d3ac1a19dd1 -f /home/runner/work/_temp/99a4a859-25a5-41e9-98cd-413a69fe4c14
+2026-12-24T08:33:21.3376255Z Adding to the cache ...
+2026-12-24T08:33:25.7017599Z ##[group]Environment details
+2026-12-24T08:33:25.9257132Z node: v24.22.1
+2026-12-24T08:33:25.9257748Z npm: 11.19.1
+2026-12-24T08:33:25.9258632Z yarn: 1.22.22
+2026-12-24T08:33:25.9259690Z ##[endgroup]
+2026-12-24T08:33:25.9277965Z [command]/opt/hostedtoolcache/node/24.22.1/x64/bin/npm config get cache
+2026-12-24T08:33:26.0136098Z /home/runner/.npm
+2026-12-24T08:33:26.1318517Z Cache hit for: node-cache-Linux-x64-npm-e49ccc0e8bda3d8390bedd3593453b1158d7e54be3d884e7ee0dcd977e429751
+2026-12-24T08:33:26.1451534Z (node:2413) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-24T08:33:26.4560229Z Received 12987949 of 12987949 (100.0%), 50.1 MBs/sec
+2026-12-24T08:33:26.4561030Z Cache Size: ~12 MB (12987949 B)
+2026-12-24T08:33:26.4618120Z [command]/usr/bin/tar -xf /home/runner/work/_temp/74cd1ba5-be4e-4d11-aa5c-7c571b588801/cache.tzst -P -C /home/runner/work/boundarytitan-control-gate/boundarytitan-control-gate --use-compress-program unzstd
+2026-12-24T08:33:26.5072163Z Cache restored successfully
+2026-12-24T08:33:26.5081033Z Cache restored from key: node-cache-Linux-x64-npm-e49ccc0e8bda3d8390bedd3593453b1158d7e54be3d884e7ee0dcd977e429751
+2026-12-24T08:33:26.5249810Z ##[group]Run npm ci
+2026-12-24T08:33:26.5250238Z [36;1mnpm ci[0m
+2026-12-24T08:33:26.5279939Z shell: /usr/bin/bash -e {0}
+2026-12-24T08:33:26.5280443Z ##[endgroup]
+2026-12-24T08:33:27.6273436Z npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+2026-12-24T08:33:27.6693526Z npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+2026-12-24T08:33:28.3751003Z 
+2026-12-24T08:33:28.3752047Z added 286 packages, and audited 287 packages in 2s
+2026-12-24T08:33:28.3752764Z 
+2026-12-24T08:33:28.3753093Z 36 packages are looking for funding
+2026-12-24T08:33:28.3753920Z   run `npm fund` for details
+2026-12-24T08:33:28.3778023Z 
+2026-12-24T08:33:28.3778467Z 1 moderate severity vulnerability
+2026-12-24T08:33:28.3778836Z 
+2026-12-24T08:33:28.3779063Z To address all issues, run:
+2026-12-24T08:33:28.3779469Z   npm audit fix
+2026-12-24T08:33:28.3779690Z 
+2026-12-24T08:33:28.3779879Z Run `npm audit` for details.
+2026-12-24T08:33:28.4089334Z ##[group]Run npm run typecheck
+2026-12-24T08:33:28.4089797Z [36;1mnpm run typecheck[0m
+2026-12-24T08:33:28.4115406Z shell: /usr/bin/bash -e {0}
+2026-12-24T08:33:28.4115931Z ##[endgroup]
+2026-12-24T08:33:28.5041863Z 
+2026-12-24T08:33:28.5043015Z > @boundarytitan/control-gate-phase1@0.1.0-phase1 typecheck
+2026-12-24T08:33:28.5043987Z > tsc --noEmit
+2026-12-24T08:33:28.5044259Z 
+2026-12-24T08:33:29.7649939Z ##[group]Run npm test -- --coverage=false
+2026-12-24T08:33:29.7650481Z [36;1mnpm test -- --coverage=false[0m
+2026-12-24T08:33:29.7674103Z shell: /usr/bin/bash -e {0}
+2026-12-24T08:33:29.7674474Z ##[endgroup]
+2026-12-24T08:33:29.8567672Z 
+2026-12-24T08:33:29.8568688Z > @boundarytitan/control-gate-phase1@0.1.0-phase1 test
+2026-12-24T08:33:29.8569358Z > jest --runInBand --coverage=false
+2026-12-24T08:33:29.8569599Z 
+2026-12-24T08:33:31.3151411Z PASS src/tests/authorization-machinery-adversarial-battery.test.ts
+2026-12-24T08:33:31.4453914Z PASS src/tests/robotics-specialist-handoff-battery.test.ts
+2026-12-24T08:33:31.5138658Z PASS src/tests/robotics-bounded-kernel.test.ts
+2026-12-24T08:33:31.5771542Z PASS src/tests/can-may-kernel.test.ts
+2026-12-24T08:33:31.6321813Z PASS src/tests/inverse-exhaustion-workflow.test.ts
+2026-12-24T08:33:31.6946765Z PASS src/tests/converse-exhaustion-workflow.test.ts
+2026-12-24T08:33:31.7654850Z PASS src/tests/end-to-end-transparency.test.ts
+2026-12-24T08:33:31.8307431Z PASS visual/visual-state.test.ts
+2026-12-24T08:33:32.0330877Z PASS src/tests/standards-integration.test.ts
+2026-12-24T08:33:32.1059646Z PASS src/tests/sigma-two-diagonal-workflow.test.ts
+2026-12-24T08:33:32.1633978Z PASS src/tests/bounded-case-study-workflow.test.ts
+2026-12-24T08:33:32.2228166Z PASS src/tests/robotics-system-lifecycle.test.ts
+2026-12-24T08:33:32.2731155Z PASS src/tests/robotics-pre-action-gate.test.ts
+2026-12-24T08:33:32.3306192Z PASS src/tests/fifty-one-fifty-workflow.test.ts
+2026-12-24T08:33:32.4157883Z PASS src/tests/review-surface.test.ts
+2026-12-24T08:33:32.4762498Z PASS src/tests/switchboard-agent-gate.test.ts
+2026-12-24T08:33:32.5309815Z PASS src/tests/constraint-precedes-capability.test.ts
+2026-12-24T08:33:32.5712554Z PASS src/tests/authority-boundary-invariants.test.ts
+2026-12-24T08:33:32.6233668Z PASS src/tests/inquisition-engine.test.ts
+2026-12-24T08:33:32.7459940Z PASS src/tests/schema-alignment.test.ts
+2026-12-24T08:33:32.8129350Z PASS src/tests/omissions-pass-workflow.test.ts
+2026-12-24T08:33:32.8651089Z PASS src/tests/hostile-deconstruction.test.ts
+2026-12-24T08:33:32.9160664Z PASS src/tests/chaos-engine.test.ts
+2026-12-24T08:33:32.9838868Z PASS src/tests/zombie-permission-hunter.test.ts
+2026-12-24T08:33:33.0304491Z PASS src/tests/task-wall-contracts.test.ts
+2026-12-24T08:33:33.0806012Z PASS src/tests/consequence-receipt-v2-contracts.test.ts
+2026-12-24T08:33:33.1280320Z PASS src/tests/lane-router.test.ts
+2026-12-24T08:33:33.1716991Z PASS src/tests/bounded-agent-workcell-contracts.test.ts
+2026-12-24T08:33:33.2235914Z PASS src/tests/sigma-one-optimization.test.ts
+2026-12-24T08:33:33.2637964Z PASS src/tests/zombie-permission-hunter-batch.test.ts
+2026-12-24T08:33:33.3062378Z PASS src/tests/dependency-reinspection-contracts.test.ts
+2026-12-24T08:33:33.3719947Z PASS src/tests/can-may-domain-registry.test.ts
+2026-12-24T08:33:33.4306666Z PASS src/tests/specialist-handoff-contracts.test.ts
+2026-12-24T08:33:33.4875118Z PASS src/tests/fixture-classification.test.ts
+2026-12-24T08:33:33.5241823Z PASS src/tests/temporal.test.ts
+2026-12-24T08:33:33.6241841Z PASS visual/visual-state.schema.test.ts
+2026-12-24T08:33:33.6253456Z 
+2026-12-24T08:33:33.6261348Z Test Suites: 36 passed, 36 total
+2026-12-24T08:33:33.6261841Z Tests:       112 passed, 112 total
+2026-12-24T08:33:33.6262373Z Snapshots:   0 total
+2026-12-24T08:33:33.6262747Z Time:        3.499 s
+2026-12-24T08:33:33.6263079Z Ran all test suites.
+2026-12-24T08:33:33.7700695Z ##[group]Run npm run test:python
+2026-12-24T08:33:33.7701135Z [36;1mnpm run test:python[0m
+2026-12-24T08:33:33.7727898Z shell: /usr/bin/bash -e {0}
+2026-12-24T08:33:33.7728648Z ##[endgroup]
+2026-12-24T08:33:33.8617171Z 
+2026-12-24T08:33:33.8618890Z > @boundarytitan/control-gate-phase1@0.1.0-phase1 test:python
+2026-12-24T08:33:33.8620377Z > python3 -m unittest -v test_agentic_handoff.py test_msi_observability.py
+2026-12-24T08:33:33.8621225Z 
+2026-12-24T08:33:33.9390283Z test_digest_binds_authorization_relevant_fields (test_agentic_handoff.AgenticHandoffTests.test_digest_binds_authorization_relevant_fields) ... ok
+2026-12-24T08:33:33.9396448Z test_embedded_structural_assertions (test_agentic_handoff.AgenticHandoffTests.test_embedded_structural_assertions) ... ok
+2026-12-24T08:33:33.9410485Z test_output_path_is_portable (test_agentic_handoff.AgenticHandoffTests.test_output_path_is_portable) ... ok
+2026-12-24T08:33:33.9412520Z test_broad_arm_can_falsify_msi (test_msi_observability.MsiObservabilityBenchmarkTests.test_broad_arm_can_falsify_msi) ... ok
+2026-12-24T08:33:33.9414430Z test_channel_errors_cannot_cancel_inside_balance (test_msi_observability.MsiObservabilityBenchmarkTests.test_channel_errors_cannot_cancel_inside_balance) ... ok
+2026-12-24T08:33:33.9416850Z test_complete_accurate_map_scores_better_than_incomplete_map (test_msi_observability.MsiObservabilityBenchmarkTests.test_complete_accurate_map_scores_better_than_incomplete_map) ... ok
+2026-12-24T08:33:33.9419409Z test_duplicate_scenario_scores_are_rejected (test_msi_observability.MsiObservabilityBenchmarkTests.test_duplicate_scenario_scores_are_rejected) ... ok
+2026-12-24T08:33:33.9421935Z test_inverted_uncertainty_interval_is_rejected (test_msi_observability.MsiObservabilityBenchmarkTests.test_inverted_uncertainty_interval_is_rejected) ... ok
+2026-12-24T08:33:33.9425256Z test_mismatched_scenario_is_rejected (test_msi_observability.MsiObservabilityBenchmarkTests.test_mismatched_scenario_is_rejected) ... ok
+2026-12-24T08:33:33.9429095Z test_missing_unavailable_channel_prevents_completeness_claim (test_msi_observability.MsiObservabilityBenchmarkTests.test_missing_unavailable_channel_prevents_completeness_claim) ... ok
+2026-12-24T08:33:33.9431842Z test_msi_can_win_without_being_encoded_as_expected (test_msi_observability.MsiObservabilityBenchmarkTests.test_msi_can_win_without_being_encoded_as_expected) ... ok
+2026-12-24T08:33:33.9433861Z test_negative_input_or_output_is_rejected (test_msi_observability.MsiObservabilityBenchmarkTests.test_negative_input_or_output_is_rejected) ... ok
+2026-12-24T08:33:33.9435980Z test_negative_stored_delta_is_valid_for_discharge (test_msi_observability.MsiObservabilityBenchmarkTests.test_negative_stored_delta_is_valid_for_discharge) ... ok
+2026-12-24T08:33:33.9437805Z test_tie_is_indeterminate (test_msi_observability.MsiObservabilityBenchmarkTests.test_tie_is_indeterminate) ... ok
+2026-12-24T08:33:33.9439950Z test_unpaired_scenario_sets_are_rejected (test_msi_observability.MsiObservabilityBenchmarkTests.test_unpaired_scenario_sets_are_rejected) ... ok
+2026-12-24T08:33:33.9442026Z test_unsupported_path_prevents_completeness_claim (test_msi_observability.MsiObservabilityBenchmarkTests.test_unsupported_path_prevents_completeness_claim) ... ok
+2026-12-24T08:33:33.9443070Z 
+2026-12-24T08:33:33.9443498Z ----------------------------------------------------------------------
+2026-12-24T08:33:33.9444244Z Ran 16 tests in 0.003s
+2026-12-24T08:33:33.9444538Z 
+2026-12-24T08:33:33.9444740Z OK
+2026-12-24T08:33:33.9617117Z ##[group]Run npm run verify:state
+2026-12-24T08:33:33.9617538Z [36;1mnpm run verify:state[0m
+2026-12-24T08:33:33.9642738Z shell: /usr/bin/bash -e {0}
+2026-12-24T08:33:33.9643125Z ##[endgroup]
+2026-12-24T08:33:34.0555340Z 
+2026-12-24T08:33:34.0556321Z > @boundarytitan/control-gate-phase1@0.1.0-phase1 verify:state
+2026-12-24T08:33:34.0557070Z > node scripts/verify-repository-state.js
+2026-12-24T08:33:34.0557349Z 
+2026-12-24T08:33:34.1041350Z Repository state verification FAILED
+2026-12-24T08:33:34.1042219Z - current manifest drift: 19-TRACEABILITY-LEDGER.md
+2026-12-24T08:33:34.1043368Z - current manifest is missing tracked file: FRICTION-GOVERNING-PRINCIPLE-v0.1.md
+2026-12-24T08:33:34.1044371Z - current manifest drift: public-outreach-log/README.md
+2026-12-24T08:33:34.1045058Z - current manifest is missing tracked file: research/BT-PANGRAM-AVERI-2026-12-24.md
+2026-12-24T08:33:34.1046110Z - current manifest is missing tracked file: research/BT-SI-FORCE-XREF-2026-12-22-v0.1.md
+2026-12-24T08:33:34.1047076Z - current manifest is missing tracked file: research/backlog/continuity/BACKLOG-CONTINUITY-2026-12-22.md
+2026-12-24T08:33:34.1047937Z - current manifest is missing tracked file: research/evidence/BT-ACQ-UKAISI-2026-001-specialist-handoff-v0.1.md
+2026-12-24T08:33:34.1049150Z - current manifest is missing tracked file: research/evidence/BT-METR-20261222-specialist-handoff-ledger-v0.1.md
+2026-12-24T08:33:34.1050389Z - current manifest is missing tracked file: research/evidence/BT-PUC-06-REVIEWER-CONTESTABILITY-SPECIALIST-HANDOFF-20261219-v0.1.md
+2026-12-24T08:33:34.1051650Z - current manifest is missing tracked file: research/specifications/CR-01-FOUNDATION-SPEC-v0.1.md
+2026-12-24T08:33:34.1140338Z ##[error]Process completed with exit code 1.
+2026-12-24T08:33:34.1305723Z Post job cleanup.
+2026-12-24T08:33:34.2169391Z [command]/usr/bin/git version
+2026-12-24T08:33:34.2216998Z git version 2.56.1
+2026-12-24T08:33:34.2259502Z Temporarily overriding HOME='/home/runner/work/_temp/b3899fc0-426f-454f-b6b1-991fa72d1516' before making global git config changes
+2026-12-24T08:33:34.2260628Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-24T08:33:34.2265938Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/boundarytitan-control-gate/boundarytitan-control-gate
+2026-12-24T08:33:34.2308139Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-24T08:33:34.2342042Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-24T08:33:34.2587542Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-24T08:33:34.2619811Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-24T08:33:34.2968728Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-24T08:33:34.2996653Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-24T08:33:34.3440206Z Cleaning up orphan processes
+2026-12-24T08:33:34.3749999Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
