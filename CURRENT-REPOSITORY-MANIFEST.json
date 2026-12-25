@@ -1166,6 +1166,11 @@
       "sha256": "0effb6ab37ae0767d8ad5be811cfb80f783cb2e0e0230a52303c53ef574e80c8"
     },
     {
+      "path": "research/evidence/BT-PUC-06-REVIEWER-CONTESTABILITY-SPECIALIST-HANDOFF-20261219-v0.1.md",
+      "size_bytes": 28161,
+      "sha256": "6a9706c402d994b6cf98d5537defbd086954a1b8fb3694494a7b74879b9be618"
+    },
+    {
       "path": "research/evidence/BT-SCI-2026-001-mitochondrial-71THz.md",
       "size_bytes": 3074,
       "sha256": "ef7fccced7ea0d43be8a0d8d20f6ff0f10d027b9e2117e2b9649260ade92adf6"
@@ -1179,6 +1184,11 @@
       "path": "research/evidence/DOCUMENTATION-RECONCILIATION-REGISTER-20261215-v0.1.md",
       "size_bytes": 11838,
       "sha256": "b7e4285fe0097f93f59d2ad828d3b608103b33119f5167268b854461d89307d5"
+    },
+    {
+      "path": "research/evidence/VERIFIER-STAGING/EVIDENCE-TRAIL-VERIFIER-v0.1.md",
+      "size_bytes": 2868,
+      "sha256": "55ed6b42981bbb48dc1d0c0e957c026230d81beb406353eae10d3db0f5714ea3"
     },
     {
       "path": "research/quora-lane/RESPONSE-RECONCILIATION-v0.1.md",
