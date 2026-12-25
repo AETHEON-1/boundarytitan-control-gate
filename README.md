@@ -106,3 +106,10 @@ The Open Workshop preparation was integrated at 41e2ea797026dee06ad28057b99e14f3
 ## BT-MSI-001 — Minimum Sufficient Intelligence and Independent Consequence Observability
 
 [Top-level benchmark entry](BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY.md) · [Research protocol](research/BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY-BENCHMARK-v0.1.md) · [Specialist handoff](BT-MSI-001-SPECIALIST-HANDOFF-v0.1.md). Synthetic evaluator only; empirical comparison and physical validation remain unperformed. YELLOW.
+
+
+## System-of-systems continuity reconciliation (2026-12-23)
+
+The current cross-system documentation map is [BoundaryTitan System-of-Systems Continuity Reconciliation v0.1](research/evidence/BOUNDARYTITAN-SYSTEM-OF-SYSTEMS-CONTINUITY-2026-12-23-v0.1.md). It links the existing doctrine, control architecture, Friction, Chaos Directory, Encyclopedia of Chaos, World Model Builder, Human Translation Key, Backlog, routing lanes, consequence-path challenges, and public continuity without replacing their source records.
+
+Companion evidence: [Lane Router Tabletop Results](research/evidence/ROUTING-TABLETOP-RESULTS-2026-12-23-v0.1.md) and [Repository Manifest Reconciliation](research/evidence/REPOSITORY-MANIFEST-RECONCILIATION-2026-12-23-v0.1.md). These are preparation/evidence records, not certification or deployment approval. See the branch and review history for exact synchronization status.
