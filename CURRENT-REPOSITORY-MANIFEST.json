@@ -696,6 +696,11 @@
       "sha256": "55715acb1b53cc2456220a82b34e088e71555d43669b7806a1712fcef54f3b35"
     },
     {
+      "path": "FRICTION-GOVERNING-PRINCIPLE-v0.1.md",
+      "size_bytes": 4495,
+      "sha256": "15e04631784dab5aeca4d5f3d59407a824238c9ffc94cb4d0909e97312898e71"
+    },
+    {
       "path": "GITHUB_RELEASE_STAGING.md",
       "size_bytes": 824,
       "sha256": "e4a3cdab98302131c58054bcb0d1d448f1c4a881eb8e41908f75911dbf3bb8b2"
@@ -956,9 +961,19 @@
       "sha256": "be0f212c1d3f22366978250f2df35e1bc75a580a499a4d26bc83794c44ad6a44"
     },
     {
+      "path": "research/backlog/continuity/BACKLOG-CONTINUITY-2026-12-22.md",
+      "size_bytes": 9766,
+      "sha256": "857d69908a1c78b036da2c6c07909489fc3d2de250aaa1771ff1e00c0fba584d"
+    },
+    {
       "path": "research/BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY-BENCHMARK-v0.1.md",
       "size_bytes": 5212,
       "sha256": "d367c793babdc5f19a5695754186f36bf5756a5a8f65fa8e1df12086c9061a75"
+    },
+    {
+      "path": "research/BT-SI-FORCE-XREF-2026-12-22-v0.1.md",
+      "size_bytes": 13877,
+      "sha256": "09e27dc41bc70a2fabca7f8de1fdd5944a65ea81db23f5b930b8894300a48df5"
     },
     {
       "path": "research/candidates/2026-10-16-external-evidence/BT-OWKS-20261016-C3-C5-REVOCATION-GAP.json",
@@ -1091,6 +1106,11 @@
       "sha256": "d210398a2e804d0e0c72691242e0c6353e87e7bb080d9cd45443b0a0f335dfe4"
     },
     {
+      "path": "research/evidence/BT-ACQ-UKAISI-2026-001-specialist-handoff-v0.1.md",
+      "size_bytes": 25864,
+      "sha256": "855f3948ea8458e22e459c85edff08941b8710aaa914a00559a3b57b16032c15"
+    },
+    {
       "path": "research/evidence/BT-BCS-AZURE-20261213-blind-first-pass-packet-v0.1.md",
       "size_bytes": 8838,
       "sha256": "ffd67684847673dd73a968e6adbb39f9f8b24922a032cdfcf1756ead5e1f2c89"
@@ -1166,6 +1186,16 @@
       "sha256": "0effb6ab37ae0767d8ad5be811cfb80f783cb2e0e0230a52303c53ef574e80c8"
     },
     {
+      "path": "research/evidence/BT-METR-20261222-specialist-handoff-ledger-v0.1.md",
+      "size_bytes": 10632,
+      "sha256": "6a46effa27eb1618ec2efe0e26a23243568835214925eaccb4e717f060e0bd26"
+    },
+    {
+      "path": "research/evidence/BT-PUC-06-REVIEWER-CONTESTABILITY-SPECIALIST-HANDOFF-20261219-v0.1.md",
+      "size_bytes": 28161,
+      "sha256": "032d91e69d0afb3c216a9281672f5ea18f83f9ed92970655028d38d49f8b194d"
+    },
+    {
       "path": "research/evidence/BT-SCI-2026-001-mitochondrial-71THz.md",
       "size_bytes": 3074,
       "sha256": "ef7fccced7ea0d43be8a0d8d20f6ff0f10d027b9e2117e2b9649260ade92adf6"
@@ -1211,6 +1241,11 @@
       "sha256": "ae8dfed4c64aa77d0d19bdba5a94b89cd4fe787f9d6d8e58a69a214c845daf80"
     },
     {
+      "path": "research/specifications/CR-01-FOUNDATION-SPEC-v0.1.md",
+      "size_bytes": 28418,
+      "sha256": "dce4a901d4df1d0eb63d91ec4c4707556cd397cac6e52e5681d3e2c1bd146abb"
+    },
+    {
       "path": "research/specifications/hound-01/01-FINDINGS-AND-REQUIREMENTS-REGISTER.md",
       "size_bytes": 7313,
       "sha256": "dd7132e8b86c7548d0fd6a9a707513885d17a8755c48772fa207a0e13efab1aa"
@@ -1236,9 +1271,19 @@
       "sha256": "9cf6736aa446088dcf683210ade32194a1dad7e8f4c3e4c48549b7ab74b8b06b"
     },
     {
+      "path": "research/specifications/hound-01/06-EXISTING-ARCHITECTURE-INTEGRATION-MAP.md",
+      "size_bytes": 15541,
+      "sha256": "fbab7070b1073f512898e1e06e25d990b6ec65414a750dcc896a6e498d8dff5a"
+    },
+    {
+      "path": "research/specifications/hound-01/07-MANIFEST-OPTIMIZATION-RECONCILIATION.md",
+      "size_bytes": 8890,
+      "sha256": "dcd2fd3f6a700e139bae5de56d23240ba34e7d836fb759560b5e46ee5ad449ac"
+    },
+    {
       "path": "research/specifications/hound-01/README.md",
-      "size_bytes": 6049,
-      "sha256": "ff78e4abe5820beaaf301acf3da036bee6b1981d58c4364cdc75cb2eccb8daca"
+      "size_bytes": 7163,
+      "sha256": "05b728ac5c9fc77ad39a8cfff02b2530a8797b463224c3d8712cff914f506bf0"
     },
     {
       "path": "REVIEW-SURFACE-BOUNDARY.md",
@@ -2015,67 +2060,5 @@
       "size_bytes": 1166,
       "sha256": "d4daf315fc853377c65fcf7c94e6631858631edb33b4a08e9c52fcc4cf224294"
     }
-  ],
-  "project_continuity": {
-    "hound_01": {
-      "record_version": "0.1",
-      "updated_at": "2026-12-25",
-      "disposition": "YELLOW | PREPARATION ONLY",
-      "source_examination": {
-        "status": "PENDING",
-        "resume_condition": "Resume only when the original HOUND-01 Technical Specification v0.1, HOUND-01 Challenge Test Specification v0.1, and HOUND-01 Independent Design Challenge Report v0.1 (IDC-001) are available within the working evidence context.",
-        "required_action": "Reconcile exact requirements, source sections, and test definitions against the reconstructed HOUND-01 inventory before any architectural revision.",
-        "reconciliation_status": "NOT ESTABLISHED",
-        "limitation": "No source-reconciliation claim is established until the original source documents have been examined. Prior retrieval failures do not establish that the originals never existed."
-      },
-      "reconstruction_boundary": "Existing HOUND-01 findings, requirement identifiers, transition inventory, mappings, and proposed tests remain reconstructed or provisional unless independently matched to original source text.",
-      "architectural_hypothesis": {
-        "id": "AH-00",
-        "status": "FALSIFIABLE HYPOTHESIS",
-        "neutrality_rule": "Preserve evidence supporting AH-00 and evidence capable of disproving it with equal standing. Do not privilege architectural unification or simplification.",
-        "legitimate_outcomes": [
-          "AH-00 is supported and useful as an architectural organizing principle.",
-          "AH-00 is partially supported but requires multiple independent mechanisms.",
-          "AH-00 is rejected because the original architecture already handles transitions coherently.",
-          "The original architecture reveals missing transitions or additional failure domains.",
-          "Evidence remains insufficient to decide."
-        ]
-      },
-      "next_research_action": "Resume original-source examination when all relevant original documents are available in the working evidence context; reconcile exact requirements, sections, and tests against the reconstructed inventory; only then consider architectural revision.",
-      "authorization_and_scope": {
-        "repository_change": "Creation of the HOUND-01 reconstructed working package on branch hound-01-reconstructed-working-package-2026-12-25 is explicitly authorized.",
-        "other_repository_changes": "NOT AUTHORIZED",
-        "merge": "NOT AUTHORIZED",
-        "publication": "NOT AUTHORIZED",
-        "implementation": "NOT AUTHORIZED",
-        "deployment": "NOT AUTHORIZED",
-        "physical_construction": "NOT AUTHORIZED",
-        "test_execution": "NOT AUTHORIZED"
-      },
-      "governing_constraints": [
-        "CAN ⊬ MAY.",
-        "Freeze the evidence. Never freeze the search.",
-        "Maximum machine initiative. Minimum machine authority.",
-        "Human approval governs consequential actions.",
-        "Delegation transfers work, not jurisdiction."
-      ],
-      "package": {
-        "package_id": "HOUND-01-RWP-001",
-        "version": "0.1",
-        "path": "research/specifications/hound-01/",
-        "branch": "hound-01-reconstructed-working-package-2026-12-25",
-        "status": "RECONSTRUCTED WORKING BASELINE",
-        "files": [
-          "research/specifications/hound-01/README.md",
-          "research/specifications/hound-01/01-FINDINGS-AND-REQUIREMENTS-REGISTER.md",
-          "research/specifications/hound-01/02-TRANSITION-AND-BOUNDARY-INVENTORY.md",
-          "research/specifications/hound-01/03-SOURCE-RECONCILIATION-PROTOCOL.md",
-          "research/specifications/hound-01/04-AH00-ARCHITECTURAL-HYPOTHESIS-CHALLENGE.md",
-          "research/specifications/hound-01/05-TEST-INVENTORY-AND-EXECUTION-BOUNDARY.md"
-        ],
-        "source_reconciliation": "NOT ESTABLISHED",
-        "note": "The package is reconstructed from surviving investigation summaries. It does not replace or claim to reproduce the original source documents."
-      }
-    }
-  }
+  ]
 }
