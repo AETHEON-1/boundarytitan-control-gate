@@ -32,7 +32,7 @@ The package is intended to make the current state inspectable without requiring 
 | [06-EXISTING-ARCHITECTURE-INTEGRATION-MAP.md](06-EXISTING-ARCHITECTURE-INTEGRATION-MAP.md) | Crosswalk to existing BoundaryTitan modules, workflows, contracts and candidate HOUND composition | RECONSTRUCTED CROSSWALK |
 | [07-MANIFEST-OPTIMIZATION-RECONCILIATION.md](07-MANIFEST-OPTIMIZATION-RECONCILIATION.md) | Current-tree manifest omissions, generator behavior and separation-of-concerns proposal | RECONSTRUCTED INSPECTION / PROPOSED REPAIR |
 
-## Original documents sought
+## Original-source limitation
 
 Three original documents have been referenced in the investigation:
 
