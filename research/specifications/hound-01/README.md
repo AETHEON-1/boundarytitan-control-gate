@@ -29,6 +29,8 @@ The package is intended to make the current state inspectable without requiring 
 | [03-SOURCE-RECONCILIATION-PROTOCOL.md](03-SOURCE-RECONCILIATION-PROTOCOL.md) | Original-source custody rules, reconciliation method, decision vocabulary and examination plan | PROPOSED CONTROL |
 | [04-AH00-ARCHITECTURAL-HYPOTHESIS-CHALLENGE.md](04-AH00-ARCHITECTURAL-HYPOTHESIS-CHALLENGE.md) | Falsifiable AH-00 hypothesis, competing explanations and five legitimate outcomes | FALSIFIABLE HYPOTHESIS |
 | [05-TEST-INVENTORY-AND-EXECUTION-BOUNDARY.md](05-TEST-INVENTORY-AND-EXECUTION-BOUNDARY.md) | Reported T01–T28 inventory boundary, proposed T29–T57 additions, execution controls | RECONSTRUCTED / PROPOSED |
+| [06-EXISTING-ARCHITECTURE-INTEGRATION-MAP.md](06-EXISTING-ARCHITECTURE-INTEGRATION-MAP.md) | Crosswalk to existing BoundaryTitan modules, workflows, contracts and candidate HOUND composition | RECONSTRUCTED CROSSWALK |
+| [07-MANIFEST-OPTIMIZATION-RECONCILIATION.md](07-MANIFEST-OPTIMIZATION-RECONCILIATION.md) | Current-tree manifest omissions, generator behavior and separation-of-concerns proposal | RECONSTRUCTED INSPECTION / PROPOSED REPAIR |
 
 ## Original documents sought
 
@@ -62,13 +64,15 @@ Within this package, statements are labeled as:
 
 ## Current research position
 
-1. Reconstructed baseline: **COMPLETE FOR WORKING REGISTER**.
+1. Reconstructed HOUND baseline: **COMPLETE FOR WORKING REGISTER**.
 2. Original-source reconciliation: **NOT ESTABLISHED**.
-3. Architectural challenge: **PARTIAL**. Hypotheses and counterexamples are recorded; source-level challenge remains pending.
-4. Reality challenge: **NOT STARTED**.
-5. Independent review: **NOT ESTABLISHED**.
+3. Existing architecture crosswalk: **INITIAL PASS COMPLETE**; contract-level reconciliation remains open.
+4. Repository manifest reconciliation: **BRANCH PREPARATION**; main-branch omissions recorded.
+5. Architectural challenge: **PARTIAL**; AH-00 remains falsifiable.
+6. Reality challenge: **NOT STARTED**.
+7. Independent review: **NOT ESTABLISHED**.
 
-The next research action is to examine the original documents if and when they become available in the working evidence context, then reconcile exact requirements, source sections and test definitions against this inventory. Until then, source reconciliation remains NOT ESTABLISHED.
+The original HOUND-01 documents remain unavailable in the working evidence context, so original-source reconciliation remains NOT ESTABLISHED. That limitation does not block investigation of the existing BoundaryTitan repository or development of a bounded HOUND composition from verified repository artifacts. The next work is to reconcile existing module contracts and code, identify source-acquisition and evidence-lineage gaps, and challenge whether HOUND can be a thin composition of existing capabilities. Exact original HOUND requirements and tests can be reconciled if their source objects become available later; no user document hunt or re-upload is required to continue this architecture work.
 
 ## Governing boundaries
 
@@ -89,7 +93,7 @@ The next research action is to examine the original documents if and when they b
 
 This package is a research record and proposed working instrument. Repository placement does not approve the architecture or any proposal contained within it.
 
-**Authorized by this task:** creation of this HOUND-01 reconstructed working package on a separate review branch.
+**Authorized by this task:** creation and expansion of this HOUND-01 reconstructed working package on a separate review branch, including an initial architecture crosswalk and manifest reconciliation record.
 
 **Not authorized:** merge, publication, implementation, deployment, physical construction, execution of unapproved tests, or changes to unrelated repository materials.
 
