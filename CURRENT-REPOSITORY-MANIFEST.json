@@ -1272,8 +1272,8 @@
     },
     {
       "path": "research/specifications/hound-01/06-EXISTING-ARCHITECTURE-INTEGRATION-MAP.md",
-      "size_bytes": 15541,
-      "sha256": "3763b316dcdfb23d97b3ab70f7cc0b20ba3a8a5889484a55e318ec2a21557ff8"
+      "size_bytes": 17857,
+      "sha256": "a32ba5c776109d03287fc9652f60ba80796acbbd0791ca25a1c4faa61a999c38"
     },
     {
       "path": "research/specifications/hound-01/07-MANIFEST-OPTIMIZATION-RECONCILIATION.md",
