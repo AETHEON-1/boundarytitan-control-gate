@@ -1,0 +1,100 @@
+# HOUND-01 — Reconstructed Working Package
+
+**Package ID:** HOUND-01-RWP-001  
+**Version:** 0.1  
+**Record date:** 2026-12-25  
+**Disposition:** YELLOW | PREPARATION ONLY  
+**Package status:** RECONSTRUCTED WORKING BASELINE  
+**Source reconciliation:** NOT ESTABLISHED  
+**Architecture verification:** NOT TESTED  
+**Implementation verification:** NOT TESTED  
+**Independent review:** NOT ESTABLISHED
+
+> Freeze the evidence. Never freeze the search.  
+> CAN ⊬ MAY.  
+> Maximum machine initiative. Minimum machine authority.
+
+## Purpose
+
+This directory consolidates the surviving HOUND-01 investigation record into a reviewable repository package. It is a reconstruction from conversation-held summaries and previously recorded working inventories. It is not a replacement for, or a representation of, the missing original source documents.
+
+The package is intended to make the current state inspectable without requiring the human investigator to repeat prior retrieval work. It records what is known, what is reconstructed, what is proposed, what remains unavailable, and what must happen next.
+
+## Package contents
+
+| File | Purpose | Status |
+|---|---|---|
+| [01-FINDINGS-AND-REQUIREMENTS-REGISTER.md](01-FINDINGS-AND-REQUIREMENTS-REGISTER.md) | Fifteen summarized findings, provisional requirements, corrective proposals, traceability boundaries | RECONSTRUCTED |
+| [02-TRANSITION-AND-BOUNDARY-INVENTORY.md](02-TRANSITION-AND-BOUNDARY-INVENTORY.md) | Fifteen provisional transitions, cross-transition properties, mappings, candidate omissions | RECONSTRUCTED |
+| [03-SOURCE-RECONCILIATION-PROTOCOL.md](03-SOURCE-RECONCILIATION-PROTOCOL.md) | Original-source custody rules, reconciliation method, decision vocabulary and examination plan | PROPOSED CONTROL |
+| [04-AH00-ARCHITECTURAL-HYPOTHESIS-CHALLENGE.md](04-AH00-ARCHITECTURAL-HYPOTHESIS-CHALLENGE.md) | Falsifiable AH-00 hypothesis, competing explanations and five legitimate outcomes | FALSIFIABLE HYPOTHESIS |
+| [05-TEST-INVENTORY-AND-EXECUTION-BOUNDARY.md](05-TEST-INVENTORY-AND-EXECUTION-BOUNDARY.md) | Reported T01–T28 inventory boundary, proposed T29–T57 additions, execution controls | RECONSTRUCTED / PROPOSED |
+
+## Original documents sought
+
+Three original documents have been referenced in the investigation:
+
+1. **HOUND-01 Technical Specification v0.1**
+2. **HOUND-01 Challenge Test Specification v0.1**
+3. **HOUND-01 Independent Design Challenge Report v0.1**, document ID **HOUND-01-IDC-001**
+
+They were not available in the working evidence context used to prepare this package. Earlier retrieval attempts did not recover them. That is a retrieval limitation, not proof that the originals never existed.
+
+No exact original section numbers, requirement identifiers, test names, test procedures, quotations, or acceptance criteria are invented here.
+
+## Evidence classes
+
+Keep these record classes separate:
+
+1. **ORIGINAL SOURCE:** original object, native format, metadata, revision history and custody.
+2. **HANDOFF RECORD:** later copy, export, summary, index or description referring to an original.
+3. **RECONSTRUCTION:** assembled from surviving evidence, references, excerpts, summaries or other material.
+
+Matching titles do not establish identity. A handoff description does not prove original contents. A reconstruction does not become an original through repetition or repository placement.
+
+Within this package, statements are labeled as:
+- **RECOVERED SUMMARY:** a detail preserved in prior investigation context, not a direct quotation from an original.
+- **RECONSTRUCTED:** an organized representation derived from surviving summaries.
+- **INFERRED:** a reasoned relationship or candidate interpretation.
+- **PROPOSED:** a suggested requirement, control, test or method not established as original.
+- **UNKNOWN / NOT ESTABLISHED:** insufficient evidence to decide.
+- **NOT TESTED:** no execution evidence is claimed.
+
+## Current research position
+
+1. Reconstructed baseline: **COMPLETE FOR WORKING REGISTER**.
+2. Original-source reconciliation: **NOT ESTABLISHED**.
+3. Architectural challenge: **PARTIAL**. Hypotheses and counterexamples are recorded; source-level challenge remains pending.
+4. Reality challenge: **NOT STARTED**.
+5. Independent review: **NOT ESTABLISHED**.
+
+The next research action is to examine the original documents if and when they become available in the working evidence context, then reconcile exact requirements, source sections and test definitions against this inventory. Until then, source reconciliation remains NOT ESTABLISHED.
+
+## Governing boundaries
+
+- Capability does not entail permission or authority.
+- The machine cannot be the final judge of the machine.
+- No self-certification.
+- Delegation transfers work, not jurisdiction.
+- Human approval governs consequential actions, publication and deployment.
+- Evidence, inference, permission, approval and verification remain distinct.
+- Failed retrieval is not evidence of nonexistence.
+- Missing evidence is not evidence of absence.
+- A blocked experiment is not a failed system.
+- An untested claim is not an established defect.
+- Preserve disconfirming evidence with equal standing.
+- No architectural simplification is privileged over the evidence.
+
+## Authorization
+
+This package is a research record and proposed working instrument. Repository placement does not approve the architecture or any proposal contained within it.
+
+**Authorized by this task:** creation of this HOUND-01 reconstructed working package on a separate review branch.
+
+**Not authorized:** merge, publication, implementation, deployment, physical construction, execution of unapproved tests, or changes to unrelated repository materials.
+
+## Review rule
+
+Reviewers should challenge both the contents and the reconstruction boundary. Identify unsupported claims, missing evidence, incorrect mappings, omitted failure domains, and evidence that would disprove AH-00. Do not convert review comments into approval or implementation authority.
+
+**Current disposition: YELLOW | PREPARATION ONLY.**
