@@ -42,7 +42,7 @@ Reuse existing event, evaluation and evidence records. Preserve case ID/revision
 
 | Record | Primary | Secondary | Established result | Root cause |
 |---|---|---|---|---|
-| PR #322 run #2169 | FT-03 | FT-15; FT-04 investigation question only | verify:state failed on four manifest entries; typecheck, Jest and Python handoff tests passed. | INDETERMINATE |
+| PR #322 run #2169 | FT-03 | FT-15 | Four entries had stale size and SHA-256 metadata; earlier test stages passed. | Stale manifest metadata confirmed; why it became stale remains INDETERMINATE. |
 | First local SHA-256 attempt | FT-02 | FT-07 | Routine omitted round constants; output discarded. | Calculation-tool failure recorded; independent review NOT ESTABLISHED. |
 | Second local SHA-256 attempt | FT-02 | FT-07 | Revised routine failed known-answer test; output discarded. | Calculation-tool failure recorded; independent review NOT ESTABLISHED. |
 

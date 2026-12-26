@@ -52,8 +52,8 @@
     },
     {
       "path": "03-DOCTRINE-INVARIANT-REGISTER.md",
-      "size_bytes": 3902,
-      "sha256": "21082289d968373eab56c79ec522197abdd051d1673fb62575864bfb9b1e492e"
+      "size_bytes": 4570,
+      "sha256": "9c5995a5c391764ede33ab9949379d1e8cf4c0d164f89b031f151bae18c32f55"
     },
     {
       "path": "04-GLOSSARY.md",
@@ -137,8 +137,8 @@
     },
     {
       "path": "19-TRACEABILITY-LEDGER.md",
-      "size_bytes": 1192,
-      "sha256": "0a2fdb519064a9c87f7652a696392185325c066ed23cd882fd67dc8cd3aa26b5"
+      "size_bytes": 5597,
+      "sha256": "e8c7694c9cb169a75ce86a80ccfdb0ef1d67fe897025d1445723fca83103d938"
     },
     {
       "path": "20-BREAK-PASS-REPORT.md",
@@ -512,8 +512,8 @@
     },
     {
       "path": "encyclopedia-of-chaos/2026-12-26-hound-pr322-manifest-drift.md",
-      "size_bytes": 4079,
-      "sha256": "25cf62901eaca1898ca52836638b755559a46f3e82264a95d746450ec639b48d"
+      "size_bytes": 5154,
+      "sha256": "b4c2c0a5392c73fef85f5e1230ef12386f510c9518414cd95a8dbea93b5fd016"
     },
     {
       "path": "encyclopedia-of-chaos/implementation/candidates.json",
@@ -682,8 +682,8 @@
     },
     {
       "path": "FAILURE-TAXONOMY-v0.1.md",
-      "size_bytes": 5029,
-      "sha256": "2420f1de613c7f28d36c7378dce8da44c31eead775f2d62b315984dad6b61402"
+      "size_bytes": 5041,
+      "sha256": "2f779e5754c7829cd4e4d2d06898f807ffb278c363bc020e20bfe804cb24c3ae"
     },
     {
       "path": "FIFTY-ONE-FIFTY-WORKFLOW-v0.1.md",
@@ -867,8 +867,8 @@
     },
     {
       "path": "public-outreach-log/README.md",
-      "size_bytes": 4309,
-      "sha256": "c551ff5371ffefb75d5a2ae9888a2d7bf2c6f02f268180176d946be9e98d8d8d"
+      "size_bytes": 11526,
+      "sha256": "59d086c5e8915aee1bfaaa5c1189a62901bb305b4848061bb842b7bf901aea10"
     },
     {
       "path": "PUBLICATION_MANIFEST.md",
@@ -1372,8 +1372,8 @@
     },
     {
       "path": "source-manifest.csv",
-      "size_bytes": 2373,
-      "sha256": "b469137f63bf6d19f7cb540da29e26b8d884e8f8f5ccbdf8608c85683d453030"
+      "size_bytes": 2921,
+      "sha256": "404c5866d7116c42e66229b743361304f9f90aaf31e4ee299290a9cf0107b4fe"
     },
     {
       "path": "SPECIALIST-HANDOFF-PR8-PR11-v0.1.md",
