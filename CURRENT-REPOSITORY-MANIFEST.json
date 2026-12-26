@@ -512,8 +512,8 @@
     },
     {
       "path": "encyclopedia-of-chaos/2026-12-26-hound-pr322-manifest-drift.md",
-      "size_bytes": 10622,
-      "sha256": "9cb5ad90db86e702e0363904c1fc643d2c16650905349899b1b0204a81d03461"
+      "size_bytes": 10860,
+      "sha256": "8bb3236f15090fad6209f9e0d69c1f2ed43a2978f48ab68cc70c19126716b709"
     },
     {
       "path": "encyclopedia-of-chaos/implementation/candidates.json",
@@ -682,8 +682,8 @@
     },
     {
       "path": "FAILURE-TAXONOMY-v0.1.md",
-      "size_bytes": 5244,
-      "sha256": "22c1d6adff9d23c33a5a8beee24378162e6fec80306811ca87f17ed22d1a6652"
+      "size_bytes": 5647,
+      "sha256": "0ef4887c595587f76dc8b87d8335051bcf99c3a5041315f65d2906b6cc45c72f"
     },
     {
       "path": "FIFTY-ONE-FIFTY-WORKFLOW-v0.1.md",
@@ -1287,8 +1287,8 @@
     },
     {
       "path": "research/specifications/hound-01/07-MANIFEST-OPTIMIZATION-RECONCILIATION.md",
-      "size_bytes": 10941,
-      "sha256": "52d6da23fd80828f0876f30076441453dcef4c79468c381b919db0bb18cdd909"
+      "size_bytes": 11380,
+      "sha256": "754fd0faad424d1472a4608fa7cc49af90957d0a5d1dc01e0c057f6630b98b12"
     },
     {
       "path": "research/specifications/hound-01/08-CONTRACT-AND-ACQUISITION-ARCHITECTURE.md",

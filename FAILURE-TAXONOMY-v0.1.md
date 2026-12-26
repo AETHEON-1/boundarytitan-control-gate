@@ -45,6 +45,8 @@ Reuse existing event, evaluation and evidence records. Preserve case ID/revision
 | HOUND branch runs #2156-#2173 (18 events / 10 commits) | FT-03 | FT-05 for successive HOUND doc/manifest sequencing; FT-15 for originating cause | Four base entries stale throughout; transient 06/07/README drift appeared after document updates; #2174/#2175 passed after branch correction. | Immediate causes confirmed; why the base manifest and update sequence became stale remains INDETERMINATE. |
 | First local SHA-256 attempt | FT-02 | FT-07 | Routine omitted round constants; output discarded. | Calculation-tool failure recorded; independent review NOT ESTABLISHED. |
 | Second local SHA-256 attempt | FT-02 | FT-07 | Revised routine failed known-answer test; output discarded. | Calculation-tool failure recorded; independent review NOT ESTABLISHED. |
+| Third in-session helper attempt | FT-02 | FT-07 | Omitted `0x4d2c6dfc`; `abc` known-answer test failed; no digest used. | Calculation-tool failure recorded; independent review NOT ESTABLISHED. |
+| Fourth in-session helper attempt | FT-02 | FT-07 | Repeated the same omitted constant; known-answer test failed; no digest used. | Calculation-tool failure recorded; independent review NOT ESTABLISHED. |
 
 PR #322 is not FT-08: no HOUND runtime was implemented or tested. Reclassify only when new evidence changes the supported description. Preserve prior labels and reasons.
 

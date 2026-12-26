@@ -182,3 +182,8 @@ This result establishes a static branch path-set reconciliation and read-back di
 **Local npm run verify:state:** NOT RUN.  
 **CI result:** NOT ESTABLISHED.  
 **Independent review:** NOT ESTABLISHED.
+
+
+## Additional in-session calculation-tool failures
+
+Two later SHA-256 helper attempts were discarded before use. Both omitted the round constant `0x4d2c6dfc` and failed the standard `abc` known-answer test. No digest from either attempt was used to update a manifest or classify repository files. These are separate FT-02 calculation-tool failures and FT-07 invalid verification attempts; they are not evidence of repository corruption.
