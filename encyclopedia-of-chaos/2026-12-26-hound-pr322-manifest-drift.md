@@ -123,3 +123,18 @@ The pass establishes configured checks for exact commit `8bdd2f24aabc8e43065652c
 ## Structured Encyclopedia cross-reference
 
 This case is also indexed in the existing EC-MIKA-001 candidate corpus as `EC-BT-PR322-001` (revision 1, CANDIDATE). Candidate mechanism tags: FM-019 Integrity metadata divergence, FM-020 Non-atomic artifact/manifest update, and FM-014 Investigator-induced failure. Operational failure classes remain FT-03 / FT-05 / FT-02 / FT-07 as applicable. The structured candidate is not canonical admission or independent validation.
+
+
+## 10. Subsequent CI verification through current draft head
+
+After the #2174/#2175 checks recorded above, additional branch commits received these results:
+
+| Runs | Commit | Result |
+|---|---|---|
+| [#2176 PR](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51893062794) / [#2177 push](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51893081849) | `14927da64aa9c840c3b1a1038fd00e22e4300094` | PASS / PASS |
+| [#2178 push](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51893179956) / [#2179 PR](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51893184035) | `f333458720ed14e054a1a39d7e2033a165c8af5c` | PASS / PASS |
+| [#2180 push](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51893446656) / [#2181 PR](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51893466104) | `45ac02db428fd70fae382259417982412c4b1baa` | PASS / PASS |
+| [#2182 push](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51893867983) / [#2183 PR](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51893872533) | `0b39b85a77fbdd5993886759011e08ca87224e4d` | PASS / PASS |
+| [#2184 push](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51893983345) / [#2185 PR](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51893990499) | `e5a05fe12bbc032964977f9d773c3998f408fdcc` | PASS / PASS |
+
+Each pair passed typecheck, Jest, Python handoff tests, repository-state verification and synthetic-only Foundry reproduction. These are configured checks on the stated commits, not independent certification or HOUND runtime tests. PR #322 remains open and draft.
