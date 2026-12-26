@@ -1211,6 +1211,36 @@
       "sha256": "ae8dfed4c64aa77d0d19bdba5a94b89cd4fe787f9d6d8e58a69a214c845daf80"
     },
     {
+      "path": "research/specifications/hound-01/01-FINDINGS-AND-REQUIREMENTS-REGISTER.md",
+      "size_bytes": 7313,
+      "sha256": "361c164ec4faacfda84ac152ca82fdbcaff246e993d253b0610ee0cde85a877c"
+    },
+    {
+      "path": "research/specifications/hound-01/02-TRANSITION-AND-BOUNDARY-INVENTORY.md",
+      "size_bytes": 12248,
+      "sha256": "b512d2ba276fc5c2a251d5c53b0651b4b8984ad0f221559f2270021da42c9a50"
+    },
+    {
+      "path": "research/specifications/hound-01/03-SOURCE-RECONCILIATION-PROTOCOL.md",
+      "size_bytes": 8807,
+      "sha256": "0aaa7816ce77dc49b0df14e5ef1d0af9527c4c59ff6d2c4a367518a72e90d597"
+    },
+    {
+      "path": "research/specifications/hound-01/04-AH00-ARCHITECTURAL-HYPOTHESIS-CHALLENGE.md",
+      "size_bytes": 7218,
+      "sha256": "ab88cdd87c3a86ba680cea401c55ddf166edf5b14e6d97e3e4fd6efdf235354a"
+    },
+    {
+      "path": "research/specifications/hound-01/05-TEST-INVENTORY-AND-EXECUTION-BOUNDARY.md",
+      "size_bytes": 6774,
+      "sha256": "24ecaa714c28ca6fca10d534281d940b03ed36386fee5daed5ee01dab2922949"
+    },
+    {
+      "path": "research/specifications/hound-01/README.md",
+      "size_bytes": 6049,
+      "sha256": "a825078f40c77d8a694dece20d9bb2baebe5fac68b064d469d682db6550e69c1"
+    },
+    {
       "path": "REVIEW-SURFACE-BOUNDARY.md",
       "size_bytes": 743,
       "sha256": "2395e260b3e6ffdcc33d95766f5e87a9c594cadb1de8c79e97ae5ceb90c0ca60"
@@ -2013,12 +2043,14 @@
       },
       "next_research_action": "Resume original-source examination when all relevant original documents are available in the working evidence context; reconcile exact requirements, sections, and tests against the reconstructed inventory; only then consider architectural revision.",
       "authorization_and_scope": {
-        "repository_change": "This manifest-only continuity update is explicitly authorized.",
+        "repository_change": "Creation of the HOUND-01 reconstructed working package on branch hound-01-reconstructed-working-package-2026-12-25 is explicitly authorized.",
         "other_repository_changes": "NOT AUTHORIZED",
+        "merge": "NOT AUTHORIZED",
         "publication": "NOT AUTHORIZED",
         "implementation": "NOT AUTHORIZED",
         "deployment": "NOT AUTHORIZED",
-        "physical_construction": "NOT AUTHORIZED"
+        "physical_construction": "NOT AUTHORIZED",
+        "test_execution": "NOT AUTHORIZED"
       },
       "governing_constraints": [
         "CAN ⊬ MAY.",
@@ -2026,7 +2058,24 @@
         "Maximum machine initiative. Minimum machine authority.",
         "Human approval governs consequential actions.",
         "Delegation transfers work, not jurisdiction."
-      ]
+      ],
+      "package": {
+        "package_id": "HOUND-01-RWP-001",
+        "version": "0.1",
+        "path": "research/specifications/hound-01/",
+        "branch": "hound-01-reconstructed-working-package-2026-12-25",
+        "status": "RECONSTRUCTED WORKING BASELINE",
+        "files": [
+          "research/specifications/hound-01/README.md",
+          "research/specifications/hound-01/01-FINDINGS-AND-REQUIREMENTS-REGISTER.md",
+          "research/specifications/hound-01/02-TRANSITION-AND-BOUNDARY-INVENTORY.md",
+          "research/specifications/hound-01/03-SOURCE-RECONCILIATION-PROTOCOL.md",
+          "research/specifications/hound-01/04-AH00-ARCHITECTURAL-HYPOTHESIS-CHALLENGE.md",
+          "research/specifications/hound-01/05-TEST-INVENTORY-AND-EXECUTION-BOUNDARY.md"
+        ],
+        "source_reconciliation": "NOT ESTABLISHED",
+        "note": "The package is reconstructed from surviving investigation summaries. It does not replace or claim to reproduce the original source documents."
+      }
     }
   }
 }
