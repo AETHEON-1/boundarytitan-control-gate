@@ -52,3 +52,15 @@ PR #322 is not FT-08: no HOUND runtime was implemented or tested. Reclassify onl
 
 **WORKING TAXONOMY. NOT INDEPENDENTLY REVIEWED. NOT A CERTIFICATION OR CLOSURE MECHANISM.**  
 **YELLOW | PREPARATION ONLY. CAN ⊬ MAY.**
+
+
+## Additional HOUND challenge classification
+
+| Record | Primary | Secondary | Established result | Boundary / non-claim |
+|---|---|---|---|---|
+| Transparency actor-overlap predicate in `inspectTransparencyChain` | FT-13 CLASSIFICATION / INTERPRETATION FAILURE (candidate) | FT-15 UNKNOWN / UNRESOLVED FAILURE for broader identity independence | The exact predicate expression copied from the inspected source was independently executed against five cases. The overlap case `authority={A,B}, disposition={A}` returned TRUE when the expected set-disjointness result was FALSE. | This is an executed logic reproduction, not a repository Jest run or import of the workflow function. FT-08 is NOT assigned until the actual function is exercised under a valid repository test and the governing requirement is confirmed. Actor-ID disjointness would still not establish institutional independence. |
+| HOUND acquisition/custody interface inventory | FT-01 SOURCE / RETRIEVAL FAILURE only where a specific retrieval fails; otherwise NOT A FAILURE CLASS | FT-10 CUSTODY / PROVENANCE GAP (design gap, not observed custody loss) | `retrieve.cjs` is local candidate-corpus lookup, not external acquisition or durable source storage. Existing TypeScript references do not guarantee native bytes, revision history or transform lineage. | No source loss, malicious tampering or runtime acquisition failure is established by this inspection. |
+| Fifth local SHA-256 helper attempt | FT-02 CALCULATION / TOOL FAILURE | FT-07 TEST INVALIDITY | A malformed round-constant array failed the known-answer gate; no digest was used and no repository blob/ref write occurred. | Tooling failure only; no repository integrity defect. |
+| Hello-world SHA-256 expected-vector transcription | FT-07 TEST INVALIDITY | NONE | A 63-character expected string was entered instead of the 64-character known-answer digest. Python hashlib confirmed the correct vector; corrected three-vector check passed. | Test-fixture transcription error, not a SHA-256 implementation failure and not repository evidence. |
+
+Do not convert a design gap into an observed operational failure. Do not assign FT-08 to a source-level counterexample until the actual function is run in a valid bounded test. Preserve these distinctions if a later independent reviewer disagrees.

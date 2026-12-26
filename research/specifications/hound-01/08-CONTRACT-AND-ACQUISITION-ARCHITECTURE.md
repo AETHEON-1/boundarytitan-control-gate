@@ -13,7 +13,7 @@ HOUND is a bounded investigative composition for Friction inside the existing mo
 
 | Existing contract | Reusable contribution | Limit |
 |---|---|---|
-| `EvidenceItem` | ID, source URI/class, title, collection time, freshness, hash, custodian, claim IDs | No native bytes, revision, retrieval route, parser lineage, partial/failure state or exact source span. |
+| `EvidenceItem` | Referenced in architecture/catalog documentation as a conceptual evidence model | No standalone `EvidenceItem` TypeScript contract was found in the inspected `src` tree. Do not describe it as an executable record. `ReceiptEvidenceReference` is a distinct nested Consequence Receipt v2 contract. |
 | `ReceiptEvidenceReference` | Evidence ID, claim, source ref, custodian, freshness, optional hash | Consequence/review context, not an evidence store. |
 | `ControlEventRecord` | Trace, event/time/actor, input/output/evidence/authority/owner/stop refs, uncertainty | No source retrieval/extraction event vocabulary. |
 | `EvaluationRecord` | Claim, tested/untested boundaries, evidence/event refs, inverse/converse outcomes, questions and human decisions | Builder creates a record; it does not evaluate or authorize. |
@@ -33,6 +33,9 @@ HOUND is a bounded investigative composition for Friction inside the existing mo
 3. Existing events can link inputs and outputs, but no common parser/extractor identity, version, parameters or exact source span is declared.
 4. Claim IDs provide basic linkage, but typed SUPPORTS, CONTRADICTS, QUALIFIES and CONTEXT relations are not established.
 5. A common HTK TypeScript contract is not established; the inspected shape is embedded in ZPH.
+
+6. The Encyclopedia of Chaos `retrieve.cjs` prototype performs local validation, in-memory ingestion and deterministic lookup over already-present candidate JSON records. It does not fetch external sources, preserve original source bytes, provide durable object storage or implement a generic acquisition adapter. It is reusable for local Encyclopedia lookup, not as HOUND source acquisition.
+7. No generic runtime object-storage/custody interface was identified in the inspected TypeScript tree. `workshops/fr001/evidence-contract.md` is a richer descriptive evidence protocol, not a reusable executable storage contract. Git repository blob storage is repository versioning, not a general runtime source-object store.
 
 These are bounded observations, not proof that no external connector or archive exists.
 
@@ -127,3 +130,49 @@ Tests are present for Lane Router, Inquisition, ZPH, Omissions Pass, Inverse Exh
 - Implementation gate: NOT SATISFIED.
 
 No source code, public exports, tests or runtime behavior were changed by this audit.
+
+
+## 10. Reconciliation update: retrieval prototype and executable-contract boundary
+
+A direct inspection of `encyclopedia-of-chaos/implementation/retrieve.cjs` changes the inventory but does not close the HOUND acquisition gap.
+
+- `ingest(records, schema, registry)` validates supplied in-memory records and returns a JSON clone.
+- `retrieve(records, registry, options)` performs deterministic local text/mechanism filtering over those records.
+- The CLI reads local `entry.schema.json`, `mechanisms.json` and `candidates.json` files.
+- The implementation has no network calls, credentials, external fetch, database writes, durable source-object storage, immutable source snapshot, or native revision custody.
+- Candidate records carry source URLs and textual custody limitations. Those pointers are not acquired source objects.
+
+Therefore this prototype is a candidate dependency for searching the existing Encyclopedia corpus after records have been supplied. It is not a HOUND source-acquisition adapter and cannot be promoted into one by renaming.
+
+### Actual field mapping
+
+| Requirement | Existing executable field(s) | What they establish | Remaining gap |
+|---|---|---|---|
+| Investigation/event identity | `ControlEventRecord.event_id`, `trace_id` | Event and trace identifiers | No source attempt ID or acquisition transaction semantics |
+| Actor and event context | `actor_id`, `occurred_at`, `event_type` | Supplied actor and timestamp labels | No identity resolution, trusted clock or monotonic ordering guarantee |
+| Source/object linkage | `subject_refs`, `input_refs`, `output_refs`, `evidence_refs` | References between existing objects/events | Reference target type and durable availability are not enforced by this interface |
+| Permission/authority linkage | `authority_refs`, `authorization_status`, `external_stop_refs` | Supplied authority references and declared status | Does not acquire, validate or grant access permission |
+| Custodian/owner | `owner_refs`; `ReceiptEvidenceReference.evidence_custodian_id` | Custodian/owner labels | No custody transfer event or storage read-back proof |
+| Claim text | `ReceiptEvidenceReference.claim`; `EvaluationRecord.claim` | Claim text associated with an evidence reference or evaluation | No general typed claim-to-source relation vocabulary |
+| Source pointer | `ReceiptEvidenceReference.source_reference` | Source reference string | No original bytes, native metadata, revision, retrieval method or source snapshot |
+| Integrity | `ReceiptEvidenceReference.content_hash`; `TransparencyEvent.content_hash` | Optional content-hash strings | No guarantee what bytes were hashed, who calculated it, or where those bytes remain |
+| Freshness | `ReceiptEvidenceReference.freshness_status` | CURRENT / STALE / UNKNOWN label | No revision observation or freshness verification mechanism |
+| Transformation lineage | `ControlEventRecord.input_refs/output_refs`; `TransparencyEvent.input_refs/output_refs` | Can link source and derived artifact references | No required parser identity/version/configuration, output digest, exact source span or loss report |
+| Completeness/coverage | `EvaluationRecord.tested_boundary/untested_surfaces`; `TransparencyEvent.unresolved_questions` | Tested and untested boundaries/questions | No retrieval-specific completeness, page/range/byte count or truncation semantics |
+| Human review | `EvaluationRecord.required_human_decisions`; `SpecialistHandoffPacket.questions/non_claims/unresolved_questions` | Review questions and explicit non-claims | Not an approval, reviewer-independence or disposition service |
+
+### Composition decision
+
+Use existing `ControlEventRecord` and `TransparencyEvent` references as the investigation sequence, `ReceiptEvidenceReference` only where its consequence-receipt semantics fit, `EvaluationRecord` for bounded evaluation capture, and `SpecialistHandoffPacket` for review routing. Do not pretend those records collectively guarantee object custody.
+
+A separate claim graph is not justified. If analysis needs to say that a claim is supported, contradicted, qualified or contextualized by a source, that relationship can initially be recorded in the analysis artifact/claim text and linked through existing evidence and event references. Only a demonstrated retrieval or review failure should justify a typed relation extension.
+
+### Minimum acquisition boundary, revised
+
+The minimum candidate is one read-only adapter operation with two explicit request modes, `DISCOVER` and `RETRIEVE`, rather than a crawler framework or service hierarchy.
+
+Request: investigation reference, attempt reference, mode, provider reference, bounded target or search scope, purpose, read-only mode, declared access reference (never raw credential inheritance), hard limits, and applicable privacy/retention restrictions by reference.
+
+Result: explicit outcome; provider and requested/observed scope; target/source identity; original-object reference or NOT_AVAILABLE; native media type and revision metadata when supplied; byte length and digest when actual bytes were captured; completeness; retrieval timestamp and clock limitation; adapter identity/version; warnings, error class and retryability. Discovery candidates must never be mislabeled as retrieved objects.
+
+No existing repository interface currently supplies the complete operation plus durable source-object custody. The storage/custody owner is therefore an unresolved dependency, not permission to create a HOUND-owned evidence store.

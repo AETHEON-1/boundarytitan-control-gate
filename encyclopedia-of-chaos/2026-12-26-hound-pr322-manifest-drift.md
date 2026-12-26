@@ -54,7 +54,7 @@ No malicious modification, compromise, data loss or production consequence is es
 
 ## Related invalid calculation attempts
 
-The HOUND manifest reconciliation record preserves two earlier discarded local SHA-256 attempts and two later discarded in-session helper attempts. The first earlier routine omitted round constants; the second failed the standard known-answer test. The third and fourth in-session helpers each omitted round constant `0x4d2c6dfc` and failed the `abc` known-answer test. No digest from either later attempt was used. All four are FT-02 calculation-tool failures and FT-07 invalid verification attempts, not evidence of repository corruption.
+The HOUND manifest reconciliation record preserves four earlier discarded local/in-session SHA-256 helper attempts. A fifth helper attempt during the current reconciliation used a malformed round-constant array and failed the known-answer gate; no digest was used and no repository write occurred. A subsequent hello-world expected-vector transcription was 63 characters rather than 64; this was a test-fixture error, not a helper failure. Python `hashlib` supplied the correct 64-character vector, after which the corrected helper passed the empty-string, `abc` and `hello world` known-answer tests. These calculation-tool/test-fixture failures are FT-02 / FT-07 as classified in the taxonomy, not evidence of repository corruption.
 
 The corrected routine later passed the `abc` known-answer test. That does not establish that every pre-existing manifest entry was independently rehashed. The four #2169 mismatches remain unresolved and must not be overwritten by earlier partial read-back results.
 

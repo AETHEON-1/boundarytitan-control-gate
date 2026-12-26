@@ -32,11 +32,14 @@ The package is intended to make the current state inspectable without requiring 
 | [06-EXISTING-ARCHITECTURE-INTEGRATION-MAP.md](06-EXISTING-ARCHITECTURE-INTEGRATION-MAP.md) | Crosswalk to existing BoundaryTitan modules, workflows, contracts and candidate HOUND composition | RECONSTRUCTED CROSSWALK |
 | [07-MANIFEST-OPTIMIZATION-RECONCILIATION.md](07-MANIFEST-OPTIMIZATION-RECONCILIATION.md) | Current-tree manifest omissions, generator behavior and separation-of-concerns proposal | RECONSTRUCTED INSPECTION / PROPOSED REPAIR |
 | [08-CONTRACT-AND-ACQUISITION-ARCHITECTURE.md](08-CONTRACT-AND-ACQUISITION-ARCHITECTURE.md) | Existing contract reconciliation, minimum read-only source acquisition boundary, trace composition and design challenge | PROPOSED DESIGN |
+| [09-INDEPENDENT-DESIGN-CHALLENGE.md](09-INDEPENDENT-DESIGN-CHALLENGE.md) | Adversarial challenge of acquisition, actor overlap, custody, lineage and partial-retrieval failure paths | CHALLENGE PASS / EXTERNAL INDEPENDENCE NOT ESTABLISHED |
+| [10-ACQUISITION-CUSTODY-AND-RECOVERY-RECONCILIATION.md](10-ACQUISITION-CUSTODY-AND-RECOVERY-RECONCILIATION.md) | Actual field mapping, retrieval prototype assessment, independent predicate reproduction, and crash/partial-retrieval semantics | RECONCILIATION / PREPARATION ONLY |
 
 ## Failure taxonomy and preserved run
 
 - [Failure Taxonomy v0.1](../../../FAILURE-TAXONOMY-v0.1.md)
 - [EC-HOUND-PR322-20261226-001: PR #322 manifest verification failure](../../../encyclopedia-of-chaos/2026-12-26-hound-pr322-manifest-drift.md)
+- [EC-HOUND-TRANSPARENCY-20261226-001: actor-overlap counterexample](../../../encyclopedia-of-chaos/2026-12-26-hound-transparency-actor-overlap.md)
 
 ## Original-source limitation
 
@@ -72,11 +75,11 @@ Within this package, statements are labeled as:
 
 1. Reconstructed HOUND baseline: **COMPLETE FOR WORKING REGISTER**.
 2. Original-source reconciliation: **NOT ESTABLISHED**.
-3. Existing architecture crosswalk: **INITIAL PASS COMPLETE**; contract-level reconciliation remains open.
+3. Existing architecture crosswalk: **INITIAL PASS COMPLETE**; contract-level reconciliation: **FIRST PASS COMPLETE, STORAGE/CUSTODY OWNER UNRESOLVED**.
 4. Repository manifest reconciliation: **BRANCH PREPARATION**; main-branch omissions recorded.
 5. Architectural challenge: **PARTIAL**; AH-00 remains falsifiable.
 6. Reality challenge: **NOT STARTED**.
-7. Independent review: **NOT ESTABLISHED**.
+7. Independent review: **NOT ESTABLISHED**. The PR has no submitted reviews; an independent reviewer must still be identified and complete the challenge.
 
 The original HOUND-01 documents remain unavailable in the working evidence context, so original-source reconciliation remains NOT ESTABLISHED. That limitation does not block investigation of the existing BoundaryTitan repository or development of a bounded HOUND composition from verified repository artifacts. The next work is to reconcile existing module contracts and code, identify source-acquisition and evidence-lineage gaps, and challenge whether HOUND can be a thin composition of existing capabilities. Exact original HOUND requirements and tests can be reconciled if their source objects become available later; no user document hunt or re-upload is required to continue this architecture work.
 

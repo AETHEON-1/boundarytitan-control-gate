@@ -512,8 +512,13 @@
     },
     {
       "path": "encyclopedia-of-chaos/2026-12-26-hound-pr322-manifest-drift.md",
-      "size_bytes": 13062,
-      "sha256": "a676ada1c8fa26eac8c9e8cc9d293000e778d42489ab63cdf0900a909051b634"
+      "size_bytes": 13255,
+      "sha256": "112f3149ad21166b761a68e970bd20e28e4a64e9a956d69db34030e10f9c8d7f"
+    },
+    {
+      "path": "encyclopedia-of-chaos/2026-12-26-hound-transparency-actor-overlap.md",
+      "size_bytes": 4487,
+      "sha256": "036aeaf8761faf139bc6db9ac64e04295959036b1d3b794a705319a558498ce1"
     },
     {
       "path": "encyclopedia-of-chaos/implementation/candidates.json",
@@ -687,8 +692,8 @@
     },
     {
       "path": "FAILURE-TAXONOMY-v0.1.md",
-      "size_bytes": 5803,
-      "sha256": "bbec6fdf54d3d53121aa06f956f68b2a17afc9376cfba8b0731b2529ada407f8"
+      "size_bytes": 8127,
+      "sha256": "2f33a66b35d514edd402b0d7348b2ba57f6ed3b1e18cda37b312737790baadab"
     },
     {
       "path": "FIFTY-ONE-FIFTY-WORKFLOW-v0.1.md",
@@ -1297,8 +1302,8 @@
     },
     {
       "path": "research/specifications/hound-01/08-CONTRACT-AND-ACQUISITION-ARCHITECTURE.md",
-      "size_bytes": 12995,
-      "sha256": "924177d38d2805180cf3bfc395163f208fb8aec9d90899101de87ae0bfe98c7d"
+      "size_bytes": 19338,
+      "sha256": "6d0d3e34a27e3ea727fc94c29eea2c97558e02b1b27e52416fdc48ff75f1c387"
     },
     {
       "path": "research/specifications/hound-01/09-INDEPENDENT-DESIGN-CHALLENGE.md",
@@ -1306,9 +1311,14 @@
       "sha256": "0d28f7f0a9616e44f0ff1a4078103b35ad17638f85d237ebeac0dc606fd226a8"
     },
     {
+      "path": "research/specifications/hound-01/10-ACQUISITION-CUSTODY-AND-RECOVERY-RECONCILIATION.md",
+      "size_bytes": 16920,
+      "sha256": "70c3ca005d4af8ad3df1445b9b97c4fc6d7ce975406ee2c914c66190c5b754de"
+    },
+    {
       "path": "research/specifications/hound-01/README.md",
-      "size_bytes": 7644,
-      "sha256": "1c1212a5a46884d68c87af46497401fc10e9b51030e97e090acc0ae77b35a564"
+      "size_bytes": 8471,
+      "sha256": "3cb3afd9618987a8c4fd4d2a2858be2a18694ce3d3760943aa34b92aec7ead57"
     },
     {
       "path": "REVIEW-SURFACE-BOUNDARY.md",
