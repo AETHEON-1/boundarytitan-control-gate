@@ -1,0 +1,32 @@
+name: failure routing packet
+
+on:
+  workflow_run:
+    workflows: ["bounded verification"]
+    types: [completed]
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  prepare-routing-packet:
+    if: github.event.workflow_run.conclusion == 'failure'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out source commit
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Prepare deterministic routing packet
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node .github/scripts/prepare-failure-routing.cjs
+      - name: Preserve routing packet
+        uses: actions/upload-artifact@65462800fd760344b1a7b4382951275a0abb4808 # v4.6.2
+        with:
+          name: failure-routing-${{ github.event.workflow_run.id }}
+          path: failure-routing-packets.json
+          if-no-files-found: error
+          retention-days: 30
