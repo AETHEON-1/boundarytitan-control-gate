@@ -152,3 +152,11 @@ A successful path/hash reconciliation on the branch will establish only that the
 - Independent review: NOT ESTABLISHED.
 
 **YELLOW | PREPARATION ONLY.**
+
+## 10. Verification-attempt history (preserved)
+
+- The first local digest-comparison attempt produced false mismatches because the locally authored SHA-256 implementation omitted round constants. Those digest results were invalid and were not accepted as repository evidence.
+- A subsequent correction attempt also failed the standard SHA-256 known-answer test and was discarded before being treated as verification.
+- The corrected implementation passed the standard SHA-256 test vector for the input abc, matching the expected digest ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad.
+- All affected manifest entries were then recomputed from fresh GitHub file read-backs. The earlier mismatch results reflect calculation-tool failure, not established repository file corruption.
+- The final branch path-set and digest checks are recorded separately from any local generator or CI execution claim.
