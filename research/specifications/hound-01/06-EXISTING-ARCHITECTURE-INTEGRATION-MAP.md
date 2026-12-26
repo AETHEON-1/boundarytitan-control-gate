@@ -221,3 +221,20 @@ Its output is investigative evidence and review preparation.
 - Implementation authorization: NOT GRANTED.
 
 **YELLOW | PREPARATION ONLY.**
+
+## 13. Implementation and export boundary
+
+Additional source inspection narrows the integration picture:
+
+- The architecture's module catalog names a Continuity Registry and Evidence Registry, but the inspected TypeScript source inventory does not expose corresponding dedicated modules under src. Their architectural responsibilities are DOCUMENTED; executable implementation is NOT ESTABLISHED by this inspection.
+- The public package entry point, src/index.ts, exports a limited read-only preparation surface: the CAN/MAY kernel, review-surface functions, switchboard agent gate, bounded robotics kernel, temporal helpers, evaluation-record builder and selected types.
+- Several candidate HOUND building blocks exist as source files but are not exported from src/index.ts, including Lane Router, Zombie Permission Hunter, Inquisition, inverse/converse, Omissions Pass, Chaos Engine, Bounded Case Study and End-to-End Transparency. They may be internal composition candidates, but they are not currently part of the inspected public export surface.
+- The formal HTK method is documented, while the inspected TypeScript HumanTranslationKey shape is nested inside the Zombie Permission Hunter contract. A reusable shared HTK type is NOT ESTABLISHED.
+- The inspected evidence and event contracts predominantly carry identifiers, references, claims, hashes and custody fields. They do not by themselves establish durable custody of original external source bytes, native metadata or complete revision history.
+- No general source-discovery, retrieval, parser/extraction or cross-source comparison module was identified in the inspected src file inventory. This is a bounded code-tree observation, not a claim that no external connector or other repository mechanism exists.
+
+### Integration implication
+
+Do not assume that a documented module is implemented, that an internal source file is a stable public API, or that an evidence reference is equivalent to custody of the original source object. The next contract review must distinguish architecture-level responsibilities, implemented internal functions, public exports, tests present and runtime behavior actually demonstrated.
+
+No export changes, new registry implementation, source adapter, shared HTK type or HOUND runtime code is proposed by this crosswalk.
