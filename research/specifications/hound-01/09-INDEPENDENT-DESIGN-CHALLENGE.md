@@ -330,7 +330,7 @@ Before any implementation proposal:
 
 No HOUND source code, source-code fix, new tests, schema change, service, agent, registry, deployment, merge or publication is authorized by this report.
 
-**Authoring integrity note:** Two initial local SHA-256 helper attempts failed their known-answer checks: one omitted a round constant; the second used an incorrect message-schedule index. Both were discarded before any repository blob or ref update. The corrected helper passed the standard `abc` known-answer test before manifest generation.
+**Authoring integrity note:** Four initial local SHA-256 helper attempts failed their known-answer checks: two omitted a round constant and two used an incorrect message-schedule index. All four were discarded before any repository blob or ref update. A separately rechecked helper with 64 round constants passed the standard `abc` known-answer test before manifest generation.
 
 **YELLOW | PREPARATION ONLY. CAN ⊬ MAY.**  
 **Maximum machine initiative. Minimum machine authority.**
