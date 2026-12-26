@@ -31,6 +31,12 @@ The package is intended to make the current state inspectable without requiring 
 | [05-TEST-INVENTORY-AND-EXECUTION-BOUNDARY.md](05-TEST-INVENTORY-AND-EXECUTION-BOUNDARY.md) | Reported T01–T28 inventory boundary, proposed T29–T57 additions, execution controls | RECONSTRUCTED / PROPOSED |
 | [06-EXISTING-ARCHITECTURE-INTEGRATION-MAP.md](06-EXISTING-ARCHITECTURE-INTEGRATION-MAP.md) | Crosswalk to existing BoundaryTitan modules, workflows, contracts and candidate HOUND composition | RECONSTRUCTED CROSSWALK |
 | [07-MANIFEST-OPTIMIZATION-RECONCILIATION.md](07-MANIFEST-OPTIMIZATION-RECONCILIATION.md) | Current-tree manifest omissions, generator behavior and separation-of-concerns proposal | RECONSTRUCTED INSPECTION / PROPOSED REPAIR |
+| [08-CONTRACT-AND-ACQUISITION-ARCHITECTURE.md](08-CONTRACT-AND-ACQUISITION-ARCHITECTURE.md) | Existing contract reconciliation, minimum read-only source acquisition boundary, trace composition and design challenge | PROPOSED DESIGN |
+
+## Failure taxonomy and preserved run
+
+- [Failure Taxonomy v0.1](../../../FAILURE-TAXONOMY-v0.1.md)
+- [EC-HOUND-PR322-20261226-001: PR #322 manifest verification failure](../../../encyclopedia-of-chaos/2026-12-26-hound-pr322-manifest-drift.md)
 
 ## Original-source limitation
 

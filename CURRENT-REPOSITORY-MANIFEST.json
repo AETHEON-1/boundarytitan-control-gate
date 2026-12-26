@@ -1291,9 +1291,14 @@
       "sha256": "52d6da23fd80828f0876f30076441453dcef4c79468c381b919db0bb18cdd909"
     },
     {
+      "path": "research/specifications/hound-01/08-CONTRACT-AND-ACQUISITION-ARCHITECTURE.md",
+      "size_bytes": 7792,
+      "sha256": "4c8957ad28441c2192602083de095dc67c450882aa478f8784166bd923e21b8b"
+    },
+    {
       "path": "research/specifications/hound-01/README.md",
-      "size_bytes": 7164,
-      "sha256": "a804a7235f372e5e05d9471a242ca8bec2708ad2622bb0dbc156c1c07c6ba333"
+      "size_bytes": 7644,
+      "sha256": "1c1212a5a46884d68c87af46497401fc10e9b51030e97e090acc0ae77b35a564"
     },
     {
       "path": "REVIEW-SURFACE-BOUNDARY.md",
