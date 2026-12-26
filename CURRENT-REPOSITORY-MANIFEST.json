@@ -1277,13 +1277,13 @@
     },
     {
       "path": "research/specifications/hound-01/07-MANIFEST-OPTIMIZATION-RECONCILIATION.md",
-      "size_bytes": 8890,
-      "sha256": "78cf90916de317c662d7c008c4f9a0700b4810b8d158fa045680659de074622c"
+      "size_bytes": 9806,
+      "sha256": "402fb93afe45c0af0d8ab46a36364fe1d44864e7cd93f4cad50b4709a606a99b"
     },
     {
       "path": "research/specifications/hound-01/README.md",
-      "size_bytes": 7163,
-      "sha256": "c3b3086b9b98d9abea8f71149fde5977f278a02f15cdb508ee49f52ef080addb"
+      "size_bytes": 7164,
+      "sha256": "a804a7235f372e5e05d9471a242ca8bec2708ad2622bb0dbc156c1c07c6ba333"
     },
     {
       "path": "REVIEW-SURFACE-BOUNDARY.md",
