@@ -160,3 +160,25 @@ A successful path/hash reconciliation on the branch will establish only that the
 - The corrected implementation passed the standard SHA-256 test vector for the input abc, matching the expected digest ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad.
 - All affected manifest entries were then recomputed from fresh GitHub file read-backs. The earlier mismatch results reflect calculation-tool failure, not established repository file corruption.
 - The final branch path-set and digest checks are recorded separately from any local generator or CI execution claim.
+
+## 11. Branch reconciliation result
+
+After the invalid digest attempts were discarded and the corrected SHA-256 implementation passed the known-answer test:
+
+| Measure | Branch read-back result |
+|---|---:|
+| Git tree blobs | 412 |
+| Blobs excluding CURRENT-REPOSITORY-MANIFEST.json | 411 |
+| Manifest entries | 411 |
+| Missing paths | 0 |
+| Stale paths | 0 |
+| Newly added or changed file entries re-read and digest-checked | 15 |
+| Matching byte lengths and SHA-256 digests among those 15 | 15 / 15 |
+
+The branch manifest is now an integrity-only object; the temporary project_continuity extension was removed so the existing --write generator will not erase project metadata from that file.
+
+This result establishes a static branch path-set reconciliation and read-back digest match for the 15 affected entries. It does not establish that the repository's local generator or CI ran, that all existing unchanged file contents were independently re-hashed in this inspection, or that the architecture is verified.
+
+**Local npm run verify:state:** NOT RUN.  
+**CI result:** NOT ESTABLISHED.  
+**Independent review:** NOT ESTABLISHED.
