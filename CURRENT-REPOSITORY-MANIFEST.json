@@ -698,7 +698,7 @@
     {
       "path": "FRICTION-GOVERNING-PRINCIPLE-v0.1.md",
       "size_bytes": 4495,
-      "sha256": "15e04631784dab5aeca4d5f3d59407a824238c9ffc94cb4d0909e97312898e71"
+      "sha256": "9053b96594cc34ec4fa42cdaff6b6eca0f5f3bc1e68f5c610f956cdcaabc30d4"
     },
     {
       "path": "GITHUB_RELEASE_STAGING.md",
@@ -963,7 +963,7 @@
     {
       "path": "research/backlog/continuity/BACKLOG-CONTINUITY-2026-12-22.md",
       "size_bytes": 9766,
-      "sha256": "857d69908a1c78b036da2c6c07909489fc3d2de250aaa1771ff1e00c0fba584d"
+      "sha256": "5a2e4b53e68a80a5a10720c2a2cdf522334b701eebb60741d99dd532d06c71de"
     },
     {
       "path": "research/BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY-BENCHMARK-v0.1.md",
@@ -973,7 +973,7 @@
     {
       "path": "research/BT-SI-FORCE-XREF-2026-12-22-v0.1.md",
       "size_bytes": 13877,
-      "sha256": "09e27dc41bc70a2fabca7f8de1fdd5944a65ea81db23f5b930b8894300a48df5"
+      "sha256": "2ffa4140adb6e74e60a4d31b2abb2c417ab250fb608fe0cdc621d7122c997450"
     },
     {
       "path": "research/candidates/2026-10-16-external-evidence/BT-OWKS-20261016-C3-C5-REVOCATION-GAP.json",
@@ -1108,7 +1108,7 @@
     {
       "path": "research/evidence/BT-ACQ-UKAISI-2026-001-specialist-handoff-v0.1.md",
       "size_bytes": 25864,
-      "sha256": "855f3948ea8458e22e459c85edff08941b8710aaa914a00559a3b57b16032c15"
+      "sha256": "8f04343a2ca4cd2ee5f1d892ca67588f03ce78ae6745f29175149cd77c4a7d41"
     },
     {
       "path": "research/evidence/BT-BCS-AZURE-20261213-blind-first-pass-packet-v0.1.md",
@@ -1188,12 +1188,12 @@
     {
       "path": "research/evidence/BT-METR-20261222-specialist-handoff-ledger-v0.1.md",
       "size_bytes": 10632,
-      "sha256": "6a46effa27eb1618ec2efe0e26a23243568835214925eaccb4e717f060e0bd26"
+      "sha256": "b5ea26727e18753f0f0a1a3c2ead0e9c4ef8ff3f6351007076df93200d3e82dd"
     },
     {
       "path": "research/evidence/BT-PUC-06-REVIEWER-CONTESTABILITY-SPECIALIST-HANDOFF-20261219-v0.1.md",
       "size_bytes": 28161,
-      "sha256": "032d91e69d0afb3c216a9281672f5ea18f83f9ed92970655028d38d49f8b194d"
+      "sha256": "6be90687bd1fa37a25f554078915d679db7fa0139eaa4f750f13d47187808b74"
     },
     {
       "path": "research/evidence/BT-SCI-2026-001-mitochondrial-71THz.md",
@@ -1243,47 +1243,47 @@
     {
       "path": "research/specifications/CR-01-FOUNDATION-SPEC-v0.1.md",
       "size_bytes": 28418,
-      "sha256": "dce4a901d4df1d0eb63d91ec4c4707556cd397cac6e52e5681d3e2c1bd146abb"
+      "sha256": "351f2d4eab220f58807403953e6a734660c5f0bc84c788847df700c4c8b7896b"
     },
     {
       "path": "research/specifications/hound-01/01-FINDINGS-AND-REQUIREMENTS-REGISTER.md",
       "size_bytes": 7313,
-      "sha256": "dd7132e8b86c7548d0fd6a9a707513885d17a8755c48772fa207a0e13efab1aa"
+      "sha256": "a66e6d8308355ef1ffcad65baa5d01c7b0b6211b419d69a7fb62a12c61c16de2"
     },
     {
       "path": "research/specifications/hound-01/02-TRANSITION-AND-BOUNDARY-INVENTORY.md",
       "size_bytes": 12248,
-      "sha256": "7812899931ad5f24839fc36cf8a1a649ebd2f0c18548ab610a6847b352ad7244"
+      "sha256": "4c9b20bb63ba5036a34c76fd853def1da2c106595b62b56373343ccb30e1cf32"
     },
     {
       "path": "research/specifications/hound-01/03-SOURCE-RECONCILIATION-PROTOCOL.md",
       "size_bytes": 8807,
-      "sha256": "fa940aad11596e8454c70507fdef89685297c4c7979bebfcf964099f4cd9da2e"
+      "sha256": "f4aeb0309d2010a8c678ca3673cbcf4100978fad4c693f19d107066e52ff1e35"
     },
     {
       "path": "research/specifications/hound-01/04-AH00-ARCHITECTURAL-HYPOTHESIS-CHALLENGE.md",
       "size_bytes": 7218,
-      "sha256": "8e67c405b9cd481eac5ab2a2ba5c55914193355b996b065747bcf483f35d2498"
+      "sha256": "c8e0266445d6ca1489d62b8a6a67b7cb839dfe52743e5d59efe36e59d666b7a3"
     },
     {
       "path": "research/specifications/hound-01/05-TEST-INVENTORY-AND-EXECUTION-BOUNDARY.md",
       "size_bytes": 6774,
-      "sha256": "9cf6736aa446088dcf683210ade32194a1dad7e8f4c3e4c48549b7ab74b8b06b"
+      "sha256": "8a3580db790e0d20c656e6405210821b849d44cb1064cf3d8f6bbad7425b3134"
     },
     {
       "path": "research/specifications/hound-01/06-EXISTING-ARCHITECTURE-INTEGRATION-MAP.md",
       "size_bytes": 15541,
-      "sha256": "fbab7070b1073f512898e1e06e25d990b6ec65414a750dcc896a6e498d8dff5a"
+      "sha256": "50352ef0a2fbc4e8a77e6e2b7f248e1d60f5bfb1146bb2f92ed151df2584bc85"
     },
     {
       "path": "research/specifications/hound-01/07-MANIFEST-OPTIMIZATION-RECONCILIATION.md",
       "size_bytes": 8890,
-      "sha256": "dcd2fd3f6a700e139bae5de56d23240ba34e7d836fb759560b5e46ee5ad449ac"
+      "sha256": "8b698fa53976892d210690e4307f9b2f053ce8102a4c501e07ec55cfde51d58a"
     },
     {
       "path": "research/specifications/hound-01/README.md",
       "size_bytes": 7163,
-      "sha256": "05b728ac5c9fc77ad39a8cfff02b2530a8797b463224c3d8712cff914f506bf0"
+      "sha256": "acada95ef473a13b7e7441b9ce07326cf36a4705b9ab6a306fa5cc8126a8191e"
     },
     {
       "path": "REVIEW-SURFACE-BOUNDARY.md",
