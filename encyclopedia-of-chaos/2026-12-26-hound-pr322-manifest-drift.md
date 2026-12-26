@@ -118,3 +118,8 @@ New CI runs for that exact head:
 Both runs passed typecheck, Jest, Python handoff tests, repository-state verification and synthetic-only Foundry reproduction. This is a new commit verification, not a rerun that overwrites the failed history.
 
 The pass establishes configured checks for exact commit `8bdd2f24aabc8e43065652ccbc1a0dc24e8c464e`. It does not establish independent review, verifier completeness, source truth, HOUND runtime behavior, merge approval or deployment authority.
+
+
+## Structured Encyclopedia cross-reference
+
+This case is also indexed in the existing EC-MIKA-001 candidate corpus as `EC-BT-PR322-001` (revision 1, CANDIDATE). Candidate mechanism tags: FM-019 Integrity metadata divergence, FM-020 Non-atomic artifact/manifest update, and FM-014 Investigator-induced failure. Operational failure classes remain FT-03 / FT-05 / FT-02 / FT-07 as applicable. The structured candidate is not canonical admission or independent validation.

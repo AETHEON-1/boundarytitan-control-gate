@@ -4,7 +4,7 @@
 
 ## Purpose
 
-Classify observed failures without replacing threat scenarios F-01 through F-35 in `16-THREAT-AND-FAILURE-MODEL.md` or creating another incident/evidence registry. The Encyclopedia preserves individual cases. Existing ControlEventRecord, EvaluationRecord and evidence references remain the record substrate. This document supplies labels only.
+Classify observed operational failures. Keep three layers distinct: F-01 through F-35 in `16-THREAT-AND-FAILURE-MODEL.md` are threat scenarios; FM-001 onward in EC-MIKA are candidate failure mechanisms; FT-01 onward here are operational failure classes. One case may carry all three when supported, but a class label does not establish a causal mechanism. The Encyclopedia preserves individual cases; existing ControlEventRecord, EvaluationRecord and evidence references remain the record substrate.
 
 ## Classes
 
