@@ -1301,6 +1301,11 @@
       "sha256": "924177d38d2805180cf3bfc395163f208fb8aec9d90899101de87ae0bfe98c7d"
     },
     {
+      "path": "research/specifications/hound-01/09-INDEPENDENT-DESIGN-CHALLENGE.md",
+      "size_bytes": 22491,
+      "sha256": "c24218814718ae852af257cdc3d15a980704b4e696220e71059bd181827c2a3d"
+    },
+    {
       "path": "research/specifications/hound-01/README.md",
       "size_bytes": 7644,
       "sha256": "1c1212a5a46884d68c87af46497401fc10e9b51030e97e090acc0ae77b35a564"
