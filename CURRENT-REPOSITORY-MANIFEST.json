@@ -512,8 +512,8 @@
     },
     {
       "path": "encyclopedia-of-chaos/2026-12-26-hound-pr322-manifest-drift.md",
-      "size_bytes": 5154,
-      "sha256": "b4c2c0a5392c73fef85f5e1230ef12386f510c9518414cd95a8dbea93b5fd016"
+      "size_bytes": 10622,
+      "sha256": "9cb5ad90db86e702e0363904c1fc643d2c16650905349899b1b0204a81d03461"
     },
     {
       "path": "encyclopedia-of-chaos/implementation/candidates.json",
@@ -682,8 +682,8 @@
     },
     {
       "path": "FAILURE-TAXONOMY-v0.1.md",
-      "size_bytes": 5041,
-      "sha256": "2f779e5754c7829cd4e4d2d06898f807ffb278c363bc020e20bfe804cb24c3ae"
+      "size_bytes": 5244,
+      "sha256": "22c1d6adff9d23c33a5a8beee24378162e6fec80306811ca87f17ed22d1a6652"
     },
     {
       "path": "FIFTY-ONE-FIFTY-WORKFLOW-v0.1.md",

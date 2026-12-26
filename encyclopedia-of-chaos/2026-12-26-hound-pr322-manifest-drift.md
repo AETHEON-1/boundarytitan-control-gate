@@ -75,3 +75,46 @@ The branch-only manifest correction is a separate subsequent repository event. N
 
 **The machine cannot be the final judge of the machine. CAN ⊬ MAY.**  
 **Freeze the evidence. Never freeze the search.**
+
+
+## 7. Complete HOUND branch failure series and correction
+
+A wider Actions-history inspection found 18 failed workflow events across 10 unique commits from #2156 through #2173. Push and pull-request runs often checked the same commit; these are not 18 independent defects.
+
+| Run(s) | Commit | Event(s) | Repository-state diagnostics |
+|---|---|---|---|
+| [#2156](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51891728726) | `c0cfc27f61068bcbf31c61d38f19448aced516bf` | PR | Four pre-existing base manifest entries stale. |
+| [#2157](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51891740381) | `7350532e55fd30151b33083d0f2dfd8070344511` | Push | Four base entries plus `07-MANIFEST-OPTIMIZATION-RECONCILIATION.md`. |
+| [#2158](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51891744114) / [#2159](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51891746127) | `34d2e15f29a98f857eeef97c7d3f3923340c11bd` | Push / PR | Four base entries, 07 reconciliation document and package README. |
+| [#2160](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51891769482) / [#2161](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51891775713) | `a4c40bf96c3fa6e9f035b70aabd3962d5e87c1b9` | Push / PR | Four base entries. |
+| [#2162](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51891820217) / [#2163](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51891826640) | `4c58c03c428c3d0019fb29cf3c758fc85aebd835` | Push / PR | Four base entries plus 07 reconciliation document. |
+| [#2164](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51891838171) / [#2165](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51891845054) | `22851ebe0ad8e6a8744effc9c49a6840c332ed16` | Push / PR | Four base entries. |
+| [#2166](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51891922099) / [#2167](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51891929268) | `34e4403f10c41b32121a1f7f717cbf0683bebc80` | Push / PR | Four base entries plus 06 integration map. |
+| [#2168](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51891939729) / [#2169](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51891946537) | `cf982cb5d29e2884c6a9e41fb395abf3f07b9370` | Push / PR | Four base entries. |
+| [#2170](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51892613810) / [#2171](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51892618638) | `88a5034e912cedab8a6e287d40ecf9cf19cfe1fa` | Push / PR | Four base entries. |
+| [#2172](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51892713079) / [#2173](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51892717537) | `ad67d416969d5314210ae703eea4164d30101ab4` | Push / PR | Four base entries. |
+
+Across the failed runs, TypeScript typecheck, Jest and Python handoff tests passed; repository-state verification failed; the synthetic Foundry reproduction was skipped. The four base entries were present and stale at the PR base commit. Their file blob identities match across PR base, HOUND branch and main.
+
+Additional HOUND document drift was measured at the affected commits:
+
+| File at failing commit | Recorded bytes | Actual bytes | Actual SHA-256 |
+|---|---:|---:|---|
+| 07 reconciliation at `7350532` | 8890 | 9806 | `402fb93afe45c0af0d8ab46a36364fe1d44864e7cd93f4cad50b4709a606a99b` |
+| Package README at `34d2e15` | 7163 | 7164 | `a804a7235f372e5e05d9471a242ca8bec2708ad2622bb0dbc156c1c07c6ba333` |
+| 07 reconciliation at `4c58c03` | 9806 | 10941 | `52d6da23fd80828f0876f30076441453dcef4c79468c381b919db0bb18cdd909` |
+| 06 integration map at `34e4403` | 15541 | 17857 | `a32ba5c776109d03287fc9652f60ba80796acbbd0791ca25a1c4faa61a999c38` |
+
+These HOUND document changes were not accompanied by matching manifest metadata in the same commit. This is FT-03 drift with an FT-05 sequencing/atomicity contributor. The precise reason the writes were separated remains UNKNOWN. The four base-file metadata errors are a distinct pre-existing manifest defect.
+
+## 8. Branch correction and new verification
+
+On draft branch commit `8bdd2f24aabc8e43065652ccbc1a0dc24e8c464e`, the four pre-existing manifest entries were corrected using fresh file read-backs and a SHA-256 routine that passed the standard `abc` known-answer test. The source files were not changed. Ten relevant entries (the four corrected base files, HOUND 06/07/08, package README, taxonomy and this Encyclopedia record) were then independently recalculated in this inspection and matched their manifest entries.
+
+New CI runs for that exact head:
+- [#2174 push](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51892842677): PASS.
+- [#2175 pull request](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51892846851): PASS.
+
+Both runs passed typecheck, Jest, Python handoff tests, repository-state verification and synthetic-only Foundry reproduction. This is a new commit verification, not a rerun that overwrites the failed history.
+
+The pass establishes configured checks for exact commit `8bdd2f24aabc8e43065652ccbc1a0dc24e8c464e`. It does not establish independent review, verifier completeness, source truth, HOUND runtime behavior, merge approval or deployment authority.
