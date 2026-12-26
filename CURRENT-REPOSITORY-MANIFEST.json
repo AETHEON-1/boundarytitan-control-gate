@@ -1984,6 +1984,11 @@
       "path": "ZOMBIE-PERMISSION-HUNTER-PROTOTYPE.md",
       "size_bytes": 1166,
       "sha256": "d4daf315fc853377c65fcf7c94e6631858631edb33b4a08e9c52fcc4cf224294"
+    },
+    {
+      "path": "encyclopedia-of-chaos/2026-12-26-actions-failure-census-and-manifest-verification-recurrence.md",
+      "size_bytes": 18638,
+      "sha256": "758793169c816e96ce2f2a8b342ad05acd64a202193ca3b3ed3e291b479e50b0"
     }
   ],
   "project_continuity": {
