@@ -1985,5 +1985,48 @@
       "size_bytes": 1166,
       "sha256": "d4daf315fc853377c65fcf7c94e6631858631edb33b4a08e9c52fcc4cf224294"
     }
-  ]
+  ],
+  "project_continuity": {
+    "hound_01": {
+      "record_version": "0.1",
+      "updated_at": "2026-12-25",
+      "disposition": "YELLOW | PREPARATION ONLY",
+      "source_examination": {
+        "status": "PENDING",
+        "resume_condition": "Resume only when the original HOUND-01 Technical Specification v0.1, HOUND-01 Challenge Test Specification v0.1, and HOUND-01 Independent Design Challenge Report v0.1 (IDC-001) are available within the working evidence context.",
+        "required_action": "Reconcile exact requirements, source sections, and test definitions against the reconstructed HOUND-01 inventory before any architectural revision.",
+        "reconciliation_status": "NOT ESTABLISHED",
+        "limitation": "No source-reconciliation claim is established until the original source documents have been examined. Prior retrieval failures do not establish that the originals never existed."
+      },
+      "reconstruction_boundary": "Existing HOUND-01 findings, requirement identifiers, transition inventory, mappings, and proposed tests remain reconstructed or provisional unless independently matched to original source text.",
+      "architectural_hypothesis": {
+        "id": "AH-00",
+        "status": "FALSIFIABLE HYPOTHESIS",
+        "neutrality_rule": "Preserve evidence supporting AH-00 and evidence capable of disproving it with equal standing. Do not privilege architectural unification or simplification.",
+        "legitimate_outcomes": [
+          "AH-00 is supported and useful as an architectural organizing principle.",
+          "AH-00 is partially supported but requires multiple independent mechanisms.",
+          "AH-00 is rejected because the original architecture already handles transitions coherently.",
+          "The original architecture reveals missing transitions or additional failure domains.",
+          "Evidence remains insufficient to decide."
+        ]
+      },
+      "next_research_action": "Resume original-source examination when all relevant original documents are available in the working evidence context; reconcile exact requirements, sections, and tests against the reconstructed inventory; only then consider architectural revision.",
+      "authorization_and_scope": {
+        "repository_change": "This manifest-only continuity update is explicitly authorized.",
+        "other_repository_changes": "NOT AUTHORIZED",
+        "publication": "NOT AUTHORIZED",
+        "implementation": "NOT AUTHORIZED",
+        "deployment": "NOT AUTHORIZED",
+        "physical_construction": "NOT AUTHORIZED"
+      },
+      "governing_constraints": [
+        "CAN ⊬ MAY.",
+        "Freeze the evidence. Never freeze the search.",
+        "Maximum machine initiative. Minimum machine authority.",
+        "Human approval governs consequential actions.",
+        "Delegation transfers work, not jurisdiction."
+      ]
+    }
+  }
 }
