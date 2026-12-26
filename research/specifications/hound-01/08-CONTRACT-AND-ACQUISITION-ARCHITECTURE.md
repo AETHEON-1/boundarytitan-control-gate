@@ -85,3 +85,45 @@ If current records suffice, add no HOUND trace schema. If a few fields are missi
 
 **No parallel evidence registry. No unnecessary agent hierarchy. No service split. No implementation decision.**  
 **YELLOW | PREPARATION ONLY. CAN ⊬ MAY.**
+
+
+## 8. Function-level interface audit
+
+The following internal functions were inspected directly. Their existence and passing tests establish bounded code/test presence, not HOUND integration or general completeness.
+
+| Function | Observed behavior | HOUND composition boundary |
+|---|---|---|
+| `routeLane(request, lanes)` | Selects among caller-supplied candidate lane IDs; returns no-match, human-selection-required or preparation route. It never assigns owner or transfers authority. | HOUND supplies candidate lanes; it must not treat routing as semantic discovery or permission. |
+| `runInquisitionEngine(input)` | Generates attacks/questions from supplied claim, evidence IDs, assumptions, owners, consequence, stop/revocation and coverage fields. Returns no machine verdict or closure. | Challenge supplied material only; source acquisition remains outside it. |
+| `inspectPermission(permission, context, now?)` | Checks supplied permission fields and declared time/scope/owner/evidence conditions; action_taken is NONE; output preserves uncertainty and a translation-loss note. | Never represent as live permission inspection or revocation. Evidence IDs alone do not prove evidence content/custody. |
+| `runOmissionsPass(input)` | Scans only supplied surfaces, claims and assumptions; reports missing fields and uninspected surfaces. | A clean result means no omissions in supplied surfaces, not global completeness. |
+| `runInverseExhaustion(input)` / `runConverseExhaustion(input)` | Tests supplied finite witnesses; preserves unsupported bridges and untested surfaces; handoff explicitly disclaims universal proof and closure. | Do not infer universal negation/converse from finite witnesses. |
+| `inspectTransparencyChain(input)` | Sorts supplied events by timestamp string, checks required stages and selected links/owners, and returns bounded continuity. | It does not verify source authenticity, custody, native bytes or external event truth. |
+| `createEvaluationRecord(input)` | Copies supplied evaluation fields, fills schema and machine-boundary flags, and derives event IDs if omitted. | It is a record constructor, not an evaluator or approval function. |
+
+### Existing-code challenge findings
+
+These are concrete review targets, not silently promoted product defects:
+
+1. **Lane status semantics:** `routeLane` can set `selected_lane_id` while returning `HUMAN_LANE_SELECTION_REQUIRED` because owner or stop-path data is missing. The status therefore covers both ambiguous lane selection and missing route prerequisites. HOUND must inspect reasons and not interpret the status as a pure lane-selection result.
+2. **Inquisition strongest attack:** `strongest_attack` is assigned `attacks[0]`, not selected by severity. A medium first attack can be labeled strongest even when a later high-severity attack exists. Do not rely on this field as a severity ranking without a discriminating test or correction.
+3. **ZPH evidence state:** the initial SUPPORTED state is derived from non-empty evidence IDs, not validation of referenced source content or custody. The function's translation-loss field acknowledges this limitation. HOUND must preserve the distinction.
+4. **Transparency actor separation:** the inspected implementation reports separation when at least one authority actor is absent from the disposition-actor set. With authority actors `{A,B}` and disposition actors `{A}`, it can report true despite overlap on A. The existing test covers fully distinct actors, not this overlap case. This is a candidate logic defect requiring an independent test; HOUND must not treat the flag as proof of independent authority.
+5. **Transparency time ordering:** events are sorted lexically by timestamp string without validating canonical timestamp format or clock provenance. Ordering and duplicate/replayed event behavior require adversarial tests.
+6. **Finite-scope limits:** Omissions, Inquisition, ZPH, inverse/converse and transparency all analyze supplied records/surfaces. None acquires external sources or establishes complete universe coverage.
+
+### Existing tests inspected
+
+Tests are present for Lane Router, Inquisition, ZPH, Omissions Pass, Inverse Exhaustion, Converse Exhaustion and End-to-End Transparency. The HOUND branch CI run [#2176](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51893062794) passed TypeScript typecheck, Jest, Python handoff tests, repository-state verification and synthetic-only Foundry reproduction. These are existing project tests, not HOUND-specific integration tests or independent review.
+
+## 9. Contract-level disposition
+
+- Reusable internal functions: PRESENT; actual behaviors bounded as above.
+- Public export of all candidate workflows: NOT PRESENT and not required for an internal composition.
+- Source discovery/retrieval adapter: NOT ESTABLISHED.
+- Native source custody and extraction lineage: NOT ESTABLISHED by inspected contracts.
+- Existing transparency actor-separation logic: candidate correctness concern; independent test NOT RUN.
+- HOUND integration: NOT IMPLEMENTED.
+- Implementation gate: NOT SATISFIED.
+
+No source code, public exports, tests or runtime behavior were changed by this audit.
