@@ -517,13 +517,18 @@
     },
     {
       "path": "encyclopedia-of-chaos/implementation/candidates.json",
-      "size_bytes": 10488,
-      "sha256": "420cb4dfe4c64050418cd478efb8396f8e6b61e0a3fe63ec814d05b1442db15d"
+      "size_bytes": 14362,
+      "sha256": "0ec729ef645a9253a97b24c6a0c46e1a88006c47ac6fbdd4f9296e44da54911f"
     },
     {
       "path": "encyclopedia-of-chaos/implementation/entry.schema.json",
       "size_bytes": 3620,
       "sha256": "49b8cbe36d30918348aa5e71150b3188d04a127bb970979460094b5a0c36eb13"
+    },
+    {
+      "path": "encyclopedia-of-chaos/implementation/machine-test-receipt-2026-12-26.json",
+      "size_bytes": 2446,
+      "sha256": "4758313fe3343dec5dfe5c0b0c6054b2006ac9bbbffc292d16b389202166454a"
     },
     {
       "path": "encyclopedia-of-chaos/implementation/machine-test-receipt.json",
@@ -532,18 +537,18 @@
     },
     {
       "path": "encyclopedia-of-chaos/implementation/mechanisms.json",
-      "size_bytes": 1996,
-      "sha256": "01a4689e5efd0c51623bda25cc1973728bce601d78c0c0783fdf5d77f6e5de2e"
+      "size_bytes": 2224,
+      "sha256": "ee186edd81266968a5699fe5fd715710b0ca37aa2e256c2e7179f5ea7ab62500"
     },
     {
       "path": "encyclopedia-of-chaos/implementation/README.md",
-      "size_bytes": 3086,
-      "sha256": "47b6944fcfbd92584b280939a5bd558ff74f144533df48acd8391e9ad21466e9"
+      "size_bytes": 3481,
+      "sha256": "c375693413b5825349614b51f5bfc6ce3968579f38384a3bd768e96da61a66f4"
     },
     {
       "path": "encyclopedia-of-chaos/implementation/retrieve.cjs",
-      "size_bytes": 6512,
-      "sha256": "1a8294364800acbfe4a96d19d4b5f2d7015e425d83f128f32e1f9b42b5a388d3"
+      "size_bytes": 6986,
+      "sha256": "a35fba868ca135a55817f529a60da8f088af40decda0c9fd25d8ac8ad521b26f"
     },
     {
       "path": "encyclopedia-of-chaos/laboratories/BT-CTC-001/EC-MAR-001.md",
