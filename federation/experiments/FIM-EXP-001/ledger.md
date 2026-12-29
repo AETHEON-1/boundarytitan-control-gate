@@ -11,7 +11,7 @@
 | Frozen task packet | RECORDED | v0.1 |
 | GPT independent contribution | RECORDED | Model-generated, not externally verified |
 | Gemini independent contribution | RECEIVED | User supplied independent submission; recorded verbatim as provided |
-| Meta AI independent contribution | NOT RUN | Awaiting user-operated submission |
+| Meta AI independent contribution | RECEIVED | User supplied submission; recorded in `meta-independent.md`; original provider session and metadata unverified |
 | Grok independent contribution | NOT RUN | Awaiting user-operated submission |
 | Cross-review | NOT STARTED | Must wait until independent round is frozen |
 | Synthesis | NOT STARTED | Must preserve dissent |
@@ -22,9 +22,9 @@
 
 GPT contribution was generated in ChatGPT during the 2026-12-28 conversation using the task packet's core question and constraints. It was recorded as the GPT independent contribution before any external model response was available in this experiment.
 
-Gemini independent submission was supplied by the user in this conversation and recorded in `gemini-independent.md`. This is user-provided transcript content; the original provider session, exact UI timestamp, displayed model label, memory settings, packet hash, and response hash have not been independently inspected or verified. No Gemini account was accessed by this assistant. Meta AI and Grok responses remain outstanding. No API calls to those providers were made.
+Gemini independent submission was supplied by the user in this conversation and recorded in `gemini-independent.md`. This is user-provided transcript content; the original provider session, exact UI timestamp, displayed model label, memory settings, packet hash, and response hash have not been independently inspected or verified. Meta AI independent submission was subsequently supplied by the user and recorded in `meta-independent.md`; its original provider session, exact displayed model/version, UI surface, timestamps, memory/personalization state, browsing state, and response-byte hash have not been independently inspected or verified. No Gemini or Meta AI account was accessed by this assistant. Grok remains outstanding. No API calls to those providers were made.
 
-## Initial observations (not comparative findings)
+## Meta AI contribution (not a comparative finding)\n\nMeta AI independently proposes treating the federation as a contamination-controlled dissent generator rather than a consensus engine. It emphasizes unobservable consumer-UI state, operator authority leakage, archive completeness risks, and the need for a negative ledger covering attempts, reruns, truncations, refusals, and discarded responses. It recommends preregistration, one attempt absent documented technical failure, frozen artifacts with explicit provenance limits, delayed reading where feasible, and human per-claim disposition. It proposes multi-packet comparison against a single-model control and metrics for unique valid findings, seeded-omission detection, dissent preservation, unknown discipline, contamination, operator cost, and correlated errors. These are recorded as Meta AI's proposals, not accepted protocol changes or verified results.\n\n## Initial observations (not comparative findings)
 
 Gemini's contribution independently proposes an Air-Gapped Blind-Packet Federation protocol, local SHA-256 capture, fresh contexts, a dissent-first cross-review, and a bounded claim-disposition ledger. It identifies the human operator as a major contamination and authority-collapse risk, and introduces explicit contamination-event and operator-labor metrics. These are recorded as Gemini's claims and proposals, not verified facts or accepted protocol changes. No cross-model comparison or synthesis has been performed.
 
@@ -49,4 +49,4 @@ These are one model's hypotheses and recommendations. They are not consensus or 
 
 ## Audit warning
 
-The task packet and GPT contribution are not proof that a four-model experiment has been completed. Current status is PARTIAL. Two contributions are recorded (GPT and Gemini); Meta AI and Grok remain outstanding. No four-model comparison, consensus, or performance claim is supportable.
+The task packet and GPT contribution are not proof that a four-model experiment has been completed. Current status is PARTIAL (3 of 4 submissions received). Two contributions are recorded (GPT and Gemini); Grok remains outstanding. No four-model comparison, consensus, or performance claim is supportable.
