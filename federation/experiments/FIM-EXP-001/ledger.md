@@ -10,7 +10,7 @@
 |---|---|---|
 | Frozen task packet | RECORDED | v0.1 |
 | GPT independent contribution | RECORDED | Model-generated, not externally verified |
-| Gemini independent contribution | NOT RUN | Awaiting user-operated submission |
+| Gemini independent contribution | RECEIVED | User supplied independent submission; recorded verbatim as provided |
 | Meta AI independent contribution | NOT RUN | Awaiting user-operated submission |
 | Grok independent contribution | NOT RUN | Awaiting user-operated submission |
 | Cross-review | NOT STARTED | Must wait until independent round is frozen |
@@ -22,9 +22,11 @@
 
 GPT contribution was generated in ChatGPT during the 2026-12-28 conversation using the task packet's core question and constraints. It was recorded as the GPT independent contribution before any external model response was available in this experiment.
 
-No Gemini, Meta AI, or Grok response has been obtained or represented as obtained. No API calls to those providers were made. No external provider account was accessed.
+Gemini independent submission was supplied by the user in this conversation and recorded in `gemini-independent.md`. This is user-provided transcript content; the original provider session, exact UI timestamp, displayed model label, memory settings, packet hash, and response hash have not been independently inspected or verified. No Gemini account was accessed by this assistant. Meta AI and Grok responses remain outstanding. No API calls to those providers were made.
 
 ## Initial observations (not comparative findings)
+
+Gemini's contribution independently proposes an Air-Gapped Blind-Packet Federation protocol, local SHA-256 capture, fresh contexts, a dissent-first cross-review, and a bounded claim-disposition ledger. It identifies the human operator as a major contamination and authority-collapse risk, and introduces explicit contamination-event and operator-labor metrics. These are recorded as Gemini's claims and proposals, not verified facts or accepted protocol changes. No cross-model comparison or synthesis has been performed.
 
 GPT's independent contribution identified:
 1. provider diversity is not equivalent to epistemic independence;
@@ -37,7 +39,7 @@ These are one model's hypotheses and recommendations. They are not consensus or 
 
 ## Required next steps
 
-1. Submit the exact frozen task packet independently to Gemini, Meta AI, and Grok.
+1. Submit the exact frozen task packet independently to Meta AI and Grok; Gemini's response is recorded, but packet identity and session metadata remain unverified.
 2. Save raw responses verbatim in their designated files, with provider label, displayed model, interface, timestamp/timezone, operator, and truncation/tool-use notes.
 3. Record any refusal, unavailability, or provider limit as NOT RUN or PARTIAL.
 4. Freeze all independent responses before beginning cross-review.
@@ -47,4 +49,4 @@ These are one model's hypotheses and recommendations. They are not consensus or 
 
 ## Audit warning
 
-The task packet and GPT contribution are not proof that a four-model experiment has been completed. Current status is PARTIAL. No four-model comparison, consensus, or performance claim is supportable.
+The task packet and GPT contribution are not proof that a four-model experiment has been completed. Current status is PARTIAL. Two contributions are recorded (GPT and Gemini); Meta AI and Grok remain outstanding. No four-model comparison, consensus, or performance claim is supportable.
