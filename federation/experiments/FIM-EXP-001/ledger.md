@@ -1,6 +1,6 @@
 # FIM-EXP-001 Evidence Ledger
 
-**Current state:** COLLECTION COMPLETE; REVIEW PHASE PAUSED  
+**Current state:** COLLECTION COMPLETE; TWO RESEARCH TRACKS AUTHORIZED SEQUENTIALLY  
 **Prepared:** 2026-12-28  
 **Branch:** research/fim-proposed-subsystem-v0.1
 
@@ -13,10 +13,11 @@
 | Gemini independent contribution | RECEIVED | User supplied independent submission; recorded verbatim as provided |
 | Meta AI independent contribution | RECEIVED | User supplied submission; recorded in `meta-independent.md`; original provider session and metadata unverified |
 | Grok independent contribution | RECEIVED | User supplied submission; recorded in `grok-independent.md`; original provider session and metadata unverified |
-| Cross-review | PAUSED / NOT AUTHORIZED | Explicitly deferred; see `protocol-design-issue-FIM-PD-001.md` |
-| Human-only extraction / synthesis | NOT STARTED | Not authorized; method decision deferred in FIM-PD-001 |
+| Human-only structured extraction | AUTHORIZED; HUMAN ACTION REQUIRED; NOT STARTED | First track; must be performed and attested by the human operator without model exposure; separate artifact required |
+| Cross-review | AUTHORIZED AFTER HUMAN EXTRACTION FREEZE; NOT STARTED | Second track; original frozen submissions only; preserve separate reviewer outputs and exposure metadata |
+| Combined synthesis | NOT AUTHORIZED | Separate authorization required; neither track may overwrite or silently absorb the other |
 | External verification | NOT STARTED | Requires source/test/human checks |
-| Human disposition | RECORDED: PAUSE APPROVED | Human owner reviewed and approved FIM-PD-001 and its deferred-decision state; no next-phase method authorized |
+| Human disposition | RECORDED: BOTH TRACKS AUTHORIZED | Human owner instructed “Resume both paths” on 2026-12-28; authorization is sequential and preparation/research-only |
 
 ## Provenance
 
@@ -49,10 +50,12 @@ These are one model's hypotheses and recommendations. They are not consensus or 
 
 1. Confirm the four captured artifacts and record any missing submission metadata or operator-side deviations in a negative ledger.
 2. Preserve the open protocol-design dispute in `protocol-design-issue-FIM-PD-001.md`.
-3. Keep cross-review, human-only extraction, and synthesis paused until the human owner explicitly selects and authorizes a bounded method.
-4. After authorization only, conduct the selected method while preserving raw artifacts, dissent, and unknowns.
-5. Verify candidate claims against repository doctrine, external primary sources, deterministic tests, or qualified human review.
-6. Record human disposition separately.
+3. Human operator performs and attests the human-only structured extraction first; no model is to perform or certify this track.
+4. Freeze the human-only extraction artifact and record its hash/provenance before any cross-review exposure.
+5. Conduct the separately authorized cross-review only after step 4, using the original frozen submissions; capture each reviewer output and exposure metadata.
+6. Keep the human-only and cross-review records distinct. Combined synthesis remains unauthorized.
+7. Verify candidate claims against repository doctrine, external primary sources, deterministic tests, or qualified human review only as a separately tracked activity.
+8. Record human disposition separately.
 
 ## Independence and provenance caveat
 
@@ -60,4 +63,4 @@ The operator has had access to earlier experiment contributions during this ongo
 
 ## Audit warning
 
-All four provider-labelled contributions are now recorded in the research branch. This completes transcript collection only. It does not establish independent sessions, identical packet delivery, epistemic independence, comparative quality, or FIM effectiveness. The human owner reviewed and approved FIM-PD-001 and its pause disposition on 2026-12-28. Cross-review remains PAUSED / NOT AUTHORIZED; human-only extraction and synthesis remain NOT STARTED / NOT AUTHORIZED. This approval confirms the pause and preserves the unresolved method decision. It does not authorize either next-phase method. No consensus, verification, or performance claim is supportable.
+All four provider-labelled contributions are now recorded in the research branch. This completes transcript collection only. It does not establish independent sessions, identical packet delivery, epistemic independence, comparative quality, or FIM effectiveness. The human owner instructed “Resume both paths” on 2026-12-28. Both bounded tracks are authorized sequentially: human-only extraction first (human operator action and attestation required), then cross-review after the extraction record is frozen. Neither track has started merely by authorization. Combined synthesis remains unauthorized. The original four submissions' independence, comparative value, and provider provenance remain unestablished. No consensus, verification, or performance claim is supportable.
