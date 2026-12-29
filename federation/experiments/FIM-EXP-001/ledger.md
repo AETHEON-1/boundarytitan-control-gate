@@ -13,8 +13,8 @@
 | Gemini independent contribution | RECEIVED | User supplied independent submission; recorded verbatim as provided |
 | Meta AI independent contribution | RECEIVED | User supplied submission; recorded in `meta-independent.md`; original provider session and metadata unverified |
 | Grok independent contribution | RECEIVED | User supplied submission; recorded in `grok-independent.md`; original provider session and metadata unverified |
-| Cross-review | NOT STARTED | Must wait until independent round is frozen |
-| Synthesis | NOT STARTED | Must preserve dissent |
+| Cross-review | PAUSED / NOT AUTHORIZED | Explicitly deferred; see `protocol-design-issue-FIM-PD-001.md` |
+| Human-only extraction / synthesis | NOT STARTED | Not authorized; method decision deferred in FIM-PD-001 |
 | External verification | NOT STARTED | Requires source/test/human checks |
 | Human disposition | NOT RECORDED | Human owner retains decision |
 
@@ -48,9 +48,9 @@ These are one model's hypotheses and recommendations. They are not consensus or 
 ## Required next steps
 
 1. Confirm the four captured artifacts and record any missing submission metadata or operator-side deviations in a negative ledger.
-2. Obtain an explicit human phase transition before any cross-review or synthesis. Receipt of the fourth response does not itself authorize comparison.
-3. Resolve the protocol dispute before comparison: the current FIM Protocol v0.1 anticipates cross-review, while Grok recommends no cross-review and human-only extraction; Meta AI requires a separate human gate for cross-review.
-4. If authorized, conduct the selected review method while preserving raw artifacts, dissent, and unknowns.
+2. Preserve the open protocol-design dispute in `protocol-design-issue-FIM-PD-001.md`.
+3. Keep cross-review, human-only extraction, and synthesis paused until the human owner explicitly selects and authorizes a bounded method.
+4. After authorization only, conduct the selected method while preserving raw artifacts, dissent, and unknowns.
 5. Verify candidate claims against repository doctrine, external primary sources, deterministic tests, or qualified human review.
 6. Record human disposition separately.
 
@@ -60,4 +60,4 @@ The operator has had access to earlier experiment contributions during this ongo
 
 ## Audit warning
 
-All four provider-labelled contributions are now recorded in the research branch. This completes transcript collection only. It does not establish independent sessions, identical packet delivery, epistemic independence, comparative quality, or FIM effectiveness. Cross-review and synthesis remain NOT STARTED pending an explicit human phase transition. No consensus, verification, or performance claim is supportable.
+All four provider-labelled contributions are now recorded in the research branch. This completes transcript collection only. It does not establish independent sessions, identical packet delivery, epistemic independence, comparative quality, or FIM effectiveness. Cross-review is PAUSED / NOT AUTHORIZED; human-only extraction and synthesis remain NOT STARTED. The method decision is explicitly deferred in FIM-PD-001. No consensus, verification, or performance claim is supportable.
