@@ -39,7 +39,7 @@ These are one model's hypotheses and recommendations. They are not consensus or 
 
 ## Required next steps
 
-1. Submit the exact frozen task packet independently to Meta AI and Grok; Gemini's response is recorded, but packet identity and session metadata remain unverified.
+1. Submit the exact frozen task packet independently to Grok; Meta AI's response is now recorded, but packet identity and session metadata for Gemini and Meta AI remain unverified.
 2. Save raw responses verbatim in their designated files, with provider label, displayed model, interface, timestamp/timezone, operator, and truncation/tool-use notes.
 3. Record any refusal, unavailability, or provider limit as NOT RUN or PARTIAL.
 4. Freeze all independent responses before beginning cross-review.
@@ -47,6 +47,6 @@ These are one model's hypotheses and recommendations. They are not consensus or 
 6. Verify claims against repository doctrine, external primary sources, deterministic tests, or qualified human review.
 7. Record human disposition separately.
 
-## Audit warning
+## Independence and provenance caveat\n\nThe operator has had access to earlier experiment contributions during this ongoing conversation before the Meta AI transcript was supplied here. Whether the operator read those earlier outputs before submitting the packet to Meta AI, whether Meta AI received a fresh session, and whether the exact packet was submitted verbatim are not established by the available evidence. Treat operator-side contamination and stimulus identity as UNKNOWN; do not claim demonstrated independence. Record any known read/submission order and any deviations in a negative ledger before cross-review.\n\n## Audit warning
 
-The task packet and GPT contribution are not proof that a four-model experiment has been completed. Current status is PARTIAL (3 of 4 submissions received). Two contributions are recorded (GPT and Gemini); Grok remains outstanding. No four-model comparison, consensus, or performance claim is supportable.
+The task packet and GPT contribution are not proof that a four-model experiment has been completed. Current status is PARTIAL (3 of 4 submissions received). Three contributions are recorded (GPT, Gemini, and Meta AI); Grok remains outstanding. No four-model comparison, consensus, or performance claim is supportable.
