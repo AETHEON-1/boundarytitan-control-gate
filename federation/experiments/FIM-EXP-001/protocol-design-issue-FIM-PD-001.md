@@ -1,20 +1,20 @@
 # FIM-EXP-001 Protocol Design Issue: Cross-Review vs. Human-Only Extraction
 
 **Issue ID:** FIM-PD-001  
-**Status:** REVIEWED AND APPROVED — PAUSE / DECISION DEFERRED  
+**Status:** HUMAN AUTHORIZATION RECORDED — BOTH TRACKS RESUMED, SEQUENTIALLY  
 **Authority:** Preparation / research only  
 **Recorded:** 2026-12-28  
 **Scope:** FIM-EXP-001 only; no core architecture authority
 
 ## Decision state
 
-The four provider-labelled contributions have been collected and recorded. On 2026-12-28, the human owner reviewed and approved this issue record and its pause disposition. Approval applies to preserving the disagreement and maintaining the pause; it does not select either next-phase method or authorize cross-review, human-only extraction, or synthesis.
+The four provider-labelled contributions have been collected and recorded. On 2026-12-28, the human owner explicitly instructed: “Resume both paths.” This is recorded as authorization to resume two bounded research tracks in sequence: (1) human-only structured extraction, performed and attested by the human operator, with no model exposure; then (2) cross-review of the frozen original submissions by reviewing models, after the human-only extraction record is frozen. The tracks must remain separate. This does not authorize synthesis that merges their records, verification by model agreement, or any core architecture change.
 
-**Cross-review: PAUSED / NOT AUTHORIZED.**  
-**Human-only structured extraction: NOT AUTHORIZED / NOT STARTED.**  
-**Synthesis: NOT STARTED.**
+**Human-only structured extraction: AUTHORIZED; HUMAN OPERATOR ACTION REQUIRED; NOT YET STARTED.**  
+**Cross-review: AUTHORIZED AFTER HUMAN-ONLY EXTRACTION IS FROZEN; NOT YET STARTED.**  
+**Combined synthesis: NOT AUTHORIZED.**
 
-No phase transition is inferred from receipt of the fourth contribution. This record does not select either method.
+The phase transition is based on the human owner's explicit instruction to resume both paths. Sequence is mandatory to preserve the human-only track from cross-review contamination. No cross-review may begin until the human-only extraction artifact is frozen and its operator attestation recorded.
 
 ## Competing proposals
 
@@ -59,5 +59,5 @@ Meta AI calls for a negative ledger covering prompts not sent, discarded respons
 
 ## Current disposition
 
-**REVIEWED AND APPROVED: PAUSE.** The human owner approved this issue record and its deferred-decision state. No cross-review, human-only extraction, or synthesis is authorized. Neither proposal is adopted. A separate explicit human decision is required to select and authorize a bounded next-phase method.
+**AUTHORIZED: BOTH TRACKS, SEQUENTIALLY.** Human-only structured extraction is the first track and requires actual human operator action and attestation; this assistant must not impersonate that role. Once its record is frozen, cross-review may begin as a separate track using the original frozen submissions. Record all model exposures, reviewer identities as displayed, prompt versions, response captures, and deviations. Keep both outputs distinct. Combined synthesis, verification claims, FIM adoption, and core changes remain outside this authorization.
 
