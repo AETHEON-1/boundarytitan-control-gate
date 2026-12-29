@@ -1,14 +1,14 @@
 # FIM-EXP-001 Protocol Design Issue: Cross-Review vs. Human-Only Extraction
 
 **Issue ID:** FIM-PD-001  
-**Status:** OPEN — DECISION DEFERRED  
+**Status:** REVIEWED AND APPROVED — PAUSE / DECISION DEFERRED  
 **Authority:** Preparation / research only  
 **Recorded:** 2026-12-28  
 **Scope:** FIM-EXP-001 only; no core architecture authority
 
 ## Decision state
 
-The four provider-labelled contributions have been collected and recorded. The user explicitly directed the project to pause before cross-review and preserve the protocol disagreement as an open design issue.
+The four provider-labelled contributions have been collected and recorded. On 2026-12-28, the human owner reviewed and approved this issue record and its pause disposition. Approval applies to preserving the disagreement and maintaining the pause; it does not select either next-phase method or authorize cross-review, human-only extraction, or synthesis.
 
 **Cross-review: PAUSED / NOT AUTHORIZED.**  
 **Human-only structured extraction: NOT AUTHORIZED / NOT STARTED.**  
@@ -59,5 +59,5 @@ Meta AI calls for a negative ledger covering prompts not sent, discarded respons
 
 ## Current disposition
 
-**PAUSE.** No cross-review, human-only extraction, or synthesis will begin until the human owner explicitly selects and authorizes a bounded next-phase method. This issue remains open; neither proposal is adopted.
+**REVIEWED AND APPROVED: PAUSE.** The human owner approved this issue record and its deferred-decision state. No cross-review, human-only extraction, or synthesis is authorized. Neither proposal is adopted. A separate explicit human decision is required to select and authorize a bounded next-phase method.
 
