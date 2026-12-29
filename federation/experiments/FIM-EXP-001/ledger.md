@@ -1,6 +1,6 @@
 # FIM-EXP-001 Evidence Ledger
 
-**Current state:** PARTIAL  
+**Current state:** COLLECTION COMPLETE; REVIEW PHASE PAUSED  
 **Prepared:** 2026-12-28  
 **Branch:** research/fim-proposed-subsystem-v0.1
 
@@ -16,7 +16,7 @@
 | Cross-review | PAUSED / NOT AUTHORIZED | Explicitly deferred; see `protocol-design-issue-FIM-PD-001.md` |
 | Human-only extraction / synthesis | NOT STARTED | Not authorized; method decision deferred in FIM-PD-001 |
 | External verification | NOT STARTED | Requires source/test/human checks |
-| Human disposition | NOT RECORDED | Human owner retains decision |
+| Human disposition | RECORDED: PAUSE APPROVED | Human owner reviewed and approved FIM-PD-001 and its deferred-decision state; no next-phase method authorized |
 
 ## Provenance
 
@@ -60,4 +60,4 @@ The operator has had access to earlier experiment contributions during this ongo
 
 ## Audit warning
 
-All four provider-labelled contributions are now recorded in the research branch. This completes transcript collection only. It does not establish independent sessions, identical packet delivery, epistemic independence, comparative quality, or FIM effectiveness. Cross-review is PAUSED / NOT AUTHORIZED; human-only extraction and synthesis remain NOT STARTED. The method decision is explicitly deferred in FIM-PD-001. No consensus, verification, or performance claim is supportable.
+All four provider-labelled contributions are now recorded in the research branch. This completes transcript collection only. It does not establish independent sessions, identical packet delivery, epistemic independence, comparative quality, or FIM effectiveness. The human owner reviewed and approved FIM-PD-001 and its pause disposition on 2026-12-28. Cross-review remains PAUSED / NOT AUTHORIZED; human-only extraction and synthesis remain NOT STARTED / NOT AUTHORIZED. This approval confirms the pause and preserves the unresolved method decision. It does not authorize either next-phase method. No consensus, verification, or performance claim is supportable.
