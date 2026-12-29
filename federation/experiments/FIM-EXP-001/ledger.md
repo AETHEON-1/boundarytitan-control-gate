@@ -64,3 +64,24 @@ The operator has had access to earlier experiment contributions during this ongo
 ## Audit warning
 
 All four provider-labelled contributions are now recorded in the research branch. This completes transcript collection only. It does not establish independent sessions, identical packet delivery, epistemic independence, comparative quality, or FIM effectiveness. The human owner instructed “Resume both paths” on 2026-12-28. Both bounded tracks are authorized sequentially: human-only extraction first (human operator action and attestation required), then cross-review after the extraction record is frozen. Neither track has started merely by authorization. Combined synthesis remains unauthorized. The original four submissions' independence, comparative value, and provider provenance remain unestablished. No consensus, verification, or performance claim is supportable.
+
+
+## H2 preparation record
+
+**Preparation date:** 2026-12-28  
+**State:** PREPARATION ARTIFACTS CREATED; H2 NOT STARTED
+
+Created the following H2 support artifacts on the research branch:
+
+- `H2-source-index.md`: source paths and Git blob identities for the four original provider-labelled contribution files.
+- `H2-review-prompt-v0.1.md`: common reviewer instructions, preflight gate, structured critique requirements, and authority constraints.
+- `H2-review-rubric-v0.1.md`: descriptive finding classes, uncertainty dispositions, and anti-consensus safeguards.
+- `H2-review-capture-template.md`: session provenance, exact exposure, negative ledger, raw output preservation, integrity, and operator attestation fields.
+
+The source index records Git blob object IDs, not response-byte SHA-256 hashes. Source files were fetched using base64 encoding for identity lookup; their contribution text was not decoded or reviewed for this preparation. No H1 extraction content was accessed, created, or modified. No provider session was opened, no reviewer prompt or source was transmitted, and no H2 output was generated.
+
+**H1:** AUTHORIZED; HUMAN OPERATOR ACTION REQUIRED; NOT STARTED; NOT FROZEN.  
+**H2:** AUTHORIZED ONLY AFTER VERIFIED H1 FREEZE; PREPARATION COMPLETE; NOT STARTED.  
+**Combined synthesis:** NOT AUTHORIZED.
+
+Before H2 execution, re-fetch all four source files and compare their current Git blob identities with `H2-source-index.md`. Confirm and record the H1 freeze artifact and operator attestation. For each reviewer, capture the exact prompt and exact material actually exposed; record all omissions, truncations, retries, refusals, and other deviations. If the source identities differ or the H1 gate cannot be verified, stop.
