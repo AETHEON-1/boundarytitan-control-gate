@@ -85,3 +85,10 @@ The source index records Git blob object IDs, not response-byte SHA-256 hashes. 
 **Combined synthesis:** NOT AUTHORIZED.
 
 Before H2 execution, re-fetch all four source files and compare their current Git blob identities with `H2-source-index.md`. Confirm and record the H1 freeze artifact and operator attestation. For each reviewer, capture the exact prompt and exact material actually exposed; record all omissions, truncations, retries, refusals, and other deviations. If the source identities differ or the H1 gate cannot be verified, stop.
+
+
+## Experiment index and preparation audit
+
+Added `README.md` as the FIM-EXP-001 navigation and phase-gate index. It identifies the original materials, the intentionally unfilled H1 template, H2 preparation artifacts, and the preflight conditions for any future H2 exposure. The index was fetched after creation to verify its repository presence.
+
+Preparation audit re-fetched the H1 template, H2 source index, H2 prompt, H2 rubric, and H2 capture template. The H1 template remains unfilled. H2 artifacts remain marked PREPARED / NOT USED / NOT STARTED. No reviewer session or source exposure occurred. This audit does not constitute H1 completion or authorize bypass of the H1 freeze gate.
