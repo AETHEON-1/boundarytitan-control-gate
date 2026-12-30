@@ -115,6 +115,7 @@
 | `REVIEW-SURFACE-BOUNDARY.md` | Review boundary |
 | `REVIEW-SURFACE-HTK.md` | Human Translation Key review surface |
 | `SPECIALIST-HANDOFF-v0.1.md` | Specialist handoff contract |
+| `research/SPECIALIST-HANDOFF-PACKAGE-v0.2.md` | End-to-end specialist preparation pipeline, evidence-backed dossiers, exact-package human dispatch gate, response custody and adversarial acceptance criteria; design proposal only |
 | [`SPECIALIST-HANDOFF-REPO-SECURITY-2026-10-26-v0.1.md`](./SPECIALIST-HANDOFF-REPO-SECURITY-2026-10-26-v0.1.md) | October 26 CI hardening evidence, dependency-audit findings, unenabled merge gate, and bounded specialist denial tests |
 | `SPECIALIST-HANDOFF-READINESS.md` | Handoff readiness state |
 | `challenges/CHALLENGE-REGISTER.md` | Open adversarial challenge register, including BT-BCS-AZURE-RCI-002 |
