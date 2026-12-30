@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-26",
+  "state": "MACHINE_TEST_ONLY",
+  "scope": "EC-MIKA-001 candidate corpus revision: six records and 20 proposed mechanisms; new candidate EC-BT-PR322-001",
+  "environment": "JavaScript orchestration isolate executing the same validation, ingestion, retrieval and test logic as retrieve.cjs; Node CLI NOT EXECUTED",
+  "independent_review": "NOT PERFORMED",
+  "tests": [
+    {
+      "name": "all current candidates validate",
+      "result": "PASS"
+    },
+    {
+      "name": "maritime-to-AI override and aviation positive control",
+      "result": "PASS"
+    },
+    {
+      "name": "correlated errors not returned as override failure",
+      "result": "PASS"
+    },
+    {
+      "name": "common dependency retrieved",
+      "result": "PASS"
+    },
+    {
+      "name": "unknown mandatory field rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "blank required text rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "machine admission rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "unknown mechanism rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "duplicate revision rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "correction latest and historical retention",
+      "result": "PASS"
+    },
+    {
+      "name": "unclassified record remains text searchable",
+      "result": "PASS"
+    },
+    {
+      "name": "provenance and counterevidence survive retrieval",
+      "result": "PASS"
+    },
+    {
+      "name": "unknown query mechanism rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "null search is explicit empty result",
+      "result": "PASS"
+    },
+    {
+      "name": "deterministic ordering",
+      "result": "PASS"
+    },
+    {
+      "name": "repository manifest drift candidate is retrievable",
+      "result": "PASS"
+    },
+    {
+      "name": "non-atomic artifact update remains separately classified",
+      "result": "PASS"
+    },
+    {
+      "name": "investigator-induced calculation failures remain discoverable",
+      "result": "PASS"
+    }
+  ],
+  "limitations": [
+    "This is not Node CLI execution.",
+    "The functions and tests are machine-authored; no independent test author or reviewer.",
+    "The candidate source is a GitHub Actions run pointer and repository read-backs, not an independently held source snapshot.",
+    "Candidate classifications remain CANDIDATE; no canonical admission or production deployment."
+  ]
+}

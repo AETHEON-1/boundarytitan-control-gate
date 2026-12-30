@@ -33,7 +33,7 @@ function runTests(schema,registry,records){
  const check=(name,fn)=>{try{if(!fn())throw Error("assertion false");results.push({name,result:"PASS"})}catch(e){results.push({name,result:"FAIL",error:String(e)})}};
  const rejects=fn=>{try{fn();return false}catch{return true}};
  const data=ingest(records,schema,registry), query=o=>retrieve(data,registry,o);
- check("all initial candidates validate",()=>data.length===5);
+ check("all current candidates validate",()=>data.length===6);
  check("maritime-to-AI override and aviation positive control",()=>{const q=query({mechanism:"FM-009",text:"autonomous AI recovery"});return q.some(x=>x.id==="EC-GL-010")&&q.some(x=>x.id==="EC-GL-009"&&x.matched_mechanisms[0].relation==="POSITIVE_CONTROL")});
  check("correlated errors not returned as override failure",()=>!query({mechanism:"FM-009"}).some(x=>x.id==="EC-CMDF-002"));
  check("common dependency retrieved",()=>query({mechanism:"FM-001"}).some(x=>x.id==="EC-GL-001"));
@@ -48,6 +48,10 @@ function runTests(schema,registry,records){
  check("unknown query mechanism rejected",()=>rejects(()=>query({mechanism:"FM-999"})));
  check("null search is explicit empty result",()=>query({text:"zzqnonexistenttoken"}).length===0);
  check("deterministic ordering",()=>JSON.stringify(query({text:"recovery"}))===JSON.stringify(retrieve([...data].reverse(),registry,{text:"recovery"})));
+
+ check("repository manifest drift candidate is retrievable",()=>query({mechanism:"FM-019"}).some(x=>x.id==="EC-BT-PR322-001"&&x.matched_mechanisms.some(m=>m.id==="FM-019"&&m.relation==="REPORTED")));
+ check("non-atomic artifact update remains separately classified",()=>query({mechanism:"FM-020"}).some(x=>x.id==="EC-BT-PR322-001"));
+ check("investigator-induced calculation failures remain discoverable",()=>query({mechanism:"FM-014"}).some(x=>x.id==="EC-BT-PR322-001"));
  return results;
 }
 module.exports={checkSchema,ingest,retrieve,runTests};

@@ -168,5 +168,47 @@
     ],
     "independent_review": "PENDING for this classification and any transfer; source investigation status is separate.",
     "authority_state": "CANDIDATE"
+  },
+  {
+    "id": "EC-BT-PR322-001",
+    "revision": 1,
+    "title": "The Manifest That Did Not Match Its Own Files",
+    "source": {
+      "url": "https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/51891946537",
+      "retrieved": "2026-12-25",
+      "kind": "GitHub Actions run #2169 and related PR #322 branch checks; detailed chronology: encyclopedia-of-chaos/2026-12-26-hound-pr322-manifest-drift.md.",
+      "custody": "Public GitHub run/job logs and repository read-backs; no independently held source snapshot or independent custodian."
+    },
+    "mechanisms": [
+      {
+        "id": "FM-019",
+        "relation": "REPORTED",
+        "rationale": "Repository-state verification and byte-level read-backs established file-size and SHA-256 metadata divergence."
+      },
+      {
+        "id": "FM-020",
+        "relation": "REPORTED",
+        "rationale": "Several HOUND document changes landed without matching manifest metadata in the same commit, producing additional transient drift."
+      },
+      {
+        "id": "FM-014",
+        "relation": "REPORTED",
+        "rationale": "Four locally authored SHA-256 helper attempts failed validation/known-answer checks and their outputs were discarded."
+      }
+    ],
+    "authority_state": "CANDIDATE",
+    "original_domain": "Software repository integrity verification",
+    "original_proposition": "A repository manifest accurately describes the byte size and digest of each in-scope file.",
+    "rejected_assumption": "Passing typecheck, unit tests and handoff tests is sufficient to establish repository-state integrity.",
+    "failure_mechanism": "The verifier detected stale size and SHA-256 metadata for four pre-existing base files. Separate HOUND document updates also landed without matching manifest updates in the same commit. The originating cause of the four base-file mismatches remains UNKNOWN.",
+    "failure_conditions": "PR #322 push and pull_request checks across 18 workflow events and 10 unique commits. TypeScript, Jest and Python handoff tests passed; repository-state verification failed; synthetic Foundry reproduction was skipped.",
+    "observed_consequence": "Eighteen workflow events failed at repository-state verification. Four pre-existing manifest entries were corrected on the HOUND draft branch without changing their source files. Subsequent push and pull_request checks #2174 through #2181 passed on corrected branch commits.",
+    "remaining_useful_information": "Repository-state verification detects an integrity layer distinct from typechecking and functional tests. File and manifest updates should be atomic. Digest tools must pass known-answer tests before their outputs are used.",
+    "uncertainty": "The originating process or first commit that made the four base manifest entries stale remains unknown. No independent reviewer or custodian was involved. No HOUND runtime was implemented or tested.",
+    "counterevidence": "TypeScript typecheck, Jest and Python handoff tests passed during the failed runs. Later CI checks passed after branch-only manifest correction. No malicious tampering, source falsity, data loss or production impact is established.",
+    "transfer_applications": "Source manifests, package inventories, build artifact digests, evidence catalogs, audit logs and data-lineage records.",
+    "transfer_limitations": "Repository metadata drift does not prove tampering, source falsity, runtime defect or authority failure. A CI pass is not independent certification of the verifier.",
+    "reopening_conditions": "Any new manifest mismatch, independent rehash, generator scope change, verifier regression, source byte change or independent review finding.",
+    "independent_review": "NOT PERFORMED. Run inspection and file read-backs were performed within the same investigation; no independent source snapshot or custodian."
   }
 ]

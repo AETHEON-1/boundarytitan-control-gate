@@ -1,5 +1,5 @@
 {
-  "version": "0.1",
+  "version": "0.2",
   "status": "CANDIDATE",
   "mechanisms": [
     {
@@ -90,6 +90,16 @@
     {
       "id": "FM-018",
       "label": "Domain-transfer error",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "FM-019",
+      "label": "Integrity metadata divergence",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "FM-020",
+      "label": "Non-atomic artifact/manifest update",
       "status": "CANDIDATE"
     }
   ]
