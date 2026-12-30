@@ -52,8 +52,8 @@
     },
     {
       "path": "03-DOCTRINE-INVARIANT-REGISTER.md",
-      "size_bytes": 3902,
-      "sha256": "21082289d968373eab56c79ec522197abdd051d1673fb62575864bfb9b1e492e"
+      "size_bytes": 4570,
+      "sha256": "9c5995a5c391764ede33ab9949379d1e8cf4c0d164f89b031f151bae18c32f55"
     },
     {
       "path": "04-GLOSSARY.md",
@@ -137,8 +137,8 @@
     },
     {
       "path": "19-TRACEABILITY-LEDGER.md",
-      "size_bytes": 1192,
-      "sha256": "0a2fdb519064a9c87f7652a696392185325c066ed23cd882fd67dc8cd3aa26b5"
+      "size_bytes": 5597,
+      "sha256": "e8c7694c9cb169a75ce86a80ccfdb0ef1d67fe897025d1445723fca83103d938"
     },
     {
       "path": "20-BREAK-PASS-REPORT.md",
@@ -852,8 +852,8 @@
     },
     {
       "path": "public-outreach-log/README.md",
-      "size_bytes": 4309,
-      "sha256": "c551ff5371ffefb75d5a2ae9888a2d7bf2c6f02f268180176d946be9e98d8d8d"
+      "size_bytes": 11526,
+      "sha256": "59d086c5e8915aee1bfaaa5c1189a62901bb305b4848061bb842b7bf901aea10"
     },
     {
       "path": "PUBLICATION_MANIFEST.md",
@@ -867,8 +867,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 5737,
-      "sha256": "868ffa3417cc10b09855ba9210da1ef1eb94c6e4c3c252d46a78167e49f89766"
+      "size_bytes": 5998,
+      "sha256": "7d56f34b26eadef499ef5c772bd76c3d4be35c0b9aa0b1bf21af2d614a8417d3"
     },
     {
       "path": "RELEASE_CANDIDATE_CHECKS.json",
@@ -892,8 +892,8 @@
     },
     {
       "path": "REPO-INDEX.md",
-      "size_bytes": 11835,
-      "sha256": "5381a380d04087cfb3db5f33304cadb60489ac8a249760c56ad87de07656179a"
+      "size_bytes": 12227,
+      "sha256": "9aee3c058bd54a6f2307f4e4623bfc753104325f5ffc126f41ab8a0cfec10312"
     },
     {
       "path": "research-edition/BRANCH-INDEX.json",
@@ -1282,8 +1282,8 @@
     },
     {
       "path": "source-manifest.csv",
-      "size_bytes": 2373,
-      "sha256": "b469137f63bf6d19f7cb540da29e26b8d884e8f8f5ccbdf8608c85683d453030"
+      "size_bytes": 2921,
+      "sha256": "404c5866d7116c42e66229b743361304f9f90aaf31e4ee299290a9cf0107b4fe"
     },
     {
       "path": "SPECIALIST-HANDOFF-PR8-PR11-v0.1.md",
@@ -1984,6 +1984,71 @@
       "path": "ZOMBIE-PERMISSION-HUNTER-PROTOTYPE.md",
       "size_bytes": 1166,
       "sha256": "d4daf315fc853377c65fcf7c94e6631858631edb33b4a08e9c52fcc4cf224294"
+    },
+    {
+      "path": "research/PRINCIPLE-OF-NON-DESTRUCTIVE-TRANSLATION-v0.1.md",
+      "size_bytes": 2738,
+      "sha256": "94fb5b9d0615eea4512716bece6d112f7dc0be19e1f36869be180f3f9cb7628e"
+    },
+    {
+      "path": "research/KNOWLEDGE-PRESERVATION-AND-SOVEREIGNTY-STANDARD-v0.1.md",
+      "size_bytes": 3792,
+      "sha256": "7b4b4746cf18a3383e671040790e8febf8d254d536a9c560aa4a6e09cf6e1017"
+    },
+    {
+      "path": "FRICTION-GOVERNING-PRINCIPLE-v0.1.md",
+      "size_bytes": 4495,
+      "sha256": "3e097456b3b8df3ebd41a4bb96615ea790ef4af096289373c3204ed14c713f01"
+    },
+    {
+      "path": "encyclopedia-of-chaos/2026-12-26-operational-enforcement-investigation-stopping-point.md",
+      "size_bytes": 11008,
+      "sha256": "6b429a57e5517eb672586e97907e317c60c264c622a9b0ed98dc508ff45d6775"
+    },
+    {
+      "path": "research/BT-SI-FORCE-XREF-2026-12-22-v0.1.md",
+      "size_bytes": 13877,
+      "sha256": "9214db560b61cc72b82a65b021d9f28e3a1e0266b8d21ececc226d477e15036f"
+    },
+    {
+      "path": "research/backlog/continuity/BACKLOG-CONTINUITY-2026-12-22.md",
+      "size_bytes": 9766,
+      "sha256": "a1f805d6818894d338f328c15677fc89fbd9e21b8cb76d3f684663f07729ecb7"
+    },
+    {
+      "path": "research/candidates/BT-CEaaS-IR-CHALLENGE-001-independent-blind-routing-v0.1.md",
+      "size_bytes": 11188,
+      "sha256": "24a4982981618679de2d12cba2820906d875b7c9048f52cdebc504323756d3cf"
+    },
+    {
+      "path": "research/candidates/BT-CEaaS-IR-CHALLENGE-001-outreach-status-2026-12-27.md",
+      "size_bytes": 4353,
+      "sha256": "1c5c20200ce6a5dcf4bb7e8ce0ac160a67bcf0805d63e53b370c5ec037e507c6"
+    },
+    {
+      "path": "research/evidence/BT-ACQ-UKAISI-2026-001-specialist-handoff-v0.1.md",
+      "size_bytes": 25864,
+      "sha256": "3b7487219d0146cd49f282cfca9977a5ae9b1719872e38871cc9f2563c5fc5ac"
+    },
+    {
+      "path": "research/evidence/BT-EXTRACT-REPORT-PROVENANCE-RECONCILIATION-2026-12-27.md",
+      "size_bytes": 12264,
+      "sha256": "d8b8f7e60da836cb3d1458afbcdb70e88d96f8010c97df1538bc0c3edeb9d152"
+    },
+    {
+      "path": "research/evidence/BT-METR-20261222-specialist-handoff-ledger-v0.1.md",
+      "size_bytes": 10632,
+      "sha256": "fa7aa25b3c6bd287905c659abd1b614ac2bdde8ccd9337efe7c8c842d612a14e"
+    },
+    {
+      "path": "research/evidence/BT-PUC-06-REVIEWER-CONTESTABILITY-SPECIALIST-HANDOFF-20261219-v0.1.md",
+      "size_bytes": 28161,
+      "sha256": "6a9706c402d994b6cf98d5537defbd086954a1b8fb3694494a7b74879b9be618"
+    },
+    {
+      "path": "research/specifications/CR-01-FOUNDATION-SPEC-v0.1.md",
+      "size_bytes": 28418,
+      "sha256": "1f486b8e05356330e5ff00bd8dcced587595271ee9f7ff9878446d54933f701e"
     }
   ],
   "project_continuity": {
