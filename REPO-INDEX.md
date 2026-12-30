@@ -7,15 +7,13 @@
 
 ## Current verification
 
-- Recorded complete bounded CI snapshot: PR #328 candidate head `1ecec75709fea6f1cdf6e37dc84967345c0f06f1`, workflow run [52738616513](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/52738616513).
-- TypeScript typecheck: PASS.
-- Full Jest suite: 37/37 suites and 117/117 tests PASS.
-- Python handoff tests: 16/16 PASS.
-- Current tracked-tree ledger: PASS, 411 files.
-- Pinned synthetic Foundry reproduction: PASS; 11 files packaged with authority `NONE` and disposition `BUILT_NOT_TESTED_OR_RELEASED`.
-- Authored route-equivalence / CLI fixtures: 59/59 PASS.
-- The recorded run includes the owner RA record, README entry, index entry, and manifest registration as they existed at the cited commit. It does not validate the specialist-pipeline semantics or establish independent review.
-- This index/approval-record status reconciliation is a subsequent documentation-only change; the new head requires a fresh bounded CI receipt.
+Recorded bounded CI receipts for this candidate branch:
+
+- [Run 52738616513](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/52738616513), commit `1ecec75709fea6f1cdf6e37dc84967345c0f06f1`: PASS; 37 Jest suites / 117 tests, 16 Python tests, 411-file current-tree verification, synthetic Foundry reproduction, and 59/59 route-equivalence / CLI fixtures.
+- [Run 52738956263](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/52738956263), commit `a0e608865cb5d198c7c5311940a237400cfc784a`: PASS; same bounded checks and 411-file current-tree verification after the RA and index status reconciliation.
+
+Both runs include repository structure and manifest checks. They do not validate the specialist-pipeline semantics, dossier qualification quality, conflict handling, exact-package authorization, independent review, or real-world dispatch behavior. The current PR check history is authoritative for verification of any later head.
+
 - Independent verification, field validation, deployment, and publication: NOT ESTABLISHED.
 - `node_modules/` is local untracked test infrastructure and is excluded from this index.
 - `RELEASE_CANDIDATE_MANIFEST.json` and `SHA256SUMS.txt` are historical RC1
