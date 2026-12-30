@@ -1221,6 +1221,11 @@
       "sha256": "b7e4285fe0097f93f59d2ad828d3b608103b33119f5167268b854461d89307d5"
     },
     {
+      "path": "research/failure-routing/FAILURE-ROUTING-ACCEPTANCE-CORRECTION-PROPOSAL-v0.1.md",
+      "size_bytes": 14754,
+      "sha256": "8846969af886eae89ab0dcba366390a2b32a1114588f771026c8774d6c22a20b"
+    },
+    {
       "path": "research/quora-lane/RESPONSE-RECONCILIATION-v0.1.md",
       "size_bytes": 4067,
       "sha256": "77abaf043739d9ae7e94b3d24e18596e3dbb354e4abd6eae000bf8837c66003f"
