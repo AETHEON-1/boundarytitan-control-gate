@@ -5,14 +5,35 @@
 **Version:** `0.1.0-phase1`
 **Primary boundary:** machine output prepares evidence and routes review; it does not authorize, certify, approve deployment, or close its own review.
 
-## Current verification
+## Verification snapshot (2026-12-30)
 
+**Candidate branch evidence — PR #323 parent head**
+`315ade245c4984d0ed8288c267a2aa137acd9236`, bounded workflow run
+[52694691248](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/52694691248):
 - TypeScript typecheck: PASS.
-- Robotics kernel and specialist handoff battery: 8/8 tests PASS.
-- Full Jest suite: 33/33 suites and 105/105 tests PASS.
-- Python specialist handoff tests: 3/3 PASS.
-- Current tracked-tree ledger: verified by `npm run verify:state`.
-- Independent verification, field validation, deployment, and publication: NOT ESTABLISHED.
+- Full Jest suite: 36/36 suites and 112/112 tests PASS.
+- Python handoff tests: 16 PASS.
+- Current repository-state ledger: PASS; 409 repository files matched.
+- Pinned Foundry reproduction: PASS (synthetic fixtures only).
+
+**Default-branch baseline — preserved failure**
+At `main` base `237ce6f322cb4c7d785348b06d50caecb398bd80`,
+bounded workflow run
+[52667173135](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/52667173135)
+recorded typecheck PASS, Jest 36/112 PASS, and Python 16 PASS, but
+`npm run verify:state` FAILED. The verifier reported stale manifest entries
+for `03-DOCTRINE-INVARIANT-REGISTER.md`, `19-TRACEABILITY-LEDGER.md`,
+`public-outreach-log/README.md`, and `source-manifest.csv`, plus eleven
+tracked files missing from the manifest. The pinned Foundry step was skipped.
+This failure remains part of the historical record; it is not overwritten by
+the later candidate-branch pass.
+
+**Branch and authority boundary**
+PR #323 contains the bounded documentation/manifest reconciliation against
+that exact main base. This index update is a follow-on candidate branch based
+on PR #323's verified head; neither branch changes `main` until separately
+reviewed and merged. Independent verification, field validation, deployment,
+and publication remain NOT ESTABLISHED.
 - `node_modules/` is local untracked test infrastructure and is excluded from this index.
 - `RELEASE_CANDIDATE_MANIFEST.json` and `SHA256SUMS.txt` are historical RC1
   custody artifacts; they are not the current-tree ledger.
