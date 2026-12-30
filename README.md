@@ -54,6 +54,7 @@ It is not limited to AI. It studies how capability becomes access, permission, a
 - `TERMINOLOGY-ENCYCLOPEDIA-ARCHITECTURE-v0.1.md` — shared cross-domain language surface.
 - `SPECIALIST-LANGUAGE-AUDIT-v0.1.md` — audit terms that hide uncertainty or authority.
 - `HUMAN-TRANSLATION-KEY-v0.2.md` — evidence-preserving translation method for specialist material, human consequences, authority, uncertainty, refusal and appeal paths.
+- [The Principle of Non-Destructive Translation](research/PRINCIPLE-OF-NON-DESTRUCTIVE-TRANSLATION-v0.1.md) — governing research/editorial principle for translating human knowledge without destroying context, uncertainty, provenance, or authority boundaries.
 - `OPEN-HANDOFF-TRANSFER-PACKAGE-v0.1.md` — custody and independent-review boundary.
 - `FINAL-SLEDGEHAMMER-BATTERY-REPORT-v0.1.md` — latest adversarial disposition.
 - `AUTHORIZATION-MACHINERY-ADVERSARIAL-BATTERY-v0.1.md` — public defensive challenge battery for bypass, revocation, delegation, composition, tool, identity, brake, and recovery-path failures.
