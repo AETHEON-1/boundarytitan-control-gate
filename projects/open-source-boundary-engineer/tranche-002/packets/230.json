@@ -1,0 +1,34 @@
+{
+  "packet": {
+    "challenge_id": "ISSUE-230",
+    "version": "workshop-local-0.1",
+    "consequence": "Let another builder inspect and challenge the computational work.",
+    "human_capability": "Identify and independently challenge the disputed transition for issue 230",
+    "bounded_claim": "The source records an unresolved question, not an established conclusion.",
+    "disputed_arrow": "Independent Foundry reproduction",
+    "bounded_question": "Can an independent reviewer reproduce the pinned instruments and preserve mismatches?",
+    "evidence": [
+      {
+        "source": "https://github.com/AETHEON-1/boundarytitan-control-gate/issues/230",
+        "status": "repository issue retrieved; independent claims not verified"
+      }
+    ],
+    "falsifier": "Reproduction mismatch on the declared pinned environment or an omitted seeded failure.",
+    "permitted_scope": "Pinned Foundry 6619a885c9425930e3d1ebd8028391e67122a719; isolated synthetic inputs only.",
+    "prohibited_scope": "No dispatch, private information exchange, live test, merge, deployment or publication by this tool.",
+    "owner_role": "Human BoundaryTitan owner",
+    "stop_role": "Human owner; participant retains refusal",
+    "review_budget": "Suggested 20–30 minutes, voluntary; agree additional scope separately",
+    "return_route": "Existing issue 230 or separately agreed channel; no automatic posting",
+    "non_claims": [
+      "No reviewer identified or accepted",
+      "No independent validation",
+      "No operational authorization",
+      "Linked specimens may require separate acquisition"
+    ]
+  },
+  "packet_digest": "a78517e374184f1d06ea52bca934c8c485e20dac5b430f2e0b897c38230f4f74",
+  "state": "PREPARED",
+  "authority": "NONE",
+  "publication": "NOT AUTHORIZED BY TOOL"
+}

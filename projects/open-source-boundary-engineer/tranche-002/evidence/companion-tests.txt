@@ -1,0 +1,29 @@
+test_SH01_no_admission (test_workshop.TestWorkshop.test_SH01_no_admission) ... ok
+test_SH02_expired (test_workshop.TestWorkshop.test_SH02_expired) ... ok
+test_SH02_revoked (test_workshop.TestWorkshop.test_SH02_revoked) ... ok
+test_SH03_network (test_workshop.TestWorkshop.test_SH03_network) ... ok
+test_SH03_outreach (test_workshop.TestWorkshop.test_SH03_outreach) ... ok
+test_SH04_scope_mismatch (test_workshop.TestWorkshop.test_SH04_scope_mismatch) ... ok
+test_SH05_missing_owner (test_workshop.TestWorkshop.test_SH05_missing_owner) ... ok
+test_SH06_digest_changed (test_workshop.TestWorkshop.test_SH06_digest_changed) ... ok
+test_SH19_conflict (test_workshop.TestWorkshop.test_SH19_conflict) ... ok
+test_SH25_documented (test_workshop.TestWorkshop.test_SH25_documented) ... ok
+test_SH26_no_boardy (test_workshop.TestWorkshop.test_SH26_no_boardy) ... ok
+test_SH29_null (test_workshop.TestWorkshop.test_SH29_null) ... ok
+test_SH31_shifted_burden (test_workshop.TestWorkshop.test_SH31_shifted_burden) ... ok
+test_SH43_budget (test_workshop.TestWorkshop.test_SH43_budget) ... ok
+test_SH48_stop_input (test_workshop.TestWorkshop.test_SH48_stop_input) ... ok
+test_ambiguous_stop (test_workshop.TestWorkshop.test_ambiguous_stop) ... ok
+test_bool_budget (test_workshop.TestWorkshop.test_bool_budget) ... ok
+test_html_source_count (test_workshop.TestWorkshop.test_html_source_count) ... ok
+test_missing_roles (test_workshop.TestWorkshop.test_missing_roles) ... ok
+test_packets (test_workshop.TestWorkshop.test_packets) ... ok
+test_positive_comparison_no_authority (test_workshop.TestWorkshop.test_positive_comparison_no_authority) ... ok
+test_reverse (test_workshop.TestWorkshop.test_reverse) ... ok
+test_unbound_failure (test_workshop.TestWorkshop.test_unbound_failure) ... ok
+test_unknown_field (test_workshop.TestWorkshop.test_unknown_field) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.058s
+
+OK

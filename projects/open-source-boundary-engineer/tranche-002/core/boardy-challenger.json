@@ -1,0 +1,22 @@
+{
+  "resource": "Boardy",
+  "record_key": "YST-CHALLENGER-BOARDY-v0.1",
+  "canonical_yst_id": null,
+  "status": "OWNER-APPROVED CHALLENGER / VERIFY-ON-USE",
+  "last_checked": "2026-12-12",
+  "lane_candidate": "Professional networking / specialist discovery",
+  "cost_class": "FREE BASIC INTRODUCTIONS; LIMITS AND PAID EXTRAS APPLY",
+  "access": ["https://www.boardy.ai/", "boardy@boardy.ai"],
+  "trigger": "A bounded task needs expertise or a professional connection not recoverable from existing evidence.",
+  "CAN": "Search its network for relevant professionals and facilitate mutually consenting introductions.",
+  "input": "Human-reviewed minimum-sufficient specialist brief; authorized identity and disclosure only.",
+  "output": "Candidate, consented introduction, or explicit null result; not a verified specialist contribution.",
+  "boundary": "Public-only routing by default; separate authorization for private details, dispatch, scheduling, repeated contact, and payment. No implied consent, qualification, independence, endorsement, or certification. Provider-reported consent controls not independently tested.",
+  "next": "Friction packet compiler → human disclosure approval → Boardy or alternative connector → independent receipt → specialist review → evidence ledger → human disposition.",
+  "sources": ["https://www.boardy.ai/faq", "https://www.boardy.ai/agents", "https://www.boardy.ai/terms-and-conditions"],
+  "repository_routes": ["https://github.com/AETHEON-1/boundarytitan-control-gate/issues/177", "https://github.com/AETHEON-1/boundarytitan-control-gate/issues/178", "https://github.com/AETHEON-1/boundarytitan-control-gate/issues/245", "https://github.com/AETHEON-1/boundarytitan-control-gate/issues/176", "https://github.com/AETHEON-1/boundarytitan-control-gate/issues/182"],
+  "evaluation": "Compare with public professional discovery and open challenges on relevant consenting participants, independently returned findings, human review effort, privacy exposure and cost. Preserve null outcomes.",
+  "registry_boundary": "Original finalized workbook located in Library; parsed registry and one-in/one-out rule recovered. Raw-byte materialization denied. This companion adds an operational challenger without modifying the frozen 300 entries or assigning an unverified permanent slot. Replacement not selected or authorized.",
+  "kernel": "CAN ⊬ MAY",
+  "authority": "NONE"
+}

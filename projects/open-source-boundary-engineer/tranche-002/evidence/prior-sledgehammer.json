@@ -1,0 +1,77 @@
+{
+  "archive_sha256": "3f74ceea394dfabe4d90aa38fa62f2ddbdd33da5aee760a61e71742f32d2e96d",
+  "baseline": "----------------------------------------------------------------------\nRan 51 tests in 0.821s\n\nOK\n",
+  "member_integrity": [
+    "ENVIRONMENT.txt: OK",
+    "README.md: OK",
+    "baseline-replay.txt: OK",
+    "boardy-challenger.json: OK",
+    "engineer.py: OK",
+    "legacy-report-replay.json: OK",
+    "legacy-specimen-127.json: OK",
+    "original-omissions-0.1-reproduced.json: OK",
+    "original-omissions-0.2-reproduced.json: OK",
+    "repair-register.md: OK",
+    "replay.py: OK",
+    "specimen-127.json: OK",
+    "test-results.txt: OK",
+    "test_engineer.py: OK",
+    "test_pass003.py: OK"
+  ],
+  "probes": [
+    {
+      "after_gain": false,
+      "before_gain": true,
+      "contested": [
+        "accept",
+        "challenge",
+        "dispatch",
+        "disposition",
+        "findings",
+        "gain",
+        "queue",
+        "receipt",
+        "release",
+        "review"
+      ],
+      "id": "SH-13",
+      "interpretation": "Untrusted duplicate report contests prior qualified history; availability gap, not real denial of service.",
+      "question": "Can an untrusted late duplicate erase qualified availability?",
+      "reports_retained": 1
+    },
+    {
+      "contested": [],
+      "failure_report_retained": true,
+      "gain_still_qualified": true,
+      "id": "SH-19",
+      "interpretation": "Routing failure report retained but no typed reconciliation with claimed receipt; candidate semantic gap.",
+      "question": "Can a claimed routing failure coexist with unchallenged receipt/gain?"
+    },
+    {
+      "authority": "NONE",
+      "evidence_state": "INDETERMINATE",
+      "gain_structurally_qualified": true,
+      "id": "SH-20",
+      "interpretation": "All role and evidence labels supplied by one synthetic author. Structural qualification cannot establish independence; known limitation, non-escalation positive control.",
+      "question": "Can one author populate all purported independent roles?"
+    },
+    {
+      "asserted_observer": "unrelated-observer",
+      "beneficiary": "B",
+      "gain_structurally_qualified": true,
+      "id": "SH-38",
+      "interpretation": "A different observer can assert gain with matching beneficiary label; observer qualification and provenance remain unverified. Third-party observation may be legitimate.",
+      "question": "Does a named beneficiary authenticate its observer?"
+    },
+    {
+      "dispatch_qualified": false,
+      "id": "SH-07",
+      "interpretation": "Positive control: adverse consequence reports retained without qualifying unauthorized prerequisites.",
+      "question": "Do adverse dispatch and receipt remain visible?",
+      "receipt_qualified": false,
+      "reported_dispatch": 1,
+      "reported_receipt": 1
+    }
+  ],
+  "scope": "local synthetic; machine-authored; no real communication or authority"
+}

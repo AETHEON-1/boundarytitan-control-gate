@@ -1,0 +1,15 @@
+{
+  "status": "TEST INVALID",
+  "attempts": [
+    {
+      "browser": "Playwright default",
+      "error": "Executable missing; original error in browser-initial-attempt.json"
+    },
+    {
+      "browser": "system Chromium",
+      "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/osbe-tranche-002/index.html"
+    }
+  ],
+  "interactive_behavior": "NOT TESTED",
+  "human_usability": "NOT TESTED"
+}

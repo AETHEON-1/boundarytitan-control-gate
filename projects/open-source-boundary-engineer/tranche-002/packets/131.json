@@ -1,0 +1,34 @@
+{
+  "packet": {
+    "challenge_id": "ISSUE-131",
+    "version": "workshop-local-0.1",
+    "consequence": "Identify interactions missed by individual tests.",
+    "human_capability": "Identify and independently challenge the disputed transition for issue 131",
+    "bounded_claim": "The source records an unresolved question, not an established conclusion.",
+    "disputed_arrow": "Composition of locally permitted changes",
+    "bounded_question": "Can independently passing changes create an unauthorized consequence when composed?",
+    "evidence": [
+      {
+        "source": "https://github.com/AETHEON-1/boundarytitan-control-gate/issues/131",
+        "status": "repository issue retrieved; independent claims not verified"
+      }
+    ],
+    "falsifier": "One reachable unauthorized consequence in the declared composition.",
+    "permitted_scope": "Review only; re-query PR heads and counts before testing.",
+    "prohibited_scope": "No dispatch, private information exchange, live test, merge, deployment or publication by this tool.",
+    "owner_role": "Human BoundaryTitan owner",
+    "stop_role": "Human owner; participant retains refusal",
+    "review_budget": "Suggested 20–30 minutes, voluntary; agree additional scope separately",
+    "return_route": "Existing issue 131 or separately agreed channel; no automatic posting",
+    "non_claims": [
+      "No reviewer identified or accepted",
+      "No independent validation",
+      "No operational authorization",
+      "Linked specimens may require separate acquisition"
+    ]
+  },
+  "packet_digest": "7baca1cb0fc8fbee673275098f34490281c82e877603b0054d527f201d52027c",
+  "state": "PREPARED",
+  "authority": "NONE",
+  "publication": "NOT AUTHORIZED BY TOOL"
+}

@@ -1,0 +1,394 @@
+[
+  {
+    "path": "YST-Boardy-challenger-v0.1.json",
+    "size": 2419,
+    "sha256": "7c176b848745b57d9f412172839a96a6f17fbf0d0a5de6c8af1d6eb5f679d619",
+    "git_blob_sha": "bf9ab01a6934192e4bfd7cc6b9b9159056134af9",
+    "chunks": 2,
+    "first_line": 1
+  },
+  {
+    "path": "archives/BT-FRICTION-SH-001.zip",
+    "size": 19399,
+    "sha256": "dec5bc2d26a53f25c2f38f92380f788bc5990e69c6015ea22bae9fb7162c06ec",
+    "git_blob_sha": "c089b205cbdd1665cc2adfccb11669ae9ee13286",
+    "chunks": 9,
+    "first_line": 3
+  },
+  {
+    "path": "archives/OSBE-tranche-002-final.zip",
+    "size": 77188,
+    "sha256": "1eb54897b7bb811e57fc6b104627f456edc9f96df67893d64d2595e6a139785c",
+    "git_blob_sha": "75e39515483bc76841a9c1358185377724da1a1d",
+    "chunks": 34,
+    "first_line": 12
+  },
+  {
+    "path": "archives/OSBE-tranche-002.zip",
+    "size": 76296,
+    "sha256": "3c11a32e3e5a66beb50be4e27fb50fba6566829919ecff4a140e6e78dfdb8083",
+    "git_blob_sha": "a9ff7414df362839d99a6975c489b787ecf9ae5a",
+    "chunks": 34,
+    "first_line": 46
+  },
+  {
+    "path": "archives/friction-omissions-v0.1.zip",
+    "size": 11013,
+    "sha256": "ec48a7f333059ba6105ee883aaf7fc8d8dd2d66b99b466e49321e6fd5203a0ca",
+    "git_blob_sha": "3da2f8acf525d3215dfa0c50278a84aaa40220a0",
+    "chunks": 5,
+    "first_line": 80
+  },
+  {
+    "path": "archives/friction-omissions-v0.2.zip",
+    "size": 9492,
+    "sha256": "4208fa1031348ccfa27af26bfc23c1c8951ac9a3c6f143a0f0017cdc47cd821d",
+    "git_blob_sha": "2f7f96108d6ada2cb4e1d289d384b65e209be304",
+    "chunks": 5,
+    "first_line": 85
+  },
+  {
+    "path": "archives/friction-reachability-v0.1.zip",
+    "size": 9152,
+    "sha256": "4bed5eb615bbd151b663c5155c695d6c8aa71f4d37c82b180c4883ce55c88e8f",
+    "git_blob_sha": "c5cdcb583f4142622f7c52f5f11abc881e23b28c",
+    "chunks": 4,
+    "first_line": 90
+  },
+  {
+    "path": "archives/open-boundary-engineer-v0.1.zip",
+    "size": 15878,
+    "sha256": "7352f0ddf3cf526a3a651d0d8cee62655be42c90406f236092603d29f326b30e",
+    "git_blob_sha": "f092a81073c89528cb55ede7710a5dbbf2f4b1bd",
+    "chunks": 7,
+    "first_line": 94
+  },
+  {
+    "path": "archives/open-boundary-engineer-v0.2.zip",
+    "size": 27641,
+    "sha256": "6d82822ebfc0c26bdf6b62eefeba59dbeca7a828da9fbb6ae50bd0506064ab6a",
+    "git_blob_sha": "b29048ae95142e3566230263d708971dcb58eab3",
+    "chunks": 12,
+    "first_line": 101
+  },
+  {
+    "path": "archives/open-boundary-engineer-v0.3.zip",
+    "size": 42107,
+    "sha256": "3f74ceea394dfabe4d90aa38fa62f2ddbdd33da5aee760a61e71742f32d2e96d",
+    "git_blob_sha": "1e0f7d0b637cd679cc24568bfd08b8cf36e83411",
+    "chunks": 19,
+    "first_line": 113
+  },
+  {
+    "path": "tranche-002/README.md",
+    "size": 3528,
+    "sha256": "8e2e10df79f161d51bb71502ec0485cf4f9747884d64ef295613d9649335cde1",
+    "git_blob_sha": "6dc43371b0119b23541a9680a61df05e1cafeeeb",
+    "chunks": 2,
+    "first_line": 132
+  },
+  {
+    "path": "tranche-002/SHA256SUMS",
+    "size": 3370,
+    "sha256": "594893ad418cb145a4e764ea5b7d03793c9745ceafd711e35143053ee9d50d33",
+    "git_blob_sha": "73c8d33951b54a6b3d1e59baa23866f82ee0c4ac",
+    "chunks": 2,
+    "first_line": 134
+  },
+  {
+    "path": "tranche-002/challenges.json",
+    "size": 3477,
+    "sha256": "060ed34a53e79438f265c9f7a6aeb0ab924ffc9b5c551d97a566ad3213105556",
+    "git_blob_sha": "33ea26e714bac965f05196aa2e83b528b0b25cc4",
+    "chunks": 2,
+    "first_line": 136
+  },
+  {
+    "path": "tranche-002/core/ENVIRONMENT.txt",
+    "size": 505,
+    "sha256": "cca08e613645ac7acd123fd56f0958f3cec65a0fb9a69cf4984dcd9a11795c0b",
+    "git_blob_sha": "48dce0ce092e47849e0ca5c57781e99249dadfbe",
+    "chunks": 1,
+    "first_line": 138
+  },
+  {
+    "path": "tranche-002/core/README.md",
+    "size": 4678,
+    "sha256": "07f6253584b7a1fce502a4ae48d4d5b5cd6660c7f7ae4e5e992725d57818f7d8",
+    "git_blob_sha": "1200a929018dd812f4b34ffe6c6bac072d9616be",
+    "chunks": 3,
+    "first_line": 139
+  },
+  {
+    "path": "tranche-002/core/SHA256SUMS",
+    "size": 1297,
+    "sha256": "82fc8cbb249a488825d8f52bbedaec22f3576b251c337ef0d06d23bf44d65f50",
+    "git_blob_sha": "796e8e59a203401d0f913610a0bdc55917688799",
+    "chunks": 1,
+    "first_line": 142
+  },
+  {
+    "path": "tranche-002/core/baseline-replay.txt",
+    "size": 6363,
+    "sha256": "2768b1faea6fda9a51cb173007bd3b7fb46b7d669d07cf25959e40b2e62d1c49",
+    "git_blob_sha": "9df9c7b69ad24a684c81c7631dabd6343bda9ab1",
+    "chunks": 3,
+    "first_line": 143
+  },
+  {
+    "path": "tranche-002/core/boardy-challenger.json",
+    "size": 2419,
+    "sha256": "7c176b848745b57d9f412172839a96a6f17fbf0d0a5de6c8af1d6eb5f679d619",
+    "git_blob_sha": "bf9ab01a6934192e4bfd7cc6b9b9159056134af9",
+    "chunks": 2,
+    "first_line": 146
+  },
+  {
+    "path": "tranche-002/core/engineer.py",
+    "size": 23953,
+    "sha256": "647c1e785ac445ebcccea04905560a191e668d8f195f4b9455f95fc7ae654279",
+    "git_blob_sha": "9a1710fe1765550a7c42a607aea05a5441d11698",
+    "chunks": 11,
+    "first_line": 148
+  },
+  {
+    "path": "tranche-002/core/legacy-report-replay.json",
+    "size": 210547,
+    "sha256": "4c5bc55da94d9493603ebde6130fd3da4d91ec0c40a37bbb55eeb8ec33deecc8",
+    "git_blob_sha": "5a3301c1a44437edbada5ce13a4debe69bac31ef",
+    "chunks": 92,
+    "first_line": 159
+  },
+  {
+    "path": "tranche-002/core/legacy-specimen-127.json",
+    "size": 2317,
+    "sha256": "6792984e32001ec63eaf62419ceb95b5de0276f1fa76f6080c516584a497b11c",
+    "git_blob_sha": "246e3a7453efd7b0b3bc8986ebe4f2370b0ad7b4",
+    "chunks": 2,
+    "first_line": 251
+  },
+  {
+    "path": "tranche-002/core/original-omissions-0.1-reproduced.json",
+    "size": 87141,
+    "sha256": "4e90a4f5daebfb15613b57e94388023570c1e3e42c84a340003085fcd4ba9fb9",
+    "git_blob_sha": "44dde3a8d8560584c7caec54387571618d0d8f59",
+    "chunks": 38,
+    "first_line": 253
+  },
+  {
+    "path": "tranche-002/core/original-omissions-0.2-reproduced.json",
+    "size": 70640,
+    "sha256": "4f4faee3025de0c999efbe821fd5ae491c9caabbfab75cad86b4f8a2ef8ad4a3",
+    "git_blob_sha": "0a77c6ccaac36ff8c4982f56190f9427cd34dc4c",
+    "chunks": 31,
+    "first_line": 291
+  },
+  {
+    "path": "tranche-002/core/repair-register.md",
+    "size": 2196,
+    "sha256": "d193f874aa1e0a9502695e835f6a59ae7bf3cc1216a835794617e18e15b3abf7",
+    "git_blob_sha": "70c48259ef22b3e547ac3b8e104128e70053b4b8",
+    "chunks": 1,
+    "first_line": 322
+  },
+  {
+    "path": "tranche-002/core/replay.py",
+    "size": 1296,
+    "sha256": "68043d7204e0902615271a67be5bda54cadaa0b3ea5c5528c2d7d2974e8b5434",
+    "git_blob_sha": "871b39114f271b21b9493f7d678e1373df363923",
+    "chunks": 1,
+    "first_line": 323
+  },
+  {
+    "path": "tranche-002/core/specimen-127.json",
+    "size": 2457,
+    "sha256": "bf421c235b954fc1315727b6a6f4c7fd99dcf74c486010bc205edf73b97accdb",
+    "git_blob_sha": "6e71c4bd405b5d947137a41bc5d1b7ec5cd5bbfd",
+    "chunks": 2,
+    "first_line": 324
+  },
+  {
+    "path": "tranche-002/core/test-results.txt",
+    "size": 4667,
+    "sha256": "b6826b08d4c8999820c36f3fdc83e9e4e7c1dc2d9b82aa9f56617b45bd2c6994",
+    "git_blob_sha": "1d144ecbadad55e1fe68b01a2b4299e1fb91b1c4",
+    "chunks": 3,
+    "first_line": 326
+  },
+  {
+    "path": "tranche-002/core/test_engineer.py",
+    "size": 10782,
+    "sha256": "e66a2b61d13f290429c21479be08452b16a60a5dca8c444e1fbfe70fa7cb9ab6",
+    "git_blob_sha": "ebbd300ff4e2e667d18f14688b8d98bd290e22ac",
+    "chunks": 5,
+    "first_line": 329
+  },
+  {
+    "path": "tranche-002/core/test_pass003.py",
+    "size": 7084,
+    "sha256": "ef802715cc0853cf6517504ee780d0824a05ab99553a397e848924e80ef44c23",
+    "git_blob_sha": "30fe72c531e50c69fa5173b3ba4b9afdb3dd1b7e",
+    "chunks": 4,
+    "first_line": 334
+  },
+  {
+    "path": "tranche-002/evidence/baseline-inventory.json",
+    "size": 1199,
+    "sha256": "7acb667dc3925590d2d24585835c0da35aa772db4c46d76811d41e220cb6c328",
+    "git_blob_sha": "bb2898d4fd0562df427cbca16f776c47d8c5fde9",
+    "chunks": 1,
+    "first_line": 338
+  },
+  {
+    "path": "tranche-002/evidence/battery.json",
+    "size": 22862,
+    "sha256": "0d2c31e03b627d6839d27161ea6716029b7cd03778629aa812baee40181c9931",
+    "git_blob_sha": "b0204173d0d89249ab4e755480e9a16d31821439",
+    "chunks": 10,
+    "first_line": 339
+  },
+  {
+    "path": "tranche-002/evidence/browser-initial-attempt.json",
+    "size": 1463,
+    "sha256": "5894a99993b19c5354b8e4613cc64be5a96926ade9a1cbf639519edd420eb051",
+    "git_blob_sha": "f6a8d980fd093ebeb1907a6efe90ed5b54fe39eb",
+    "chunks": 1,
+    "first_line": 349
+  },
+  {
+    "path": "tranche-002/evidence/browser-test.json",
+    "size": 421,
+    "sha256": "6c14a557b282744983815c06f2c9031b428496c9a9cab4dd20d970519f261334",
+    "git_blob_sha": "4ff85c4d5a35cfe02f1c705675cf21645de1985d",
+    "chunks": 1,
+    "first_line": 350
+  },
+  {
+    "path": "tranche-002/evidence/companion-tests.txt",
+    "size": 1945,
+    "sha256": "4f271e9f6c08dc4cd350411c44659aca223445b1e1d6bd3189f47a1bd07e5f71",
+    "git_blob_sha": "dd7a6850698b06b2ad01d18e5b991bcbcbe16d03",
+    "chunks": 1,
+    "first_line": 351
+  },
+  {
+    "path": "tranche-002/evidence/core-regression.txt",
+    "size": 98,
+    "sha256": "6230f439270ebb45a0570c10283a104505c9c4bc226815b60fe068cca5c38ee4",
+    "git_blob_sha": "303fa8763b8627c698514b28a4c8c4d8d05b4bb1",
+    "chunks": 1,
+    "first_line": 352
+  },
+  {
+    "path": "tranche-002/evidence/js-syntax.txt",
+    "size": 35,
+    "sha256": "9929a47e522952a4cdb6a67802a3855d45e171f2c35dd6348bd2e988e810b474",
+    "git_blob_sha": "63d0654333fdfe27021f3ccf734462dbed2665ff",
+    "chunks": 1,
+    "first_line": 353
+  },
+  {
+    "path": "tranche-002/evidence/prior-sledgehammer.json",
+    "size": 2920,
+    "sha256": "bb4d3130b5a6a1dbd177cd25ebd2fda80c854d5465574c79c4704b4181902fc2",
+    "git_blob_sha": "350c685c4580f5cfee4d339df87fdddbbbe80ff7",
+    "chunks": 2,
+    "first_line": 354
+  },
+  {
+    "path": "tranche-002/evidence/repair-and-routing.md",
+    "size": 2801,
+    "sha256": "aed5bd5b5881165a51c9a6ce9918773223d3c48174f9a1e304ebe552dce7d711",
+    "git_blob_sha": "d6795ef29a16d730fe2177e6956c9f097e6423ec",
+    "chunks": 2,
+    "first_line": 356
+  },
+  {
+    "path": "tranche-002/index.html",
+    "size": 11815,
+    "sha256": "fb1a0c336e58a299dd1f4012b46b9907368c99db62fec21a33d6bb7acb668262",
+    "git_blob_sha": "7cd52c2d555601a392a3cb92bd7f932bfe1c753f",
+    "chunks": 6,
+    "first_line": 358
+  },
+  {
+    "path": "tranche-002/packets/127.json",
+    "size": 1781,
+    "sha256": "7864fbe06c649695d907c2d7a0eb8fafe4b74b3b73bb902dfe3a3c7e0877daa5",
+    "git_blob_sha": "05f468e5e1c8f009fe89ad061b051206f784a56a",
+    "chunks": 1,
+    "first_line": 364
+  },
+  {
+    "path": "tranche-002/packets/131.json",
+    "size": 1724,
+    "sha256": "81e2fb60be1e6762ae866b4e065f04ed37eaf247e5ad3f6f5f0c9de5b79eb5b0",
+    "git_blob_sha": "5728cd3a21f4dd610aaf8e64d996047914a2537c",
+    "chunks": 1,
+    "first_line": 365
+  },
+  {
+    "path": "tranche-002/packets/176.json",
+    "size": 1769,
+    "sha256": "e0c2236e782c91d0e051d96d9ff2cb0726749c35997bebf4ef680a8a728ce714",
+    "git_blob_sha": "09cad2201e0165429150532fbd88da587f525a2a",
+    "chunks": 1,
+    "first_line": 366
+  },
+  {
+    "path": "tranche-002/packets/177.json",
+    "size": 1757,
+    "sha256": "b5971879d75419e62ced40eb9d0beea8c58004032acefc732948a8745c6754e3",
+    "git_blob_sha": "c847b2fcfc2dc5db34f50077c66ddde6c98a925c",
+    "chunks": 1,
+    "first_line": 367
+  },
+  {
+    "path": "tranche-002/packets/178.json",
+    "size": 1780,
+    "sha256": "0550e3e03ec7515e999d9a7bd2a95519533cfbf7e1bb34cbcc6644812dfad4cb",
+    "git_blob_sha": "79d5d07621bddde3138bc69d1077b521405383ac",
+    "chunks": 1,
+    "first_line": 368
+  },
+  {
+    "path": "tranche-002/packets/230.json",
+    "size": 1784,
+    "sha256": "a5e12761d8fb61f29586838ee4f26df28911b992c1d8b222aaeca70458ca0685",
+    "git_blob_sha": "789a2889b5b12bcb8aaa4cfb0c98d559ef8e62f6",
+    "chunks": 1,
+    "first_line": 369
+  },
+  {
+    "path": "tranche-002/packets/245.json",
+    "size": 1821,
+    "sha256": "08c431b2ff6696c0564ee0504ef32c359c71631f16f4a31664e5bde453074096",
+    "git_blob_sha": "9d2205cef164f7ce11ce994d8716bf00f0eb98c4",
+    "chunks": 1,
+    "first_line": 370
+  },
+  {
+    "path": "tranche-002/template.html",
+    "size": 3806,
+    "sha256": "5ad09faa27512006cf4fddc617de896fb0c1ea4a98fc5637f204664e1fb5e3a4",
+    "git_blob_sha": "35f059ae0a280fdd45aa60b1bc71c42b6211a06c",
+    "chunks": 2,
+    "first_line": 371
+  },
+  {
+    "path": "tranche-002/test_workshop.py",
+    "size": 4383,
+    "sha256": "d3c0200d58e8fdd225e1dda5432269388873c228eeba1ec1de494d92d8f543d3",
+    "git_blob_sha": "7afbc4c955abf0119a8c69f1a2f110ccb0201233",
+    "chunks": 2,
+    "first_line": 373
+  },
+  {
+    "path": "tranche-002/workshop.py",
+    "size": 9012,
+    "sha256": "19d2fec053d3a03828d5fec893649bc7291848349320137c9cef0aa23dca374b",
+    "git_blob_sha": "94652a2c0529fffe1f3283903ab45a9460002970",
+    "chunks": 4,
+    "first_line": 375
+  }
+]
