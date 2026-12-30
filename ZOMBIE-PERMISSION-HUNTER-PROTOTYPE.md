@@ -29,3 +29,10 @@ Run npm run typecheck and npm test.
 The prototype is preparation, not permission.
 
 CAN ⊬ MAY.
+
+## Current correction and specialist review packet
+
+- [Zombie Permission Hunter specialist handoff](research/evidence/zombie-permission-hunter-specialist-handoff.md)
+- [Encyclopedia of Chaos: invalid-time false assurance and continuation leakage](encyclopedia-of-chaos/2026-12-18-zombie-permission-hunter-invalid-time-false-assurance.md)
+
+The handoff is PREPARED only. No specialist has been contacted, assigned, or accepted. The source-level invalid-clock path and clean-result-to-CONTINUE mapping have been documented as findings from source inspection; runtime reproduction and test execution have NOT been performed. The correction must use the existing contracts, fixtures, and test files. No doctrine or authority boundary is changed.
