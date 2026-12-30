@@ -907,8 +907,8 @@
     },
     {
       "path": "REPO-INDEX.md",
-      "size_bytes": 12842,
-      "sha256": "73ea320a8e1d9d0c7a091db295c342a3bf30021ed87c72ef9c89bece2f03b498"
+      "size_bytes": 12933,
+      "sha256": "5368af591e8089a14b902910695ec7f205e390b9a96554e71429b1ac6bd0204b"
     },
     {
       "path": "research-edition/BRANCH-INDEX.json",
@@ -1257,8 +1257,8 @@
     },
     {
       "path": "research/SPECIALIST-HANDOFF-PACKAGE-v0.2-APPROVAL-RECORD.md",
-      "size_bytes": 4259,
-      "sha256": "95a1b484d9b816595102bdc2dea62f524c03975b008454420f044ba5571f2de6"
+      "size_bytes": 4670,
+      "sha256": "f0ff16a2e03efad8c2a604462002dd9de6a4cd86e7a65110f59dfd00be1e2462"
     },
     {
       "path": "research/SPECIALIST-HANDOFF-PACKAGE-v0.2.md",
