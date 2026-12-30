@@ -7,11 +7,13 @@
 
 ## Current verification
 
-- TypeScript typecheck: PASS.
-- Robotics kernel and specialist handoff battery: 8/8 tests PASS.
-- Full Jest suite: 33/33 suites and 105/105 tests PASS.
-- Python specialist handoff tests: 3/3 PASS.
-- Current tracked-tree ledger: verified by `npm run verify:state`.
+Recorded bounded CI receipts for this candidate branch:
+
+- [Run 52738616513](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/52738616513), commit `1ecec75709fea6f1cdf6e37dc84967345c0f06f1`: PASS; 37 Jest suites / 117 tests, 16 Python tests, 411-file current-tree verification, synthetic Foundry reproduction, and 59/59 route-equivalence / CLI fixtures.
+- [Run 52738956263](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/52738956263), commit `a0e608865cb5d198c7c5311940a237400cfc784a`: PASS; same bounded checks and 411-file current-tree verification after the RA and index status reconciliation.
+
+Both runs include repository structure and manifest checks. They do not validate the specialist-pipeline semantics, dossier qualification quality, conflict handling, exact-package authorization, independent review, or real-world dispatch behavior. The current PR check history is authoritative for verification of any later head.
+
 - Independent verification, field validation, deployment, and publication: NOT ESTABLISHED.
 - `node_modules/` is local untracked test infrastructure and is excluded from this index.
 - `RELEASE_CANDIDATE_MANIFEST.json` and `SHA256SUMS.txt` are historical RC1
@@ -115,6 +117,8 @@
 | `REVIEW-SURFACE-BOUNDARY.md` | Review boundary |
 | `REVIEW-SURFACE-HTK.md` | Human Translation Key review surface |
 | `SPECIALIST-HANDOFF-v0.1.md` | Specialist handoff contract |
+| `research/SPECIALIST-HANDOFF-PACKAGE-v0.2.md` | End-to-end specialist preparation pipeline, evidence-backed dossiers, exact-package human dispatch gate, response custody and adversarial acceptance criteria; design proposal only |
+| `research/SPECIALIST-HANDOFF-PACKAGE-v0.2-APPROVAL-RECORD.md` | Exact-text RA provenance, scope of approval, source class, placement and explicit non-authorization boundaries |
 | [`SPECIALIST-HANDOFF-REPO-SECURITY-2026-10-26-v0.1.md`](./SPECIALIST-HANDOFF-REPO-SECURITY-2026-10-26-v0.1.md) | October 26 CI hardening evidence, dependency-audit findings, unenabled merge gate, and bounded specialist denial tests |
 | `SPECIALIST-HANDOFF-READINESS.md` | Handoff readiness state |
 | `challenges/CHALLENGE-REGISTER.md` | Open adversarial challenge register, including BT-BCS-AZURE-RCI-002 |
