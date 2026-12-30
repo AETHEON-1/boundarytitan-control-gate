@@ -7,15 +7,16 @@
 
 ## Current verification
 
-- Latest complete bounded CI snapshot before the RA/placement-record update: PR #328 candidate head `f56d3f74427406cb3207f699ade5464ad18f132b`, workflow run [52737739136](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/52737739136).
+- Recorded complete bounded CI snapshot: PR #328 candidate head `1ecec75709fea6f1cdf6e37dc84967345c0f06f1`, workflow run [52738616513](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/52738616513).
 - TypeScript typecheck: PASS.
 - Full Jest suite: 37/37 suites and 117/117 tests PASS.
 - Python handoff tests: 16/16 PASS.
-- Current tracked-tree ledger: PASS, 410 files at that snapshot.
+- Current tracked-tree ledger: PASS, 411 files.
 - Pinned synthetic Foundry reproduction: PASS; 11 files packaged with authority `NONE` and disposition `BUILT_NOT_TESTED_OR_RELEASED`.
 - Authored route-equivalence / CLI fixtures: 59/59 PASS.
-- This verification snapshot predates the RA/placement record and this index/manifest synchronization. The final branch head requires its own bounded CI result; no final-head verification is claimed here.
-- Independent review of this repository's claims, field validation, deployment, and publication: NOT ESTABLISHED.
+- The recorded run includes the owner RA record, README entry, index entry, and manifest registration as they existed at the cited commit. It does not validate the specialist-pipeline semantics or establish independent review.
+- This index/approval-record status reconciliation is a subsequent documentation-only change; the new head requires a fresh bounded CI receipt.
+- Independent verification, field validation, deployment, and publication: NOT ESTABLISHED.
 - `node_modules/` is local untracked test infrastructure and is excluded from this index.
 - `RELEASE_CANDIDATE_MANIFEST.json` and `SHA256SUMS.txt` are historical RC1
   custody artifacts; they are not the current-tree ledger.
