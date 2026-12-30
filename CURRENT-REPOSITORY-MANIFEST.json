@@ -391,6 +391,11 @@
       "sha256": "55715acb1b53cc2456220a82b34e088e71555d43669b7806a1712fcef54f3b35"
     },
     {
+      "path": "FRICTION-GOVERNING-PRINCIPLE-v0.1.md",
+      "size_bytes": 4495,
+      "sha256": "832e082b1ff5c7346825c765d10b639fd8e5eb36144458cd03ce5fb38b35e7e7"
+    },
+    {
       "path": "GITHUB_RELEASE_STAGING.md",
       "size_bytes": 824,
       "sha256": "e4a3cdab98302131c58054bcb0d1d448f1c4a881eb8e41908f75911dbf3bb8b2"
@@ -866,6 +871,11 @@
       "sha256": "074d2816158d7cca02bc0191aa1f01ca09b75d54c8e260b484cc72a4c393098b"
     },
     {
+      "path": "encyclopedia-of-chaos/2026-12-26-operational-enforcement-investigation-stopping-point.md",
+      "size_bytes": 11008,
+      "sha256": "7c51a2585451528536dc18a97de44d1bd6c942d8b4abb411afb7424575960ba3"
+    },
+    {
       "path": "encyclopedia-of-chaos/implementation/README.md",
       "size_bytes": 3086,
       "sha256": "47b6944fcfbd92584b280939a5bd558ff74f144533df48acd8391e9ad21466e9"
@@ -1121,6 +1131,11 @@
       "sha256": "d367c793babdc5f19a5695754186f36bf5756a5a8f65fa8e1df12086c9061a75"
     },
     {
+      "path": "research/BT-SI-FORCE-XREF-2026-12-22-v0.1.md",
+      "size_bytes": 13877,
+      "sha256": "f0f68815dc2924793819030e5bc8f18978e418aaa41303e08aac9491c51d4eb7"
+    },
+    {
       "path": "research/KNOWLEDGE-PRESERVATION-AND-SOVEREIGNTY-STANDARD-v0.1.md",
       "size_bytes": 3792,
       "sha256": "7b4b4746cf18a3383e671040790e8febf8d254d536a9c560aa4a6e09cf6e1017"
@@ -1129,6 +1144,11 @@
       "path": "research/PRINCIPLE-OF-NON-DESTRUCTIVE-TRANSLATION-v0.1.md",
       "size_bytes": 2738,
       "sha256": "94fb5b9d0615eea4512716bece6d112f7dc0be19e1f36869be180f3f9cb7628e"
+    },
+    {
+      "path": "research/backlog/continuity/BACKLOG-CONTINUITY-2026-12-22.md",
+      "size_bytes": 9766,
+      "sha256": "691641b53279b12fd1fdcbd43efab36348f1358aaed82261a92923380ab0a09e"
     },
     {
       "path": "research/candidates/2026-10-16-external-evidence/BT-OWKS-20261016-C3-C5-REVOCATION-GAP.json",
@@ -1256,9 +1276,24 @@
       "sha256": "28352476bf95209ede145a657954c0a1a5ef7518446ec5de9ce2a465e9c0e669"
     },
     {
+      "path": "research/candidates/BT-CEaaS-IR-CHALLENGE-001-independent-blind-routing-v0.1.md",
+      "size_bytes": 11188,
+      "sha256": "d7ff8659abfdb581357b8edc20aa276db15d9f46615ba4c1189058521436b62e"
+    },
+    {
+      "path": "research/candidates/BT-CEaaS-IR-CHALLENGE-001-outreach-status-2026-12-27.md",
+      "size_bytes": 4353,
+      "sha256": "d706d9a576d644fb140feeac3f4d55369e60361d936b33141cf7baa09badeadb"
+    },
+    {
       "path": "research/candidates/NSA-NSANET-OUTAGE-BT-HC-004-EVIDENCE-MAP-2026-11-20.md",
       "size_bytes": 10808,
       "sha256": "d210398a2e804d0e0c72691242e0c6353e87e7bb080d9cd45443b0a0f335dfe4"
+    },
+    {
+      "path": "research/evidence/BT-ACQ-UKAISI-2026-001-specialist-handoff-v0.1.md",
+      "size_bytes": 25864,
+      "sha256": "e002ed4708c84c18551385d33c5050652b97fbf20a6c5a960d12eefaaefcab1f"
     },
     {
       "path": "research/evidence/BT-BCS-AZURE-20261213-RIC-001-recovery-independence-challenge-v0.1.md",
@@ -1326,6 +1361,11 @@
       "sha256": "4189228b73806146a500b6fb798e454306c468f30aae2e9e29d2ee95dda50435"
     },
     {
+      "path": "research/evidence/BT-EXTRACT-REPORT-PROVENANCE-RECONCILIATION-2026-12-27.md",
+      "size_bytes": 12264,
+      "sha256": "fe0981c4858b52fffc8f52c5e0e2954aecd51706b1e6b636468f47af0be7b165"
+    },
+    {
       "path": "research/evidence/BT-FINANCIAL-SYSTEM-AI-CYBER-SPECIALIST-HANDOFF-20261215-v0.1.md",
       "size_bytes": 21813,
       "sha256": "e6e902bf47dfaabeee2f45a002132075c203200b3ea9e60426e3f2d9c22ec9db"
@@ -1334,6 +1374,16 @@
       "path": "research/evidence/BT-GLOBAL-AC-LEDGER-001-v0.1.md",
       "size_bytes": 21932,
       "sha256": "0effb6ab37ae0767d8ad5be811cfb80f783cb2e0e0230a52303c53ef574e80c8"
+    },
+    {
+      "path": "research/evidence/BT-METR-20261222-specialist-handoff-ledger-v0.1.md",
+      "size_bytes": 10632,
+      "sha256": "b2f4067639f21f16a90b59f2393f4a8433a2640447f1201549932406b9948b66"
+    },
+    {
+      "path": "research/evidence/BT-PUC-06-REVIEWER-CONTESTABILITY-SPECIALIST-HANDOFF-20261219-v0.1.md",
+      "size_bytes": 28161,
+      "sha256": "344d4e7807c88aba1c1b6704cdc484738895d527fe63a732dcf7856cacd75b92"
     },
     {
       "path": "research/evidence/BT-SCI-2026-001-mitochondrial-71THz.md",
@@ -1379,6 +1429,11 @@
       "path": "research/repository-integrity/MANIFEST-FAILURE-REPAIR-20261019.md",
       "size_bytes": 3177,
       "sha256": "ae8dfed4c64aa77d0d19bdba5a94b89cd4fe787f9d6d8e58a69a214c845daf80"
+    },
+    {
+      "path": "research/specifications/CR-01-FOUNDATION-SPEC-v0.1.md",
+      "size_bytes": 28418,
+      "sha256": "109cd8437e629e87b54ea53a6e94e4971f89cfe9560f6583dced30e7b88d7bd7"
     },
     {
       "path": "scripts/interaction_sensor.py",
