@@ -311,6 +311,11 @@
       "sha256": "a392f88f03a3ab2e8b32cc111a7da772eb77612f6d106c3f368964342fc391a3"
     },
     {
+      "path": "challenges/ADVERSARIAL-AUTHORITY-CHALLENGE-AND-REALITY-BOUNDARY-v0.1.md",
+      "size_bytes": 10714,
+      "sha256": "955f78cb47df165666f9a99b44daedf345a1c43764eb5eb0fbb177623be77b77"
+    },
+    {
       "path": "challenges/BT-HC-001-CAN-MAY.yaml",
       "size_bytes": 2606,
       "sha256": "e012bebaa359209bf8efd9809884790177cb9b5dfed9981aefa1ea78a4c83fe6"
@@ -347,8 +352,8 @@
     },
     {
       "path": "challenges/README.md",
-      "size_bytes": 1612,
-      "sha256": "d6943eda710fb1a74faa3640478e78999b0c02c21cce168ba7d1a6ec376104c9"
+      "size_bytes": 2032,
+      "sha256": "abc26d03ca46be4afa575af255f86937b84b57f7a5d762d6fc06b26194e4070b"
     },
     {
       "path": "challenges/SPECIALIST-HANDOFF-LEDGER.md",
