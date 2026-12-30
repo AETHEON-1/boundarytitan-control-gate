@@ -106,3 +106,11 @@ The Open Workshop preparation was integrated at 41e2ea797026dee06ad28057b99e14f3
 ## BT-MSI-001 — Minimum Sufficient Intelligence and Independent Consequence Observability
 
 [Top-level benchmark entry](BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY.md) · [Research protocol](research/BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY-BENCHMARK-v0.1.md) · [Specialist handoff](BT-MSI-001-SPECIALIST-HANDOFF-v0.1.md). Synthetic evaluator only; empirical comparison and physical validation remain unperformed. YELLOW.
+
+
+## Question architecture and cross-disciplinary research
+
+[Question Architecture, Discipline Registry, and Typed Intersections](research/question-architecture/README.md) provides a provisional research taxonomy and question-decomposition method. It preserves the existing CAN-MAY domain registry, cross-domain build map, Cross-Disciplinary Challenge Protocol, and Encyclopedia of Chaos architecture as authoritative existing structures for their respective purposes. This addition is a YELLOW research specification only; no taxonomy completeness, independent prior-art validation, notebook migration, schema implementation, or doctrine change is implied.
+
+
+Continuity recovery and source crosswalk: [Question Architecture Continuity Crosswalk — 2026-12-20](research/question-architecture/CONTINUITY-CROSSWALK-2026-12-20.md). This records the existing PR #292 notebook index, Q47–Q66 routing metadata, the unresolved 72-notebook inventory and OP-17/OP-18 source recovery, and a bounded public-source check of proposed discipline intersections. The original question states remain unchanged; no machine-readable registry or retrieval tooling is implemented.
