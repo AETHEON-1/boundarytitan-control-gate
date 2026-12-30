@@ -67,6 +67,8 @@
 | `BOUNDARY-ASSISTANT-TOOLBOX-HIERARCHY-v0.1.md` | Human-protection tool taxonomy and repository hierarchy |
 | `IMPOSSIBLE-SYSTEM-NAMING-DECISION-v0.1.md` | Current project naming and non-closure boundary |
 | `TERMINOLOGY-ENCYCLOPEDIA-ARCHITECTURE-v0.1.md` | Cross-domain vocabulary, modal logic, translation, and linguistic security surface |
+| `research/KNOWLEDGE-PRESERVATION-AND-SOVEREIGNTY-STANDARD-v0.1.md` | Research and editorial standard for preserving evidence, interpretive independence, and knowledge sovereignty |
+| `research/PRINCIPLE-OF-NON-DESTRUCTIVE-TRANSLATION-v0.1.md` | Owner-approved principle for accessible translation that preserves distinctions, uncertainty, context, provenance, and authority relationships |
 | `END-TO-END-REVIEW-STATUS-v0.1.md` | Current repository review, verification, advancement, and open-state record |
 | `REMAINING-ITEMS-DISPOSITION-v0.1.md` | Disposition of access, lane reconstruction, verification, legal, field, publication, merge, and deployment items |
 | `MAINTENANCE-WORKFLOW-v0.1.md` | Maintenance-only inspection, drift, repair, verification, freeze, recovery, and retirement workflow |
