@@ -882,8 +882,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 5737,
-      "sha256": "868ffa3417cc10b09855ba9210da1ef1eb94c6e4c3c252d46a78167e49f89766"
+      "size_bytes": 6116,
+      "sha256": "26480d24bea8fa0ce87310c633624af7c801878019f1cffe88fa99488c142d5a"
     },
     {
       "path": "RELEASE_CANDIDATE_CHECKS.json",
@@ -907,8 +907,8 @@
     },
     {
       "path": "REPO-INDEX.md",
-      "size_bytes": 12067,
-      "sha256": "92eb881ff97440f4f4b5fb7496bb0c85d291a1b9fd98abb045ccb2ba6bc5e910"
+      "size_bytes": 12842,
+      "sha256": "73ea320a8e1d9d0c7a091db295c342a3bf30021ed87c72ef9c89bece2f03b498"
     },
     {
       "path": "research-edition/BRANCH-INDEX.json",
@@ -1254,6 +1254,11 @@
       "path": "research/repository-integrity/MANIFEST-FAILURE-REPAIR-20261019.md",
       "size_bytes": 3177,
       "sha256": "ae8dfed4c64aa77d0d19bdba5a94b89cd4fe787f9d6d8e58a69a214c845daf80"
+    },
+    {
+      "path": "research/SPECIALIST-HANDOFF-PACKAGE-v0.2-APPROVAL-RECORD.md",
+      "size_bytes": 4259,
+      "sha256": "95a1b484d9b816595102bdc2dea62f524c03975b008454420f044ba5571f2de6"
     },
     {
       "path": "research/SPECIALIST-HANDOFF-PACKAGE-v0.2.md",
