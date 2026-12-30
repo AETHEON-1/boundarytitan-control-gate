@@ -1,0 +1,30 @@
+path	blob_sha	role
+01-PROJECT-CONSTITUTION.md	f8d9c27141da5a4d6a5ecea259fdd5e3210305ee	C-11 and C-12 effective intervention
+02-CANONICAL-SOURCE-HIERARCHY.md	bf16e4766751f97ee898c109f6d770e72b7eca48	source class separation
+11-OPERATIONAL-GUIDANCE-SYNC.md	383be44c258bae86c49a2ada6182dc16eac54d0e	pinned guidance and no self-adoption
+12-CONSEQUENCE-RECEIPT-SPEC.md	9de9d616d704f8e763378c27628ab15762caead8	ownership and stop evidence
+17-TEST-STRATEGY.md	2497e1b280f48ced2d3ac0d476690f63100977a8	negative controls and dominance
+18-DEPLOYMENT-RECOVERY-REVOCATION.md	b0be0cdff61b293936bef3c1850afcbfed3ac6ec	fresh restart authority
+19-TRACEABILITY-LEDGER.md	99ae12223c7cc29fc9d5f6aaabe6c9fb782cf394	traceability fields
+22-PUBLICATION-CHECKLIST.md	f89a8b2888156a08456af52bcd6fced434805ceb	human release
+CONTRIBUTING.md	c19d54589fad072dcb748b837dd505d2bb415fb0	negative tests and licensing
+LANE-ROUTING-WORKFLOW-v0.1.md	9e74f264a5e3a55bdf463606b9de9f451ccf59a5	routing only
+STANDARDS-AND-INTEGRATION.md	702d27d3f3e45eda2fc4f8218b6559304b6d413e	standards not authority
+challenges/SPECIALIST-HANDOFF-PROTOCOL.md	79fd359f43bcd22c7d48f81857085a234d57799f	bounded disputed arrow
+THERMODYNAMIC-REGULATION-METHOD-v0.1.md	6469237039a6ef0325ac46e6e195aa2d30dc01eb	physical margin
+ROBOTICS-MINIMUM-KERNEL.md	ada65f318fa6a68053c619c434e322c761732ccb	motion and brake
+ROBOTICS-SYSTEM-AUTHORITY-LIFECYCLE.md	7f16bb1f97aab92374f76b1f22968b44bd3ff597	integrated lifecycle
+challenges/BT-HC-002-EXTERNAL-BRAKE.yaml	ccbf936b3fb10572fdcb7d50fae3cffdc9df9d28	external brake falsification
+challenges/BT-HC-004-CONSEQUENCE-PATH-DOMINANCE.yaml	9af848bb7a4492a6c2184f1cd244905bc17871f1	all reachable paths
+ADR-003-EXTERNAL-STOP-PATH.md	e03c02d55dba0fad3f567f6e1cff4b49278d858a	independent stop
+ADR-004-APPEND-ONLY-EVIDENCE.md	44264ab0a8653b7171aa57443f1ce1a7911cbd63	preserve corrections
+CONSTRAINT-PRECEDES-CAPABILITY-DOCTRINE-v0.1.md	c62646c9a49329148c6656b982720674a5887b3d	harm window
+PRESERVE-THE-UNKNOWN-INVARIANT-v0.1.md	045588b7f8006f4aa2bbcbf70ab186830ac23f3a	unknown not guessed
+research-edition/FOUNDRY.md	07392198c96f0ff0cbdfe7228de938fa00de23d9	minimum instruments
+BOUNDARY-ASSISTANT-TOOLBOX-HIERARCHY-v0.1.md	af56dc3dac3e50a28887795ae3770e5a7ac88015	reuse primitives
+CAN-MAY-UNIVERSAL-KERNEL-v0.1.md	d6c0f74f615815ebf4eedc946763f0d48c332d39	read-only preparation
+OPEN-BOUNDARY-CONTROL-ARCHITECTURE-v0.1.md	44910a329c9023508cc9b84a3cb874fd507065f7	attackability
+WEAKNESS-PRESERVATION-AND-DESIGN-v0.1.md	b9a5b31c25297c78e83c5e1a604de96a2af7123e	preserve weaknesses
+research/candidates/2026-11-24-global-authority-composition-addendum-v0.1.md	3267267b441f83e8b0ff16f19c61dc59a623a3a4	candidate evidence separation
+research/candidates/2026-11-24-cross-model-dependency-ledger-v0.1.md	50710cf430d7d3ce99f73a94d396aa7d34e50eb9	common mode
+ROBOTICS-SPECIALIST-HANDOFF-TEST-BATTERY-v0.1.md	934f7215fe33f5a9a6d78701ba47780b790502f3	boundary of handoff testing
