@@ -27,6 +27,10 @@ At the time of approval, the reviewed document was:
 
 The approved artifact text is preserved unchanged. This separate record adds approval provenance and repository navigation without rewriting the reviewed source.
 
+## Status reconciliation
+
+The source document's draft-time line stating that human review was pending predates this RA. This approval record supersedes that line only for the owner's review and approval of the exact text identified above. It does not establish independent review or challenge, and it does not authorize implementation or dispatch. Those states remain pending / not authorized as stated below.
+
 ## Scope of approval
 
 Approved:
