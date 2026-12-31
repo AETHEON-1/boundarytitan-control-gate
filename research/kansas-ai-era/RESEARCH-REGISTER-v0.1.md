@@ -201,6 +201,9 @@ KAI-G002, Addendum 004, reviewed all 38 catalog entries. Desktop disposition: 0 
 | KAI-S046 | Jefferson County USD 341 document index, Technology Policy 26:27 | Official district document index | A 2026–27 technology-policy PDF is listed | PDF contents, adoption date, alignment with Directive 2026-1 |
 | KAI-S047 | Jefferson West USD 340 Board of Education page, 2026–27 Policy Handbook | Official district board page | Policy handbook and board records are publicly listed | Handbook contents, AI provisions, adoption or implementation |
 
+| KAI-S048 | Valley Falls USD 338 official site and policy directory | Official district website | Board policies, agendas/minutes, CTE committee and curriculum governance routes | AI policy content, adoption or implementation |
+| KAI-S049 | Jefferson County North USD 339 official site | Official district website | District identity, board route and Winchester/Nortonville school service area | AI policy content, adoption or implementation |
+| KAI-S050 | Perry-Lecompton USD 343 official site and Diligent board portal | Official district website / board records portal | Policy handbook and searchable public board-document path | AI policy content, adoption or implementation |
 ## New evidence gaps from Addenda 012–015
 
 40. Seven county library locations require current service, device, staffing, accessibility, program and volunteer-capacity confirmation.
@@ -249,8 +252,8 @@ KAI-G002, Addendum 004, reviewed all 38 catalog entries. Desktop disposition: 0 
 53. Obtain approved versions of Jefferson County Commission minutes from March 9 and April 14, 2026, and the current adopted County AI Use Policy / Employee Handbook revision history.
 54. Verify whether Jefferson County's IT approval requirement is implemented through a current tool list, staff training, access controls, records procedures, review and incident handling.
 55. Inspect USD 341 Technology Policy 26:27 itself; its document index is not evidence that it meets the state directive adopted after the 2026–27 year began.
-56. Inspect USD 340's 2026–27 Policy Handbook and board adoption records.
-57. Retrieve USD 342 and USD 343 instructional-technology plans and AI provisions; no verified local text retrieved.
+56. Inspect USD 340's 2026–27 Policy Handbook and board adoption records; also retrieve USD 338's policy sections, USD 339's board policy documents, USD 342's Board Policy, and USD 343's Policy Handbook / board portal records.
+57. Retrieve and content-review the instructional-technology plans and AI provisions for all six county districts: USD 338, 339, 340, 341, 342 and 343; public indexes are located but do not establish compliance.
 58. Track each local district's adoption and public posting status against the July 1, 2027 statewide deadline; distinguish document adoption from actual implementation.
 59. Determine whether public district training, family communication, student technical support and accessible accommodations are in place without seeking student-level records.
 60. Correct false-positive searches: exclude jcld.org tech-help services (out-of-state Jefferson County Library District) and the unrelated Jefferson County Board of Education AG 7540.04 PDF from Kansas local evidence.
@@ -269,3 +272,8 @@ KAI-G002, Addendum 004, reviewed all 38 catalog entries. Desktop disposition: 0 
 
 - March 16, 2026 Commission minutes state the March 9 minutes were approved as presented. April 20, 2026 Commission minutes state the April 14 minutes were approved as presented. Retrieved subsequent minutes remain marked unofficial; certified final copies remain a primary-record target.
 - USD 341's 2026–27 Technology Policy 26:27 and USD 340's 2026–27 Policy Handbook are discoverable in official district indexes, but the actual documents were not retrieved and content-checked. This is a material lead, not a compliance determination.
+
+
+## County school-district coverage correction
+
+The earlier school list omitted USD 338 Valley Falls and USD 339 Jefferson County North. KSDE's official district listing for Jefferson County identifies six districts: USD 338, 339, 340, 341, 342 and 343. Addenda 012 and 020 and PR-011 have been corrected to include all six. The omission is preserved as a research correction; no conclusion is made about district AI policy compliance.
