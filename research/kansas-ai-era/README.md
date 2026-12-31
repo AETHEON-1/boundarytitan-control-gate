@@ -60,7 +60,8 @@ This preparation is isolated on branch `research/kansas-ai-era-preparation-2026-
 - `ADDENDUM-017-ADVERSARIAL-CHALLENGE-ROUND-002.md`: second internal challenge of demand, duplication, competence, conflicts, funding, infrastructure and self-certification.
 - `ADDENDUM-018-PREPARATION-CLOSURE-AND-REMAINING-BLOCKERS.md`: preparation checkpoint, open evidence gates, no-pilot rule and repository path repair record.
 - `ADDENDUM-019-READY-TO-AUTHORIZE-COMMUNICATION-TEMPLATES.md`: public-records, provider, specialist and affected-party inquiry language; not sent.
-- `ADDENDUM-020-COUNTY-AND-SCHOOL-AI-GOVERNANCE.md`: Jefferson County AI policy development, Kansas school policy directive and deadline, local district policy artifacts, library records path and false-positive search corrections.
+- `ADDENDUM-020-COUNTY-AND-SCHOOL-AI-GOVERNANCE.md`: Jefferson County AI policy development, Kansas school policy directive and deadline, six local district policy artifacts, library records path and false-positive search corrections.
+- `ADDENDUM-021-LOCAL-SCHOOL-AI-PRACTICE-AND-POLICY-SIGNALS.md`: USD 338 IIBE non-adoption vote, USD 339 classroom AI use, USD 340 synthetic-voice scam guidance and KASB policy-support duplication check.
 
 ## Latest research disposition
 
@@ -79,7 +80,8 @@ This preparation is isolated on branch `research/kansas-ai-era-preparation-2026-
 - Addendum 017: twelve internal adversarial challenges remain sustained or blocking; no external independent review.
 - Addendum 018: preparation advanced, evidence gates open, no pilot.
 - Addendum 019: communication templates prepared, no recipients populated, no external contact.
-- Addendum 020: county AI policy development evidenced in unofficial commission minutes; Kansas school districts must adopt instructional-technology policies by July 1, 2027; USD 341 and USD 340 policy artifacts identified but not content-verified; false-positive out-of-state results excluded.
+- Addendum 020: county AI policy development evidenced in commission minutes; Kansas school districts must adopt instructional-technology policies by July 1, 2027; six district policy indexes located; false-positive out-of-state results excluded.
+- Addendum 021: USD 338's January 2026 board motion excluded KASB IIBE AI policy; USD 339 publicly described classroom use of Magic School AI and School AI; USD 340 published AI voice-cloning scam guidance; KASB offers existing policy-review services. No district compliance conclusions.
 - The next gate is evidence collection and independent review, not pilot launch.
 
 ## Current disposition
