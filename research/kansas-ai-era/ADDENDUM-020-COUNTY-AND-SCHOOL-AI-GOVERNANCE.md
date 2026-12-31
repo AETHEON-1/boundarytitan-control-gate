@@ -51,12 +51,9 @@ Primary sources:
 
 ## 4. Jefferson County school district map for follow-up
 
-The county resource guide identifies school systems including:
-- USD 340 Jefferson West;
-- USD 341 Oskaloosa;
-- USD 342 McLouth;
-- USD 343 Perry-Lecompton;
-- Keystone Learning Services and specialized education services.
+The Kansas State Department of Education's 2026–27 Educational Directory identifies six school districts in Jefferson County: USD 338 Valley Falls, USD 339 Jefferson County North, USD 340 Jefferson West, USD 341 Oskaloosa, USD 342 McLouth and USD 343 Perry-Lecompton. The county Resource Guide separately lists local schools and education providers, including Keystone Learning Services.
+
+KSDE directory: https://www.ksde.gov/docs/default-source/crp/2026-27-kansas-educational-directory.pdf
 
 Official district sources confirmed in this pass:
 - USD 338 Valley Falls: https://www.usd338.com/
@@ -66,7 +63,7 @@ Official district sources confirmed in this pass:
 - USD 342 McLouth: https://www.mclouth.org/vnews/display.v/SEC/District%20Information%7CPolicies/Procedures
 - USD 343 Perry-Lecompton: https://www.usd343.net/ and https://usd343.community.diligentoneplatform.com/Portal/VirtualLibrary.aspx
 
-Local policy implementation remains unverified. The next public-source review should inspect each district's board policy index, board minutes, instructional-technology plan, AI guidance, privacy/security rules, parent communication, accessibility/IEP/504 provisions, and any publicly posted model-policy adoption. Do not request student records or individualized education information.
+Local policy implementation remains unverified. Addendum 021 subsequently records a USD 338 vote excluding IIBE from one policy-adoption motion, USD 339 publicly described classroom AI use and USD 340 AI voice-cloning scam guidance. The next public-source review should inspect each district's board policy index, board minutes, instructional-technology plan, AI guidance, privacy/security rules, parent communication and accessibility provisions. Do not request student records or individualized education information.
 
 ## 5. Oskaloosa Public Library — records path clarified
 
