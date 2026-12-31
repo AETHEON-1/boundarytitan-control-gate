@@ -41,6 +41,9 @@
 | KAI-G011 | Addendum 013 — Primary Record Acquisition Docket v0.1 | Project research request plan | Nine defined primary-record scopes and custodians | Submission, receipt, fee, production or agency response |
 | KAI-G012 | Addendum 014 — Jefferson County Needs Assessment Protocol v0.1 | Project research instrument | Non-leading participant and provider questions, sampling and privacy protocol | Any interviews, survey results or representative local findings |
 | KAI-G013 | Addendum 015 — Operator Competence and Safe Operating Boundaries v0.1 | Project competence framework | Task-specific competence, exclusion, customer-control, data and incident requirements | Competence of any operator or approval to deliver services |
+| KAI-G014 | Addendum 016 — Current Funding and Infrastructure Status Update v0.1 | Project time-sensitive correction record | Dec. 30 Bluestem remand, full P2I RFA, BAG 6.0 proposal list and Policy 6200 inventory controls | Official county docket, actual award-location overlap or agency implementation |
+| KAI-S039 | KDHE Year 2 Pathways to Integration RFA | State primary grant document | $50k–$150k awards, LHD + eligible provider, minimum three-county impact, MOU/commitment and sustainability requirements | Project eligibility, local partnership, grant award or authorization to handle health data |
+| KAI-S040 | KCTV5, Leavenworth County rezoning report, Dec. 30, 2026 | News report | 3–2 County Commission vote to return Bluestem rezoning to Planning Commission; no final decision in report | Official docket or legal effect; primary county record required
 | KAI-S037 | Jefferson County Resource Guide, updated March 2026 | County resource directory | Seven libraries, school districts, Independence Inc., 2-1-1, workforce, transport, health and community service nodes | Current capacity, hours, eligibility, waitlists or quality |
 | KAI-S038 | Oskaloosa Public Library Strategic Plan 2023–2027, adopted Nov. 8, 2022 | Local public-institution strategic plan (primary PDF) | Free technology access mission; limited staff capacity; volunteer technology-assistance proposal; tight current-service funding; weak survey baseline | Whether proposed volunteer help was implemented or current demand remains
 | KAI-S029 | Oskaloosa Public Library 2023–2027 Strategic Plan | Local public-institution strategic plan | Identifies technology assistance as a community need and contemplates volunteer help; records capacity and survey constraints | Implementation, present demand, current staffing/capacity or unmet need |
@@ -207,3 +210,12 @@ KAI-G002, Addendum 004, reviewed all 38 catalog entries. Desktop disposition: 0 
 - Addendum 013 requests remain drafts only; no contact or filing occurred.
 - Addendum 014 is an instrument, not evidence of local need.
 - Addendum 015 is a competence standard, not an operator certification.
+
+
+## New evidence gaps from Addendum 016
+
+48. Obtain official Leavenworth County Bluestem docket, application, staff analysis, minutes, vote, remand scope and next hearing notice; developer FAQ is stale/inconsistent with current process.
+49. Determine exact status of any protest petition and related litigation through official public court/county records; do not repeat unverified claims as established facts.
+50. Download and geospatially reconcile BAG 6.0 public proposal/service-area KMZ files with Jefferson County and FCC broadband-serviceable locations.
+51. For P2I, confirm rural provider eligibility and three-county impact only if a qualified health entity independently raises a relevant project; no Kansas AI Era eligibility or role assumed.
+52. Public availability and scope of OITS AI inventory summary, annual review evidence and agency implementation remain unresolved.
