@@ -229,3 +229,8 @@ KAI-G002, Addendum 004, reviewed all 38 catalog entries. Desktop disposition: 0 
 - Twelve adversarial attacks in Addendum 017 were sustained or remain blocking; none was converted into a GREEN status by documentation alone.
 - Addendum 018 defines the current state as PREPARATION ADVANCED / EVIDENCE GATES OPEN / NO PILOT.
 - Addendum 019 prepares four communication templates but does not populate recipients or dispatch messages.
+
+
+## Repository integrity event
+
+- 2026-12-31: final comparison found Addenda 013–015 misplaced at repository root. Their exact contents were copied to `research/kansas-ai-era/`, fetched and byte-compared, then root duplicates were deleted. Repair commits are recorded in Git history. The error did not change their substantive contents. Final comparison must verify the corrected tree.
