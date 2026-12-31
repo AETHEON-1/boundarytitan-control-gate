@@ -15,11 +15,16 @@ Two sets of unofficial Jefferson County Commission minutes contain relevant evid
 
 **What it does not prove:** Final adoption; exact policy text; current approved-tool list; whether the Employee Handbook was amended; training; enforcement; inventory of use cases; data classification; procurement review; audit logging; incident reporting; human review; retention; records management; vendor terms; exceptions; or actual compliance.
 
-Both retrieved minutes are explicitly marked unofficial working documents that do not become official until approved at a later meeting. They must not be described as final official minutes without locating the approved record.
+Both retrieved minutes are explicitly marked unofficial working documents that do not become official until approved at a later meeting. Subsequent Commission minutes provide evidence of approval:
+- March 16, 2026 minutes state the Commission approved the March 9 minutes as presented.
+- April 20, 2026 minutes state the Commission approved the April 14 minutes as presented.
+The approval statements themselves appear in retrieved minutes that are also labeled unofficial working documents. They are evidence of subsequent approval, but obtain the final approved minute record or clerk-certified copies before treating the exact text as authenticated final records.
 
 Sources:
 - March 9, 2026 unofficial minutes: https://www.jfcountyks.com/AgendaCenter/ViewFile/Minutes/_03092026-859
+- March 16, 2026 unofficial minutes (record approval of March 9 minutes): https://www.jfcountyks.com/AgendaCenter/ViewFile/Minutes/_03162026-860
 - April 14, 2026 unofficial minutes: https://www.jfcountyks.com/AgendaCenter/ViewFile/Minutes/_04142026-876
+- April 20, 2026 unofficial minutes (record approval of April 14 minutes): https://www.jfcountyks.com/AgendaCenter/ViewFile/Minutes/_04202026-865
 
 ## 2. Kansas school instructional-technology policy — statewide mandate
 
