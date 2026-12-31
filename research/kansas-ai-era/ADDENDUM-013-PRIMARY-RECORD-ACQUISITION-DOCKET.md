@@ -87,8 +87,8 @@ Move from public summaries to records that can test the claims. Seek existing re
 **Test:** Is the policy adopted and operational, what tools are approved, what data restrictions apply, and how are errors and incidents handled?
 **Caution:** Do not seek credentials, security-sensitive configurations, employee-specific performance or confidential records.
 
-### PR-011 — Jefferson County USD 340–343 instructional-technology policy implementation
-**Custodians:** Each district Board Clerk / Superintendent; confirm separately for USD 340 Jefferson West, USD 341 Oskaloosa, USD 342 McLouth and USD 343 Perry-Lecompton.
+### PR-011 — Jefferson County USD 338–343 instructional-technology policy implementation
+**Custodians:** Each district Board Clerk / Superintendent; confirm separately for USD 338 Valley Falls, USD 339 Jefferson County North, USD 340 Jefferson West, USD 341 Oskaloosa, USD 342 McLouth and USD 343 Perry-Lecompton.
 **Records sought:** Current adopted instructional-technology policy and plan; AI-specific provisions for educator and student use; board agenda/minutes and adoption record; privacy/security and accessibility provisions; family notices; public implementation guidance; certification/submission status under Kansas State Board Directive 2026-1 when due; publicly available aggregate training or implementation reports.
 **Test:** Which districts have adopted policies meeting the November 9, 2026 statewide minimum requirements by July 1, 2027, and what is the actual implementation evidence?
 **Caution:** No student-level records, IEP/504 records, disability information, credentials, confidential security information or employee-specific performance data.
