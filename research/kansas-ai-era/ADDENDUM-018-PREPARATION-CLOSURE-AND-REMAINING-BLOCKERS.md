@@ -91,3 +91,16 @@ The kernel applies to this checkpoint itself: a successful documentation workflo
 ## 7. Repository path correction — 2026-12-31
 
 During final branch comparison, Addenda 013–015 were found at the repository root rather than under `research/kansas-ai-era/`. The exact contents were copied to the intended project directory, destination content was fetched and compared byte-for-byte, and the misplaced root copies were then deleted. No content was intentionally changed by this relocation. This is a recorded repository-path error and repair, not evidence of content validation or external review.
+
+
+## 8. Same-day continuation — Addenda 020–023
+
+The preparation checkpoint was subsequently extended on 2026-12-31 with:
+- Addendum 020: Jefferson County AI policy development, Kansas school policy mandate and six-district policy discovery paths.
+- Addendum 021: USD 338 IIBE exclusion from one approval motion, USD 339 classroom AI use, USD 340 AI voice-cloning scam guidance and KASB's existing policy-support service.
+- Addendum 022: K-State digital agriculture needs-assessment announcement and existing ID3A / Extension capacity.
+- Addendum 023: library-by-library technology service inventory, Nortonville's explicit personal-device support boundary, McLouth policy indexes, and a secondary Winchester adult computer-literacy lead.
+
+These additions narrow the candidate service further. General computer literacy and school-policy drafting are not defensible project offerings on current evidence. K-State and KASB are established specialist routes. Public libraries already provide computer access, digital resources and in some cases instruction; capacity and local reach remain to be confirmed.
+
+**Updated state:** PREPARATION ADVANCED / EVIDENCE GATES OPEN / NO PILOT. The project remains a research and evidence-navigation effort. It must remain willing to conclude that no new service is justified.
