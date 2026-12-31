@@ -138,3 +138,19 @@ The school-policy and service-falsification pass produced these material finding
 The evidence does not prove that no need exists. It establishes that the project has not demonstrated one and must not convert search gaps into a service mandate.
 
 **Updated state remains:** PREPARATION ADVANCED / EVIDENCE GATES OPEN / NO PILOT. No outreach, records requests, survey submissions, pilot, service delivery or funding applications have been initiated.
+
+## 11. Same-day continuation — Addendum 026
+
+The school-board and public-library reporting pass advanced retrieval without closing the principal evidence gates:
+
+- USD 340's official Board of Education page advertises a 2026–27 Policy Handbook. Its actual text and adoption motion were not acquired. The enrollment page separately links the 2025–26 Policy Handbook and shows student-handbook publication status; these document types and school years must not be conflated.
+- USD 341's official document index lists Technology Policy 26:27 as a 43.3 KB PDF. The PDF contents and board adoption action were not retrieved. The district separately lists an Internet Access and Acceptable Use Policy and identifies Diligent Community as its board repository.
+- USD 338 public records retrieved for September and October 2026; December 14 and December 2 agenda posts were located. The January 12 IIBE exception remains bounded to one motion; no later adoption/rejection was established.
+- USD 339's current official BoardDocs route was confirmed, but current board contents were not acquired. Older published summaries are not substitutes for current minutes.
+- USD 342's September and October 2026 and January 2026 minutes were retrieved. The October ZeroEyes discussion is not evidence of instructional AI policy. A current Board Policy PDF is linked but was not retrievable.
+- USD 343's current Diligent board portal and policy-handbook route were confirmed; underlying minutes and policy text were not acquired.
+- Oskaloosa, Kansas's correct public library site is oskielibrary.org. A similarly named Iowa library domain was excluded. The Kansas site continues to show computer access, a generic Friends appeal, the 2022–2027 strategic-plan link and a monthly Independence, Inc. program. No already-published implementation report, technology-help schedule, volunteer roster or service counts were located. No minutes request or contact was made.
+- The project has gained policy and board-record retrieval leads, not a validated service need. The navigation concept remains suspended as a proposed service.
+
+**Updated state remains:** PREPARATION ADVANCED / EVIDENCE GATES OPEN / NO PILOT. No outreach, records requests, survey submissions, pilot, service delivery, public launch or funding applications have been initiated.
+
