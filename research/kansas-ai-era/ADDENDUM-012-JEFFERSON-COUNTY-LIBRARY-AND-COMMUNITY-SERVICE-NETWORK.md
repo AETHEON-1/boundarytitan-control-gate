@@ -64,13 +64,15 @@ These listings are referral leads, not verified live capacity. A service directo
 ## 5. School and youth systems
 
 The county guide identifies multiple school districts and education providers, including:
+- USD 338 Valley Falls.
+- USD 339 Jefferson County North (Winchester/Nortonville).
 - USD 340 Jefferson West (Meriden/Ozawkie area).
 - USD 341 Oskaloosa.
 - USD 342 McLouth.
 - USD 343 Perry-Lecompton.
 - Keystone Learning Services and related specialized education services.
 
-No school district AI policy, digital citizenship program, device support, CTE offering, staff training or parent/student need has been reviewed in depth. No youth-facing project should proceed without district authority, safeguarding, consent, accessibility and educator review.
+No district AI-policy text has been content-reviewed. Official public policy/document discovery paths have now been located for all six districts; see Addendum 020. USD 338's public site also lists board policy sections, agendas/minutes, CTE committee and curriculum-related materials. These indexes are not evidence of implementation or need. No youth-facing project should proceed without district authority, safeguarding, consent, accessibility and educator review.
 
 ## 6. Duplication test update
 
