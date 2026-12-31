@@ -97,3 +97,14 @@ A connected Gmail search for sent mail containing Kansas/AI terms was run on 202
 ## 9. Authority boundary
 
 No messages have been sent for this project. No specialist has accepted, disclosed conflicts, begun work, or been authorized to act. No institution is a partner or endorser by appearing in this register.
+
+
+## 10. Gmail reconciliation attempt — 2026-12-31
+
+A further multi-query search was attempted for sent Kansas / AI / Jefferson County / Oskaloosa correspondence. Gmail returned HTTP 429 RATE_LIMITED before any result set was returned. This is a tool access failure, not evidence of absence. No message was sent, no draft was created, and no external contact occurred. The earlier bounded search result in Section 8 remains the last successful reconciliation evidence. Reconcile again before any outreach.
+
+## 11. Append-only event
+
+| Date (UTC) | Event | Result | Consequence |
+|---|---|---|---|
+| 2026-12-31 | Multi-query Gmail sent-mail reconciliation | RATE_LIMITED / HTTP 429; no results | Exhaustive correspondence status remains unresolved; no outreach authorized or performed |
