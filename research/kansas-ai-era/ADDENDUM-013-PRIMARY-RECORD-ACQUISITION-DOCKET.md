@@ -81,6 +81,18 @@ Move from public summaries to records that can test the claims. Seek existing re
 **Test:** Who pays for network upgrades and what reliability/capacity assumptions underpin them?
 **Caution:** Technical interpretation requires qualified grid specialists.
 
+### PR-010 — Jefferson County, Kansas AI Use Policy
+**Custodian:** County Clerk / IT Director / County Counselor, subject to custodian verification.
+**Records sought:** Approved March 9 and April 14, 2026 Commission minutes; current adopted AI Use Policy and revision history; Employee Handbook versions showing whether the policy was incorporated; public approved-tool list and criteria; staff training materials and aggregate completion information; public records-retention, procurement, incident, human-review and correction procedures applicable to AI use; public AI use-case inventory or summary if maintained.
+**Test:** Is the policy adopted and operational, what tools are approved, what data restrictions apply, and how are errors and incidents handled?
+**Caution:** Do not seek credentials, security-sensitive configurations, employee-specific performance or confidential records.
+
+### PR-011 — Jefferson County USD 340–343 instructional-technology policy implementation
+**Custodians:** Each district Board Clerk / Superintendent; confirm separately for USD 340 Jefferson West, USD 341 Oskaloosa, USD 342 McLouth and USD 343 Perry-Lecompton.
+**Records sought:** Current adopted instructional-technology policy and plan; AI-specific provisions for educator and student use; board agenda/minutes and adoption record; privacy/security and accessibility provisions; family notices; public implementation guidance; certification/submission status under Kansas State Board Directive 2026-1 when due; publicly available aggregate training or implementation reports.
+**Test:** Which districts have adopted policies meeting the November 9, 2026 statewide minimum requirements by July 1, 2027, and what is the actual implementation evidence?
+**Caution:** No student-level records, IEP/504 records, disability information, credentials, confidential security information or employee-specific performance data.
+
 ### PR-009 — KDHE RHTP
 **Records sought:**
 - Full Year 2 Emerging Technology RFA, appendices, scoring rubric, award/selection documents and contract with selected solution provider to the extent public.
@@ -116,4 +128,4 @@ Before submission:
 
 ## 5. Status
 
-All nine requests are prepared as research scopes only. None has been submitted, emailed, mailed or filed. No fees incurred. No response clock started.
+All eleven requests are prepared as research scopes only. None has been submitted, emailed, mailed or filed. No fees incurred. No response clock started.
