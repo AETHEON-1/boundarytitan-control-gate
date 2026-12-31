@@ -63,7 +63,7 @@ These listings are referral leads, not verified live capacity. A service directo
 
 ## 5. School and youth systems
 
-The county guide identifies multiple school districts and education providers, including:
+The county guide identifies schools and education providers. The KSDE 2026–27 Educational Directory identifies six districts in Jefferson County, including:
 - USD 338 Valley Falls.
 - USD 339 Jefferson County North (Winchester/Nortonville).
 - USD 340 Jefferson West (Meriden/Ozawkie area).
@@ -71,6 +71,8 @@ The county guide identifies multiple school districts and education providers, i
 - USD 342 McLouth.
 - USD 343 Perry-Lecompton.
 - Keystone Learning Services and related specialized education services.
+
+Source for district jurisdiction: KSDE 2026–27 Kansas Educational Directory, https://www.ksde.gov/docs/default-source/crp/2026-27-kansas-educational-directory.pdf.
 
 No district AI-policy text has been content-reviewed. Official public policy/document discovery paths have now been located for all six districts; see Addendum 020. USD 338's public site also lists board policy sections, agendas/minutes, CTE committee and curriculum-related materials. These indexes are not evidence of implementation or need. No youth-facing project should proceed without district authority, safeguarding, consent, accessibility and educator review.
 
