@@ -27,7 +27,43 @@
 | KAI-S009 | KDHE RHTP Initiative 5: Harness Data and Technology | State agency program page | State intent around data sharing, telehealth, remote monitoring and AI | Safety/effectiveness of deployed systems |
 | KAI-S010 | Beale Infrastructure De Soto data-center announcement, Apr. 28, 2026 | Developer announcement | Developer's stated project scope and projected investment/jobs | Independently verified investment, jobs, public benefit or environmental impact |
 | KAI-S011 | Project Bluestem website | Developer project website | Proposed Leavenworth County data-center project and developer claims | Permits, final approval, independently verified resource use or projected benefits |
-| KAI-S012 | City of De Soto Beale Data Center project page | Municipal project page | Local development-agreement and project-document discovery route | Final realized impacts or independent validation |\n| KAI-G001 | Addendum 003 — Universal Kernel Application v0.1 | Project governing design record | Universal boundary test, context-scaled implementation, power-asymmetry check, cross-domain routing and self-challenge requirements | Operational implementation, legal compliance, independent validation, or proof that any actor satisfies the kernel |\n| KAI-G002 | Addendum 004 — Public Service Catalog Kernel Review v0.1 | Project design review record | Preliminary kernel review of all 38 catalog entries, delivery formats, contribution concept, recurring control gaps and pilot prerequisites | Competence, demand, safety, legal compliance, insurance, customer outcomes, or authorization for live service delivery |
+| KAI-S012 | City of De Soto Beale Data Center project page | Municipal project page | Local development-agreement and project-document discovery route | Final realized impacts or independent validation |
+| KAI-G001 | Addendum 003 — Universal Kernel Application v0.1 | Project governing design record | Universal boundary test, context-scaled implementation, power-asymmetry check, cross-domain routing and self-challenge requirements | Operational implementation, legal compliance, independent validation, or proof that any actor satisfies the kernel |
+| KAI-G002 | Addendum 004 — Public Service Catalog Kernel Review v0.1 | Project design review record | Preliminary kernel review of all 38 catalog entries, delivery formats, contribution concept, recurring control gaps and pilot prerequisites | Competence, demand, safety, legal compliance, insurance, customer outcomes, or authorization for live service delivery |
+| KAI-G003 | Addendum 005 — Opportunity Landscape Kernel Review v0.1 | Project research review | Applies kernel across opportunity domains, funding programs, state AI policy, data centers, energy and water | Complete primary-record review, legal conclusions, realized impacts or GREEN dispositions |
+| KAI-G004 | Addendum 006 — Jefferson County Needs and Existing Provision v0.1 | Project public-source baseline | County economy, digital access estimates and existing library, SBDC, Extension, workforce, NEK-CAP, transport and health provision | Representative local demand, current provider capacity, waitlists, accessibility or service outcomes |
+| KAI-G005 | Addendum 007 — Minimal Service Set and Boundaries v0.1 | Project provisional design | One technology-navigation function with resource navigation, basic digital orientation and claim/workflow question preparation | Validated unmet need, competence, customer demand, sustainability or authorization |
+| KAI-G006 | Addendum 008 — Specialist Network and Routing Map v0.1 | Project routing design | Required specialist roles, local provider nodes, qualification and independence screening | Any person's consent, availability, independence, affiliation or authority |
+| KAI-G007 | Addendum 009 — Independent Challenge Plan v0.1 | Project challenge record | Adversarial desk review, falsification tests and external review requirements | Independent external challenge, reviewer acceptance or pilot approval |
+| KAI-S013 | U.S. Census Bureau QuickFacts, Jefferson County 2020–2024 estimates | Federal statistical source | 94.4% households with computer; 89.2% with broadband subscription | Address-level service quality, affordability, skills, disability access or unmet need |
+| KAI-S014 | Kansas Commerce Jefferson County profile | State economic development profile | Population, major communities/employers and 2024 unemployment rate | Current employer demand or household-level outcomes |
+| KAI-S015 | KDA Jefferson County 2025 Economic Contribution Report | State agency economic report | Farm/ranch count, acreage, 2022 sales and estimated food/agriculture output/jobs | Individual farm profitability, adoption or producer technology demand |
+| KAI-S016 | Oskaloosa Public Library official website | Local public institution | Public computer access advertised with free library card and community programming | Current capacity, assistance depth, venue permission or unmet demand |
+| KAI-S017 | Jefferson County / KU SBDC business support page | County official page | Free confidential business advising for county entrepreneurs and businesses | Advisor capacity, technology specialization or unmet demand |
+| KAI-S018 | K-State Extension Meadowlark District | University extension | Nine agents serve three counties; Oskaloosa office; agriculture, youth, community and wellness programs | Current digital agriculture capacity or producer demand |
+| KAI-S019 | NEK-CAP Weatherization and Housing program pages | Community action provider | Jefferson County service coverage and specified eligible supports | Current funding, waitlist, intake availability or outcome |
+| KAI-S020 | KANSASWORKS About Us | Public workforce system | Free job matching, training search, labor-market tools and workforce-center support | Local center capacity, eligibility or successful outcomes |
+| KAI-S021 | Jefferson County Service Organization | University transportation resource profile | Demand-response transport described for county residents | Current booking, capacity, accessibility, fares or service availability |
+| KAI-S022 | Jefferson County Senior Services / Health Department | County official pages | Senior attendant-care pathways and community health screening/clinic information | Current waiting lists, capacity or individual eligibility |
+| KAI-S023 | Kansas OITS AI Acceptable Use Policy 6200 | State government policy | State AI use, code and procurement controls described in policy | Agency-level implementation, compliance, exceptions or incident outcomes |
+| KAI-S024 | KCC Large Load Power Service news release, Nov. 6, 2025 | State utility regulator | Large-load tariff threshold and consumer-protection design | Project-specific applicability, cost allocation or realized ratepayer effects |
+| KAI-S025 | City of De Soto Beale Supplement Agreement summary, Oct. 2, 2026 | Municipal project summary | Revised water assumptions and reported community infrastructure contributions | Metered usage, executed legal terms, milestone fulfillment or independent engineering |
+| KAI-S026 | Kansas Commerce BAG 6.0 program and guidelines | State grant program | $16.3m FY2027 infrastructure grant, eligibility, 50% match, closed 2026 window; digital literacy excluded | Jefferson County award/coverage or any open application |
+| KAI-S027 | KDHE RHTP Year 2 Pathways to Integration | State funding opportunity | $300k opportunity, Feb. 3, 2027 deadline and eligible partnership structure | Project eligibility, award or local provider commitment |
+| KAI-S028 | KDHE RHTP overview / Emerging Technology listing | State funding opportunity | $10m RCM automation opportunity and Jan. 26, 2027 deadline | General startup grant, project eligibility, vendor selection or safety outcomes |
+
+## New evidence gaps from Addenda 005–009
+
+22. County ACS computer/broadband percentages need disaggregation and address-level FCC validation; affordability, speed, reliability and skills remain unknown.
+23. Current capacity, waitlists, eligibility, service hours and accessibility of local providers have not been directly confirmed.
+24. Local school district, library district and workforce-center technology/AI services are not fully mapped.
+25. Kansas OITS AI Policy 6200 implementation, exceptions, inventories, procurement contracts, audit and incident records remain unverified.
+26. BAG 6.0 awardees and exact Jefferson County serviceable locations/build outcomes not yet reconciled.
+27. KDHE RHTP RFAs and eligible entity lists require full-document review; provider/vendor/authority boundaries not mapped.
+28. Utility project-specific service agreements, SPP/FERC transmission records, water permits, actual consumption and development-agreement milestone proof not assembled.
+29. County needs have not been validated through accessible resident, producer, worker, employer and disability-community engagement.
+30. No external independent challenger has been identified, invited, accepted or completed a review.
+31. No task-level operator competence assessment, legal/tax/insurance review, or service unit-cost model exists.
 
 ## Evidence gaps
 
@@ -47,7 +83,22 @@
 14. Kansas AI policy, public procurement and state agency governance: not yet systematically mapped.
 15. Tribal governments, sovereignty, data governance and AI impacts: not yet researched.
 16. Disability, language access and digital accessibility needs: not yet locally assessed.
-17. Energy/grid capacity, water availability and environmental lifecycle impacts: not yet investigated.\n18. The universal kernel has not yet been applied item-by-item to the full opportunity landscape, service catalog, candidate institutions, funding leads, vendors or proposed workflows.\n19. Actual stop paths, appeal accessibility, data custody, named decision owners and independent challenge capacity remain unverified for every candidate deployment.\n20. The 38-item public service catalog has received a desktop kernel review, but no item has GREEN status or authorization for live delivery.\n21. Operator competence, customer authorization artifacts, data-handling standards, incident response, insurance, legal/tax review, accessibility standards, referral capacity, and service economics remain unestablished.
+17. Energy/grid capacity, water availability and environmental lifecycle impacts: not yet investigated.
+18. The universal kernel has not yet been applied item-by-item to the full opportunity landscape, service catalog, candidate institutions, funding leads, vendors or proposed workflows.
+19. Actual stop paths, appeal accessibility, data custody, named decision owners and independent challenge capacity remain unverified for every candidate deployment.
+20. The 38-item public service catalog has received a desktop kernel review, but no item has GREEN status or authorization for live delivery.
+21. Operator competence, customer authorization artifacts, data-handling standards, incident response, insurance, legal/tax review, accessibility standards, referral capacity, and service economics remain unestablished.
+
+## New review findings and corrections
+
+- The county's reported 94.4% computer and 89.2% broadband subscription estimates weaken the unsupported claim that the principal local problem is lack of devices/connectivity. They do not rule out affordability, reliability, skills or accessibility gaps.
+- KU SBDC explicitly describes free confidential one-to-one advising for Jefferson County businesses. Business planning, market research, financial projections and cash-flow support should be referred there unless a specific gap is proven.
+- K-State Extension Meadowlark District serves Jefferson County from an Oskaloosa office and covers crops/soils, livestock, natural resources, community development and youth. The project must not substitute generalist AI advice for extension expertise.
+- KANSASWORKS is explicitly free to use; NEK-CAP and county services already address several social-support and access needs.
+- BAG 6.0 is infrastructure-only; public Wi-Fi, digital literacy and equipment distribution are ineligible. The 2026 application window is closed.
+- RHTP Pathways to Integration requires collaboration between a local health department and an eligible provider. It is not a generic community technology grant.
+- De Soto's October 2026 water revision is a municipal summary of changed assumptions and negotiated contributions; it does not establish actual water use or milestone completion.
+- Addendum 009 records only adversarial desk challenge. No independent external challenge has occurred.
 
 ## Known retrieval failures / discrepancies
 
@@ -70,9 +121,34 @@
 - Can the service operate without collecting sensitive data?
 - What independent evidence would show an AI tool improved a real outcome?
 - What should not be automated?
-- Which opportunities are accessible to rural residents without reliable broadband?\n- Does every proposed activity identify the actual authority holder and exact permission, rather than infer either from capability, access, expertise or institutional position?\n- Can affected people refuse, appeal and obtain correction in practice, not only on paper?\n- Is independent challenge genuinely independent of the actor, vendor, funder or system under review?\n- Are the same controls applied to this project and its operators?\n- Which catalog entries should be removed rather than made more complex?\n- Which low-consequence services are already adequately provided free by local institutions?\n- Can a customer independently verify and reverse a service outcome?\n- Is the proposed operator competent, insured and authorized for the exact work, or merely capable of attempting it?
+- Which opportunities are accessible to rural residents without reliable broadband?
+- Does every proposed activity identify the actual authority holder and exact permission, rather than infer either from capability, access, expertise or institutional position?
+- Can affected people refuse, appeal and obtain correction in practice, not only on paper?
+- Is independent challenge genuinely independent of the actor, vendor, funder or system under review?
+- Are the same controls applied to this project and its operators?
+- Which catalog entries should be removed rather than made more complex?
+- Which low-consequence services are already adequately provided free by local institutions?
+- Can a customer independently verify and reverse a service outcome?
+- Is the proposed operator competent, insured and authorized for the exact work, or merely capable of attempting it?
 
 ## Search and preservation rule
 
 Keep source records, dates, URLs, retrieved excerpts, query scope, failed searches, stale pages, contradictions and negative findings. A missing result is not proof of nonexistence. Continue searching after the initial list is refined.
-\n\n## Governing design record\n\nKAI-G001, Addendum 003, establishes: “The kernel is the boundary and is applied universally.” Its application is universal, while implementation scales with consequence, sensitivity, reversibility, reach and power asymmetry. This is a design constraint, not a compliance certification or authorization to act. Apply it item-by-item in subsequent review; do not claim that the existing inventory has already passed.\n\n## Service catalog review disposition\n\nKAI-G002, Addendum 004, reviewed all 38 catalog entries. Desktop disposition: 0 GREEN, 0 authorized for live delivery, 38 YELLOW preparation/conditional candidates. RED holds apply where an engagement expands into unsupported professional, sensitive, safety-critical, privileged-access, or otherwise consequential activity without the required qualified owner and safeguards. This is a preliminary document review, not empirical safety validation.\n
+
+
+## Governing design record
+
+KAI-G001, Addendum 003, establishes: “The kernel is the boundary and is applied universally.” Its application is universal, while implementation scales with consequence, sensitivity, reversibility, reach and power asymmetry. This is a design constraint, not a compliance certification or authorization to act. Apply it item-by-item in subsequent review; do not claim that the existing inventory has already passed.
+
+## Service catalog review disposition
+
+KAI-G002, Addendum 004, reviewed all 38 catalog entries. Desktop disposition: 0 GREEN, 0 authorized for live delivery, 38 YELLOW preparation/conditional candidates. RED holds apply where an engagement expands into unsupported professional, sensitive, safety-critical, privileged-access, or otherwise consequential activity without the required qualified owner and safeguards. This is a preliminary document review, not empirical safety validation.
+
+
+## Current review disposition
+
+- KAI-G003: no domain GREEN; evidence and authority gaps remain.
+- KAI-G004: existing free provision materially narrows the plausible service gap; no representative needs assessment completed.
+- KAI-G005: one provisional technology-navigation function only; no live service authorized.
+- KAI-G006: specialist roles mapped; no external outreach or acceptance.
+- KAI-G007: adversarial desk challenge completed; independent external challenge remains a blocking prerequisite before any pilot proposal.
