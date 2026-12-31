@@ -57,7 +57,8 @@ This preparation is isolated on branch `research/kansas-ai-era-preparation-2026-
 - `ADDENDUM-014-JEFFERSON-COUNTY-NEEDS-ASSESSMENT-PROTOCOL.md`: accessible, non-leading needs-assessment and provider interview protocol; no fieldwork conducted.
 - `ADDENDUM-015-OPERATOR-COMPETENCE-AND-SAFE-OPERATING-BOUNDARIES.md`: task-level competence evidence, exclusions, data boundaries and adverse-event requirements.
 - `ADDENDUM-016-CURRENT-FUNDING-AND-INFRASTRUCTURE-STATUS-UPDATE.md`: current Bluestem rezoning status, full RHTP Pathways RFA requirements, BAG 6.0 project-list review and AI Policy 6200 implementation path.
-
+- `ADDENDUM-017-ADVERSARIAL-CHALLENGE-ROUND-002.md`: second internal challenge of demand, duplication, competence, conflicts, funding, infrastructure and self-certification.
+- `ADDENDUM-018-PREPARATION-CLOSURE-AND-REMAINING-BLOCKERS.md`: preparation checkpoint, open evidence gates, no-pilot rule and repository path repair record.
 - `ADDENDUM-019-READY-TO-AUTHORIZE-COMMUNICATION-TEMPLATES.md`: public-records, provider, specialist and affected-party inquiry language; not sent.
 
 ## Latest research disposition
@@ -74,6 +75,9 @@ This preparation is isolated on branch `research/kansas-ai-era-preparation-2026-
 - Addendum 014: needs assessment instrument prepared; no recruitment or interviews.
 - Addendum 015: competence framework prepared; no operator approved or assessed.
 - Addendum 016: Project Bluestem is in an active rezoning review with no final county decision as of Dec. 30, 2026; P2I full RFA is provider-led and requires three-county impact; BAG 6.0 county overlap remains unverified.
+- Addendum 017: twelve internal adversarial challenges remain sustained or blocking; no external independent review.
+- Addendum 018: preparation advanced, evidence gates open, no pilot.
+- Addendum 019: communication templates prepared, no recipients populated, no external contact.
 - The next gate is evidence collection and independent review, not pilot launch.
 
 ## Current disposition
