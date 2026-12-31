@@ -12,22 +12,24 @@ Identify practical ways Kansas residents, small businesses, farms, public instit
 
 ## Governing invariants
 
+- The kernel is the boundary and is applied universally.
 - Autonomy delegates work, not jurisdiction.
 - Freeze the evidence. Never freeze the search.
 - The machine cannot be the final judge of the machine.
 - CAN ⊬ MAY.
 - Universally invariant until proven wrong.
 
-These are governing hypotheses/constraints for project design, not empirical findings. Each application remains open to challenge and counterexample.
+These are governing constraints for project design, not empirical findings or certifications. The invariant is universal; implementation is proportionate to context, consequence, sensitivity, reversibility, and power asymmetry. The project itself is subject to the same boundary and challenge as every external actor.
 
 ## Workstreams
 
 1. **Opportunity discovery:** map Kansas-specific needs, sectors, programs, institutions, barriers and potential benefits.
-2. **Public service design:** enumerate possible local services, boundaries, pricing, intake, delivery and referral pathways.
+2. **Public service design:** enumerate possible services, boundaries, pricing, intake, delivery and referral pathways.
 3. **Specialist routing:** identify qualified people and organizations; screen expertise, independence, conflicts, availability and consent before assigning work.
 4. **Correspondence custody:** maintain an append-only ledger of every dispatched message, delivery failure, response, acceptance, decline, conflict disclosure and follow-up. Dispatch is not receipt; receipt is not acceptance; acceptance is not authorization to begin.
 5. **Evidence and challenge:** preserve source links, dates, source type, uncertainty, contradictions, failed searches and disconfirming evidence.
 6. **Local pilot design:** only after discovery and human review, define a narrow pilot with measurable outcomes and explicit limits.
+7. **Universal kernel application:** test capability, authority, permission, purpose, evidence, owner, consequences, reversibility, stop path, independent challenge, data custody and redress across every lane and actor.
 
 ## Repository and authority boundary
 
@@ -41,7 +43,8 @@ This preparation is isolated on branch `research/kansas-ai-era-preparation-2026-
 - `RESEARCH-REGISTER-v0.1.md`: source register, evidence gaps, failures and challenge questions.
 - `ADDENDUM-001-DIGITAL-ACCESS-AND-EXISTING-PROVISION.md`: broadband and existing digital-inclusion provision.
 - `ADDENDUM-002-OMISSIONS-PASS-001.md`: expanded ecosystem, infrastructure, healthcare funding and omissions audit.
+- `ADDENDUM-003-UNIVERSAL-KERNEL-APPLICATION.md`: universal boundary test, cross-domain application, power-asymmetry review, gates, and project self-challenge.
 
 ## Current disposition
 
-YELLOW — preparation only. Opportunities are hypotheses to investigate, not validated demand or promised outcomes. No specialist has been contacted for this Kansas project as part of this preparation.
+YELLOW — preparation only. Opportunities are hypotheses to investigate, not validated demand or promised outcomes. The universal kernel is adopted as a governing design constraint; operational implementation and independent validation are not established. No specialist has been contacted for this Kansas project as part of this preparation.
