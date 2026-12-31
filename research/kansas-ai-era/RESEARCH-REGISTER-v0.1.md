@@ -224,6 +224,13 @@ KAI-G002, Addendum 004, reviewed all 38 catalog entries. Desktop disposition: 0 
 | KAI-S064 | City of Perry, Perry-Lecompton Community Library page | Municipal information page | Library hours and community classes/info sessions | Computer/Wi-Fi availability or technology instruction |
 | KAI-S065 | Meriden-Ozawkie Public Library official website | Local library primary page | Current location, hours, catalog, digital media and databases | Public computer/Wi-Fi provision or personal-device support |
 | KAI-S066 | City of Valley Falls Delaware Township Library page | Municipal information page | Library location, hours, library-card and digital-resource information | Public computers, Wi-Fi or individualized technical support |
+
+| KAI-S067 | Oskaloosa Public Library Strategic Plan 2023–2027, adopted Nov. 8, 2022 | Local library primary strategic plan | Proposed FBLA/business-student/community-service volunteer assistance for seniors/others needing technology help; records limited staffing and tight funding | Implementation, volunteer availability, service counts, current capacity or patron demand |
+| KAI-S068 | 2023 Kansas Public Library Statistics, Northeast Kansas Library System section | Statewide library statistical record | Six Jefferson County library nodes report public internet computers and Wi-Fi; historical annual use counts | Current 2026 equipment, unique users, unmet demand, personal-device support or current availability |
+| KAI-S069 | Winchester KS Adult Computer Literacy, National Literacy Directory | Secondary program directory | Free adult/teen computer literacy and one-to-one assistance is listed at Kansas Winchester library address | Library-authored confirmation, current operation, schedule or capacity |
+| KAI-S070 | McLouth Public Library policies index | Local library primary policy index | Computer/internet, computer-use and wireless acceptable-use policy categories are identified; latest copies available in library | Current text or personal-device support boundary |
+| KAI-S071 | McLouth USD 342 board/parent policy indexes and 2025–26 handbook | District primary website and handbook | Public routes to board policy, minutes, internet safety, acceptable-use and technology-services documents; handbook approval date | Current AI-specific policy or adoption record |
+| KAI-S072 | Addendum 024 — Local Capacity, Volunteer-Help Status, and School Policy Retrieval v0.1 | Project evidence synthesis | Oskaloosa plan status, 2023 county library capacity statistics, explicit/unknown device-support boundaries, school-policy retrieval status, K-State search status and service-elimination implications | Current operational capacity, full six-district AI policy set, representative local demand or pilot authorization |
 ## New evidence gaps from Addenda 012–015
 
 40. Seven county library locations require current service, device, staffing, accessibility, program and volunteer-capacity confirmation.
@@ -328,3 +335,27 @@ The earlier school list omitted USD 338 Valley Falls and USD 339 Jefferson Count
 78. Determine whether Nortonville's 2026 policy handbook is the current approved version and whether the personal-device support boundary has an existing referral path.
 79. Establish current Oskaloosa volunteer technology-help implementation and service capacity.
 80. Reconcile library computer-literacy provision and personal-device support boundaries before retaining any general technology-help task in the candidate service set.
+
+
+## New evidence gaps from Addendum 024
+
+81. Determine whether Oskaloosa's volunteer technology-help strategy was implemented after adoption of the 2022–2027 plan; search public annual reports, board minutes and existing program records only.
+82. Obtain a library-authored public record confirming whether Winchester KS Adult Computer Literacy remains active; secondary directory evidence is insufficient for current delivery claims.
+83. Retrieve current McLouth Public Library computer/internet, computer-use and wireless policies from already-public sources; linked 2016 documents remain unverified.
+84. Establish current personal-device support policies for Delaware Township, McLouth, Meriden-Ozawkie, Oskaloosa and Winchester; Nortonville's express boundary does not generalize to the county.
+85. Retrieve current AI/technology policy texts and adoption minutes for USD 338–343, with separate evidence for board adoption, policy contents, implementation and vendor/tool controls.
+86. Retrieve USD 340's 2026–27 policy handbook and USD 341 Technology Policy 26:27 PDF contents, then trace each to board adoption records.
+87. Retrieve USD 342's current board policy, technology-services acceptable-use and Internet Safety policy contents and adoption history; current indexes and prior handbooks are not substitutes.
+88. Locate K-State digital agriculture/AI assessment results through public institutional repositories and publications; record search scope and continue to treat results as unavailable unless a public final report is found.
+89. Test whether any distinct user need remains after referral to existing library, Independence, Inc., KASB, K-State Extension, SBDC, workforce and other no-cost providers; preserve project-elimination as a valid outcome.
+
+## New corrections / review findings from Addendum 024
+
+- Oskaloosa's adopted strategic plan contains a volunteer technology-assistance proposal. It is not evidence of implementation. The same plan records limited staff capacity and tight funding.
+- 2023 Kansas library statistics record public internet computers and Wi-Fi at Delaware Township, McLouth, Meriden-Ozawkie, Nortonville, Oskaloosa and Winchester. These are historical service statistics, not current capacity or unique-user counts.
+- Nortonville is the only library for which an explicit personal-device technical-support exclusion was located in this pass. No countywide personal-device support conclusion is justified.
+- Winchester's adult computer-literacy program remains a secondary-directory lead, not a primary-confirmed current program.
+- USD 338's January 2026 IIBE exception applies to that specific KASB-policy approval motion only. No conclusion about subsequent adoption is justified.
+- USD 340's listed electronic-device policy and USD 342's student handbook / technology links are not substitutes for current AI policy text and board adoption evidence.
+- The K-State survey invitation remains the only public artifact located in this search pass; final results remain unavailable in sources searched, not proven nonexistent.
+- The proposed generic computer-help service is removed from the preferred concept pending contrary primary evidence. A narrow residual navigation function remains hypothetical and must be eliminated if existing providers meet the need.
