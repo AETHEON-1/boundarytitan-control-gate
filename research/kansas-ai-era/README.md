@@ -39,6 +39,8 @@ This preparation is isolated on branch `research/kansas-ai-era-preparation-2026-
 - `PUBLIC-SERVICE-CATALOG-v0.1.md`: possible services, boundaries and simple contribution model.
 - `SPECIALIST-ROUTING-AND-CORRESPONDENCE-LEDGER-v0.1.md`: routing process and correspondence status ledger.
 - `RESEARCH-REGISTER-v0.1.md`: source register, evidence gaps, failures and challenge questions.
+- `ADDENDUM-001-DIGITAL-ACCESS-AND-EXISTING-PROVISION.md`: broadband and existing digital-inclusion provision.
+- `ADDENDUM-002-OMISSIONS-PASS-001.md`: expanded ecosystem, infrastructure, healthcare funding and omissions audit.
 
 ## Current disposition
 
