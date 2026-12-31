@@ -41,7 +41,10 @@
 | KAI-G011 | Addendum 013 — Primary Record Acquisition Docket v0.1 | Project research request plan | Nine defined primary-record scopes and custodians | Submission, receipt, fee, production or agency response |
 | KAI-G012 | Addendum 014 — Jefferson County Needs Assessment Protocol v0.1 | Project research instrument | Non-leading participant and provider questions, sampling and privacy protocol | Any interviews, survey results or representative local findings |
 | KAI-G013 | Addendum 015 — Operator Competence and Safe Operating Boundaries v0.1 | Project competence framework | Task-specific competence, exclusion, customer-control, data and incident requirements | Competence of any operator or approval to deliver services |
-| KAI-G014 | Addendum 016 — Current Funding and Infrastructure Status Update v0.1 | Project time-sensitive correction record | Dec. 30 Bluestem remand, full P2I RFA, BAG 6.0 proposal list and Policy 6200 inventory controls | Official county docket, actual award-location overlap or agency implementation |
+| KAI-G014 | Addendum 016 — Current Funding and Infrastructure Status Update v0.1 | Project time-sensitive correction record | Dec. 30 Bluestem remand, full P2I RFA, BAG 6.0 project list and Policy 6200 inventory controls | Official county docket, actual award-location overlap or agency implementation |
+| KAI-G015 | Addendum 017 — Adversarial Challenge Round 002 v0.1 | Project internal challenge record | Twelve attacks on demand, duplication, competence, funding, conflicts, infrastructure, accessibility and self-certification | Independent external review or certification |
+| KAI-G016 | Addendum 018 — Preparation Closure and Remaining Blockers v0.1 | Project readiness checkpoint | Completed desk-preparation work, unresolved gates and no-pilot rule | Closure of any listed gate or operational authority |
+| KAI-G017 | Addendum 019 — Ready-to-Authorize Communication Templates v0.1 | Project communication preparation | Draft language for records requests, provider inquiries, specialist screening and affected-party participation | Recipient, authorization, dispatch, receipt or commitment |
 | KAI-S039 | KDHE Year 2 Pathways to Integration RFA | State primary grant document | $50k–$150k awards, LHD + eligible provider, minimum three-county impact, MOU/commitment and sustainability requirements | Project eligibility, local partnership, grant award or authorization to handle health data |
 | KAI-S040 | KCTV5, Leavenworth County rezoning report, Dec. 30, 2026 | News report | 3–2 County Commission vote to return Bluestem rezoning to Planning Commission; no final decision in report | Official docket or legal effect; primary county record required
 | KAI-S037 | Jefferson County Resource Guide, updated March 2026 | County resource directory | Seven libraries, school districts, Independence Inc., 2-1-1, workforce, transport, health and community service nodes | Current capacity, hours, eligibility, waitlists or quality |
@@ -219,3 +222,10 @@ KAI-G002, Addendum 004, reviewed all 38 catalog entries. Desktop disposition: 0 
 50. Download and geospatially reconcile BAG 6.0 public proposal/service-area KMZ files with Jefferson County and FCC broadband-serviceable locations.
 51. For P2I, confirm rural provider eligibility and three-county impact only if a qualified health entity independently raises a relevant project; no Kansas AI Era eligibility or role assumed.
 52. Public availability and scope of OITS AI inventory summary, annual review evidence and agency implementation remain unresolved.
+
+
+## Final preparation audit additions
+
+- Twelve adversarial attacks in Addendum 017 were sustained or remain blocking; none was converted into a GREEN status by documentation alone.
+- Addendum 018 defines the current state as PREPARATION ADVANCED / EVIDENCE GATES OPEN / NO PILOT.
+- Addendum 019 prepares four communication templates but does not populate recipients or dispatch messages.
