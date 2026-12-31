@@ -16,6 +16,25 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           persist-credentials: false
+      - name: Generate manifest candidate from checked-out branch tree
+        shell: bash
+        run: |
+          original="$RUNNER_TEMP/CURRENT-REPOSITORY-MANIFEST.original.json"
+          candidate="$RUNNER_TEMP/CURRENT-REPOSITORY-MANIFEST.generated.json"
+          cp CURRENT-REPOSITORY-MANIFEST.json "$original"
+          restore_manifest() { cp "$original" CURRENT-REPOSITORY-MANIFEST.json; }
+          trap restore_manifest EXIT
+          node scripts/verify-repository-state.js --write
+          cp CURRENT-REPOSITORY-MANIFEST.json "$candidate"
+          restore_manifest
+          trap - EXIT
+      - name: Upload generated manifest candidate
+        uses: actions/upload-artifact@0b7f8abb1508181956e8e162db84b466c27e18ce # v4
+        with:
+          name: repository-manifest-candidate
+          path: ${{ runner.temp }}/CURRENT-REPOSITORY-MANIFEST.generated.json
+          if-no-files-found: error
+          retention-days: 7
       - name: Set up Node.js
         uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
