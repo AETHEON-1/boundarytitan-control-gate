@@ -47,6 +47,7 @@
 | KAI-G017 | Addendum 019 — Ready-to-Authorize Communication Templates v0.1 | Project communication preparation | Draft language for records requests, provider inquiries, specialist screening and affected-party participation | Recipient, authorization, dispatch, receipt or commitment |
 | KAI-G018 | Addendum 020 — County and School AI Governance v0.1 | Project local governance evidence record | Jefferson County AI policy development, Kansas Directive 2026-1, six district policy indexes and jurisdictional search corrections | County policy adoption/implementation, district compliance or operational controls |
 | KAI-G019 | Addendum 021 — Local School AI Practice and Policy Adoption Signals v0.1 | Project local practice and duplication review | USD 338 IIBE exception vote, USD 339 classroom AI use, USD 340 synthetic-voice scam guidance and KASB policy-support pathway | Current district policy status, student data handling, vendor approval, training or effectiveness |
+| KAI-G020 | Addendum 022 — Digital Agriculture Needs and Existing Provision v0.1 | Project sector evidence and duplication review | K-State survey announcement, ID3A, Precision Agriculture Extension, drone/data support and local agriculture baseline | Published survey findings, local producer demand, actual provider capacity or authority for project services |
 | KAI-S039 | KDHE Year 2 Pathways to Integration RFA | State primary grant document | $50k–$150k awards, LHD + eligible provider, minimum three-county impact, MOU/commitment and sustainability requirements | Project eligibility, local partnership, grant award or authorization to handle health data |
 | KAI-S040 | KCTV5, Leavenworth County rezoning report, Dec. 30, 2026 | News report | 3–2 County Commission vote to return Bluestem rezoning to Planning Commission; no final decision in report | Official docket or legal effect; primary county record required
 | KAI-S037 | Jefferson County Resource Guide, updated March 2026 | County resource directory | Seven libraries, school districts, Independence Inc., 2-1-1, workforce, transport, health and community service nodes | Current capacity, hours, eligibility, waitlists or quality |
@@ -212,6 +213,10 @@ KAI-G002, Addendum 004, reviewed all 38 catalog entries. Desktop disposition: 0 
 | KAI-S054 | Kansas Association of School Boards Policy Services | Professional association service page | Existing one-time policy review/update and broader policy-management services | Specific district engagement, price, scope, adoption or independent assurance |
 | KAI-S055 | KASB model policy IIBE — Use of Artificial Intelligence | Model policy / policy index | Framework for tool inventory, approval, privacy/security review, human review, prohibited uses, training and annual review | Local district adoption or legal compliance |
 | KAI-S056 | KSDE 2026–27 Kansas Educational Directory | State education agency directory | Identifies six Jefferson County school districts: USD 338–343 | AI policy adoption, classroom practice or implementation |
+| KAI-S057 | K-State Research and Extension digital agriculture / AI needs assessment announcement, Feb. 17, 2026 | University research notice | Statewide producer and extension-professional survey purpose and respondent groups | Survey results, response rate, Jefferson County sample or representative local need |
+| KAI-S058 | K-State Institute for Digital Agriculture and Advanced Analytics | University institute page | Existing interdisciplinary digital agriculture research, outreach and training capacity | Local provider capacity, outcomes or Jefferson County unmet need |
+| KAI-S059 | K-State Extension Precision Agriculture Program | University Extension program page | Existing expertise in planting systems, yield monitoring, telematics, remote sensing and local learning | County-specific demand, free-service eligibility or current appointment capacity |
+| KAI-S060 | K-State Extension drone scouting and data/drones reports, June and July 2026 | University Extension technical reporting | Drone imagery, yield data, processing, manual validation and licensing constraints | Local adoption rate, producer outcomes or project demand |
 ## New evidence gaps from Addenda 012–015
 
 40. Seven county library locations require current service, device, staffing, accessibility, program and volunteer-capacity confirmation.
@@ -297,3 +302,12 @@ The earlier school list omitted USD 338 Valley Falls and USD 339 Jefferson Count
 67. USD 343 current Policy Handbook and board portal records for AI policy adoption.
 68. Compare district practices against Directive 2026-1 without treating policy publication as implementation or requesting student-level data.
 69. Determine the scope of KASB policy support already available to each district; avoid duplicating policy drafting, legal review or compliance services.
+
+
+## New evidence gaps from Addendum 022
+
+70. Locate public final methodology and aggregate findings from the K-State digital agriculture / AI needs assessment, including any Jefferson County response count or local analysis.
+71. Verify current Meadowlark District / Jefferson County Extension precision-ag referral routes, programs, field days and capacity.
+72. Map public USDA/KDA/K-State precision-ag, conservation and technology-adoption programs against the actual needs of Jefferson County producers.
+73. Determine whether producer barriers are awareness, equipment, connectivity, cost, data interoperability, time, licensing or qualified-service availability before proposing any intermediary.
+74. Preserve the distinction between statewide survey invitation, statewide results and Jefferson County representative evidence.
