@@ -37,6 +37,12 @@
 | KAI-G007 | Addendum 009 — Independent Challenge Plan v0.1 | Project challenge record | Adversarial desk review, falsification tests and external review requirements | Independent external challenge, reviewer acceptance or pilot approval |
 | KAI-G008 | Addendum 010 — Secondary Evidence and Status Corrections v0.1 | Project evidence correction record | Library strategic-plan lead, BAG 6.0 award list, Kansas AI Policy 6200, De Soto / Beale and Bluestem status discrepancies | Implementation, primary-record reconciliation, actual service capacity or realized infrastructure outcomes |
 | KAI-G009 | Addendum 011 — Preparation Completion and Evidence Handoff v0.1 | Project process control record | Autonomous preparation scope, human authority boundaries, remaining gates and completion definition | Completion of those gates, external permission or pilot authorization |
+| KAI-G010 | Addendum 012 — Jefferson County Library and Community-Service Network v0.1 | Project local-system inventory | Seven county library nodes, Independence, Inc. computer training, schools and broader service network | Current facility/service capacity, program operation or unmet demand |
+| KAI-G011 | Addendum 013 — Primary Record Acquisition Docket v0.1 | Project research request plan | Nine defined primary-record scopes and custodians | Submission, receipt, fee, production or agency response |
+| KAI-G012 | Addendum 014 — Jefferson County Needs Assessment Protocol v0.1 | Project research instrument | Non-leading participant and provider questions, sampling and privacy protocol | Any interviews, survey results or representative local findings |
+| KAI-G013 | Addendum 015 — Operator Competence and Safe Operating Boundaries v0.1 | Project competence framework | Task-specific competence, exclusion, customer-control, data and incident requirements | Competence of any operator or approval to deliver services |
+| KAI-S037 | Jefferson County Resource Guide, updated March 2026 | County resource directory | Seven libraries, school districts, Independence Inc., 2-1-1, workforce, transport, health and community service nodes | Current capacity, hours, eligibility, waitlists or quality |
+| KAI-S038 | Oskaloosa Public Library Strategic Plan 2023–2027, adopted Nov. 8, 2022 | Local public-institution strategic plan (primary PDF) | Free technology access mission; limited staff capacity; volunteer technology-assistance proposal; tight current-service funding; weak survey baseline | Whether proposed volunteer help was implemented or current demand remains
 | KAI-S029 | Oskaloosa Public Library 2023–2027 Strategic Plan | Local public-institution strategic plan | Identifies technology assistance as a community need and contemplates volunteer help; records capacity and survey constraints | Implementation, present demand, current staffing/capacity or unmet need |
 | KAI-S030 | Kansas Commerce BAG 6.0 award recipient list | State grant award list | No Jefferson County primary county listed among the displayed awardees | No overlapping project or nearby service coverage; geospatial location reconciliation required |
 | KAI-S031 | Kansas OITS ITEC Policy 6200-P, effective May 19, 2026 | State AI governance policy | Requirements for sensitive data, human accountability, uncertainty escalation, procurement disclosure, agentic scope/suspension, inventory and annual review | Actual agency compliance, implementation quality, incidents or audit outcomes |
@@ -179,3 +185,25 @@ KAI-G002, Addendum 004, reviewed all 38 catalog entries. Desktop disposition: 0 
 
 - KAI-D001 through KAI-D008 are defined in Addendum 010 and remain open pending primary evidence.
 - Addendum 011 explicitly defines preparation as incomplete until all listed gates are met. Desk research cannot replace local confirmation, qualified competence assessment, external review or human authorization.
+
+
+## New evidence gaps from Addenda 012–015
+
+40. Seven county library locations require current service, device, staffing, accessibility, program and volunteer-capacity confirmation.
+41. Independence, Inc. computer training and monthly Oskaloosa library programming require current scope, eligibility and referral confirmation.
+42. County school district AI policies, device/accessibility programs, CTE, staff training and youth digital literacy remain unresearched.
+43. County Resource Guide listings require provider verification; stale contact details or service schedules must not be repeated as current.
+44. Primary-record requests PR-001 through PR-009 are prepared but not submitted; no public records response or request clock exists.
+45. Needs assessment protocol is prepared but no participant recruitment, survey or interview has occurred.
+46. No operator has passed a task-level competence assessment; no incident, correction, data-retention or complaint process has been tested.
+47. The exact implementation status of Oskaloosa Public Library's volunteer technology-assistance strategy remains unknown.
+
+## New corrections / review findings
+
+- Initial county library inventory was incomplete. The March 2026 county Resource Guide lists seven library locations, not only Oskaloosa and Meriden.
+- Independence, Inc. is listed as providing computer training and disability-related independent living services; Oskaloosa Public Library advertises a monthly Independent Life Skills program with Independence, Inc. This materially narrows the case for a new generic computer-literacy or accessibility service.
+- Oskaloosa Public Library Strategic Plan 2023–2027 was adopted November 8, 2022. It identifies free technology access as part of the library mission and proposes volunteer assistance for seniors/others needing technology help. It says staff numbers are limited and current funding is tight but adequate for current services. This is a planning statement, not implementation evidence.
+- The library plan says it cannot charge for services or hold tax-based funds beyond the current budget year; a third-party contribution model must not be represented as a library fee or collected through the library absent explicit authority.
+- Addendum 013 requests remain drafts only; no contact or filing occurred.
+- Addendum 014 is an instrument, not evidence of local need.
+- Addendum 015 is a competence standard, not an operator certification.
