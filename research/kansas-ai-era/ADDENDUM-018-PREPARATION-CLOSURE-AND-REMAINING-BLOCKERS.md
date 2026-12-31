@@ -122,3 +122,19 @@ The next research pass added the following evidence and corrections:
 The evidence strengthens the possibility that the proposed service should be eliminated entirely. A residual navigation-only concept is still a hypothesis, not an approved or validated service.
 
 **Updated state remains:** PREPARATION ADVANCED / EVIDENCE GATES OPEN / NO PILOT. No outreach, records requests, survey submissions, pilot, service delivery or funding applications have been initiated.
+
+
+## 10. Same-day continuation — Addendum 025
+
+The school-policy and service-falsification pass produced these material findings:
+
+- USD 340's district-hosted 2025–26 high-school student handbook contains a student AI academic-use policy on pages 41–42. It requires instructor permission for AI use as a supplement, prohibits substitution for student work and treats violations as academic dishonesty. The 2026–27 handbook and board adoption action for this specific section remain unverified.
+- USD 338's January 12, 2026 motion approved KASB policies with the exception of IIBE. This is limited to that motion and does not establish permanent non-adoption.
+- USD 339's index lists a staff acceptable-use PDF; USD 341 lists Technology Policy 26:27; USD 342 provides current board-minute and technology-policy routes. Their AI-specific content and adoption records remain unverified. No current USD 343 AI policy text/adoption record was located.
+- Oskaloosa Public Library's current Friends page is a generic volunteer appeal. Its Board page says trustee minutes are available upon request. No public implementation report, schedule, roster, training record or service counts for the strategic-plan volunteer technology-help proposal were located. No minutes request was made.
+- The final bounded K-State public-source search located the February 17, 2026 survey invitation but no final methods, response count, aggregate results, report or Jefferson County analysis.
+- The residual navigation concept has no independently collected local demand evidence, documented referral failures, task-level competence assessment or external independent challenge. It is suspended as a proposed service, not advanced toward a pilot.
+
+The evidence does not prove that no need exists. It establishes that the project has not demonstrated one and must not convert search gaps into a service mandate.
+
+**Updated state remains:** PREPARATION ADVANCED / EVIDENCE GATES OPEN / NO PILOT. No outreach, records requests, survey submissions, pilot, service delivery or funding applications have been initiated.
