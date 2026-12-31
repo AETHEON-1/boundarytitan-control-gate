@@ -231,6 +231,17 @@ KAI-G002, Addendum 004, reviewed all 38 catalog entries. Desktop disposition: 0 
 | KAI-S070 | McLouth Public Library policies index | Local library primary policy index | Computer/internet, computer-use and wireless acceptable-use policy categories are identified; latest copies available in library | Current text or personal-device support boundary |
 | KAI-S071 | McLouth USD 342 board/parent policy indexes and 2025–26 handbook | District primary website and handbook | Public routes to board policy, minutes, internet safety, acceptable-use and technology-services documents; handbook approval date | Current AI-specific policy or adoption record |
 | KAI-S072 | Addendum 024 — Local Capacity, Volunteer-Help Status, and School Policy Retrieval v0.1 | Project evidence synthesis | Oskaloosa plan status, 2023 county library capacity statistics, explicit/unknown device-support boundaries, school-policy retrieval status, K-State search status and service-elimination implications | Current operational capacity, full six-district AI policy set, representative local demand or pilot authorization |
+| KAI-S073 | USD 340 Jefferson West 2025–26 High School Student Handbook, pp. 41–42 | District-hosted handbook in board-document system | Student-facing AI academic-use rules: instructor permission, acceptable supplemental uses, prohibited substitution/misrepresentation, academic-integrity consequences | 2026–27 continuity, districtwide scope, board adoption motion, vendor/privacy/security controls or implementation |
+| KAI-S074 | USD 340 Board of Education page and 2026–27 Policy Handbook listing | District primary board-document index | Current-year policy handbook is listed and board-document route identified | Handbook contents or adoption of the 2025–26 AI section |
+| KAI-S075 | USD 338 January 12, 2026 Board of Education minutes | District primary unofficial minutes | KASB policy approval motion expressly excepted IIBE (AI Policy) | Later adoption/rejection or current policy status |
+| KAI-S076 | USD 339 staff handbook/document index | District primary document index | "USD #339 Staff Acceptable Use Policy" and staff handbook are listed | PDF content, AI-specific text, student policy or board adoption |
+| KAI-S077 | USD 341 public document index and Board of Education page | District primary document and board index | Technology Policy 26:27 listed; Diligent Community identified as board repository | Policy text, AI content or adoption motion |
+| KAI-S078 | USD 342 board minutes and policy indexes | District primary board/policy index | 2026–27 and 2025–26 board-minute routes and technology/acceptable-use document categories identified | AI-specific policy text, board action or implementation |
+| KAI-S079 | Oskaloosa Public Library Friends page | Official local library page | Generic volunteer recruitment appeal for time, energy or creativity | Technology-help volunteers, training, program operation or service counts |
+| KAI-S080 | Oskaloosa Public Library Board of Trustees page | Official local library page | Trustee minutes are available upon request; current board/strategic-plan page | Minutes contents; no request made |
+| KAI-S081 | K-State Research and Extension Tuesday Letter archive | Official university archive | February 17, 2026 survey invitation is indexed in archive | Final survey results or response statistics |
+| KAI-S082 | K-State Extension legislative reports/bookstore index | Official university publication index | Public report catalog and annual-report routes searched | Final digital agriculture/AI needs-assessment report |
+| KAI-S083 | Addendum 025 — School AI Policy Retrieval and Navigation Falsification v0.1 | Project evidence synthesis | USD 340 2025–26 AI text, five-district evidence gaps, Oskaloosa public volunteer evidence, bounded K-State search and navigation suspension | Complete six-district policy/adoption record, volunteer implementation, K-State results, local unmet need or independent challenge |
 ## New evidence gaps from Addenda 012–015
 
 40. Seven county library locations require current service, device, staffing, accessibility, program and volunteer-capacity confirmation.
@@ -359,3 +370,30 @@ The earlier school list omitted USD 338 Valley Falls and USD 339 Jefferson Count
 - USD 340's listed electronic-device policy and USD 342's student handbook / technology links are not substitutes for current AI policy text and board adoption evidence.
 - The K-State survey invitation remains the only public artifact located in this search pass; final results remain unavailable in sources searched, not proven nonexistent.
 - The proposed generic computer-help service is removed from the preferred concept pending contrary primary evidence. A narrow residual navigation function remains hypothetical and must be eliminated if existing providers meet the need.
+
+
+## New evidence gaps from Addendum 025
+
+90. Locate USD 340's 2026–27 handbook text and board action approving the 2025–26 high-school handbook/AI section; distinguish handbook publication from board adoption.
+91. Retrieve USD 341 Technology Policy 26:27 PDF contents and the corresponding board action.
+92. Retrieve USD 339's staff acceptable-use PDF content and current board policy/meeting records; distinguish staff rules from student AI rules.
+93. Retrieve USD 342's current Board Policy, Internet Safety, Acceptable Use and Technology Services Acceptable Use documents plus related board actions.
+94. Locate USD 343's current handbook and board records from existing public repositories; do not infer non-adoption from search failure.
+95. Continue public-only review of USD 338 IIBE and later board actions; the January 12, 2026 exception applies to one motion only.
+96. Search existing public Oskaloosa annual reports, newsletters and already-posted board materials for evidence of implementation of volunteer technology help; do not request minutes.
+97. Preserve K-State assessment findings as unavailable unless a public final report, methods, response count or dataset is located. No survey or contact.
+98. Do not advance the residual navigation concept unless independently collected user evidence identifies a specific material unresolved task and demonstrates failure of existing no-cost referral routes.
+99. Test whether a free, accurate referral directory alone would resolve any asserted navigation barrier; if so, eliminate an intermediary service.
+100. Establish task-level competence, data minimization, accessibility, user control, redress and independent challenge before considering any residual concept.
+
+## New corrections / review findings from Addendum 025
+
+- USD 340's 2025–26 high-school student handbook contains a specific AI academic-use section on pages 41–42. It is a school-year- and school-level-specific artifact, not proof of a current 2026–27 districtwide policy or the board action adopting that section.
+- USD 338's January 12, 2026 motion excluded IIBE from that specific KASB policy approval. It does not prove permanent non-adoption.
+- USD 339's document index lists a staff acceptable-use PDF, but its text was not retrieved; its title alone does not establish AI provisions.
+- USD 341's Technology Policy 26:27 is listed in the official document index, but its content and board adoption remain unverified.
+- USD 342's public board minutes index lists current meeting records and generic technology/acceptable-use policy routes; no AI-specific text was retrieved.
+- No current USD 343 AI-specific policy text or adoption record was located in this pass. Search failure does not prove absence.
+- Oskaloosa's Friends page is a generic volunteer appeal. It does not establish implementation of the strategic-plan technology-help proposal. Trustee minutes are available upon request; no request was made.
+- Targeted K-State public searches located the February 17, 2026 survey invitation but no final results, methodology, response count or Jefferson County analysis. This is a bounded public-search result, not proof that results do not exist.
+- The residual navigation concept is suspended as a proposed service. It has no independently collected local demand evidence, no documented referral failures, and no task-level competence or independent challenge evidence.
