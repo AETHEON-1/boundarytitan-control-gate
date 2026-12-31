@@ -1,0 +1,45 @@
+# Kansas AI Era Project — Preparation Record
+
+**Record ID:** KANSAS-AI-ERA-001  
+**Prepared:** 2026-12-31  
+**Status:** DISCOVERY / PREPARATION; NOT A PUBLIC LAUNCH OR SERVICE COMMITMENT  
+**Geographic starting point:** Oskaloosa and Jefferson County, Kansas; research may expand statewide.  
+**Working public-service name:** Kansas Tech Help (unregistered working name).
+
+## Mission
+
+Identify practical ways Kansas residents, small businesses, farms, public institutions and communities can benefit from AI and related technologies. Prepare a locally useful technology-navigation service that helps people understand, evaluate and use technology without surrendering human judgment, privacy, or authority.
+
+## Governing invariants
+
+- Autonomy delegates work, not jurisdiction.
+- Freeze the evidence. Never freeze the search.
+- The machine cannot be the final judge of the machine.
+- CAN ⊬ MAY.
+- Universally invariant until proven wrong.
+
+These are governing hypotheses/constraints for project design, not empirical findings. Each application remains open to challenge and counterexample.
+
+## Workstreams
+
+1. **Opportunity discovery:** map Kansas-specific needs, sectors, programs, institutions, barriers and potential benefits.
+2. **Public service design:** enumerate possible local services, boundaries, pricing, intake, delivery and referral pathways.
+3. **Specialist routing:** identify qualified people and organizations; screen expertise, independence, conflicts, availability and consent before assigning work.
+4. **Correspondence custody:** maintain an append-only ledger of every dispatched message, delivery failure, response, acceptance, decline, conflict disclosure and follow-up. Dispatch is not receipt; receipt is not acceptance; acceptance is not authorization to begin.
+5. **Evidence and challenge:** preserve source links, dates, source type, uncertainty, contradictions, failed searches and disconfirming evidence.
+6. **Local pilot design:** only after discovery and human review, define a narrow pilot with measurable outcomes and explicit limits.
+
+## Repository and authority boundary
+
+This preparation is isolated on branch `research/kansas-ai-era-preparation-2026-12-31`, created from main commit `237ce6f322cb4c7d785348b06d50caecb398bd80`. Main was not modified. No PR, publication, email dispatch, business registration, paid engagement, or public service launch is authorized by this record.
+
+## Files
+
+- `OPPORTUNITY-LANDSCAPE-v0.1.md`: broad possibility inventory and initial evidence.
+- `PUBLIC-SERVICE-CATALOG-v0.1.md`: possible services, boundaries and simple contribution model.
+- `SPECIALIST-ROUTING-AND-CORRESPONDENCE-LEDGER-v0.1.md`: routing process and correspondence status ledger.
+- `RESEARCH-REGISTER-v0.1.md`: source register, evidence gaps, failures and challenge questions.
+
+## Current disposition
+
+YELLOW — preparation only. Opportunities are hypotheses to investigate, not validated demand or promised outcomes. No specialist has been contacted for this Kansas project as part of this preparation.
