@@ -87,3 +87,7 @@ The default remains NO PILOT until all blockers in Addendum 011 are closed with 
 The project is better prepared than at the initial inventory stage, but it is not ready for service delivery or a pilot proposal. The correct state is **PREPARATION ADVANCED / EVIDENCE GATES OPEN / NO PILOT**.
 
 The kernel applies to this checkpoint itself: a successful documentation workflow does not confer permission, competence, independence or authority.
+
+## 7. Repository path correction — 2026-12-31
+
+During final branch comparison, Addenda 013–015 were found at the repository root rather than under `research/kansas-ai-era/`. The exact contents were copied to the intended project directory, destination content was fetched and compared byte-for-byte, and the misplaced root copies were then deleted. No content was intentionally changed by this relocation. This is a recorded repository-path error and repair, not evidence of content validation or external review.
