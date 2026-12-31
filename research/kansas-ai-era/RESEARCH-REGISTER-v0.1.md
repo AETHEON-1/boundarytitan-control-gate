@@ -35,6 +35,16 @@
 | KAI-G005 | Addendum 007 — Minimal Service Set and Boundaries v0.1 | Project provisional design | One technology-navigation function with resource navigation, basic digital orientation and claim/workflow question preparation | Validated unmet need, competence, customer demand, sustainability or authorization |
 | KAI-G006 | Addendum 008 — Specialist Network and Routing Map v0.1 | Project routing design | Required specialist roles, local provider nodes, qualification and independence screening | Any person's consent, availability, independence, affiliation or authority |
 | KAI-G007 | Addendum 009 — Independent Challenge Plan v0.1 | Project challenge record | Adversarial desk review, falsification tests and external review requirements | Independent external challenge, reviewer acceptance or pilot approval |
+| KAI-G008 | Addendum 010 — Secondary Evidence and Status Corrections v0.1 | Project evidence correction record | Library strategic-plan lead, BAG 6.0 award list, Kansas AI Policy 6200, De Soto / Beale and Bluestem status discrepancies | Implementation, primary-record reconciliation, actual service capacity or realized infrastructure outcomes |
+| KAI-G009 | Addendum 011 — Preparation Completion and Evidence Handoff v0.1 | Project process control record | Autonomous preparation scope, human authority boundaries, remaining gates and completion definition | Completion of those gates, external permission or pilot authorization |
+| KAI-S029 | Oskaloosa Public Library 2023–2027 Strategic Plan | Local public-institution strategic plan | Identifies technology assistance as a community need and contemplates volunteer help; records capacity and survey constraints | Implementation, present demand, current staffing/capacity or unmet need |
+| KAI-S030 | Kansas Commerce BAG 6.0 award recipient list | State grant award list | No Jefferson County primary county listed among the displayed awardees | No overlapping project or nearby service coverage; geospatial location reconciliation required |
+| KAI-S031 | Kansas OITS ITEC Policy 6200-P, effective May 19, 2026 | State AI governance policy | Requirements for sensitive data, human accountability, uncertainty escalation, procurement disclosure, agentic scope/suspension, inventory and annual review | Actual agency compliance, implementation quality, incidents or audit outcomes |
+| KAI-S032 | Project Bluestem FAQ | Developer project page | Developer describes project as conceptual and says no formal local approvals/permits submitted | Current county docket status or whether FAQ has been updated |
+| KAI-S033 | KSHB report on Leavenworth County data-center rezoning matter | News report | Reports county commission vote returning rezoning matter to planning commission | Exact docket, legal posture or full record; primary county records control |
+| KAI-S034 | City of De Soto Beale Supplement Agreement summary, Oct. 2, 2026 | Municipal summary | Reports revised water-demand assumption and community-benefit contributions | Metered use, engineering validation, executed obligations or milestone fulfillment |
+| KAI-S035 | KCC Large Load Power Service news release, Nov. 6, 2025 | State utility regulator announcement | Describes 75 MW threshold, minimum bill, term, collateral, exit fees and assigned upgrades | Applicability to all Kansas utilities/projects or realized ratepayer outcomes |
+| KAI-S036 | RHIhub Kansas Emerging Technology RCM funding summary | Secondary federal rural-health information source | Discovery summary of eligible provider categories and solution components | Controlling grant terms; KDHE RFA remains authoritative |
 | KAI-S013 | U.S. Census Bureau QuickFacts, Jefferson County 2020–2024 estimates | Federal statistical source | 94.4% households with computer; 89.2% with broadband subscription | Address-level service quality, affordability, skills, disability access or unmet need |
 | KAI-S014 | Kansas Commerce Jefferson County profile | State economic development profile | Population, major communities/employers and 2024 unemployment rate | Current employer demand or household-level outcomes |
 | KAI-S015 | KDA Jefferson County 2025 Economic Contribution Report | State agency economic report | Farm/ranch count, acreage, 2022 sales and estimated food/agriculture output/jobs | Individual farm profitability, adoption or producer technology demand |
@@ -152,3 +162,20 @@ KAI-G002, Addendum 004, reviewed all 38 catalog entries. Desktop disposition: 0 
 - KAI-G005: one provisional technology-navigation function only; no live service authorized.
 - KAI-G006: specialist roles mapped; no external outreach or acceptance.
 - KAI-G007: adversarial desk challenge completed; independent external challenge remains a blocking prerequisite before any pilot proposal.
+
+
+## New evidence gaps from Addenda 010–011
+
+32. Oskaloosa Public Library strategic-plan implementation, volunteer program, current technology assistance, service counts and unmet patron demand.
+33. BAG 6.0 award location lists and geospatial overlap with Jefferson County boundaries and FCC serviceable locations.
+34. Kansas OITS AI inventory schema, summary availability, agency inventories, annual reviews, exceptions, procurement clauses, audit and incident evidence.
+35. Leavenworth County official Project Bluestem zoning docket, application, staff report, minutes, recording, motion and vote.
+36. De Soto executed Beale supplemental agreements, engineering basis, permits, actual water metering and contribution milestone receipts.
+37. Final KCC tariff/order, project-specific applicability, SPP/FERC transmission cost allocation and actual ratepayer outcomes.
+38. Full KDHE RHTP RFAs, selected-vendor contract, scoring, provider participation and human review / outcome evidence.
+39. Gmail project correspondence reconciliation: one new multi-query attempt was rate-limited (HTTP 429); no new search results were returned. Prior bounded search remains as previously documented; do not claim exhaustive reconciliation.
+
+## New discrepancy records
+
+- KAI-D001 through KAI-D008 are defined in Addendum 010 and remain open pending primary evidence.
+- Addendum 011 explicitly defines preparation as incomplete until all listed gates are met. Desk research cannot replace local confirmation, qualified competence assessment, external review or human authorization.
