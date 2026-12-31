@@ -67,6 +67,8 @@ This preparation is isolated on branch `research/kansas-ai-era-preparation-2026-
 - `ADDENDUM-024-LOCAL-CAPACITY-AND-SERVICE-ELIMINATION.md`: Oskaloosa volunteer-plan status, county library computer/Wi-Fi statistics, personal-device boundaries, school-policy retrieval status, K-State survey search and stronger service-elimination tests.
 - `ADDENDUM-025-SCHOOL-POLICY-AND-NAVIGATION-FALSIFICATION.md`: USD 340's 2025–26 high-school AI policy text; five-district AI-policy/adoption gaps; Oskaloosa public volunteer evidence; bounded K-State results search; suspension/falsification of residual navigation concept.
 
+- `ADDENDUM-027-USD340-USD341-PRIMARY-ARTIFACT-RETRIEVAL-CHALLENGE.md`: targeted retrieval challenge for the actual USD 340 2026–27 Policy Handbook and USD 341 Technology Policy 26:27; both official listings confirmed, but neither document's contents or approval record acquired; unrelated Central High School search result excluded as a false positive.
+
 ## Latest research disposition
 
 - Addendum 005: no opportunity domain GREEN; funding and infrastructure claims require primary-record verification.
