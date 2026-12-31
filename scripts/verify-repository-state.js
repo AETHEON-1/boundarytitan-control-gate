@@ -41,7 +41,14 @@ function currentEntries() {
 }
 
 function writeCurrentManifest() {
+  // Preserve existing top-level records (including project_continuity and
+  // future provenance/authority metadata) when refreshing only the file ledger.
+  // The manifest is evidence-bearing state, not a disposable generated shell.
+  const existing = fs.existsSync(currentManifestPath)
+    ? readJson(currentManifestPath)
+    : {};
   const manifest = {
+    ...existing,
     artifact: 'BoundaryTitan current repository tree',
     version: '0.1.0',
     scope: 'tracked working tree, excluding this self-referential manifest',
