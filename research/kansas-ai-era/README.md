@@ -43,7 +43,7 @@ This preparation is isolated on branch `research/kansas-ai-era-preparation-2026-
 - `RESEARCH-REGISTER-v0.1.md`: source register, evidence gaps, failures and challenge questions.
 - `ADDENDUM-001-DIGITAL-ACCESS-AND-EXISTING-PROVISION.md`: broadband and existing digital-inclusion provision.
 - `ADDENDUM-002-OMISSIONS-PASS-001.md`: expanded ecosystem, infrastructure, healthcare funding and omissions audit.
-- `ADDENDUM-003-UNIVERSAL-KERNEL-APPLICATION.md`: universal boundary test, cross-domain application, power-asymmetry review, gates, and project self-challenge.
+- `ADDENDUM-003-UNIVERSAL-KERNEL-APPLICATION.md`: universal boundary test, cross-domain application, power-asymmetry review, gates, and project self-challenge.\n- `ADDENDUM-004-PUBLIC-SERVICE-CATALOG-KERNEL-REVIEW.md`: item-by-item preliminary review of all 38 proposed services, delivery formats, contribution model, cross-catalog control gaps, and pilot prerequisites.
 
 ## Current disposition
 
