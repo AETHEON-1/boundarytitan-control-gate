@@ -115,3 +115,7 @@ Collect no sensitive account, health, financial or disability records. Do not as
 ## 9. Disposition
 
 YELLOW — the existing local public-service network is materially broader than initially mapped. The evidence strengthens the case for referral-first navigation and weakens the case for creating a standalone general computer-help service. Current capacity and unmet demand remain unknown.
+
+## 10. Library technology-service detail update
+
+Addendum 023 provides the task-level library service inventory. It documents Nortonville's free computers/Wi-Fi and explicit exclusion of personal-device support, McLouth's computer and wireless policy index, a secondary directory listing of free adult computer-literacy instruction at Winchester KS, and the current publicly listed services of Perry-Lecompton, Meriden-Ozawkie and Delaware Township libraries. It also excludes false-positive Winchester library results from Massachusetts and Wisconsin. Do not treat a directory listing as confirmed current service delivery.
