@@ -242,6 +242,16 @@ KAI-G002, Addendum 004, reviewed all 38 catalog entries. Desktop disposition: 0 
 | KAI-S081 | K-State Research and Extension Tuesday Letter archive | Official university archive | February 17, 2026 survey invitation is indexed in archive | Final survey results or response statistics |
 | KAI-S082 | K-State Extension legislative reports/bookstore index | Official university publication index | Public report catalog and annual-report routes searched | Final digital agriculture/AI needs-assessment report |
 | KAI-S083 | Addendum 025 — School AI Policy Retrieval and Navigation Falsification v0.1 | Project evidence synthesis | USD 340 2025–26 AI text, five-district evidence gaps, Oskaloosa public volunteer evidence, bounded K-State search and navigation suspension | Complete six-district policy/adoption record, volunteer implementation, K-State results, local unmet need or independent challenge |
+| KAI-S084 | USD 340 Board of Education page and enrollment page | Official district pages | 2026–27 Policy Handbook is listed; 2025–26 Policy Handbook is linked separately; student-handbook publication status is separately shown | Actual 2026–27 handbook text, AI provisions, adoption motion or vote |
+| KAI-S085 | USD 340 Diligent 2026 regular-meeting index | Official district board portal | Public index lists 2026 regular meetings through December 2 | Actual minutes, agenda attachments or handbook adoption action; direct portal retrieval blocked |
+| KAI-S086 | USD 341 Technology Policy 26:27 document index | Official district document index | A 43.3 KB PDF named Technology Policy 26:27 is listed | PDF text, AI provisions, adoption date or board vote |
+| KAI-S087 | USD 341 Board of Education and District Office pages | Official district pages | Diligent Community board repository; monthly meeting schedule; separate Internet Access and Acceptable Use Policy listing | Actual board records, policy text or relationship between documents |
+| KAI-S088 | USD 338 September/October 2026 minutes and December 2026 public agenda feed | Official district board records/live feed | September 30 and October 12 minutes routes; December 14 and December 2 agenda posts; January IIBE exception retained as bounded fact | Later IIBE adoption or rejection; December agenda contents not retrieved |
+| KAI-S089 | USD 339 BoardDocs route and public board-meeting summaries | Official district website/news | Homepage links BoardDocs; district notice explains agenda publication there; older 2024 summaries located | Current 2026 meeting contents, policy text or adoption action |
+| KAI-S090 | USD 342 September/October 2026 and January 2026 board minutes; current policy link | Official district board/policy records | Actual minutes retrieved; October includes a ZeroEyes discussion; Board Policy PDF listed as Posted on Website 121826.pdf | AI policy content, adoption action or meaning of vendor discussion |
+| KAI-S091 | USD 343 Board of Education page and Diligent meeting index | Official district pages/portal | Current board portal and policy-handbook routes; 2026 meeting dates listed through December 14 | Actual handbook text, minutes, AI provisions or adoption action |
+| KAI-S092 | Oskaloosa Public Library, Kansas, public pages and published uploads | Official local library pages | Correct Kansas library is oskielibrary.org; computer access, generic Friends appeal, strategic-plan link and Independence, Inc. monthly program | Volunteer technology-help implementation, roster, schedule, service counts or annual report |
+| KAI-S093 | Addendum 026 — School Board Records and Oskaloosa Public Reporting Retrieval Pass v0.1 | Project evidence synthesis | Primary-record routes deepened; USD 340/341 actual artifacts still not acquired; six-district public-record map updated; Oskaloosa implementation remains unverified | Complete current district policy/adoption comparison or validated local service need |
 ## New evidence gaps from Addenda 012–015
 
 40. Seven county library locations require current service, device, staffing, accessibility, program and volunteer-capacity confirmation.
@@ -397,3 +407,28 @@ The earlier school list omitted USD 338 Valley Falls and USD 339 Jefferson Count
 - Oskaloosa's Friends page is a generic volunteer appeal. It does not establish implementation of the strategic-plan technology-help proposal. Trustee minutes are available upon request; no request was made.
 - Targeted K-State public searches located the February 17, 2026 survey invitation but no final results, methodology, response count or Jefferson County analysis. This is a bounded public-search result, not proof that results do not exist.
 - The residual navigation concept is suspended as a proposed service. It has no independently collected local demand evidence, no documented referral failures, and no task-level competence or independent challenge evidence.
+
+
+## New evidence gaps from Addendum 026
+
+101. Acquire the actual USD 340 2026–27 Policy Handbook file and inspect its version/date, scope, AI provisions and revision history.
+102. Retrieve USD 340 board minutes and agenda attachments showing the exact approval action for the 2026–27 Policy Handbook and, separately, the 2025–26 high-school handbook/AI section.
+103. Retrieve the actual USD 341 Technology Policy 26:27 PDF (43.3 KB listing) and preserve its native metadata/version.
+104. Trace USD 341 Technology Policy 26:27 and the separate Internet Access and Acceptable Use Policy to their respective board actions; do not conflate them.
+105. Continue public-only retrieval of USD 339 BoardDocs 2026 agendas, minutes and policy records; distinguish staff acceptable-use text from student policy.
+106. Retrieve USD 342's posted December 18, 2026 Board Policy PDF and inspect its text, date, revision history and adoption evidence.
+107. Retrieve USD 343's current Policy Handbook and relevant Diligent agenda/minute attachments; current portal index alone is insufficient.
+108. Review USD 338's published November/December 2026 minutes and posted December 14 agenda attachments for any later IIBE action; do not infer adoption or rejection from unavailable content.
+109. Continue only already-published Oskaloosa Kansas annual reports, newsletters and public updates; exclude Oskaloosa, Iowa sources and do not request trustee minutes.
+
+## New corrections / review findings from Addendum 026
+
+- USD 340's advertised 2026–27 Policy Handbook is distinct from the 2025–26 high-school student handbook containing the previously confirmed AI academic-use section. The current handbook file and adoption motion were not acquired.
+- USD 341's Technology Policy 26:27 is listed as a 43.3 KB PDF. Its text and adoption action remain unverified. The district separately lists an Internet Access and Acceptable Use Policy.
+- USD 338's public record now includes September and October 2026 minutes and public December agenda posts; no later IIBE action was retrieved.
+- USD 339's current BoardDocs route is confirmed, but the current meeting contents remain inaccessible in this retrieval pass.
+- USD 342's October 12, 2026 minutes include a ZeroEyes discussion. A safety-technology vendor discussion is not evidence of an instructional AI policy or adoption action. The district's linked Board Policy PDF was not retrieved.
+- USD 343's current Diligent board portal and policy-handbook routes are confirmed; the underlying documents were not retrieved.
+- The correct Oskaloosa, Kansas library website is oskielibrary.org. oskaloosalibrary.org resolves to a library in Iowa and is excluded as a geographic false positive.
+- Oskaloosa Kansas's public Friends appeal remains generic; no published evidence of implementation of volunteer technology help was located. No minutes request or contact was made.
+- No validated service need has emerged. The navigation concept remains suspended as a proposed service; no pilot, pricing, business model or public offer is justified.
