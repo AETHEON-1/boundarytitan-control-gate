@@ -448,3 +448,32 @@ The earlier school list omitted USD 338 Valley Falls and USD 339 Jefferson Count
 - Do not conflate USD 340's 2026–27 district Policy Handbook with the previously located 2025–26 high-school student handbook; do not conflate USD 341's Technology Policy 26:27 with its separately listed Internet Access and Acceptable Use Policy.
 - This retrieval failure does not establish that either document or approval record is absent. No district contact, records request or non-public retrieval was attempted.
 - No validated service need, pilot justification or public service authority follows from this pass.
+
+
+## New primary-source entries — Addendum 028
+
+- KAI-S084 — USD 340 Diligent public Document Library route: https://usd340.community.diligentoneplatform.com/Portal/DocumentLibrary.aspx?Library=true. Public search interface confirmed; results dynamically loaded and unavailable in static retrieval.
+- KAI-S085 — USD 340 Diligent regular-meeting index: https://usd340.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Id=162. 2026 regular meeting index through Dec 2, 2026; meeting detail blocked by JavaScript/robot verification in this retrieval environment.
+- KAI-S086 — USD 340 Diligent-hosted 2025–26 handbook document: https://usd340.community.diligentoneplatform.com/document/96818b24-a291-4c8d-9fb1-d0993355d743/. Confirms indexed native Diligent document delivery; not the requested 2026–27 Policy Handbook.
+- KAI-S087 — USD 341 Diligent public portal: https://usd341.community.diligentoneplatform.com/portal/. Public meeting portal identified.
+- KAI-S088 — USD 341 Diligent meeting index: https://usd341.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Id=107. Meeting list indexed through Sep 14, 2026; detail blocked by JavaScript/robot verification in this retrieval environment.
+- KAI-S089 — USD 341 2024–25 Accountability Report native Thrillshare asset: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2127/Usd_341/143e8162-7178-471e-bbc6-680b9d4fcb5e/D0341-Accountability-Report.pdf?disposition=inline. Supports observed USD 341 asset namespace/district identifier only.
+- KAI-S090 — USD 341 Jan 10, 2022 board minutes native Thrillshare asset: https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2127/Usd_341/a05c02a5-99c7-4d5c-8536-0d2243b6a066/01.10.2022_Minutes.pdf?disposition=inline. Supports observed USD 341 asset namespace/district identifier only.
+- KAI-S091 — Addendum 028 public document delivery-path resolution attempt and access limitations.
+
+## New evidence gaps — Addendum 028
+
+113. USD 340 Diligent document-library search must be operated through a browser-capable public interaction path to reveal the exact 2026–27 Policy Handbook result and native document URL.
+114. USD 340 meeting attachments/minutes must be opened through a browser-capable public path to identify the exact approval agenda item, motion, vote and adopted attachment/version for the 2026–27 Policy Handbook.
+115. USD 341 Apptegy document listing must be opened through a browser-capable public interaction path to expose the actual Technology Policy 26:27 asset URL and UUID; preserve original PDF bytes and metadata.
+116. USD 341 Diligent meeting attachments/minutes must be opened through a browser-capable public path to identify the exact agenda item, motion, vote and adopted attachment/version for Technology Policy 26:27.
+117. Compare each adopted attachment byte-for-byte and by native metadata/version against the currently published document; publication and adoption are separate facts.
+
+## Corrections / retrieval findings — Addendum 028
+
+- USD 340's Diligent Document Library route is publicly reachable and advertises cross-document search; static extraction exposes the search UI but not dynamic results. Its meeting index lists regular meetings through Dec 2, 2026; meeting detail access is blocked by JavaScript/robot verification in this retrieval environment.
+- An indexed Diligent-hosted 2025–26 Jefferson West handbook confirms that native document URLs can be surfaced by public indexing. It is not the requested 2026–27 Policy Handbook and cannot substitute for it.
+- USD 341's Diligent public portal and meeting index are identified; the index lists meetings through Sep 14, 2026. Direct meeting detail access is blocked by JavaScript/robot verification in this retrieval environment.
+- Other USD 341 Thrillshare assets establish the observed `uploaded_file/2127/Usd_341/{uuid}/{filename}` namespace. They do not reveal the Technology Policy 26:27 UUID. No target URL was guessed.
+- The exact contents, metadata, approval actions and adopted versions of both target documents remain unacquired. No district contact, records request or non-public access was attempted.
+- A local direct HTTP attempt failed at external DNS resolution; this is an environment limitation, not evidence of website or document absence.
