@@ -62,6 +62,7 @@ This preparation is isolated on branch `research/kansas-ai-era-preparation-2026-
 - `ADDENDUM-019-READY-TO-AUTHORIZE-COMMUNICATION-TEMPLATES.md`: public-records, provider, specialist and affected-party inquiry language; not sent.
 - `ADDENDUM-020-COUNTY-AND-SCHOOL-AI-GOVERNANCE.md`: Jefferson County AI policy development, Kansas school policy directive and deadline, six local district policy artifacts, library records path and false-positive search corrections.
 - `ADDENDUM-021-LOCAL-SCHOOL-AI-PRACTICE-AND-POLICY-SIGNALS.md`: USD 338 IIBE non-adoption vote, USD 339 classroom AI use, USD 340 synthetic-voice scam guidance and KASB policy-support duplication check.
+- `ADDENDUM-022-DIGITAL-AGRICULTURE-NEEDS-AND-EXISTING-PROVISION.md`: K-State statewide digital-agriculture needs assessment, existing ID3A/Extension capabilities and Jefferson County agriculture implications.
 
 ## Latest research disposition
 
@@ -82,6 +83,7 @@ This preparation is isolated on branch `research/kansas-ai-era-preparation-2026-
 - Addendum 019: communication templates prepared, no recipients populated, no external contact.
 - Addendum 020: county AI policy development evidenced in commission minutes; Kansas school districts must adopt instructional-technology policies by July 1, 2027; six district policy indexes located; false-positive out-of-state results excluded.
 - Addendum 021: USD 338's January 2026 board motion excluded KASB IIBE AI policy; USD 339 publicly described classroom use of Magic School AI and School AI; USD 340 published AI voice-cloning scam guidance; KASB offers existing policy-review services. No district compliance conclusions.
+- Addendum 022: K-State's statewide digital-agriculture/AI needs assessment and existing ID3A/Extension services are documented; no public final survey findings or Jefferson County-specific results located.
 - The next gate is evidence collection and independent review, not pilot launch.
 
 ## Current disposition
