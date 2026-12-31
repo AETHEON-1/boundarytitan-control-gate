@@ -1,0 +1,89 @@
+# Addendum 018 — Preparation Closure and Remaining Blockers v0.1
+
+**Prepared:** 2026-12-31  
+**Status:** Research-preparation checkpoint. NOT COMPLETE.  
+**Purpose:** Prevent the project from equating document production with evidence closure or operational readiness.
+
+## 1. Preparation completed within current authority
+
+- Created an isolated research branch; main remains untouched.
+- Built an initial opportunity landscape across Kansas sectors and public systems.
+- Built an initial 38-item public-service catalog.
+- Applied the universal kernel to the project, all opportunity domains and the catalog.
+- Reviewed relevant funding leads and corrected grant scope/eligibility overstatements.
+- Mapped a broad Jefferson County provider network, including seven libraries and disability-related computer training.
+- Identified a local strategic-plan statement recognizing technology assistance as a need and proposing volunteer support.
+- Narrowed the provisional service concept to one navigation function with three bounded task types.
+- Defined exclusions, competence, data, stop, correction and referral requirements.
+- Prepared specialist role map and conflict-screening criteria.
+- Prepared nine primary-record acquisition scopes.
+- Prepared local needs-assessment and provider-interview protocols.
+- Conducted two internal adversarial challenge rounds.
+- Updated the source register, correction records, discrepancy list and handoff controls.
+
+## 2. Not completed
+
+| Gate | Status | Required evidence / authority |
+|---|---|---|
+| Primary local records | NOT ACQUIRED | Library implementation records, county resource data, official planning/utility records |
+| Provider capacity | NOT VERIFIED | Current service scope, hours, waitlists, eligibility, accessibility |
+| Resident/business/producer needs | NOT ASSESSED | Voluntary, accessible fieldwork with privacy controls |
+| County broadband coverage | NOT RECONCILED | BAG KMZ/BSL data and FCC address-level data |
+| State AI inventory implementation | NOT VERIFIED | OITS public summary, agency records, audits, exceptions |
+| Infrastructure consequences | NOT INDEPENDENTLY ASSESSED | Executed agreements, permits, utility and water records, expert review |
+| Operator competence | NOT ASSESSED | Task-level practical assessment by qualified assessor |
+| Legal/tax/insurance | NOT REVIEWED | Kansas-qualified professional review |
+| Data governance | DESIGN ONLY | Approved policy, implementation and test evidence |
+| Specialist acceptance/conflicts | NONE | Verified people, invitations, explicit acceptance and disclosure |
+| External independent challenge | NOT COMPLETED | Independent reviewer with no material dependency |
+| Economics | NOT MODELED | Cost/time/rework/insurance/tax and access model |
+| Pilot design | NOT PROPOSED | All preceding blockers plus explicit authorization |
+| Live service | NOT AUTHORIZED | Separate authorization after pilot review |
+
+## 3. Why autonomous preparation has reached a boundary
+
+Public web research can identify providers, policies, programs, public claims and record custodians. It cannot reliably establish:
+- whether a library volunteer program is operating today;
+- whether a provider has capacity or a waiting list;
+- what local residents experience;
+- whether an operator is competent;
+- whether a contract is being complied with;
+- whether a water or grid impact is acceptable;
+- whether an external reviewer is independent;
+- whether the project owner authorizes contact, spending or delivery.
+
+Those questions require primary records, direct confirmation, affected-party participation, qualified professional review or human authorization. Continuing to generate more secondary-source summaries would risk producing the appearance of certainty without closing these gaps.
+
+## 4. Next authorized work categories
+
+Within existing desk-research authority:
+- Continue public-source research.
+- Monitor changes to grant deadlines and public proceedings.
+- Retrieve additional publicly available primary records.
+- Improve cross-references and source provenance.
+- Reconcile public source contradictions.
+
+Requires separate authority before action:
+- Submit public-records requests or complaints.
+- Contact providers, officials, residents, vendors, funders or specialists.
+- Conduct interviews or surveys.
+- Create or send email drafts to named recipients if they imply institutional representation or a proposed relationship.
+- Pay fees, accept compensation, apply for funding or create legal obligations.
+- Publish, launch, partner or deliver services.
+
+## 5. No-pilot decision rule
+
+The default remains NO PILOT until all blockers in Addendum 011 are closed with evidence. The project must be willing to stop permanently or remain a free research/referral resource if:
+- existing providers adequately meet the need;
+- no residual need is demonstrated;
+- the operator cannot demonstrate competence;
+- safe delivery requires access or data the project should not hold;
+- accessibility or fairness cannot be assured;
+- the economics require exploiting unpaid labor or vulnerable users;
+- independent challenge rejects the design.
+
+## 6. Final checkpoint
+
+The project is better prepared than at the initial inventory stage, but it is not ready for service delivery or a pilot proposal. The correct state is **PREPARATION ADVANCED / EVIDENCE GATES OPEN / NO PILOT**.
+
+The kernel applies to this checkpoint itself: a successful documentation workflow does not confer permission, competence, independence or authority.
