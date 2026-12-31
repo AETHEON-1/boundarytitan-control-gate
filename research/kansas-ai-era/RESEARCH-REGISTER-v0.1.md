@@ -193,6 +193,12 @@ KAI-G002, Addendum 004, reviewed all 38 catalog entries. Desktop disposition: 0 
 - Addendum 011 explicitly defines preparation as incomplete until all listed gates are met. Desk research cannot replace local confirmation, qualified competence assessment, external review or human authorization.
 
 
+| KAI-S041 | Jefferson County, Kansas Commission unofficial minutes, Mar. 9 and Apr. 14, 2026 | County primary-source working minutes | AI policy development; approved County IT tools requirement described; planned Employee Handbook inclusion | Final adoption, current policy text, training, enforcement or actual compliance |
+| KAI-S042 | Kansas State Board of Education final minutes and Directive 2026-1, Nov. 9–10, 2026 | State primary policy/directive | Districts must adopt/implement instructional-technology policies by July 1, 2027; AI, privacy/security, access, well-being and public availability requirements | Local district adoption, implementation or compliance |
+| KAI-S043 | Oskaloosa Public Schools USD 341 document index, Technology Policy 26:27 | Official district document index | A 2026–27 technology-policy artifact is listed | Actual document content, adoption date, or compliance with Directive 2026-1 |
+| KAI-S044 | Jefferson West USD 340 Board of Education page, 2026–27 Policy Handbook listing | Official district board page | A current policy handbook and public board records are listed | Handbook contents, AI-specific requirements or compliance |
+| KAI-S045 | Oskaloosa Public Library Board of Trustees page | Local public institution primary page | Open board meetings, minutes available under KORA upon request, current monthly Independent Life Skills event | Program delivery capacity, volunteer-help implementation or unmet need |
+
 ## New evidence gaps from Addenda 012–015
 
 40. Seven county library locations require current service, device, staffing, accessibility, program and volunteer-capacity confirmation.
@@ -234,3 +240,24 @@ KAI-G002, Addendum 004, reviewed all 38 catalog entries. Desktop disposition: 0 
 ## Repository integrity event
 
 - 2026-12-31: final comparison found Addenda 013–015 misplaced at repository root. Their exact contents were copied to `research/kansas-ai-era/`, fetched and byte-compared, then root duplicates were deleted. Repair commits are recorded in Git history. The error did not change their substantive contents. Final comparison must verify the corrected tree.
+
+
+## New evidence gaps from Addendum 020
+
+53. Obtain approved versions of Jefferson County Commission minutes from March 9 and April 14, 2026, and the current adopted County AI Use Policy / Employee Handbook revision history.
+54. Verify whether Jefferson County's IT approval requirement is implemented through a current tool list, staff training, access controls, records procedures, review and incident handling.
+55. Inspect USD 341 Technology Policy 26:27 itself; its document index is not evidence that it meets the state directive adopted after the 2026–27 year began.
+56. Inspect USD 340's 2026–27 Policy Handbook and board adoption records.
+57. Retrieve USD 342 and USD 343 instructional-technology plans and AI provisions; no verified local text retrieved.
+58. Track each local district's adoption and public posting status against the July 1, 2027 statewide deadline; distinguish document adoption from actual implementation.
+59. Determine whether public district training, family communication, student technical support and accessible accommodations are in place without seeking student-level records.
+60. Correct false-positive searches: exclude jcld.org tech-help services (out-of-state Jefferson County Library District) and the unrelated Jefferson County Board of Education AG 7540.04 PDF from Kansas local evidence.
+61. Reconcile Oskaloosa Public Library's advertised computer access and monthly Independence, Inc. program with the historical volunteer technology-help proposal and actual current service capacity.
+
+## New corrections / jurisdiction controls
+
+- Jefferson County Commission March 9 and April 14, 2026 minutes are explicitly unofficial working documents. They are evidence of discussion and reported intent, not final approved minutes or proof of policy adoption.
+- Kansas State Board Directive 2026-1 was adopted November 9, 2026 and requires public districts and accredited nonpublic schools to adopt and implement minimum instructional-technology policies by July 1, 2027. Districts must make policies publicly accessible and submit them to KSDE.
+- USD 341's public document index lists Technology Policy 26:27, but the document text was not retrieved in this pass. USD 340's Board page lists a 2026–27 Policy Handbook; its text was not reviewed. No compliance claim is made.
+- Search results for Jefferson County Library District's Tech Help Saturdays and its board minutes were an out-of-state entity and are excluded from Kansas service mapping.
+- A Jefferson County Board of Education AI/technology PDF from another jurisdiction was also excluded; it is not evidence about Kansas USD 340–343.
