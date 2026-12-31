@@ -59,8 +59,12 @@ The county resource guide identifies school systems including:
 - Keystone Learning Services and specialized education services.
 
 Official district sources confirmed in this pass:
-- USD 341 district office: https://www.usd341.org/page/district-office
-- USD 340 Jefferson West: https://www.usd340.org/page/administrative-office
+- USD 338 Valley Falls: https://www.usd338.com/
+- USD 339 Jefferson County North: https://www.usd339.net/
+- USD 340 Jefferson West: https://www.usd340.org/page/board-of-education
+- USD 341 Oskaloosa: https://www.usd341.org/page/district-office
+- USD 342 McLouth: https://www.mclouth.org/vnews/display.v/SEC/District%20Information%7CPolicies/Procedures
+- USD 343 Perry-Lecompton: https://www.usd343.net/ and https://usd343.community.diligentoneplatform.com/Portal/VirtualLibrary.aspx
 
 Local policy implementation remains unverified. The next public-source review should inspect each district's board policy index, board minutes, instructional-technology plan, AI guidance, privacy/security rules, parent communication, accessibility/IEP/504 provisions, and any publicly posted model-policy adoption. Do not request student records or individualized education information.
 
