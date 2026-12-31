@@ -27,7 +27,7 @@
 | KAI-S009 | KDHE RHTP Initiative 5: Harness Data and Technology | State agency program page | State intent around data sharing, telehealth, remote monitoring and AI | Safety/effectiveness of deployed systems |
 | KAI-S010 | Beale Infrastructure De Soto data-center announcement, Apr. 28, 2026 | Developer announcement | Developer's stated project scope and projected investment/jobs | Independently verified investment, jobs, public benefit or environmental impact |
 | KAI-S011 | Project Bluestem website | Developer project website | Proposed Leavenworth County data-center project and developer claims | Permits, final approval, independently verified resource use or projected benefits |
-| KAI-S012 | City of De Soto Beale Data Center project page | Municipal project page | Local development-agreement and project-document discovery route | Final realized impacts or independent validation |
+| KAI-S012 | City of De Soto Beale Data Center project page | Municipal project page | Local development-agreement and project-document discovery route | Final realized impacts or independent validation |\n| KAI-G001 | Addendum 003 — Universal Kernel Application v0.1 | Project governing design record | Universal boundary test, context-scaled implementation, power-asymmetry check, cross-domain routing and self-challenge requirements | Operational implementation, legal compliance, independent validation, or proof that any actor satisfies the kernel |
 
 ## Evidence gaps
 
@@ -47,7 +47,7 @@
 14. Kansas AI policy, public procurement and state agency governance: not yet systematically mapped.
 15. Tribal governments, sovereignty, data governance and AI impacts: not yet researched.
 16. Disability, language access and digital accessibility needs: not yet locally assessed.
-17. Energy/grid capacity, water availability and environmental lifecycle impacts: not yet investigated.
+17. Energy/grid capacity, water availability and environmental lifecycle impacts: not yet investigated.\n18. The universal kernel has not yet been applied item-by-item to the full opportunity landscape, service catalog, candidate institutions, funding leads, vendors or proposed workflows.\n19. Actual stop paths, appeal accessibility, data custody, named decision owners and independent challenge capacity remain unverified for every candidate deployment.
 
 ## Known retrieval failures / discrepancies
 
@@ -70,8 +70,9 @@
 - Can the service operate without collecting sensitive data?
 - What independent evidence would show an AI tool improved a real outcome?
 - What should not be automated?
-- Which opportunities are accessible to rural residents without reliable broadband?
+- Which opportunities are accessible to rural residents without reliable broadband?\n- Does every proposed activity identify the actual authority holder and exact permission, rather than infer either from capability, access, expertise or institutional position?\n- Can affected people refuse, appeal and obtain correction in practice, not only on paper?\n- Is independent challenge genuinely independent of the actor, vendor, funder or system under review?\n- Are the same controls applied to this project and its operators?
 
 ## Search and preservation rule
 
 Keep source records, dates, URLs, retrieved excerpts, query scope, failed searches, stale pages, contradictions and negative findings. A missing result is not proof of nonexistence. Continue searching after the initial list is refined.
+\n\n## Governing design record\n\nKAI-G001, Addendum 003, establishes: “The kernel is the boundary and is applied universally.” Its application is universal, while implementation scales with consequence, sensitivity, reversibility, reach and power asymmetry. This is a design constraint, not a compliance certification or authorization to act. Apply it item-by-item in subsequent review; do not claim that the existing inventory has already passed.\n
