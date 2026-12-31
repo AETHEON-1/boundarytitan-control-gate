@@ -58,6 +58,8 @@ This preparation is isolated on branch `research/kansas-ai-era-preparation-2026-
 - `ADDENDUM-015-OPERATOR-COMPETENCE-AND-SAFE-OPERATING-BOUNDARIES.md`: task-level competence evidence, exclusions, data boundaries and adverse-event requirements.
 - `ADDENDUM-016-CURRENT-FUNDING-AND-INFRASTRUCTURE-STATUS-UPDATE.md`: current Bluestem rezoning status, full RHTP Pathways RFA requirements, BAG 6.0 project-list review and AI Policy 6200 implementation path.
 
+- `ADDENDUM-019-READY-TO-AUTHORIZE-COMMUNICATION-TEMPLATES.md`: public-records, provider, specialist and affected-party inquiry language; not sent.
+
 ## Latest research disposition
 
 - Addendum 005: no opportunity domain GREEN; funding and infrastructure claims require primary-record verification.
