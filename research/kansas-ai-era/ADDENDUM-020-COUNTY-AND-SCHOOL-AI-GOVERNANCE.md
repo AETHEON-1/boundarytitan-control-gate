@@ -44,7 +44,7 @@ Primary sources:
 - KSDE November 9–10, 2026 final minutes and adopted policy/directive: https://www.ksde.gov/docs/default-source/state-board/kansas-state-board-of-education-final-minutes-for-november-9-and-10-2026.pdf
 - KSDE November 13, 2026 policy announcement: https://ksde.gov/news-center/news-releases/2026/11/13/kansas-state-board-of-education-requires-all-school-districts-to-develop-instructional-technology-policies-policy-prioritizes-high-quality-instruction-while-preserving-local-decision-making
 
-## 3. Jefferson County school district map for follow-up
+## 4. Jefferson County school district map for follow-up
 
 The county resource guide identifies school systems including:
 - USD 340 Jefferson West;
@@ -59,7 +59,7 @@ Official district sources confirmed in this pass:
 
 Local policy implementation remains unverified. The next public-source review should inspect each district's board policy index, board minutes, instructional-technology plan, AI guidance, privacy/security rules, parent communication, accessibility/IEP/504 provisions, and any publicly posted model-policy adoption. Do not request student records or individualized education information.
 
-## 4. Oskaloosa Public Library — records path clarified
+## 5. Oskaloosa Public Library — records path clarified
 
 The current Board of Trustees page confirms:
 - Board meetings are scheduled for the third Monday of the month at 7 p.m. and are open to the public.
@@ -74,7 +74,7 @@ Sources:
 - Homepage: https://oskielibrary.org/
 - Strategic plan: https://oskielibrary.org/wp-content/uploads/sites/14/2022/11/OPL_StrategicPlan2023_27.pdf
 
-## 5. False-positive search results — explicitly excluded
+## 6. False-positive search results — explicitly excluded
 
 Two superficially relevant results were not Jefferson County, Kansas evidence and are excluded:
 
@@ -83,7 +83,7 @@ Two superficially relevant results were not Jefferson County, Kansas evidence an
 
 The Kansas State Board of Education policy and Kansas district sites identified above are the correct jurisdictional sources for the local school-governance research.
 
-## 6. Primary-record docket additions
+## 7. Primary-record docket additions
 
 Add to PR-002 / county records:
 - Approved March 9 and April 14, 2026 Commission minutes.
@@ -96,7 +96,7 @@ Add to PR-002 / county records:
 - Records-retention, open-records, incident, correction and human-review procedures applicable to AI-generated work.
 
 Add a new education request scope:
-- Each local district's adopted instructional-technology policy/plan and AI provisions.
+- Each local district's adopted instructional-technology policy/plan and AI provisions, including USD 341's listed Technology Policy 26:27 and USD 340's 2026–27 Policy Handbook.
 - Board agenda/minutes and public adoption record.
 - Public implementation guidance, family notices and accessibility provisions.
 - Submission/certification status under Board Directive 2026-1, once due.
@@ -104,7 +104,7 @@ Add a new education request scope:
 
 Do not request student-level records, individualized education program details, disability records, credentials, confidential security information or employee-specific performance data.
 
-## 7. Revised research priorities
+## 8. Revised research priorities
 
 1. Obtain official rather than unofficial county minutes and exact adopted County AI policy / Employee Handbook version.
 2. Verify whether the policy's approved-tool requirement is operational and how staff know which tools are approved.
@@ -113,6 +113,6 @@ Do not request student-level records, individualized education program details, 
 5. Keep school governance separate from any commercial or public-facing technology-help service.
 6. Continue library records review before considering any general computer-help function.
 
-## 8. Disposition
+## 9. Disposition
 
 YELLOW — a meaningful county AI governance process and a statewide school-policy deadline are now evidenced. Local policy implementation and accountability remain unverified. Two false-positive search results are formally excluded. No outreach, records request, school engagement, service proposal or compliance claim has been made.
