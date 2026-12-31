@@ -43,7 +43,22 @@ This preparation is isolated on branch `research/kansas-ai-era-preparation-2026-
 - `RESEARCH-REGISTER-v0.1.md`: source register, evidence gaps, failures and challenge questions.
 - `ADDENDUM-001-DIGITAL-ACCESS-AND-EXISTING-PROVISION.md`: broadband and existing digital-inclusion provision.
 - `ADDENDUM-002-OMISSIONS-PASS-001.md`: expanded ecosystem, infrastructure, healthcare funding and omissions audit.
-- `ADDENDUM-003-UNIVERSAL-KERNEL-APPLICATION.md`: universal boundary test, cross-domain application, power-asymmetry review, gates, and project self-challenge.\n- `ADDENDUM-004-PUBLIC-SERVICE-CATALOG-KERNEL-REVIEW.md`: item-by-item preliminary review of all 38 proposed services, delivery formats, contribution model, cross-catalog control gaps, and pilot prerequisites.
+- `ADDENDUM-003-UNIVERSAL-KERNEL-APPLICATION.md`: universal boundary test, cross-domain application, power-asymmetry review, gates, and project self-challenge.
+- `ADDENDUM-004-PUBLIC-SERVICE-CATALOG-KERNEL-REVIEW.md`: item-by-item preliminary review of all 38 proposed services.
+- `ADDENDUM-005-OPPORTUNITY-LANDSCAPE-KERNEL-REVIEW.md`: universal kernel review across domains, funding, infrastructure and public systems.
+- `ADDENDUM-006-JEFFERSON-COUNTY-NEEDS-AND-EXISTING-PROVISION.md`: public-source county baseline, existing free provision and unmet-need hypotheses.
+- `ADDENDUM-007-MINIMAL-SERVICE-SET-AND-BOUNDARIES.md`: smallest provisional navigation concept and explicit exclusions.
+- `ADDENDUM-008-SPECIALIST-NETWORK-AND-ROUTING-MAP.md`: expertise gaps, candidate routing nodes and qualification requirements.
+- `ADDENDUM-009-INDEPENDENT-CHALLENGE-PLAN.md`: adversarial desk review and required external challenge before any pilot proposal.
+
+## Latest research disposition
+
+- Addendum 005: no opportunity domain GREEN; funding and infrastructure claims require primary-record verification.
+- Addendum 006: Jefferson County public-source baseline assembled; unmet need and current provider capacity remain unverified.
+- Addendum 007: one provisional navigation function with three task types; no live service authorized.
+- Addendum 008: specialist roles and routing map prepared; no invitations or affiliations.
+- Addendum 009: adversarial desk challenge completed by project analysis; no independent external challenge completed.
+- The next gate is evidence collection and independent review, not pilot launch.
 
 ## Current disposition
 
