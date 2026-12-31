@@ -209,6 +209,7 @@ KAI-G002, Addendum 004, reviewed all 38 catalog entries. Desktop disposition: 0 
 | KAI-S053 | Jefferson West USD 340 Elementary bulletin, Aug. 28, 2026 | District-published family communication | AI voice-cloning scam warning and direct-verification guidance | Formal curriculum, incident count, training or effectiveness |
 | KAI-S054 | Kansas Association of School Boards Policy Services | Professional association service page | Existing one-time policy review/update and broader policy-management services | Specific district engagement, price, scope, adoption or independent assurance |
 | KAI-S055 | KASB model policy IIBE — Use of Artificial Intelligence | Model policy / policy index | Framework for tool inventory, approval, privacy/security review, human review, prohibited uses, training and annual review | Local district adoption or legal compliance |
+| KAI-S056 | KSDE 2026–27 Kansas Educational Directory | State education agency directory | Identifies six Jefferson County school districts: USD 338–343 | AI policy adoption, classroom practice or implementation |
 ## New evidence gaps from Addenda 012–015
 
 40. Seven county library locations require current service, device, staffing, accessibility, program and volunteer-capacity confirmation.
