@@ -51,7 +51,11 @@ This preparation is isolated on branch `research/kansas-ai-era-preparation-2026-
 - `ADDENDUM-008-SPECIALIST-NETWORK-AND-ROUTING-MAP.md`: expertise gaps, candidate routing nodes and qualification requirements.
 - `ADDENDUM-009-INDEPENDENT-CHALLENGE-PLAN.md`: adversarial desk review and required external challenge before any pilot proposal.
 - `ADDENDUM-010-SECONDARY-EVIDENCE-AND-STATUS-CORRECTIONS.md`: library strategic-plan lead, BAG award-list negative finding, Kansas AI Policy 6200 requirements, and unresolved infrastructure/status discrepancies.
-- `ADDENDUM-011-PREPARATION-COMPLETION-AND-HANDOFF.md`: what preparation can do autonomously, what requires human authority, remaining evidence gates and preparation completion definition.
+- `ADDENDUM-011-PREPARATION-COMPLETION-AND-HANDOFF.md`: autonomous preparation scope, human authority boundaries and completion definition.
+- `ADDENDUM-012-JEFFERSON-COUNTY-LIBRARY-AND-COMMUNITY-SERVICE-NETWORK.md`: seven county library nodes, disability-related computer training, school districts and existing community services.
+- `ADDENDUM-013-PRIMARY-RECORD-ACQUISITION-DOCKET.md`: nine request-ready primary-record research scopes; none submitted.
+- `ADDENDUM-014-JEFFERSON-COUNTY-NEEDS-ASSESSMENT-PROTOCOL.md`: accessible, non-leading needs-assessment and provider interview protocol; no fieldwork conducted.
+- `ADDENDUM-015-OPERATOR-COMPETENCE-AND-SAFE-OPERATING-BOUNDARIES.md`: task-level competence evidence, exclusions, data boundaries and adverse-event requirements.
 
 ## Latest research disposition
 
@@ -61,7 +65,11 @@ This preparation is isolated on branch `research/kansas-ai-era-preparation-2026-
 - Addendum 008: specialist roles and routing map prepared; no invitations or affiliations.
 - Addendum 009: adversarial desk challenge completed by project analysis; no independent external challenge completed.
 - Addendum 010: new library, broadband award, AI governance and infrastructure evidence recorded; primary-record discrepancies remain.
-- Addendum 011: preparation/handoff controls established; package explicitly remains incomplete pending primary records, local confirmation, competence evidence and external challenge.
+- Addendum 011: preparation/handoff controls established; package remains incomplete pending primary records, local confirmation, competence evidence and external challenge.
+- Addendum 012: countywide library network expanded to seven listed locations; Independence, Inc. computer training and disability services identified; no current capacity verified.
+- Addendum 013: nine primary-record acquisition scopes prepared; none submitted.
+- Addendum 014: needs assessment instrument prepared; no recruitment or interviews.
+- Addendum 015: competence framework prepared; no operator approved or assessed.
 - The next gate is evidence collection and independent review, not pilot launch.
 
 ## Current disposition
