@@ -154,3 +154,18 @@ The school-board and public-library reporting pass advanced retrieval without cl
 
 **Updated state remains:** PREPARATION ADVANCED / EVIDENCE GATES OPEN / NO PILOT. No outreach, records requests, survey submissions, pilot, service delivery, public launch or funding applications have been initiated.
 
+
+
+## 12. Same-day continuation — Addendum 027
+
+A targeted primary-artifact retrieval challenge was run against USD 340's advertised 2026–27 Policy Handbook and USD 341's listed Technology Policy 26:27.
+
+- USD 340's official Board of Education page lists the 2026–27 Policy Handbook. Its Diligent meeting index lists 2026 meetings through December 2, but direct portal access returned a JavaScript/robot-verification interstitial. Targeted exact-title searches did not surface the handbook file or its approval motion.
+- USD 341's official document index lists Technology Policy 26:27 as a 43.3 KB PDF. The accessible page output does not expose the asset URL; exact-title searches did not surface the PDF contents or board approval action.
+- A similarly titled school technology policy search result was identified as belonging to Central High School / Jefferson County Public Schools, not USD 341 Oskaloosa, and excluded as a false positive.
+- USD 340's 2026–27 district Policy Handbook remains distinct from the 2025–26 high-school student handbook containing the previously identified AI academic-use section. USD 341's Technology Policy 26:27 remains distinct from its separately listed Internet Access and Acceptable Use Policy.
+- The pass did not establish policy contents, AI provisions, adoption, implementation or local service need. No district contact, records request or non-public retrieval was attempted.
+
+The next retrieval should resolve the public Diligent document library and Apptegy/Thrillshare asset URL using a browser-capable public-document path, then match each native artifact to its exact board motion and vote.
+
+**Updated state remains:** PREPARATION ADVANCED / EVIDENCE GATES OPEN / NO PILOT. The navigation concept remains suspended as a proposed service. No service need is presumed.
