@@ -104,3 +104,21 @@ The preparation checkpoint was subsequently extended on 2026-12-31 with:
 These additions narrow the candidate service further. General computer literacy and school-policy drafting are not defensible project offerings on current evidence. K-State and KASB are established specialist routes. Public libraries already provide computer access, digital resources and in some cases instruction; capacity and local reach remain to be confirmed.
 
 **Updated state:** PREPARATION ADVANCED / EVIDENCE GATES OPEN / NO PILOT. The project remains a research and evidence-navigation effort. It must remain willing to conclude that no new service is justified.
+
+
+## 9. Same-day continuation — Addendum 024
+
+The next research pass added the following evidence and corrections:
+
+- Oskaloosa's adopted 2022–2027 strategic plan explicitly proposes volunteer technology assistance for seniors and others, but public evidence of implementation was not found. The plan also records limited staffing and tight funding.
+- 2023 Kansas Public Library Statistics identify public internet computers and Wi-Fi at six Jefferson County library nodes: Delaware Township, McLouth, Meriden-Ozawkie, Nortonville, Oskaloosa and Winchester. These are historical access statistics, not current capacity or demand.
+- Nortonville remains the only library with a clearly retrieved personal-device technical-support exclusion. Countywide device-support conclusions are not supported.
+- Winchester's free adult/teen computer-literacy program remains a secondary-directory listing pending primary confirmation.
+- McLouth library policies are indexed, but current computer/internet and wireless policy texts remain unavailable from public retrieval.
+- Additional school policy and board-document routes were located for USD 338–343, but a complete set of current AI policy texts plus adoption records was not obtained.
+- The K-State digital agriculture/AI survey invitation was located; no public final results or county-level findings were located in this pass.
+- Addendum 024 therefore recommends removing generic computer-help and generic digital-literacy delivery from the preferred concept unless contrary primary evidence demonstrates a distinct unmet need.
+
+The evidence strengthens the possibility that the proposed service should be eliminated entirely. A residual navigation-only concept is still a hypothesis, not an approved or validated service.
+
+**Updated state remains:** PREPARATION ADVANCED / EVIDENCE GATES OPEN / NO PILOT. No outreach, records requests, survey submissions, pilot, service delivery or funding applications have been initiated.
