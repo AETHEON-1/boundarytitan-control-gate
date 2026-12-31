@@ -16,6 +16,18 @@
 | KAI-L001 | Jefferson County Economic Development, 300 Jefferson St, Oskaloosa | Local business search result | Candidate local economic-development contact | Partnership, endorsement or current program details |
 | KAI-L002 | Oskaloosa Public Library, 315 Jefferson St, Oskaloosa | Local business search result | Candidate community venue/resource; public computer availability was described in search enrichment | Permission to host sessions, current policies or unmet demand |
 | KAI-L003 | KU Small Business Development Center, 718 New Hampshire St, Lawrence | Local business search result | Candidate small-business referral/learning resource | Current advisor availability or specific service eligibility |
+| KAI-L004 | K-State Research and Extension, Jefferson County, Oskaloosa | Local business search result | Candidate agricultural, youth and community education node | Current capacity or partnership |
+| KAI-L005 | USDA Farm Service Agency, Oskaloosa | Local business search result | Candidate producer program/documentation resource | Specific eligibility or endorsement |
+| KAI-L006 | USDA NRCS / Jefferson County Conservation District, Oskaloosa | Local business search result | Candidate conservation and water-resource node | Current program availability |
+| KAI-L007 | Oskaloosa Public Library official website | Official local institution website | Public computer access available with free library card | Current assistance capacity, venue permission or unmet need |
+| KAI-L008 | Meriden-Ozawkie Public Library, Meriden | Local business search result | Additional candidate digital inclusion node | Current program details or capacity |
+| KAI-L009 | Washburn University SBDC, Topeka | Local business search result | Candidate small-business advising/training resource | Current advisor availability or eligibility |
+| KAI-S007 | KDHE RHTP Year 2 Emerging Technology RCM announcement, Dec. 22, 2026 | State agency press release | $10M selected-vendor AI revenue-cycle automation opportunity for 150–200 eligible rural providers; Jan. 26, 2027 deadline | General startup grant, broad AI grant, provider eligibility without full RFA, or project outcomes |
+| KAI-S008 | KDHE RHTP Year 2 Emerging Technology funding listing | State agency funding page | Funding listing and application attachments | Any applicant's eligibility or approval |
+| KAI-S009 | KDHE RHTP Initiative 5: Harness Data and Technology | State agency program page | State intent around data sharing, telehealth, remote monitoring and AI | Safety/effectiveness of deployed systems |
+| KAI-S010 | Beale Infrastructure De Soto data-center announcement, Apr. 28, 2026 | Developer announcement | Developer's stated project scope and projected investment/jobs | Independently verified investment, jobs, public benefit or environmental impact |
+| KAI-S011 | Project Bluestem website | Developer project website | Proposed Leavenworth County data-center project and developer claims | Permits, final approval, independently verified resource use or projected benefits |
+| KAI-S012 | City of De Soto Beale Data Center project page | Municipal project page | Local development-agreement and project-document discovery route | Final realized impacts or independent validation |
 
 ## Evidence gaps
 
@@ -29,12 +41,22 @@
 8. Insurance, business registration, tax, privacy, consumer protection and contractual obligations: not reviewed by qualified professionals.
 9. Grant programs: current cycles, eligibility and application status not verified.
 10. Competitor/duplicate-service analysis: incomplete.
+11. Jefferson County public computer and digital navigator capacity: official library access confirmed, service depth not yet verified.
+12. Rural Health Transformation Program RFA: detailed eligibility, scoring, contracts and safeguards require full-document review.
+13. Data-center utility, water, tax-incentive and permit records: not independently assembled.
+14. Kansas AI policy, public procurement and state agency governance: not yet systematically mapped.
+15. Tribal governments, sovereignty, data governance and AI impacts: not yet researched.
+16. Disability, language access and digital accessibility needs: not yet locally assessed.
+17. Energy/grid capacity, water availability and environmental lifecycle impacts: not yet investigated.
 
 ## Known retrieval failures / discrepancies
 
 - Initial GitHub reads for guessed root paths `SPECIALIST-HANDOFF-PROTOCOL.md` and `SPECIALIST-HANDOFF-LEDGER.md` returned 404. The repository contains `public-outreach-log/README.md`; guessed filenames were not found. Do not infer absence of all related records from those 404s.
 - Initial broad Gmail query returned unrelated specialist correspondence. A narrower Kansas/AI sent-mail search returned seven threads, none identified as Kansas AI Era outreach. Search coverage is incomplete.
 - Local business search surfaced a limited set of candidate organizations. It is not a complete directory.
+- A GitHub branch-search invocation initially failed schema validation because `repo` was supplied instead of required `repo_name`; no repository change resulted. This is a tooling invocation failure, not evidence about branch existence.
+- KDHE's RHTP Year 2 Emerging Technology item was initially described too broadly. The December 22, 2026 announcement narrows it to a selected-vendor revenue-cycle automation program for eligible rural providers. The initial broad interpretation is superseded; preserve it as a correction, not a deletion.
+- Developer-reported data-center investment, employment, tax and water claims remain interested-party claims until independently checked.
 - The 2026 Rural Digital Front Door microgrant deadline shown on the source page was November 20, 2026 and has passed as of this record. Do not present it as open.
 
 ## Challenge questions
