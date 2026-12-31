@@ -50,6 +50,8 @@ This preparation is isolated on branch `research/kansas-ai-era-preparation-2026-
 - `ADDENDUM-007-MINIMAL-SERVICE-SET-AND-BOUNDARIES.md`: smallest provisional navigation concept and explicit exclusions.
 - `ADDENDUM-008-SPECIALIST-NETWORK-AND-ROUTING-MAP.md`: expertise gaps, candidate routing nodes and qualification requirements.
 - `ADDENDUM-009-INDEPENDENT-CHALLENGE-PLAN.md`: adversarial desk review and required external challenge before any pilot proposal.
+- `ADDENDUM-010-SECONDARY-EVIDENCE-AND-STATUS-CORRECTIONS.md`: library strategic-plan lead, BAG award-list negative finding, Kansas AI Policy 6200 requirements, and unresolved infrastructure/status discrepancies.
+- `ADDENDUM-011-PREPARATION-COMPLETION-AND-HANDOFF.md`: what preparation can do autonomously, what requires human authority, remaining evidence gates and preparation completion definition.
 
 ## Latest research disposition
 
@@ -58,6 +60,8 @@ This preparation is isolated on branch `research/kansas-ai-era-preparation-2026-
 - Addendum 007: one provisional navigation function with three task types; no live service authorized.
 - Addendum 008: specialist roles and routing map prepared; no invitations or affiliations.
 - Addendum 009: adversarial desk challenge completed by project analysis; no independent external challenge completed.
+- Addendum 010: new library, broadband award, AI governance and infrastructure evidence recorded; primary-record discrepancies remain.
+- Addendum 011: preparation/handoff controls established; package explicitly remains incomplete pending primary records, local confirmation, competence evidence and external challenge.
 - The next gate is evidence collection and independent review, not pilot launch.
 
 ## Current disposition
