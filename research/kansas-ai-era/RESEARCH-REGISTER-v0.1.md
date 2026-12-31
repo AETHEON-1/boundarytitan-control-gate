@@ -48,6 +48,7 @@
 | KAI-G018 | Addendum 020 — County and School AI Governance v0.1 | Project local governance evidence record | Jefferson County AI policy development, Kansas Directive 2026-1, six district policy indexes and jurisdictional search corrections | County policy adoption/implementation, district compliance or operational controls |
 | KAI-G019 | Addendum 021 — Local School AI Practice and Policy Adoption Signals v0.1 | Project local practice and duplication review | USD 338 IIBE exception vote, USD 339 classroom AI use, USD 340 synthetic-voice scam guidance and KASB policy-support pathway | Current district policy status, student data handling, vendor approval, training or effectiveness |
 | KAI-G020 | Addendum 022 — Digital Agriculture Needs and Existing Provision v0.1 | Project sector evidence and duplication review | K-State survey announcement, ID3A, Precision Agriculture Extension, drone/data support and local agriculture baseline | Published survey findings, local producer demand, actual provider capacity or authority for project services |
+| KAI-G021 | Addendum 023 — Jefferson County Library Technology Services v0.1 | Project local-service duplication review | Nortonville computer/Wi-Fi and personal-device boundary, McLouth policy index, Winchester secondary computer-literacy listing, and remaining library evidence gaps | Countywide service sufficiency, current capacity, verified Winchester program delivery or local unmet demand |
 | KAI-S039 | KDHE Year 2 Pathways to Integration RFA | State primary grant document | $50k–$150k awards, LHD + eligible provider, minimum three-county impact, MOU/commitment and sustainability requirements | Project eligibility, local partnership, grant award or authorization to handle health data |
 | KAI-S040 | KCTV5, Leavenworth County rezoning report, Dec. 30, 2026 | News report | 3–2 County Commission vote to return Bluestem rezoning to Planning Commission; no final decision in report | Official docket or legal effect; primary county record required
 | KAI-S037 | Jefferson County Resource Guide, updated March 2026 | County resource directory | Seven libraries, school districts, Independence Inc., 2-1-1, workforce, transport, health and community service nodes | Current capacity, hours, eligibility, waitlists or quality |
@@ -217,6 +218,12 @@ KAI-G002, Addendum 004, reviewed all 38 catalog entries. Desktop disposition: 0 
 | KAI-S058 | K-State Institute for Digital Agriculture and Advanced Analytics | University institute page | Existing interdisciplinary digital agriculture research, outreach and training capacity | Local provider capacity, outcomes or Jefferson County unmet need |
 | KAI-S059 | K-State Extension Precision Agriculture Program | University Extension program page | Existing expertise in planting systems, yield monitoring, telematics, remote sensing and local learning | County-specific demand, free-service eligibility or current appointment capacity |
 | KAI-S060 | K-State Extension drone scouting and data/drones reports, June and July 2026 | University Extension technical reporting | Drone imagery, yield data, processing, manual validation and licensing constraints | Local adoption rate, producer outcomes or project demand |
+| KAI-S061 | Nortonville Public Library Policy Handbook, amended 2026 | Local library primary policy page | Free public computers/Wi-Fi, busy after-school demand, 20-minute wait limit, no personal-device technical support | Actual current wait-time series, demand outside listed times or referral capacity |
+| KAI-S062 | McLouth Public Library policy index | Local library primary page | Current policy categories include computer/internet use, computer-use guidelines and wireless acceptable use | Current text of linked documents, actual equipment, support or capacity |
+| KAI-S063 | National Literacy Directory, Winchester KS Adult Computer Literacy listing, updated Jan. 30, 2026 | Secondary nonprofit directory listing | Free adult/teen basic computer instruction and one-to-one help is listed at Winchester KS library address | Current delivery, schedule, eligibility, capacity or library confirmation |
+| KAI-S064 | City of Perry, Perry-Lecompton Community Library page | Municipal information page | Library hours and community classes/info sessions | Computer/Wi-Fi availability or technology instruction |
+| KAI-S065 | Meriden-Ozawkie Public Library official website | Local library primary page | Current location, hours, catalog, digital media and databases | Public computer/Wi-Fi provision or personal-device support |
+| KAI-S066 | City of Valley Falls Delaware Township Library page | Municipal information page | Library location, hours, library-card and digital-resource information | Public computers, Wi-Fi or individualized technical support |
 ## New evidence gaps from Addenda 012–015
 
 40. Seven county library locations require current service, device, staffing, accessibility, program and volunteer-capacity confirmation.
@@ -311,3 +318,13 @@ The earlier school list omitted USD 338 Valley Falls and USD 339 Jefferson Count
 72. Map public USDA/KDA/K-State precision-ag, conservation and technology-adoption programs against the actual needs of Jefferson County producers.
 73. Determine whether producer barriers are awareness, equipment, connectivity, cost, data interoperability, time, licensing or qualified-service availability before proposing any intermediary.
 74. Preserve the distinction between statewide survey invitation, statewide results and Jefferson County representative evidence.
+
+
+## New evidence gaps from Addendum 023
+
+75. Confirm the Winchester Public Library Kansas adult computer-literacy listing directly from the library; do not rely on the Massachusetts or Wisconsin Winchester library search results.
+76. Obtain current McLouth computer/internet and wireless policies; the linked document paths date to 2016 and current policy copies are available for review at the library.
+77. Verify computer/Wi-Fi and device-support services at Meriden-Ozawkie, Perry-Lecompton and Delaware Township libraries; missing website details are not evidence of no service.
+78. Determine whether Nortonville's 2026 policy handbook is the current approved version and whether the personal-device support boundary has an existing referral path.
+79. Establish current Oskaloosa volunteer technology-help implementation and service capacity.
+80. Reconcile library computer-literacy provision and personal-device support boundaries before retaining any general technology-help task in the candidate service set.
