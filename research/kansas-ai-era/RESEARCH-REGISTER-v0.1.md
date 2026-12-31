@@ -204,6 +204,11 @@ KAI-G002, Addendum 004, reviewed all 38 catalog entries. Desktop disposition: 0 
 | KAI-S048 | Valley Falls USD 338 official site and policy directory | Official district website | Board policies, agendas/minutes, CTE committee and curriculum governance routes | AI policy content, adoption or implementation |
 | KAI-S049 | Jefferson County North USD 339 official site | Official district website | District identity, board route and Winchester/Nortonville school service area | AI policy content, adoption or implementation |
 | KAI-S050 | Perry-Lecompton USD 343 official site and Diligent board portal | Official district website / board records portal | Policy handbook and searchable public board-document path | AI policy content, adoption or implementation |
+| KAI-S051 | Valley Falls USD 338 January 12, 2026 Board minutes | District primary-source unofficial minutes | KASB policies approved with exception of IIBE (AI Policy) in that motion | Why excluded, later adoption, current policy status |
+| KAI-S052 | Jefferson County North USD 339 district live-feed entry | District-published classroom activity report | Sixth-grade use of Magic School AI and School AI for image generation is publicly described | Approved tools, vendor terms, student data handling, parent notice, supervision or policy compliance |
+| KAI-S053 | Jefferson West USD 340 Elementary bulletin, Aug. 28, 2026 | District-published family communication | AI voice-cloning scam warning and direct-verification guidance | Formal curriculum, incident count, training or effectiveness |
+| KAI-S054 | Kansas Association of School Boards Policy Services | Professional association service page | Existing one-time policy review/update and broader policy-management services | Specific district engagement, price, scope, adoption or independent assurance |
+| KAI-S055 | KASB model policy IIBE — Use of Artificial Intelligence | Model policy / policy index | Framework for tool inventory, approval, privacy/security review, human review, prohibited uses, training and annual review | Local district adoption or legal compliance |
 ## New evidence gaps from Addenda 012–015
 
 40. Seven county library locations require current service, device, staffing, accessibility, program and volunteer-capacity confirmation.
@@ -277,3 +282,15 @@ KAI-G002, Addendum 004, reviewed all 38 catalog entries. Desktop disposition: 0 
 ## County school-district coverage correction
 
 The earlier school list omitted USD 338 Valley Falls and USD 339 Jefferson County North. KSDE's official district listing for Jefferson County identifies six districts: USD 338, 339, 340, 341, 342 and 343. Addenda 012 and 020 and PR-011 have been corrected to include all six. The omission is preserved as a research correction; no conclusion is made about district AI policy compliance.
+
+
+## New evidence gaps from Addendum 021
+
+62. USD 338 February–December 2026 minutes and current IIBE policy status; January 12 motion excluded IIBE from that approval only.
+63. USD 339 AI tool approval, vendor terms, account configuration, student-data handling, parent communication, teacher supervision and current AI policy.
+64. USD 340 AI voice-cloning scam guidance provenance, any associated staff/family training and current policy text.
+65. USD 341 Technology Policy 26:27 content and board adoption record.
+66. USD 342 current instructional-technology policy and AI provisions.
+67. USD 343 current Policy Handbook and board portal records for AI policy adoption.
+68. Compare district practices against Directive 2026-1 without treating policy publication as implementation or requesting student-level data.
+69. Determine the scope of KASB policy support already available to each district; avoid duplicating policy drafting, legal review or compliance services.
