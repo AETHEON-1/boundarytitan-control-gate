@@ -169,3 +169,18 @@ A targeted primary-artifact retrieval challenge was run against USD 340's advert
 The next retrieval should resolve the public Diligent document library and Apptegy/Thrillshare asset URL using a browser-capable public-document path, then match each native artifact to its exact board motion and vote.
 
 **Updated state remains:** PREPARATION ADVANCED / EVIDENCE GATES OPEN / NO PILOT. The navigation concept remains suspended as a proposed service. No service need is presumed.
+
+
+## 13. Same-day continuation — Addendum 028 public delivery-path resolution
+
+This pass directly resolved the public route architecture, but not the two target artifacts.
+
+- USD 340's public Diligent Document Library route is confirmed and its static page exposes a JavaScript-loaded search interface. The regular meeting index lists 2026 meetings through December 2. Static extraction does not expose search results; direct meeting detail retrieval returns a JavaScript/robot-verification interstitial. An indexed 2025–26 Diligent handbook is a useful delivery-path comparator only and is not the requested 2026–27 Policy Handbook.
+- USD 341's official Apptegy index confirms the 43.3 KB Technology Policy 26:27 listing. Existing USD 341 native PDFs establish the Thrillshare namespace `uploaded_file/2127/Usd_341/{uuid}/{filename}`, but not the target UUID. No URL was guessed.
+- USD 341's Diligent portal and meeting index are confirmed; its index lists meetings through September 14, 2026. Direct meeting-detail retrieval returns a JavaScript/robot-verification interstitial.
+- The requested PDF bytes, native metadata, exact board approval motion/vote, and byte/version match remain outstanding for both districts.
+- A local HTTP attempt could not resolve external DNS; this is a tool/runtime limitation only. No district contact, records request, email, phone call, survey, or non-public access was attempted.
+
+Next permitted path: browser-capable public interaction to operate the two Diligent search/meeting interfaces and reveal the Apptegy linked asset URL. If public technical barriers remain, retain the gaps rather than substituting guesses or initiating contact.
+
+**State unchanged:** PREPARATION ADVANCED / EVIDENCE GATES OPEN / NO PILOT. No validated service need has been established.
