@@ -68,6 +68,7 @@ This preparation is isolated on branch `research/kansas-ai-era-preparation-2026-
 - `ADDENDUM-025-SCHOOL-POLICY-AND-NAVIGATION-FALSIFICATION.md`: USD 340's 2025–26 high-school AI policy text; five-district AI-policy/adoption gaps; Oskaloosa public volunteer evidence; bounded K-State results search; suspension/falsification of residual navigation concept.
 
 - `ADDENDUM-027-USD340-USD341-PRIMARY-ARTIFACT-RETRIEVAL-CHALLENGE.md`: targeted retrieval challenge for the actual USD 340 2026–27 Policy Handbook and USD 341 Technology Policy 26:27; both official listings confirmed, but neither document's contents or approval record acquired; unrelated Central High School search result excluded as a false positive.
+- `ADDENDUM-028-PUBLIC-DOCUMENT-DELIVERY-PATH-RESOLUTION.md`: USD 340 Diligent public document library and meeting index routes confirmed, but dynamic search/meeting detail is unavailable in static retrieval; USD 341 Thrillshare asset namespace and Diligent meeting index identified, but target UUID/PDF and approval record remain unacquired; no URL guessed.
 
 ## Latest research disposition
 
