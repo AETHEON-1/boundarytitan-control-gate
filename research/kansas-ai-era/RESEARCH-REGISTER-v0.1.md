@@ -432,3 +432,19 @@ The earlier school list omitted USD 338 Valley Falls and USD 339 Jefferson Count
 - The correct Oskaloosa, Kansas library website is oskielibrary.org. oskaloosalibrary.org resolves to a library in Iowa and is excluded as a geographic false positive.
 - Oskaloosa Kansas's public Friends appeal remains generic; no published evidence of implementation of volunteer technology help was located. No minutes request or contact was made.
 - No validated service need has emerged. The navigation concept remains suspended as a proposed service; no pilot, pricing, business model or public offer is justified.
+
+
+## New evidence gaps from Addendum 027
+
+110. Resolve the USD 340 Diligent public document-library route to obtain the actual 2026–27 Policy Handbook and its exact document/version metadata; the district page listing is not the handbook itself.
+111. Retrieve USD 340's exact board agenda/minute attachment and motion approving the 2026–27 Policy Handbook; separately establish any approval action for the 2025–26 high-school handbook/AI section.
+112. Resolve the Apptegy/Thrillshare asset URL behind USD 341's official 43.3 KB Technology Policy 26:27 index entry; preserve the native PDF and metadata, then trace the exact title to Diligent board approval records.
+
+## New corrections / review findings from Addendum 027
+
+- USD 340's official page lists a 2026–27 Policy Handbook and its Diligent portal lists 2026 meetings through December 2, but direct portal retrieval returned a JavaScript/robot-verification interstitial. Actual handbook contents and approval action remain unacquired.
+- USD 341's official index lists Technology Policy 26:27 as a 43.3 KB PDF; the accessible page output does not expose the underlying asset URL or PDF text. The district identifies Diligent Community as its board-document repository. Contents and adoption remain unverified.
+- A similarly titled 26–27 school technology policy result belongs to Central High School / Jefferson County Public Schools, not USD 341 Oskaloosa. It is excluded as a false positive.
+- Do not conflate USD 340's 2026–27 district Policy Handbook with the previously located 2025–26 high-school student handbook; do not conflate USD 341's Technology Policy 26:27 with its separately listed Internet Access and Acceptable Use Policy.
+- This retrieval failure does not establish that either document or approval record is absent. No district contact, records request or non-public retrieval was attempted.
+- No validated service need, pilot justification or public service authority follows from this pass.
