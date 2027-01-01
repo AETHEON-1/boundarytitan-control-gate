@@ -208,3 +208,12 @@ This index is an inventory and navigation aid. It is not a certification, releas
 | `BT-MSI-001-SPECIALIST-HANDOFF-v0.1.md` | Prepared role-based independent challenge request; not assigned or sent |
 
 Final recorded CI: [50448476127](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50448476127). Synthetic-only verification. Empirical comparison, independent specialist reproduction, and physical validation are not established.
+
+
+## Allocation and consequence integration research
+
+| File | Role |
+|---|---|
+| `research/evidence/BT-ALLOCATION-CHALLENGE-001-CASE-001-PJM-LARGE-LOAD-PRIMARY-ALLOCATION-RECONSTRUCTION-v0.1.md` | First primary-source integration test of the six Allocation dimensions against PJM RBP, Flagship SAA/Piketon project records, SEC leases/guaranties and utility disclosures. Research only; final allocation, actual cash flows and the RBP-to-Piketon link remain unproven. |
+| `research/evidence/BT-PJM-LARGE-LOAD-SPECIALIST-ROUTING-001-v0.1.md` | Candidate screen, public conflict indicators, disclosure-first handoff scope and routing record for independent specialist challenge. Candidate conflicts remain unverified until disclosed; no appointment or claim upgrade. |
+| `research/evidence/BT-PR334-VERIFY-FAILURE-RECONCILIATION-001-v0.1.md` | Records three PR #334 CI failures, isolates repository-state manifest drift/missing entries as the common cause, and defines bounded ledger-only remediation and retest requirements. |
