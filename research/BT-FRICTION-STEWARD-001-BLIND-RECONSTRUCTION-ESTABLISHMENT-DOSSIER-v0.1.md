@@ -230,3 +230,12 @@ Friction's first real job is to preserve the evidence that proves Friction wrong
 The keeper of the boundary is inside the boundary. The keeper can be wrong. The keeper must be reconstructable.
 
 CAN ⊬ MAY. ⚒
+
+
+## 12. Known author and sponsor conflicts
+
+The assistant that authored the v0.2 design candidate, reconstruction protocol, protocol challenge addendum, this dossier and the preregistration template is not eligible to serve as the independent fixture custodian, investigator or protocol challenger. It may assist with clerical drafting under the direction of the appointed humans, but its outputs are not independent evidence or independent challenge.
+
+The project sponsor and repository owner are not independent merely by accepting a different role label. Their actual permissions, control of source selection, storage, credentials, fixture access, deletion and disposition must be disclosed. No role is presumed to be filled by the sponsor.
+
+This disclosure is a design conflict record, not an accusation of misconduct. The challenge is not ready until eligible humans accept roles and their independence claims are supported by evidence.
