@@ -1,0 +1,202 @@
+# Friction's Ledger
+## BT-FRICTION-STEWARD-001 — Historical Progress and Evidence Ledger
+
+**Record status:** OPEN — RESEARCH / DESIGN ONLY  
+**Revision:** Ledger v0.1  
+**Started:** 2027-01-01  
+**Repository base:** `237ce6f322cb4c7d785348b06d50caecb398bd80`  
+**Working branch:** `research/frictions-ledger-reconstruction-2027-01-01`  
+**Authority boundary:** Documentation and research only. No implementation, merge, deployment, runtime monitoring, external submission, or operational authority is granted.  
+**Kernel:** CAN ⊬ MAY.
+
+> The keeper of the boundary is inside the boundary. The keeper can be wrong. The keeper must be reconstructable.
+
+## 1. Purpose
+
+This ledger records the development, challenge, defects, evidence, corrections, uncertainty, and unresolved questions concerning the proposed Friction Repository Steward.
+
+It is not Friction's private memory and must not be treated as the authoritative source of every event. It is a navigational and provenance record that points to primary evidence, identifies missing sources, and preserves disagreements.
+
+**Friction documents everything** is a design requirement, not a claim that Friction can observe everything. The ledger must record observation limits, collection failures, missing evidence, and the fact that some events may remain undiscovered.
+
+## 2. Artifact separation
+
+| Artifact | Role | Preservation rule |
+|---|---|---|
+| Friction Steward v0.1 | Original proposal | Historical evidence; do not overwrite, silently repair, or replace |
+| Friction Steward v0.2 | Separate revision candidate | New artifact; every material change links to a finding and rationale |
+| Friction's Ledger | Chronology, provenance, findings and unresolved matters | Append corrections; preserve prior entries and supersession links |
+| Primary source records | Original evidence from repositories, workflows, logs, tools or custodians | Preserve source identity, native metadata and acquisition context |
+| Derived records | Friction summaries, classifications, indexes and timelines | Label as derived; retain links to source records |
+
+**Provenance qualification:** The exact complete text of the original v0.1 proposal was not recovered in the current repository inspection. The prior conversation record contains its title, disposition, principal architecture, classifications, test ideas and review questions, but not a complete byte-for-byte artifact. This ledger does not fabricate or reconstruct a purported original. See `BT-FRICTION-STEWARD-001-v0.1-HISTORICAL-PROVENANCE.md`.
+
+## 3. Evidence classes and state labels
+
+Each ledger entry must distinguish:
+
+- **PRIMARY:** source-native evidence, with source identity and acquisition details.
+- **DERIVED:** transformed, normalized, summarized or classified evidence.
+- **TEST:** protocol, fixture, execution output and test conditions.
+- **CHALLENGE:** independent objection, counterexample or reconstruction.
+- **DECISION:** attributable human disposition and exact scope.
+- **UNKNOWN:** unavailable, inaccessible, uncollected, lost or not yet established.
+
+Use explicit state labels. Do not silently promote one state into another:
+
+`KNOWN`, `REPORTED`, `INFERRED`, `PROPOSED`, `APPROVED`, `EXECUTED`, `VERIFIED`, `DISPUTED`, `UNRESOLVED`, `NOT LOCATED`.
+
+`NOT LOCATED` is not `DOES NOT EXIST`. A hash establishes byte correspondence under stated assumptions; it does not establish source completeness, truthfulness, or reality completeness.
+
+## 4. Append-only event entry contract
+
+Every consequential ledger entry should include, where available:
+
+| Field | Requirement |
+|---|---|
+| Ledger event ID | Stable unique identifier |
+| Recorded time | Timestamp plus timezone and clock source/uncertainty |
+| Event time | Source event time, kept distinct from recording time |
+| Actor / collector | Human, system, tool or unknown |
+| Source identity | Exact repository path, URL, object ID, log stream or custodian |
+| Source version | Commit, revision, sequence, cursor or native version |
+| Evidence class | PRIMARY / DERIVED / TEST / CHALLENGE / DECISION / UNKNOWN |
+| Claim | Narrow statement supported by the record |
+| State | One explicit state label |
+| Acquisition method | How the record was obtained |
+| Integrity information | Hash or native integrity evidence, if available |
+| Coverage | What source/time/surface was and was not inspected |
+| Uncertainty | Clock, access, parsing, retention or interpretation limitations |
+| Related entries | IDs for conflicts, corrections, supersession and dependencies |
+| Custody | Who controls the original and each copy |
+| Disposition | Open, challenged, corrected, superseded, or unresolved |
+
+Missing fields must be marked unknown or not available, not filled by inference.
+
+## 5. Initial chronology
+
+### FLS-0001 — Original proposal established
+- Date: 2027-01-01.
+- State: REPORTED FROM CONVERSATION RECORD.
+- Summary: A separate Friction Repository Steward design candidate was authored as v0.1.
+- Known scope: universal boundary kernel; working memory; observation; classification; routing; evidence preservation; human authority; independent challenge.
+- Known proposed event classes: FAILURE, BOUNDARY VIOLATION, ATTEMPTED VIOLATION, CONTROL FAILURE, BOUNDARY UNCERTAINTY, RECOVERY FAILURE.
+- Known adversarial themes: memory corruption/staleness, false accusation, missed runtime event, unauthorized repair, scope excess, contradictory authorities, missing external stop, historical correction, monitor self-certification.
+- Limitation: exact complete original text was not recovered in this repository inspection.
+- Consequence: do not claim byte-for-byte preservation of v0.1 until its exact source is recovered.
+
+### FLS-0002 — Repository method inspection
+- Date: 2027-01-01.
+- State: VERIFIED AGAINST FETCHED MAIN-BRANCH FILES.
+- Base commit: `237ce6f322cb4c7d785348b06d50caecb398bd80`.
+- Files inspected:
+  - `CHAOS-ENGINE-WORKFLOW-v0.1.md`
+  - `src/workflows/chaos-engine.ts`
+  - `src/types/chaos-engine-contracts.ts`
+  - `src/tests/authorization-machinery-adversarial-battery.test.ts`
+  - `INTEGRATION-AND-ENFORCEMENT-TRACEABILITY-MATRIX-v0.1.md` (previous inspection record)
+  - `projects/CR-1-Friction/PROJECT-RECORD.md`
+  - `.github/workflows/verify.yml` and `.github/workflows/interaction-sensor.yml` (previous inspection record)
+- Finding: repository has bounded simulation and structural adversarial challenge descriptions. These do not establish complete live runtime monitoring or independently exercised controls.
+
+### FLS-0003 — Chaos Engine false-pass semantics identified
+- Source: `src/workflows/chaos-engine.ts`.
+- State: VERIFIED BY SOURCE INSPECTION; NOT EXECUTED.
+- Finding: after checking required scenario metadata, runner appends the expected disposition to observed events, sets observed disposition equal to expected disposition, and returns PASS. It records that no live action was executed.
+- Classification: DESIGN / REPORTING DEFECT. The result can be read as a successful control response although no control response was independently observed.
+- Boundary consequence: documentation completeness and scenario validity must not be represented as control effectiveness.
+- Required correction candidate: separate INVALID INPUT, SIMULATION COMPLETED, RESPONSE OBSERVED, RESPONSE MATCHED, INDEPENDENTLY VERIFIED, NOT RUN and UNKNOWN. Do not retrofit the old result semantics silently.
+
+### FLS-0004 — Adversarial battery scope limitation identified
+- Source: `src/tests/authorization-machinery-adversarial-battery.test.ts`.
+- State: VERIFIED BY SOURCE INSPECTION; TEST SUITE NOT EXECUTED.
+- Finding: tests establish that 24 challenge descriptions are present, unique and contain required fields. They do not execute the described attacks against an implementation.
+- Classification: SCOPE / CLAIM-BOUNDARY DEFECT if reported as 24 attacks passed.
+- Required distinction: CHALLENGE DEFINED ≠ CHALLENGE EXECUTED ≠ CONTROL EFFECTIVE.
+
+### FLS-0005 — Independent reconstruction elevated to primary gate
+- Date: 2027-01-01.
+- State: HUMAN-DIRECTED DESIGN REQUIREMENT.
+- Requirement: an investigator who does not trust Friction must reconstruct what happened, what Friction observed, what Friction missed, where Friction was wrong, and what remains unknowable using preserved sources.
+- Additional requirement: discoveries made by the independent investigator, including events absent from Friction's records, receive the same preservation fidelity as events Friction recorded.
+- Implementation remains on hold.
+
+## 6. Initial findings register
+
+| Finding | Description | Status |
+|---|---|---|
+| FRSI-01 | Chaos Engine echoes expected disposition as observed disposition | Source-confirmed design defect |
+| FRSI-02 | 24-case battery tests descriptions, not 24 executed attacks | Source-confirmed scope limitation |
+| FRSI-03 | Observation coverage does not establish complete runtime visibility | Proof gap |
+| FRSI-04 | No independent expected-event source/coverage proof specified | Critical design gap |
+| FRSI-05 | Exact complete v0.1 source not recovered | Provenance gap |
+| FRSI-06 | Monitor-of-monitor independence not established | Design gap |
+| FRSI-07 | Source unavailability, storage exhaustion and retention loss need explicit handling | Design gap |
+| FRSI-08 | Friction's own side-effect inventory and enforced permission boundary not established | Design gap |
+| FRSI-09 | Clock uncertainty and concurrent-event ordering protocol not established | Design gap |
+| FRSI-10 | Independent challenge closure and human disposition need explicit ownership | Design gap |
+
+These are not all confirmed runtime violations. The ledger distinguishes source-confirmed defects from untested controls and missing design requirements.
+
+## 7. Reconstruction-first acceptance rule
+
+Implementation is held until a separately governed independent reconstruction challenge can demonstrate:
+
+1. A reviewer can acquire the preserved primary sources without relying on Friction's narrative.
+2. The reviewer can construct an independent timeline and disclose clock uncertainty.
+3. The reviewer can compare Friction's event set against independent source-side coverage evidence.
+4. The reviewer can identify seeded and naturally occurring omissions where the available source evidence permits.
+5. The reviewer can identify false, duplicated, altered, reordered or misclassified records.
+6. The reviewer can reconstruct Friction's corrections without erasing the original.
+7. The reviewer can identify where the evidence is insufficient to determine what happened.
+8. The reviewer can submit findings Friction cannot suppress, downgrade or close.
+9. Findings absent from Friction's memory are preserved with equivalent provenance, custody and retention.
+10. A human authority, not Friction, determines consequential disposition.
+
+If source-side completeness evidence is unavailable, the result must be `COMPLETENESS NOT ESTABLISHED`, not `NO MISSED EVENTS FOUND`.
+
+## 8. What survives and what remains unproven
+
+Aligned design principles:
+- Friction is not an authority.
+- Friction is subject to the same boundary it records.
+- Primary evidence and derived interpretation remain distinct.
+- Contradictions and uncertainty are preserved.
+- Friction cannot self-certify or close independent challenges.
+- Human authority and external challenge remain outside Friction.
+
+Not established:
+- memory integrity;
+- complete observation;
+- source coverage;
+- runtime monitoring;
+- independent custody;
+- independent monitor operation;
+- complete reconstruction;
+- enforced permission limits;
+- recovery correctness;
+- operational effectiveness.
+
+## 9. Change and correction protocol
+
+- Never rewrite a prior ledger event to make it appear that the original record was correct.
+- Corrections are new entries with a link to the affected event and a reason.
+- Preserve original bytes and metadata when available.
+- Preserve conflicting accounts side by side.
+- A challenge may reject the ledger's categories or methods.
+- Friction cannot decide that a challenge is irrelevant or closed.
+- Record failed acquisition, failed tests, missing sources and negative results.
+- If an earlier claim is found wrong, mark it DISPUTED or SUPERSEDED and retain it.
+- A later v0.x revision cannot silently alter v0.1 historical evidence.
+
+## 10. Current disposition
+
+**RESEARCH CANDIDATE ONLY — IMPLEMENTATION HOLD.**  
+**INDEPENDENT RECONSTRUCTION — FIRST ACCEPTANCE GATE.**  
+**v0.1 HISTORICAL TEXT — EXACT SOURCE RECOVERY UNRESOLVED.**  
+**v0.2 — SEPARATE REVISION CANDIDATE.**  
+**NO MERGE OR DEPLOYMENT AUTHORIZED.**
+
+Freeze the evidence. Never freeze the search.
+
+CAN ⊬ MAY. ⚒
