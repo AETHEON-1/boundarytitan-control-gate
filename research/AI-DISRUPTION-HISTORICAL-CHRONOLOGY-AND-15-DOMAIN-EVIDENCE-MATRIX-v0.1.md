@@ -1,0 +1,438 @@
+# AI Disruption — Historical Source Chronology and Fifteen-Domain Evidence Matrix v0.1
+
+**Record date:** 2027-01-01  
+**Status:** RESEARCH WORKING PAPER / YELLOW / NOT INDEPENDENTLY REVIEWED  
+**Repository baseline:** `237ce6f322cb4c7d785348b06d50caecb398bd80`  
+**Purpose:** Evidence foundation for the proposed public research and WordPress article on AI disruption, historical literacy, institutional gatekeeping, informed consent, knowledge sovereignty, and human agency.
+
+> CAN ⊬ MAY. Capability does not entail permission. Evidence access does not establish ownership, authority, consent, correctness, or legitimacy.
+
+## 1. Scope and research question
+
+**Central question:** Under what conditions can AI expand people's ability to understand, investigate, challenge, and participate in decisions made by institutions, without creating new unaccountable gatekeepers or weakening legitimate expertise, rights, safety, and knowledge sovereignty?
+
+This dossier is an initial bounded research pass, not a completed literature review. It distinguishes historical milestones, legal requirements, institutional guidance, empirical findings, case material, and hypotheses. It does not assert that all jurisdictions share the same law or institutional arrangements.
+
+### Evidence classes
+
+- **P — Primary:** original law, regulation, treaty, court decision, official record, standard, or original institutional instrument.
+- **S — Scholarly:** peer-reviewed research or academic historical analysis.
+- **I — Institutional:** official agency, regulator, standards body, archive, library, or intergovernmental guidance.
+- **C — Case:** documented proceeding, incident, or empirical case.
+- **H — Hypothesis:** proposition to investigate; not established by the sources listed.
+
+A source can carry multiple classes. An official agency summary is not automatically the primary instrument it describes.
+
+### Evidence states
+
+- **SUPPORTED:** the cited source directly supports the narrow claim stated.
+- **PARTIALLY SUPPORTED:** evidence supports part of the proposition; important limitations remain.
+- **INDETERMINATE:** sources conflict or do not settle the proposition.
+- **NOT TESTED:** no bounded test or sufficient source review has been completed.
+- **CONTRADICTED:** reliable evidence directly conflicts with the claim.
+
+These states describe evidence only. They do not authorize action, publication, certification, or closure.
+
+## 2. Source-to-claim chain
+
+Every publication claim must be traceable through:
+
+1. **Source ID and original locator:** URL, document title, author/issuer, date, jurisdiction, version, and access date.
+2. **Source class:** P/S/I/C/H.
+3. **Source integrity:** primary versus summary; original versus derivative; stable identifier where available.
+4. **Extracted proposition:** narrow statement the source actually establishes.
+5. **Limitations:** scope, jurisdiction, methodology, population, date, omissions, and uncertainty.
+6. **Corroboration and challenge:** independent source, counterevidence, alternative interpretation, and falsifier.
+7. **Publication claim:** wording no broader than the evidence supports.
+
+**Do not infer:** a law exists therefore it is effective; a policy exists therefore it is enforced; an algorithm is used therefore it is decisive; a human is in the loop therefore oversight is meaningful; a document is accessible therefore it is understood; comprehension therefore consent; preservation therefore permission to disclose; or capability therefore authority.
+
+## 3. Historical source chronology
+
+This chronology is deliberately plural and non-Eurocentric. It follows recordkeeping, reproduction, access, rights, and algorithmic governance as overlapping developments rather than a single linear story.
+
+| Period/date | Development | Evidence anchor | What it supports | Qualification |
+|---|---|---|---|---|
+| c. 3200 BCE | Early Mesopotamian writing and administrative records | General historical research required | Writing enabled durable administration and recordkeeping | Approximate dating; separate evidence review required before publication |
+| 7th–9th c. CE | Chinese woodblock printing | H01 | Printing in East Asia predates Gutenberg and supports reproduction of texts | Technology and use varied by region and period |
+| 868 | Diamond Sutra printed in China | H01 | Important surviving dated example of woodblock printing | Not the beginning of printing |
+| 1041–1048 | Bi Sheng's ceramic movable type in China | H01 | Movable type developed in East Asia centuries before Gutenberg | Practical adoption depended on scripts, economics, and use |
+| 13th c. | Korean metal movable type | H01 | Further independent East Asian printing developments | More specific chronology requires specialist verification |
+| 1450s | European movable-type printing expands | H02 | Commercial reproduction of books accelerates | Gutenberg did not invent printing globally |
+| 1653 | Chetham's Library founded | H03 | Long-lived public reference library established in Manchester | Access was historically bounded; do not imply universal inclusion |
+| 1731 | Library Company of Philadelphia founded | H04 | Subscription library model develops in colonial America | Membership model, not a free universal public library |
+| 1800 | Library of Congress established | H05 | Federal legislative collection begins | Initially primarily served Congress |
+| 1833 | Peterborough Town Library opens | H04 | A municipally funded free public library open to all classes is documented | Does not establish universal literacy or equal practical access |
+| 1881 onward | Carnegie library philanthropy | H06 | Large-scale expansion of library infrastructure | Philanthropy and local conditions shaped provision |
+| 1914 | Legislative Reference Service established | H05 | Specialized research support becomes institutionalized for Congress | Specialist service is not itself public access |
+| 1947 | Nuremberg Code | H07 | Voluntary consent is foundational in human experimentation ethics | Historical code; distinguish from later binding regulations |
+| 1954 | Brown v. Board of Education | H08 | State-sponsored school segregation violates Equal Protection | Implementation was contested and incomplete |
+| 1964 | Civil Rights Act | H09 | Federal statutory protections address discrimination in specified areas | Scope depends on statutory title and later case law |
+| 1966 | Freedom of Information Act | H10 | Public right to request federal agency records | Exemptions/exclusions; not state/local or private records |
+| 1974–1975 | National Research Act and Privacy Act | H11, H12 | Human-subject protections and federal personal-record safeguards develop | Different laws, purposes, coverage, and remedies |
+| 1979 | Belmont Report | H12 | Respect for persons, beneficence, justice; consent includes information, comprehension, voluntariness | Ethical framework, not a universal consent statute |
+| 1990 | Americans with Disabilities Act | H13 | Disability discrimination protections apply across covered domains | Application depends on title, entity, and facts |
+| 1996 | HIPAA | H14 | Federal health privacy and administrative simplification framework enacted | Applies to covered entities/business associates as defined; not all health data |
+| 1998–2000 | COPPA and implementing rule | H15 | Specific online privacy protections for children under 13 | Defined operators, data, and exceptions; not all minors or all services |
+| 2019 | CARE Principles for Indigenous Data Governance | H16 | Data governance must account for collective benefit, authority, responsibility, and ethics | Principles, not by themselves a universal law |
+| 2021 | European Commission proposes AI Act | H17 | Risk-based AI regulation enters formal legislative process | Proposal differs from final enacted text |
+| 2022 | CFPB Circular 2022-03 | H18 | Complex algorithms do not excuse failure to provide required specific and accurate adverse-action reasons | U.S. credit law context; agency circular status and current validity must be checked at publication |
+| 2023 | Generative AI adoption and governance debate accelerates | H19, H20 | AI literacy, media literacy, and institutional accountability become prominent | Avoid unsupported claims about universal adoption or causal effects |
+| 2024 | EU AI Act enters into force | H17 | Comprehensive EU AI regulation enters legal force | Entry into force is not the same as all provisions applying |
+| 2025 | Initial AI Act provisions apply | H17 | Prohibitions, general provisions and AI literacy obligations begin applying under the published timeline | Verify current amended timetable |
+| 2026 | Main AI Act application milestones begin, with amended transition dates | H17 | Implementation proceeds on a phased basis | Current Commission service-desk timeline reflects later amendments; do not repeat original dates uncritically |
+| 2027 | Current research period | All sources | Opportunity to evaluate real effects on knowledge access and contestability | No outcome should be presumed in advance |
+
+### Historical interpretation to test
+
+- **Recordkeeping:** durable records expand memory and administration, while creators, custodians, cataloguers, and access rules shape the record.
+- **Reproduction:** printing lowers some reproduction costs, while publishers, markets, censorship, language, and literacy shape distribution.
+- **Public access:** libraries and education expand learning opportunities, but formal access and practical access differ.
+- **Rights and contestability:** civil-rights, privacy, FOIA, and consent regimes create mechanisms to challenge certain exercises of institutional power.
+- **Digital mediation:** search, platforms, databases, and recommender systems change discovery and visibility while creating new intermediaries.
+- **Generative AI:** conversational synthesis may lower the cost of translation and comparison, while making provenance, reliability, and source selection harder to inspect.
+
+**Historical caution:** This is a working interpretive model, not a demonstrated universal law of technological change. Add non-Western, Indigenous, oral, diasporic, and community-governed knowledge histories with appropriate custodial participation.
+
+## 4. Fifteen-domain evidence matrix
+
+The matrix distinguishes what the sources establish from what must still be tested. AI opportunity and risk entries are research directions unless a source directly supports them.
+
+| ID / domain | Existing authority or information asymmetry | Evidence anchors | AI-enabled opportunity to test | Failure mode / counterevidence | Status and next evidence |
+|---|---|---|---|---|---|
+| D01 Education and knowledge | Curriculum, credentials, assessment, access, disability accommodations, and unequal educational opportunity | H08, H13, H21, H22 | Explain curricula and assessment criteria; translate specialist material; support accessible independent learning | Hallucination, unequal device/access, deskilling, biased assessment, surveillance, unequal school capacity | PARTIALLY SUPPORTED. Add empirical studies on learning outcomes, teacher workload, accessibility, and unequal adoption |
+| D02 Healthcare and medicine | Clinical expertise, access to records, patient-provider information asymmetry, device regulation, privacy | H07, H12, H14, H23 | Translate medical language; prepare questions; explain device intended use, limits, and alternatives | Automation bias, opaque recommendations, privacy exposure, unvalidated use, confusion of comprehension with consent | PARTIALLY SUPPORTED. Add patient-facing outcome studies and current clinical AI incident evidence |
+| D03 Law and justice | Legal complexity, cost of representation, procedural rules, professional licensing, court access | H24, H25 | Plain-language legal information; document organization; access-to-justice triage; source discovery | Fabricated cases, jurisdiction errors, unauthorized practice, procedural harm to self-represented litigants | PARTIALLY SUPPORTED. Add primary court opinions and legal-aid outcome evaluations |
+| D04 Employment and labor | Employer control over hiring, evaluation, scheduling, discipline, surveillance, and termination | H26, H27 | Help workers understand policies, compare records, identify possible discrimination, prepare questions | Discriminatory screening, disability exclusion, opaque metrics, retaliation, automated scale of errors | PARTIALLY SUPPORTED. Add EEOC enforcement records, collective bargaining cases, and longitudinal audits |
+| D05 Finance and insurance | Credit underwriting, risk classification, pricing, claims decisions, and access to explanations | H18, H28, H29 | Explain adverse-action notices; help consumers compare terms and correct errors | Proxy discrimination, surveillance pricing, inaccurate reasons, opaque risk scoring | SUPPORTED for narrow U.S. credit explanation proposition; PARTIALLY SUPPORTED for broader finance. Add insurance-specific primary sources |
+| D06 Government and public services | Eligibility, licensing, benefits, enforcement, procurement, administrative discretion, public records | H10, H11, H30, H31 | Explain notices; locate public records; map appeal routes; translate administrative rules | Automated denial, due-process deficits, data quality errors, scope gaps, no effective recourse | PARTIALLY SUPPORTED. Add jurisdiction-specific cases and audit/appeal outcomes |
+| D07 Media and information | Editorial selection, ownership, platform ranking, advertising, source visibility, and audience access | H19, H20, H32, H33 | Compare narratives; trace claims; explain AI reporting; improve multilingual access | Deepfakes, recommender capture, synthetic consensus, source laundering, loss of publisher attribution and compensation | PARTIALLY SUPPORTED. Add platform-specific independent audits and audience studies |
+| D08 Science and research | Publication access, peer review, funding, data custody, replication, and specialist language | H34, H35 | Literature discovery; translation; code assistance; replication support; methodological comparison | Fabricated references, irreproducibility, undisclosed model use, proprietary data/model opacity, research homogenization | PARTIALLY SUPPORTED. Add field-specific replication studies and publisher policies |
+| D09 History and cultural knowledge | Archival selection, cataloguing, colonial record structures, language access, community custody and interpretive power | H01–H06, H16, H36 | Search and translate archives; connect records; preserve oral histories under community governance | Archival silence mistaken for absence; hallucinated history; appropriation; disclosure against custodial wishes | PARTIALLY SUPPORTED. Add archival case studies, oral-history protocols, and community-approved sources |
+| D10 Construction and infrastructure | Codes, technical specifications, procurement, inspection, professional sign-off, asset data, safety responsibility | H37, H38 | Explain specifications; compare plans; detect document conflicts; organize maintenance records and digital twins | Unsafe generated specifications, stale data, automation without competent review, unclear liability and stop authority | NOT TESTED for broad AI authority thesis. Add engineering standards, incident investigations, building-code and procurement sources |
+| D11 Business and commerce | Contract complexity, pricing, advertising, consumer information, platform dependency, IP and bargaining power | H29, H39 | Explain contracts; compare offers; help small firms analyze compliance and market information | Dark patterns, surveillance pricing, deceptive AI marketing claims, data extraction, market concentration | PARTIALLY SUPPORTED. Add FTC enforcement records, competition studies, and small-business adoption evidence |
+| D12 Technology and cybersecurity | Identity, access control, software supply chains, platform ownership, data governance, incident disclosure | H17, H35, H40 | Translate security findings; analyze permissions; improve vulnerability triage and documentation | AI-generated exploit misuse, model supply-chain opacity, surveillance, insecure agents, machine self-authorization | PARTIALLY SUPPORTED. Add incident datasets, standards, threat models, and measured security evaluations |
+| D13 Agriculture and environment | Land/resource information, sensor and farm data, extension services, environmental monitoring, local ecological knowledge | H16, H41, H42 | Precision agriculture; translate environmental data; support field monitoring and resource decisions | Vendor lock-in, data extraction, unequal access, model error across local conditions, appropriation of Indigenous knowledge | PARTIALLY SUPPORTED. Add farm-level contract terms, environmental justice cases, and community governance sources |
+| D14 Civic participation | Electoral information, public consultation, political communication, public records, representation and participation | H10, H30, H32, H43 | Explain voting procedures; summarize public proposals; translate consultation material; broaden participation | Incorrect voting information, targeted manipulation, synthetic content, participation theater, opaque moderation | PARTIALLY SUPPORTED. Add electoral authority incident records and independent studies of participation outcomes |
+| D15 Family and everyday life | Consumer contracts, children's data, school platforms, household services, elder care, digital identity and consent | H15, H29, H39 | Explain household agreements; compare services; support digital literacy and family questions | Child profiling, surveillance, manipulative design, consent fatigue, privacy leakage, overreliance | PARTIALLY SUPPORTED. Add child-development research, elder-care cases, and household data-flow studies |
+
+## 5. Source register and claim ledger
+
+Access date for all web sources below: **2027-01-01**. URLs are source locators, not proof that every proposition in the linked material has been independently validated.
+
+| ID | Source / issuer / date | Class | Narrow claim supported | Limitation / challenge |
+|---|---|---|---|---|
+| H01 | Asian Art Museum, “Invention of Woodblock Printing in the Tang and Song Dynasties”; UNE Museum of Antiquities, “Printing Era” | I/S | Chinese woodblock printing and Bi Sheng movable type predate Gutenberg | Museum/educational syntheses; use specialist scholarship for fine chronology |
+| H02 | Library of Congress, “Johannes Gutenberg” research guide; Oxford Bibliographies, Cynthia Brokaw, 2023 | I/S | Gutenberg was not inventor of printing globally; European movable type belongs in a wider history | Do not collapse distinct printing systems into one invention |
+| H03 | Chetham’s Library, institutional history | I | Founded 1653; oldest surviving public library in Britain | Institutional self-description; clarify historical access and definition of public |
+| H04 | American Library Association, 1833 milestone; DPLA, “A History of US Public Libraries” | I/S | Peterborough 1833 is identified as first municipally funded free modern public library | Distinguish earlier subscription and charitable libraries |
+| H05 | Library of Congress, history and timeline | I | LOC began in 1800; legislative research service developed in 1914 | Initially a congressional institution, not a universal public service |
+| H06 | Library of Congress Carnegie Libraries guide; Carnegie Corporation library history | I/P | Carnegie philanthropy funded extensive library infrastructure from 1881 onward | Funding counts vary by inclusion criteria and records |
+| H07 | HHS OHRP, 45 CFR 46 historical FAQ; CIHR ethics resources | I | Contemporary human-subject protections trace foundational principles to Nuremberg Code (1947) | FAQ is a summary; cite original Code for exact wording |
+| H08 | National Archives, Brown v. Board of Education, 1954 | P/I | Supreme Court held state-mandated school segregation unconstitutional | Decision did not itself guarantee immediate effective integration |
+| H09 | National Archives, Civil Rights Act of 1964 | P/I | Major federal statutory protections were enacted | Analyze individual titles and statutory scope |
+| H10 | U.S. Department of Education FOIA guide; National Archives FOIA history | P/I | FOIA enacted in 1966; federal agency records request right subject to exemptions | Does not apply to state/local records or private actors |
+| H11 | DOJ, Overview of the Privacy Act of 1974 | P/I | Privacy Act enacted in 1974, effective 1975, governs federal agency records about individuals | Federal records scope and statutory exceptions |
+| H12 | HHS, Belmont Report, 1979; National Research Act history | P/I | Belmont principles include respect for persons, beneficence, justice; informed consent involves information, comprehension, voluntariness | Research ethics framework; not universal consent law |
+| H13 | ADA.gov / U.S. DOJ, ADA overview | P/I | ADA provides disability discrimination protections | Verify specific title, covered entity, and current rules |
+| H14 | HHS, HIPAA history and privacy materials | P/I | HIPAA enacted in 1996 and establishes defined federal health-information requirements | Does not cover all entities or all health information |
+| H15 | FTC, COPPA FAQs and 16 CFR 312.5 | P/I | COPPA Rule requires verifiable parental consent for covered collection/use/disclosure involving children under 13, subject to rule details | Age, operator, data, and educational exceptions matter |
+| H16 | Global Indigenous Data Alliance, CARE Principles | I / community governance | CARE foregrounds collective benefit, authority to control, responsibility, and ethics in Indigenous data governance | Principles are not a universal statutory code; community-specific authority matters |
+| H17 | EU AI Act, Regulation (EU) 2024/1689; European Commission implementation timeline | P/I | AI Act entered into force 1 Aug 2024; phased application and later amendments affect dates | Always use current consolidated law and amended timetable |
+| H18 | CFPB Circular 2022-03, 26 May 2022 | P/I | ECOA/Regulation B specific-reason requirements apply even when complex algorithms are used | U.S. credit context; verify current legal status and subsequent agency actions |
+| H19 | UNESCO, Media and Information Literacy in the Age of AI | I | AI literacy and media/information literacy are policy and education concerns | Any numerical literacy statistic requires exact survey, year, sample and definition |
+| H20 | UNESCO, Reporting on Artificial Intelligence: Handbook for Journalism Educators, 2023 | I/S | AI reporting should examine power relations, exclusion, unequal benefits and rights impacts | Educational guidance, not empirical proof of all media effects |
+| H21 | U.S. Department of Education, IDEA history | P/I | EHA enacted 1975; renamed IDEA in 1990; reauthorized 2004 | U.S. education law; current implementation requires separate review |
+| H22 | National Archives, Brown v. Board of Education | P/I | Educational access and equal protection are constitutional issues | Do not conflate formal legal access with current equality of outcomes |
+| H23 | FDA, Transparency for Machine Learning-Enabled Medical Devices: Guiding Principles | I | Transparency supports understanding intended use, inputs/outputs, limitations, risks, and clinical workflow | Guiding principles; not every AI medical application is an FDA-regulated device |
+| H24 | New York State Bar Association, AI and Access to Justice report | I | AI may lower barriers to plain-language legal information and document preparation; reliability risks remain | Professional association report; validate claims against primary cases and independent studies |
+| H25 | New York Courts, Advisory Committee on AI and the Courts Annual Report 2025 | I/C | Court systems are experimenting with retrieval-grounded self-help; reliability and monitoring concerns identified | Jurisdiction-specific; inspect underlying evaluations |
+| H26 | EEOC, AI and Title VII guidance; NYC Local Law 144 DCWP guidance | P/I | Existing employment law applies to algorithmic selection; NYC AEDT law requires bias audits and notices within its scope | Distinguish federal guidance from local law; audit compliance is not proof of fairness |
+| H27 | DOJ ADA.gov, Algorithms, Artificial Intelligence, and Disability Discrimination in Hiring, 2022 | I | Hiring algorithms can create disability discrimination risks; existing obligations apply | Guidance, not a finding that every tool discriminates |
+| H28 | CFPB, 2022 Circular 2022-03 and 2023 AI credit guidance | I | Creditors must provide specific and accurate adverse-action reasons | Check current status and legal developments before publication |
+| H29 | FTC, Surveillance Pricing market study, 2024–2025 | I/C | FTC investigated use of personal data and behavior in individualized pricing; initial staff findings reported data categories used | Investigation/staff findings do not establish prevalence across all commerce |
+| H30 | Government of Canada, Directive on Automated Decision-Making and Algorithmic Impact Assessment | P/I | Canadian federal automated administrative decision systems are subject to impact assessment, transparency, recourse, and reporting requirements within scope | Federal Canadian scope and exclusions must be stated |
+| H31 | Government of Canada, Guide on Scope of Directive | I | Scope includes systems that replace or assist judgment in covered administrative decisions | Does not apply to every AI tool in government |
+| H32 | OECD, AI in Civic Participation and Open Government | S/I | AI has potential uses and risks in electoral processes and civic participation | Policy synthesis; separate empirical effects from proposed uses |
+| H33 | UNDP, Global Landscape Analysis: AI in Electoral Administration, 2026 | I | Voters may use AI for electoral information; inaccurate or stale responses create risk | Verify country-specific election examples and date sensitivity |
+| H34 | OECD, Artificial Intelligence in Science | S/I | AI research reproducibility depends on methods, data/code access, quality assurance, and disclosure | Findings vary by field and model access |
+| H35 | NIST, AI Risk Management Framework 1.0 | P/I | Validity, reliability, robustness, safety, monitoring, and human intervention are risk-management concerns | Framework is voluntary unless adopted by a governing authority |
+| H36 | Cambridge, “AI Assistants in the Archive and the Lure of Instant History” | S | AI-mediated archival interpretation risks treating incomplete records as instant history | Read full article and identify its precise thesis and case base |
+| H37 | NIST, Building Digitization and Semantic Interoperability | I | Building digital twins and semantic interoperability can integrate lifecycle data and support intelligent services | Research project, not evidence of safety or authority transfer |
+| H38 | NIST AI RMF | P/I | Safety and risk controls require context-sensitive evaluation and evidence | General framework; engineering codes remain domain-specific |
+| H39 | FTC, Active Listening AI Marketing Service enforcement, 2026 | P/I/C | FTC alleged deceptive claims about AI-powered listening/targeting and consent; finalized orders in August 2026 | State allegations and settlement terms precisely; do not claim the product actually listened when FTC found claims were false |
+| H40 | EU AI Act and NIST AI RMF | P/I | AI systems are subject to risk-based governance and lifecycle risk-management frameworks in relevant scopes | Does not establish cybersecurity adequacy of a particular system |
+| H41 | USDA ERS, Precision Agriculture in the Digital Era, 2023 | S/I | Digital agriculture adoption varies by crop and technology; data and advisory services affect uptake | U.S. crop-specific data, 1996–2019 survey period |
+| H42 | UNESCO, Ethical Generative AI Use of Indigenous Data, 2023/2024 | I | Indigenous data and knowledge require attention to community rights, ownership, interpretation, and use | UNESCO article is guidance; consult affected communities and applicable law |
+| H43 | OECD, AI in Civic Participation and Open Government | S/I | AI may support or threaten civic and electoral processes | Separate hypothetical opportunity from measured outcomes |
+
+## 6. Domain-specific claim cards
+
+These cards are the minimum publishable claim units. Expand each with source excerpts, precise page/paragraph references, independent corroboration, counterevidence, and jurisdiction before publication.
+
+### D01 — Education
+- **Claim:** Formal educational access has been the subject of enforceable civil-rights and disability-rights protections; AI may reduce some specialist-language and accessibility barriers.
+- **Source chain:** H08/H13/H21 → legal access and accommodation requirements; H19/H20 → AI literacy and critical evaluation.
+- **Counterclaim:** AI tutoring may widen inequality where access, quality, language coverage, or human support differ.
+- **Falsifier:** Controlled studies show no improvement in comprehension/access or reveal net harm for affected groups.
+- **Next:** Compare outcomes by disability, language, income, age, and school capacity.
+
+### D02 — Healthcare
+- **Claim:** Informed consent and medical-device transparency have established ethical/regulatory foundations; AI creates new disclosure and workflow questions.
+- **Source chain:** H07/H12 → consent principles; H14 → defined health-data privacy; H23 → intended use, workflow, limitations, and risk transparency.
+- **Counterclaim:** Not every AI-assisted clinical action requires a separate AI-specific consent; legal duties vary by use and jurisdiction.
+- **Falsifier:** Evidence shows AI involvement does not materially alter patient understanding, risk, or decision options in the tested context.
+- **Next:** Patient-facing studies and current device-specific requirements.
+
+### D03 — Law and justice
+- **Claim:** AI may improve access to legal information but can also create severe risks when unverified outputs are used in proceedings.
+- **Source chain:** H24/H25 → access-to-justice opportunities and court system concerns.
+- **Counterclaim:** General-purpose AI is not a substitute for legal advice or representation; access to documents does not create procedural competence.
+- **Falsifier:** Evaluations show no reliable access gains or unacceptable error rates.
+- **Next:** Primary judicial opinions, legal-aid evaluation, error rates by user group.
+
+### D04 — Employment
+- **Claim:** Existing anti-discrimination duties remain relevant when employers use automated selection systems.
+- **Source chain:** H26/H27 → EEOC/DOJ guidance and NYC Local Law 144.
+- **Counterclaim:** A bias audit is not proof of absence of discrimination; different laws have different tests and remedies.
+- **Falsifier:** Evidence that specific tool uses fall outside the stated legal scope or that alleged harms are not borne out.
+- **Next:** Enforcement records, independent audits, worker testimony, collective bargaining.
+
+### D05 — Finance and insurance
+- **Claim:** In U.S. credit decisions, algorithmic complexity does not excuse failure to provide required specific adverse-action reasons.
+- **Source chain:** H18/H28 → CFPB circular and subsequent guidance.
+- **Counterclaim:** Credit explanation duties do not automatically create a right to full model disclosure or establish that every adverse decision is unlawful.
+- **Falsifier:** Current controlling law or agency action materially changes the cited interpretation.
+- **Next:** Insurance-specific statutes, NAIC materials, case law, consumer dispute outcomes.
+
+### D06 — Government
+- **Claim:** Some jurisdictions have formal mechanisms for public-record access and algorithmic impact assessment, but scope and recourse vary.
+- **Source chain:** H10/H11 → U.S. federal records/privacy; H30/H31 → Canadian automated administrative decision policy.
+- **Counterclaim:** FOIA does not provide access to every record, and Canadian directive does not cover every government AI use.
+- **Falsifier:** Jurisdictional review finds a stated right or directive inapplicable to the example.
+- **Next:** Administrative tribunal cases, benefits system audits, denial/appeal statistics.
+
+### D07 — Media
+- **Claim:** AI-mediated discovery and generation change the relationship between publishers, platforms, sources, and audiences.
+- **Source chain:** H19/H20/H32/H33 → media literacy, AI reporting, and electoral information.
+- **Counterclaim:** Platforms may also improve access to authoritative information; outcomes depend on design and context.
+- **Falsifier:** Independent audits show no meaningful change in visibility, attribution, trust, or misinformation exposure in a tested setting.
+- **Next:** Platform audits, longitudinal audience studies, source attribution and compensation records.
+
+### D08 — Science
+- **Claim:** AI can accelerate research workflows but creates reproducibility and provenance concerns where model/data access is limited.
+- **Source chain:** H34/H35 → OECD reproducibility analysis and NIST risk management.
+- **Counterclaim:** AI can also improve traceability, code review, literature search, and analysis under transparent workflows.
+- **Falsifier:** Replication studies demonstrate reliable reproducibility and no material provenance deficit for defined uses.
+- **Next:** Field-specific systematic reviews, replication datasets, journal policies.
+
+### D09 — History and cultural knowledge
+- **Claim:** AI can lower archival search/translation costs, but archival silence and custodial rights prevent treating a model's synthesis as a complete historical record.
+- **Source chain:** H01–H06/H16/H36 → printing and library history, CARE, archival AI scholarship.
+- **Counterclaim:** Digitization and AI can recover neglected records and improve language access.
+- **Falsifier:** Community-governed projects demonstrate beneficial recovery without loss of custody or context.
+- **Next:** Oral-history protocols, archival provenance case studies, Indigenous/community review.
+
+### D10 — Construction and infrastructure
+- **Claim:** Digital twins and interoperable data may improve lifecycle information access, but do not themselves establish safe design or lawful authorization.
+- **Source chain:** H37/H38 → NIST building digitization and AI RMF.
+- **Counterclaim:** Standardized machine-readable records can reduce manual mapping and improve maintenance visibility.
+- **Falsifier:** Independent validation shows the defined tools improve safety/quality without introducing material new risk.
+- **Next:** Building-code primary sources, engineering standards, incident reports, professional sign-off requirements.
+
+### D11 — Business and commerce
+- **Claim:** AI and data-driven systems can affect individualized pricing and marketing; consumer understanding and consent claims require scrutiny.
+- **Source chain:** H29/H39 → FTC surveillance-pricing study and deceptive AI-marketing enforcement.
+- **Counterclaim:** Personalization may improve relevance or lower costs for some consumers.
+- **Falsifier:** Pricing studies show no meaningful differential treatment or consumer harm in defined markets.
+- **Next:** Market-specific price experiments, competition studies, contract terms, enforcement records.
+
+### D12 — Technology and cybersecurity
+- **Claim:** AI systems create new capability while risk management requires documented validity, robustness, safety, and human intervention where appropriate.
+- **Source chain:** H17/H35/H40 → AI Act and NIST AI RMF.
+- **Counterclaim:** Formal frameworks do not guarantee security; open systems can also expose attack surfaces.
+- **Falsifier:** Independent red-team and operational evidence show controls are effective in the relevant deployment.
+- **Next:** Incident databases, supply-chain assessments, agent permissions, identity/credential boundaries.
+
+### D13 — Agriculture and environment
+- **Claim:** Digital agriculture adoption is uneven and data access/advisory arrangements affect uptake; Indigenous data governance adds a distinct sovereignty dimension.
+- **Source chain:** H16/H41/H42 → CARE, USDA ERS, UNESCO.
+- **Counterclaim:** Precision tools can improve resource efficiency and productivity.
+- **Falsifier:** Farm-level evaluations show no material access or bargaining asymmetry, or document net benefits under fair governance.
+- **Next:** Vendor contracts, data portability, environmental justice, local and Indigenous knowledge governance.
+
+### D14 — Civic participation
+- **Claim:** AI can act as an intermediary for electoral and civic information; stale or inaccurate answers can affect access to participation.
+- **Source chain:** H32/H33/H10 → OECD, UNDP, FOIA.
+- **Counterclaim:** AI may also help detect fraud, translate information, and lower participation barriers.
+- **Falsifier:** Independent election evaluations show no meaningful effect on voter information or participation in a defined context.
+- **Next:** Electoral authority records, correction logs, multilingual testing, platform disclosure.
+
+### D15 — Family and everyday life
+- **Claim:** Children's online privacy law provides a concrete example of consent and information governance in everyday digital services.
+- **Source chain:** H15/H29/H39 → COPPA, surveillance pricing, AI marketing claims.
+- **Counterclaim:** Parental consent is not equivalent to a child's own informed understanding or a universal solution to family digital risks.
+- **Falsifier:** Legal and empirical review shows the proposed AI use is outside COPPA scope or the cited risk is not present.
+- **Next:** Child development, family digital literacy, elder care, household data-flow and consent research.
+
+## 7. Cross-domain mechanism register
+
+Use mechanisms to connect domains without pretending that every domain has identical law.
+
+| Mechanism | Working definition | Domains | Evidence needed |
+|---|---|---|---|
+| Information asymmetry | One party has materially better access to relevant information | All 15 | Information-flow map and affected-party interviews |
+| Credential gatekeeping | Access or recognition is conditioned on formal qualification | Education, healthcare, law, construction, science | Legal scope, credential history, outcome data |
+| Record custody | A party controls creation, retention, access, or interpretation of records | Government, history, healthcare, employment | Records schedules, access rules, provenance |
+| Consent compression | Complex decisions are reduced to a signature, click, or binary acceptance | Healthcare, family, business, technology | Interface and comprehension testing |
+| Automation bias | People defer to system outputs beyond justified evidentiary weight | Healthcare, finance, employment, government | Controlled human-factors studies |
+| Authority laundering | A recommendation is presented as if it were an authorized decision | All consequential domains | Decision logs, delegations, authority instruments |
+| Accountability diffusion | Responsibility is dispersed across deployer, vendor, operator, and institution | All AI deployment domains | Contract chain, ownership, consequence mapping |
+| Platform gatekeeping | A private intermediary controls discovery, ranking, or access | Media, education, commerce, civic participation | Ranking audits, terms, data and market studies |
+| Data appropriation | Data use transfers value or control away from the people/community concerned | History, agriculture, science, technology | Consent, license, governance, benefit-sharing |
+| Remedy gap | Affected people cannot practically correct, appeal, stop, or reverse outcomes | Government, finance, employment, law | Appeal pathways and outcome statistics |
+
+## 8. BoundaryTitan method mapping
+
+Repository artifacts inspected on main at baseline `237ce6f322cb4c7d785348b06d50caecb398bd80`:
+
+| Method artifact | Blob SHA | Application in this dossier |
+|---|---|---|
+| `CAN-MAY-UNIVERSAL-KERNEL-v0.1.md` | `d6c0f74f615815ebf4eedc946763f0d48c332d39` | For each domain, identify capability, authority source, permission, consequence owner, denial/revocation authority, stop path, affected parties, reversibility, independent measurement, and uncertainty |
+| `BOUNDED-AGENT-51-50-OMISSIONS-PASS.md` | `f0032de5d9026aadcf14f82a8d058b6a61ba6bb7` | One central question tested through fifty historically unasked questions; omissions are not proof of absence |
+| `CROSS-DISCIPLINARY-CHALLENGE-PROTOCOL.md` | `8d1d2beaaed8497479f390ee3173d1169dc53af6` | Freeze exact claims, attack the inferential arrow, preserve counterevidence, name consequence owner and stop authority; no credential substitutes for evidence |
+| `HUMAN-TRANSLATION-KEY-v0.2.md` | `9cba311efc77d111ba3b2357a74e5362e0ba9254` | Preserve original claim, technical scope, evidence, uncertainty, human consequence, owner, authority, options, stop/reversal, and open question |
+| `research/KNOWLEDGE-PRESERVATION-AND-SOVEREIGNTY-STANDARD-v0.1.md` | `7b5cdef6f1336ce8270e8e6b41ba619f0e7f5f1a` | Preserve source, provenance, transformations, omissions, minority interpretations, custodial rights, and disclosure limits |
+
+**Method status:** These are research/editorial methods and specifications. Their presence in the repository does not prove their effectiveness, independent validation, or universal legal applicability.
+
+## 9. Initial 51-50 omissions pass
+
+**Question:** What happens when the ability to understand and challenge authority becomes widely accessible?
+
+The following fifty questions are the first challenge set. Answers remain OPEN until sourced.
+
+1. Who historically controlled literacy instruction?
+2. Which writing systems and languages were excluded from official records?
+3. Which communities preserved knowledge orally rather than in state archives?
+4. Who decided what entered public collections?
+5. Which historical records were destroyed, withheld, or never created?
+6. How did colonial administrations classify and collect knowledge?
+7. How did public libraries define eligible users in practice?
+8. Which groups remained excluded after formal access reforms?
+9. How did professional licensing develop in each domain?
+10. Which licensing restrictions protect safety, and which may unnecessarily restrict access?
+11. Who funds specialist research and controls publication priorities?
+12. How do paywalls affect public access to research?
+13. Who owns or controls the underlying data used in institutional decisions?
+14. What information must be disclosed before consent is meaningful?
+15. How is comprehension measured rather than assumed?
+16. What coercive conditions undermine voluntariness?
+17. What is the difference between consent to collect data and consent to reuse it?
+18. Who can withdraw consent, and what happens afterward?
+19. Which legal rights exist only on paper because remedies are inaccessible?
+20. Which institutions provide independent appeal?
+21. How often are institutional explanations inaccurate or incomplete?
+22. What does a person need to contest a decision effectively?
+23. Which decisions are made by humans, supported by models, or effectively automated?
+24. How do vendors and institutions divide responsibility?
+25. Can a human reviewer genuinely override a model recommendation?
+26. What evidence demonstrates that an override is possible and effective?
+27. Which groups are disproportionately harmed by automated classification?
+28. How do language and disability affect AI-mediated access?
+29. How do low-income users experience paywalled AI access?
+30. Which platforms control search and retrieval visibility?
+31. How do ranking and recommendation systems alter what people know?
+32. Can users inspect the sources behind AI-generated claims?
+33. Can users reproduce the result with the same source set and model version?
+34. How are model updates and source changes recorded?
+35. What is the rate of fabricated or misattributed references in each domain?
+36. Does AI improve comprehension, or merely increase confidence?
+37. Does easier document production improve actual outcomes?
+38. Can AI increase institutional surveillance and asymmetry?
+39. Who benefits economically from data and knowledge extracted from communities?
+40. What knowledge must remain restricted under legitimate custodial authority?
+41. How can oral histories be preserved without forced disclosure?
+42. What independent audit mechanisms exist?
+43. Who can stop a consequential automated process before harm?
+44. Who bears responsibility after harm?
+45. What correction and compensation mechanisms work in practice?
+46. Which claimed AI benefits are supported by randomized or robust comparative evidence?
+47. What evidence would falsify the thesis that AI redistributes authority?
+48. What institutions become more accountable after AI adoption?
+49. What new gatekeepers emerge through proprietary models and data access?
+50. What can affected people do when the AI provider, institution, and regulator each deny responsibility?
+
+**Inverse exhaustion:** Do not treat model fluency, citation quantity, apparent completeness, stakeholder consensus, a formal policy, or a successful software test as proof that an authority claim is valid.
+
+## 10. Adversarial challenge and falsification register
+
+The central thesis must remain falsifiable.
+
+| Proposed thesis | Evidence that would weaken or falsify it |
+|---|---|
+| AI reduces information asymmetry | Users gain access but remain unable to understand, verify, or act on the information |
+| AI improves informed consent | Users become more confident without improved comprehension or voluntariness |
+| AI improves historical literacy | Users repeat model narratives while primary-source engagement declines |
+| AI weakens gatekeeping | Gatekeeping shifts to model owners, retrieval providers, proprietary datasets, or platform policy |
+| AI improves legal access | Document production rises but procedural errors, dismissal, or unequal outcomes worsen |
+| AI makes institutions more accountable | Automated explanations obscure ownership or reduce meaningful appeal |
+| Universal kernel improves human agency | Applying the kernel produces unworkable friction or obscures legitimate domain-specific law |
+| Open knowledge improves public welfare | Disclosure appropriates private, sacred, confidential, or community-governed knowledge |
+
+### Required independent attacks
+
+- Historian/archivist: challenge chronology, source selection, omissions, and Eurocentric framing.
+- Librarian/information scientist: challenge assumptions about access, discoverability, and information literacy.
+- Ethicist/research governance specialist: challenge consent analysis and the distinction between ethics and law.
+- Lawyer/public administrator: challenge jurisdiction, legal scope, remedies, and authority claims.
+- Educator/disability-access specialist: challenge actual accessibility and comprehension claims.
+- Clinician/patient advocate: challenge healthcare translation and clinical oversight claims.
+- Worker/union representative: challenge employment examples and institutional power assumptions.
+- Economist/consumer advocate: challenge market concentration, pricing, and bargaining claims.
+- Indigenous/community knowledge custodian: challenge data sovereignty and disclosure assumptions.
+- Engineer/safety specialist: challenge infrastructure claims and competence/authorization boundaries.
+- Security researcher: challenge AI agent permissions, threat models, and control claims.
+
+No reviewer is assigned a result in advance. Preserve dissent verbatim where authorized.
+
+## 11. Research gaps and publication holds
+
+The following remain unresolved and must not be hidden by the size of the source register:
+
+1. The chronology is a selected global overview, not a comprehensive world history of literacy or knowledge systems.
+2. Several domain rows are supported by one or two institutional sources, not systematic reviews.
+3. The U.S. examples cannot be generalized to all jurisdictions.
+4. The EU AI Act timeline is dynamic and must be checked against the current consolidated regulation and amendments at publication.
+5. The 2026 FTC active-listening matter must be described as allegations and settlement findings precisely; it is not evidence that devices actually listened to consumers.
+6. AI access does not prove better outcomes, stronger rights, or redistributed authority.
+7. No empirical evaluation of BoundaryTitan's universal kernel or Human Translation Key is established by this dossier.
+8. The current research does not establish the full population of relevant BoundaryTitan WordPress articles or all related repository artifacts.
+9. Indigenous and community knowledge cannot be treated as universally open merely because it is discoverable or digitized.
+10. Source integrity, exact quotations, pinpoint citations, and legal status require final pre-publication checks.
+
+**Publication hold:** This dossier is a research working paper, not a finished factual article. Claims marked PARTIALLY SUPPORTED, INDETERMINATE, or NOT TESTED require further work or narrower wording.
+
+## 12. Next admissible research steps
+
+1. Expand each domain into a jurisdiction-specific source pack.
+2. Retrieve and preserve primary instruments and pinpoint passages.
+3. Add counterevidence and independent studies to each claim card.
+4. Complete the fifty-question omissions pass with explicit UNKNOWN/NOT LOCATED states.
+5. Run cross-disciplinary challenge reviews and preserve dissent.
+6. Update this dossier by version rather than overwrite its history.
+7. Prepare a separate WordPress editorial translation only after source-to-claim reconciliation.
+
+## 13. Repository provenance and change record
+
+- **Repository:** `AETHEON-1/boundarytitan-control-gate`
+- **Base branch:** `main`
+- **Base commit inspected:** `237ce6f322cb4c7d785348b06d50caecb398bd80`
+- **Research branch:** `research/ai-disruption-evidence-dossier-v0-1`
+- **File:** `research/AI-DISRUPTION-HISTORICAL-CHRONOLOGY-AND-15-DOMAIN-EVIDENCE-MATRIX-v0.1.md`
+- **Record date:** 2027-01-01
+- **Prepared state:** machine-prepared research synthesis; independent human/specialist review not completed.
+- **Publication state:** not published.
+- **Authority state:** no permission, certification, legal conclusion, or release is created by this record.
+
+> Freeze the evidence. Never freeze the search.
