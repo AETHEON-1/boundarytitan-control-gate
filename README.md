@@ -111,3 +111,4 @@ The Open Workshop preparation was integrated at 41e2ea797026dee06ad28057b99e14f3
 ## BT-FRICTION-STEWARD-001 — Friction's Ledger
 
 [Historical progress and evidence ledger](research/BT-FRICTION-STEWARD-001-FRICTIONS-LEDGER-v0.1.md) · [v0.1 historical provenance and recovery gap](research/BT-FRICTION-STEWARD-001-v0.1-HISTORICAL-PROVENANCE.md) · [v0.2 independent reconstruction candidate](research/BT-FRICTION-STEWARD-001-v0.2-INDEPENDENT-RECONSTRUCTION-CANDIDATE.md) · [Independent reconstruction challenge protocol](research/BT-FRICTION-STEWARD-001-INDEPENDENT-RECONSTRUCTION-CHALLENGE-PROTOCOL-v0.1.md). Research only; reconstruction protocol not executed; implementation held. YELLOW.
+
