@@ -892,8 +892,8 @@
     },
     {
       "path": "REPO-INDEX.md",
-      "size_bytes": 11835,
-      "sha256": "5381a380d04087cfb3db5f33304cadb60489ac8a249760c56ad87de07656179a"
+      "size_bytes": 12304,
+      "sha256": "4b96d905b52a4a7a4b6bf37b39d21b8663f135ae626f7364e61221a9d35d8729"
     },
     {
       "path": "research-edition/BRANCH-INDEX.json",
@@ -1089,6 +1089,11 @@
       "path": "research/candidates/NSA-NSANET-OUTAGE-BT-HC-004-EVIDENCE-MAP-2026-11-20.md",
       "size_bytes": 10808,
       "sha256": "d210398a2e804d0e0c72691242e0c6353e87e7bb080d9cd45443b0a0f335dfe4"
+    },
+    {
+      "path": "research/evidence/BT-ALLOCATION-CHALLENGE-001-CASE-001-PJM-LARGE-LOAD-PRIMARY-ALLOCATION-RECONSTRUCTION-v0.1.md",
+      "size_bytes": 46581,
+      "sha256": "ec07fc003758c26d08c4129ee7dd1d7a0ad5d9cecbfdcc6684dcc97b171a03b6"
     },
     {
       "path": "research/evidence/BT-BCS-AZURE-20261213-blind-first-pass-packet-v0.1.md",
