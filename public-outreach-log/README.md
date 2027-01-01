@@ -160,3 +160,47 @@ No review work may begin until disclosures are received and assessed and a separ
 - Project disposition: YELLOW | PREPARATION ONLY.
 
 **Governing invariant:** CAN ⊬ MAY.
+
+
+
+## 2027-01-01 — BT-GROK5-INDEPENDENT-AUDIT-001 FrontierRSI v1.2 trial reconciliation request
+
+**Workstream:** BT-GROK5-INDEPENDENT-AUDIT-001 — independent audit of Grok 5 / FrontierRSI v1.2.
+
+**Objective:** Obtain stable trial identifiers, explain all 105 published `failed` statuses, reconcile nine externally reported unavailable trajectories, establish unique score-to-artifact joins, clarify execution-status versus task-outcome semantics, and document original artifact custody.
+
+- **Recipient:** FrontierRSI team.
+- **Address:** `frontier-rsi@abundant.ai`.
+- **Address provenance:** Listed as the FrontierRSI contact address on the official benchmark website: https://frontier-rsi.org/.
+- **Subject:** Request for FrontierRSI v1.2 trial-level reconciliation and raw artifact provenance.
+- **Dispatch:** SENT, 2027-01-01 22:04:48 UTC.
+- **Gmail message ID:** `1a2d348b841caf51`.
+- **Gmail thread ID:** `1a2d348b841caf51`.
+- **Message record:** [Gmail sent thread](https://mail.google.com/mail/?authuser=michaelcates25@gmail.com#all/thread-f:1886221592759676753).
+- **Exact sent-message copy:** [BT-GROK5-FRONTIERRSI-RECONCILIATION-REQUEST-2027-01-01.md](../research/evidence/BT-GROK5-FRONTIERRSI-RECONCILIATION-REQUEST-2027-01-01.md).
+- **Requested materials:** Complete 2,016-row trial register; per-record reasons and logs for 105 failed statuses; stable identifiers and custody history for nine unavailable trajectories; immutable score-to-artifact mapping; Oddish/FrontierRSI status schema; artifact retention and access history; reproduction and controlled independent-review access.
+- **Attachments:** None.
+- **CC/BCC:** None.
+- **Receipt / delivery confirmation:** NOT ESTABLISHED by the SENT record.
+- **Response / acceptance:** PENDING.
+- **Independent review:** NOT STARTED / NOT ESTABLISHED.
+- **Benchmark rerun or implementation:** NOT AUTHORIZED / NOT PERFORMED.
+
+### Evidence and authority boundaries
+
+The email records a request, not the truth of the requested records. The 105 failed statuses and nine unavailable trajectories remain findings from the published snapshot and external audit respectively; their causes and exact identities await benchmark-operator reconciliation. The SENT label establishes dispatch from the connected Gmail account, not recipient receipt, reading, acceptance or agreement.
+
+The exact sent message is preserved as a separate evidence artifact. Subsequent replies, disclosures and supplied data must be recorded as separate append-only artifacts. Do not overwrite the sent-message copy.
+
+### Repository state at outreach recording
+
+- Isolated branch: `research/bt-grok5-independent-audit-2027-01-01`.
+- No main-branch change.
+- No pull request created.
+- No merge, transfer or publication.
+- No benchmark data or implementation changed.
+- This commit records outreach only; it does not authorize implementation or promote the research finding.
+
+**Disposition:** YELLOW | ONE REQUEST SENT | RECEIPT UNCONFIRMED | RESPONSE PENDING | NO IMPLEMENTATION AUTHORIZED.
+
+**Governing invariant:** CAN ⊬ MAY.
