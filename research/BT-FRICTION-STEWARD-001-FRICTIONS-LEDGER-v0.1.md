@@ -265,3 +265,21 @@ CAN ⊬ MAY. ⚒
 - PR state at last response: OPEN, DRAFT, NOT MERGED. GitHub reported mergeable=false and status=pending with zero reported status checks. This is not a test failure result; mergeability/check completion remains unresolved.
 - No independent reviewer has been engaged. No fixtures were generated or executed. No repository test suite was run.
 - Main remains the recorded base; no merge or implementation.
+
+
+## 12. Establishment work — 2027-01-01
+
+### FLS-0014 — Blind reconstruction establishment dossier
+- State: DOCUMENTED; PROPOSED; NOT STAFFED OR EXECUTED.
+- Artifact: `research/BT-FRICTION-STEWARD-001-BLIND-RECONSTRUCTION-ESTABLISHMENT-DOSSIER-v0.1.md`.
+- Defined distinct roles: fixture/evidence custodian, independent investigator, protocol challenger, and human disposition authority.
+- Defined separation requirements, conflict/dependency disclosures, separate custody domains, blind sequencing, preregistration fields, equal-fidelity discovery preservation, and stop conditions.
+- No role is appointed. No person has accepted. No custody domains or fixture corpus exist. No blind key or ground-truth manifest exists.
+- Stage distinction: Stage 1 documentary reconstruction can test a bounded evidence packet; Stage 2 runtime challenge cannot occur until a separately authorized Friction implementation exists; Stage 3 natural-source study requires separate scope and authority.
+- No external outreach, data transfer, live-system access, implementation, merge or deployment performed.
+
+### FLS-0015 — Readiness boundary
+- State: UNRESOLVED / NOT READY TO EXECUTE.
+- The challenge cannot honestly be called established until role independence, custody separation, preregistration and source access are evidenced.
+- A design document or Git branch is not independent custody. Different role labels are not proof of independence.
+- The next work product is a completed role/dependency register and a custodian-controlled corpus plan, followed by an independent protocol challenge before Stage 1 execution.
