@@ -232,3 +232,17 @@ CAN ⊬ MAY. ⚒
 - Base: `237ce6f322cb4c7d785348b06d50caecb398bd80`.
 - Three initial research artifacts were created in separate commits. A reconstruction challenge protocol and README index update are being added to this branch.
 - No main-branch change, merge, implementation or deployment is authorized.
+
+
+### FLS-0011 — Documentation placement and remote verification completed
+- State: EXECUTED; VERIFIED BY REMOTE FETCH AND BRANCH COMPARISON.
+- Branch: `research/frictions-ledger-reconstruction-2027-01-01`.
+- Base/main: `237ce6f322cb4c7d785348b06d50caecb398bd80`.
+- Branch head: `c82bc38d65d63b78566d48578c198674311a8997`.
+- Comparison: 6 commits ahead, 0 behind; 5 changed files; 703 additions; 0 deletions.
+- Files: README index; Friction's Ledger; v0.1 historical provenance note; v0.2 independent reconstruction candidate; independent reconstruction challenge protocol.
+- Remote fetch verified each file's presence and non-empty content on the working branch.
+- Correction to FLS-0010: the phrase “are being added” described the in-progress state at the time of that entry. The protocol and README index are now committed and remotely verified. FLS-0010 remains unchanged as historical chronology.
+- Tests: no repository test suite or Friction runtime test executed. This was documentation-only work.
+- Main: no changes made.
+- Merge/deployment/implementation: not performed or authorized.
