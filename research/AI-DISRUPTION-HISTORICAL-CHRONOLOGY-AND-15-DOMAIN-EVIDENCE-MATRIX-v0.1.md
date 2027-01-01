@@ -444,7 +444,7 @@ The source register above names the sources and assigns claim IDs. This locator 
 
 | ID | Canonical locator |
 |---|---|
-| H01 | https://education.asianart.org/resources/the-invention-of-woodblock-printing-in-the-tang-and-song-dynasties/ ; https://www.une.edu.au/info-for/visitors/museums/museum-of-antiquities/exhibitions-and-programs/codebreaker-challenge/printing |
+| H01 | https://education.asianart.org/resources/the-invention-of-woodblock-printing-in-the-tang-and-song-dynasties/ ; https://www.une.edu.au/info-for/visitors/museums/museum-of-antiquities/exhibitions-and-programs/codebreaker-challenge/printing ; https://commons.princeton.edu/rbwg/wp-content/uploads/sites/141/2019/09/The-Technologies-of-Print.pdf |
 | H02 | https://guides.loc.gov/gutenberg/the-printer ; https://academic.oup.com/reference/62338/reference-article-abstract/554183151 |
 | H03 | https://library.chethams.com/about/history/ |
 | H04 | https://www.ala.org/aboutala/1833 ; https://www.dp.la/exhibitions/history-us-public-libraries/beginnings/first-public-libraries |
@@ -489,3 +489,39 @@ The source register above names the sources and assigns claim IDs. This locator 
 | H43 | https://www.oecd.org/en/publications/governing-with-artificial-intelligence_795de142-en/full-report/ai-in-civic-participation-and-open-government_51227ce7.html |
 
 **Locator note:** Links are canonical entry points discovered during the bounded search. Before publication, capture stable document versions, publication dates, authorship, page/paragraph pinpoint, and any current legal amendments. A link resolving successfully is not a source-integrity check.
+
+
+## 15. Repository validation and synchronization record
+
+The dossier and canonical source-locator table were committed to the research branch. The current-tree manifest was updated to include the dossier's byte size and SHA-256 entry.
+
+**Latest observed verification:** GitHub Actions run `53213576563` on commit `270cf8363d8f7096ad817c820e1340e0d9e256e8` completed with failure.
+
+- TypeScript typecheck: PASS.
+- Jest: PASS.
+- Python handoff tests: PASS.
+- Repository-state verification: FAIL.
+- Foundry synthetic reproduction: SKIPPED because the earlier verification step failed.
+
+The verifier's latest output no longer reports the new dossier as missing. It reports existing repository-manifest discrepancies elsewhere:
+
+- Drift: `03-DOCTRINE-INVARIANT-REGISTER.md`
+- Drift: `19-TRACEABILITY-LEDGER.md`
+- Drift: `public-outreach-log/README.md`
+- Drift: `source-manifest.csv`
+- Missing from current manifest: `FRICTION-GOVERNING-PRINCIPLE-v0.1.md`
+- Missing from current manifest: `encyclopedia-of-chaos/2026-12-26-operational-enforcement-investigation-stopping-point.md`
+- Missing from current manifest: `research/BT-SI-FORCE-XREF-2026-12-22-v0.1.md`
+- Missing from current manifest: `research/KNOWLEDGE-PRESERVATION-AND-SOVEREIGNTY-STANDARD-v0.1.md`
+- Missing from current manifest: `research/backlog/continuity/BACKLOG-CONTINUITY-2026-12-22.md`
+- Missing from current manifest: `research/candidates/BT-CEaaS-IR-CHALLENGE-001-independent-blind-routing-v0.1.md`
+- Missing from current manifest: `research/candidates/BT-CEaaS-IR-CHALLENGE-001-outreach-status-2026-12-27.md`
+- Missing from current manifest: `research/evidence/BT-ACQ-UKAISI-2026-001-specialist-handoff-v0.1.md`
+- Missing from current manifest: `research/evidence/BT-EXTRACT-REPORT-PROVENANCE-RECONCILIATION-2026-12-27.md`
+- Missing from current manifest: `research/evidence/BT-METR-20261222-specialist-handoff-ledger-v0.1.md`
+- Missing from current manifest: `research/evidence/BT-PUC-06-REVIEWER-CONTESTABILITY-SPECIALIST-HANDOFF-20261219-v0.1.md`
+- Missing from current manifest: `research/specifications/CR-01-FOUNDATION-SPEC-v0.1.md`
+
+This is a repository-wide reconciliation issue, not a failure of the research document's content. The baseline already had an older current-state record; this research branch does not silently regenerate or overwrite unrelated manifest entries. The discrepancies require a separate bounded repository-state reconciliation, with exact tree hashes and provenance preserved.
+
+**Disposition:** Research artifact synchronized to branch and manifest entry included. Full repository verification remains FAILED. PR remains draft and unmerged. No publication or release is authorized by this record.
