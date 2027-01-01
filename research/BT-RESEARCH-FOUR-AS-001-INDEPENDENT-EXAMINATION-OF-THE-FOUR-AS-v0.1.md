@@ -57,7 +57,15 @@ The static repository review used the GitHub repository interface and inspected 
 - GitHub issues #127, #131, #162, #169, #174, #175, #189, and #260.
 - Open draft PR #331, inspected as a separate, non-main review artifact.
 
-This was a bounded static review, not a repository-wide exhaustive crawl. The absence of a result in a search response is not evidence that no relevant record exists. No checkout, package installation, code execution, tests, dynamic probing, external outreach, or independent human review was performed.\n\n**Pre-existing manifest discrepancy observed during this audit:** the baseline `CURRENT-REPOSITORY-MANIFEST.json` contains 396 file entries but does not list the inspected tracked files `research/BT-SI-FORCE-XREF-2026-12-22-v0.1.md` or `research/KNOWLEDGE-PRESERVATION-AND-SOVEREIGNTY-STANDARD-v0.1.md`. This audit preserves that discrepancy as a finding and does not silently repair unrelated baseline omissions. The new audit record is added to the manifest on this branch.\n
+This was a bounded static review, not a repository-wide exhaustive crawl. The absence of a result in a search response is not evidence that no relevant record exists. No checkout, package installation, code execution, tests, dynamic probing, external outreach, or independent human review was performed.\n\n**Pre-existing manifest discrepancies observed during this audit:**
+
+- Baseline `CURRENT-REPOSITORY-MANIFEST.json` contains 396 file entries.
+- GitHub Actions run [53191784245](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/53191784245) reported four tracked-file digest/size drifts: `03-DOCTRINE-INVARIANT-REGISTER.md`, `19-TRACEABILITY-LEDGER.md`, `public-outreach-log/README.md`, and `source-manifest.csv`.
+- The same run reported twelve tracked files missing from the manifest: `FRICTION-GOVERNING-PRINCIPLE-v0.1.md`; `encyclopedia-of-chaos/2026-12-26-operational-enforcement-investigation-stopping-point.md`; `research/BT-SI-FORCE-XREF-2026-12-22-v0.1.md`; `research/KNOWLEDGE-PRESERVATION-AND-SOVEREIGNTY-STANDARD-v0.1.md`; `research/backlog/continuity/BACKLOG-CONTINUITY-2026-12-22.md`; `research/candidates/BT-CEaaS-IR-CHALLENGE-001-independent-blind-routing-v0.1.md`; `research/candidates/BT-CEaaS-IR-CHALLENGE-001-outreach-status-2026-12-27.md`; `research/evidence/BT-ACQ-UKAISI-2026-001-specialist-handoff-v0.1.md`; `research/evidence/BT-EXTRACT-REPORT-PROVENANCE-RECONCILIATION-2026-12-27.md`; `research/evidence/BT-METR-20261222-specialist-handoff-ledger-v0.1.md`; `research/evidence/BT-PUC-06-REVIEWER-CONTESTABILITY-SPECIALIST-HANDOFF-20261219-v0.1.md`; and `research/specifications/CR-01-FOUNDATION-SPEC-v0.1.md`.
+- These paths are outside this PR's changed-file set. The verifier did not report the new Four As record as missing or drifted.
+- This audit preserves the discrepancies and does not silently repair unrelated baseline entries. The new audit record is included in the manifest on this branch.
+
+**CI disposition for run 53191784245:** typecheck PASS; Jest 36 suites / 112 tests PASS; Python 16 tests PASS; `npm run verify:state` FAIL due to the listed manifest discrepancies. The workflow's synthetic Foundry reproduction step was skipped.\n
 
 ## 3. Four-As crosswalk against existing BoundaryTitan material
 
