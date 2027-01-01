@@ -57,7 +57,7 @@ The static repository review used the GitHub repository interface and inspected 
 - GitHub issues #127, #131, #162, #169, #174, #175, #189, and #260.
 - Open draft PR #331, inspected as a separate, non-main review artifact.
 
-This was a bounded static review, not a repository-wide exhaustive crawl. The absence of a result in a search response is not evidence that no relevant record exists. No checkout, package installation, code execution, tests, dynamic probing, external outreach, or independent human review was performed.
+This was a bounded static review, not a repository-wide exhaustive crawl. The absence of a result in a search response is not evidence that no relevant record exists. No checkout, package installation, code execution, tests, dynamic probing, external outreach, or independent human review was performed.\n\n**Pre-existing manifest discrepancy observed during this audit:** the baseline `CURRENT-REPOSITORY-MANIFEST.json` contains 396 file entries but does not list the inspected tracked files `research/BT-SI-FORCE-XREF-2026-12-22-v0.1.md` or `research/KNOWLEDGE-PRESERVATION-AND-SOVEREIGNTY-STANDARD-v0.1.md`. This audit preserves that discrepancy as a finding and does not silently repair unrelated baseline omissions. The new audit record is added to the manifest on this branch.\n
 
 ## 3. Four-As crosswalk against existing BoundaryTitan material
 
