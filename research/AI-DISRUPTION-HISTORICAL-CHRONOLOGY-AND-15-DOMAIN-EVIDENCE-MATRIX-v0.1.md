@@ -69,7 +69,7 @@ This chronology is deliberately plural and non-Eurocentric. It follows recordkee
 | 1954 | Brown v. Board of Education | H08 | State-sponsored school segregation violates Equal Protection | Implementation was contested and incomplete |
 | 1964 | Civil Rights Act | H09 | Federal statutory protections address discrimination in specified areas | Scope depends on statutory title and later case law |
 | 1966 | Freedom of Information Act | H10 | Public right to request federal agency records | Exemptions/exclusions; not state/local or private records |
-| 1974–1975 | National Research Act and Privacy Act | H11, H12 | Human-subject protections and federal personal-record safeguards develop | Different laws, purposes, coverage, and remedies |
+| 1974–1975 | National Research Act and Privacy Act | H07, H11 | Human-subject protections and federal personal-record safeguards develop | Different laws, purposes, coverage, and remedies; H07 is an institutional historical summary, so retrieve the original Act for exact legal claims |
 | 1979 | Belmont Report | H12 | Respect for persons, beneficence, justice; consent includes information, comprehension, voluntariness | Ethical framework, not a universal consent statute |
 | 1990 | Americans with Disabilities Act | H13 | Disability discrimination protections apply across covered domains | Application depends on title, entity, and facts |
 | 1996 | HIPAA | H14 | Federal health privacy and administrative simplification framework enacted | Applies to covered entities/business associates as defined; not all health data |
@@ -495,7 +495,7 @@ The source register above names the sources and assigns claim IDs. This locator 
 
 The dossier and canonical source-locator table were committed to the research branch. The current-tree manifest was updated to include the dossier's byte size and SHA-256 entry.
 
-**Latest observed verification:** GitHub Actions run `53213576563` on commit `270cf8363d8f7096ad817c820e1340e0d9e256e8` completed with failure.
+**Earlier verification:** GitHub Actions run `53213576563` on commit `270cf8363d8f7096ad817c820e1340e0d9e256e8` completed with failure. The subsequent run `53213655286` on commit `f3a47f17d2786e3d7e720eb6c4a10b42de078718` also completed with failure; detailed results are recorded below.
 
 - TypeScript typecheck: PASS.
 - Jest: PASS.
@@ -525,3 +525,71 @@ The verifier's latest output no longer reports the new dossier as missing. It re
 This is a repository-wide reconciliation issue, not a failure of the research document's content. The baseline already had an older current-state record; this research branch does not silently regenerate or overwrite unrelated manifest entries. The discrepancies require a separate bounded repository-state reconciliation, with exact tree hashes and provenance preserved.
 
 **Disposition:** Research artifact synchronized to branch and manifest entry included. Full repository verification remains FAILED. PR remains draft and unmerged. No publication or release is authorized by this record.
+
+
+## 16. BoundaryTitan doctrine, publication, and traceability audit
+
+**Audit scope:** read-only comparison of the research dossier against the repository's doctrine register, source hierarchy, universal kernel, 51-50 method, cross-domain build map, traceability ledger, current-work integration map, and the WordPress publication directory on branch `research/ai-disruption-evidence-dossier-v0-1`. This is a bounded repository audit, not an exhaustive inventory of the live WordPress site or every historical project conversation.
+
+### 16.1 Doctrine alignment
+
+| Repository artifact | Verified rule or boundary | Dossier treatment | Audit disposition |
+|---|---|---|---|
+| `03-DOCTRINE-INVARIANT-REGISTER.md` | The machine cannot be final judge; signal/output are not authority; capability is not permission; routing does not transfer authority; Green is eligibility for bounded human review, not approval | Dossier distinguishes evidence from authority and states no publication or release authority | ALIGNED at principle level; no software or institutional compliance claim follows |
+| `02-CANONICAL-SOURCE-HIERARCHY.md` | Lower-level case evidence, rhetoric, and proposed controls cannot silently redefine higher-level doctrine | Dossier labels external sources, interpretation, hypotheses, and proposed applications separately | ALIGNED; preserve this hierarchy in any public article |
+| `CAN-MAY-UNIVERSAL-KERNEL-v0.1.md` | Read-only preparation kernel; can identify unsupported transitions and prepare handoff; cannot grant permission, certify safety/compliance, select owners, or close review | Dossier uses capability/authority, consequence owner, denial/revocation, stop path, affected parties, reversibility, independent measurement, and uncertainty as analytical prompts | ALIGNED as an analytical lens only; no empirical validation of the kernel is established |
+| `BOUNDED-AGENT-51-50-OMISSIONS-PASS.md` | One central question tested through fifty questions; omissions do not prove absence; outputs are not authorization | Dossier includes fifty open questions and explicitly leaves answers open | PARTIAL METHOD APPLICATION; this is an initial question set, not a completed evidence-backed 51-50 disposition |
+| `19-TRACEABILITY-LEDGER.md` | Required traceability fields include source class, source URL, excerpt reference, architecture section, rule/test, owner, approval status, and conflict status | Dossier has source IDs, locators, narrow claims, limitations, claim cards, and status labels | PARTIAL; it does not yet populate a complete per-claim excerpt/pinpoint, owner, approval, and conflict record |
+| `CAN-MAY-CROSS-DOMAIN-BUILD-MAP-v0.1.md` | Cross-domain map is a search surface, not exhaustive; each domain needs separate evidence, authority, consequence, and specialist review | Dossier has fifteen domains and explicitly marks evidence gaps and specialist needs | ALIGNED; domain breadth must not be described as exhaustive coverage |
+
+### 16.2 Corrections and discrepancies found
+
+1. **Chronology source-ID correction:** the 1974–1975 row previously cited H11 and H12 for the National Research Act and Privacy Act. H11 is the Privacy Act source; H12 is the Belmont Report. The row now cites H07 for the National Research Act historical material and H11 for the Privacy Act. H12 remains attached to the 1979 Belmont milestone. The National Research Act's original text still needs retrieval before exact statutory claims.
+2. **Pinpoint evidence gap:** the dossier's source IDs and canonical URLs make sources discoverable, but most claims do not yet carry stable page, section, paragraph, table, or line-level excerpt references. A resolving URL is not a frozen source record. Exact claim-level pinpoints and source snapshots remain required.
+3. **Primary-source gap:** several entries are agency, museum, library, or institutional summaries. The dossier itself flags this, but the source-to-claim chain is not yet closed for legal or historical quotation. Retrieve original laws, regulations, court decisions, codes, and archival records before making exact legal or historical assertions.
+4. **Counterevidence gap:** the challenge register identifies falsifiers and specialist questions, but many domain rows still rely on one or two institutional sources. Independent empirical studies, affected-party accounts, contrary findings, and jurisdiction-specific outcomes remain incomplete.
+5. **51-50 status:** the fifty questions are present as an open challenge set. They are not fifty resolved findings. Each answer must be marked SUPPORTED, PARTIALLY SUPPORTED, INDETERMINATE, NOT LOCATED, or NOT TESTED, with provenance and dissent retained.
+6. **WordPress inventory gap:** the branch's `publications/wordpress/` directory contains `the-carpenter-who-checked-the-code.md`, an editorially approved draft whose front matter says WordPress publication is not verified. It is a useful example of evidence-led outsider challenge, not an AI-disruption article. No dedicated AI-disruption WordPress draft was located in the inspected branch tree. This does not establish that no such article exists on the live site or elsewhere.
+7. **Traceability mismatch:** the repository's `19-TRACEABILITY-LEDGER.md` describes required fields and initial architecture rows. It is not itself a complete populated ledger for the fifteen-domain article claims. The dossier's claim ledger should not be represented as satisfying that engineering traceability schema without a separate claim-to-source-to-publication mapping.
+
+### 16.3 Publication architecture recommendation
+
+Keep three artifacts distinct:
+
+- **Research dossier:** evidence, source snapshots, claim IDs, limitations, counterevidence, unknowns, and specialist dissent.
+- **Editorial article:** accessible narrative and practical challenge guidance, with every factual claim mapped back to the dossier and sources. It must not turn project doctrine into external law or imply that AI access automatically creates rights or remedies.
+- **BoundaryTitan method note:** a bounded explanation of how the CAN ⊬ MAY kernel can help people inspect a decision pathway. It must state that the kernel is preparatory, does not adjudicate rights, and has not been empirically validated as a universal intervention.
+
+### 16.4 Latest verification
+
+GitHub Actions run `53213655286`, commit `f3a47f17d2786e3d7e720eb6c4a10b42de078718`, completed with:
+
+- TypeScript typecheck: PASS.
+- Jest: PASS, 36 suites and 112 tests.
+- Python handoff tests: PASS, 16 tests.
+- Repository-state verification: FAIL.
+- Synthetic Foundry reproduction: SKIPPED after the repository-state verifier failed.
+
+The verifier reports four manifest hash drifts:
+- `03-DOCTRINE-INVARIANT-REGISTER.md`
+- `19-TRACEABILITY-LEDGER.md`
+- `public-outreach-log/README.md`
+- `source-manifest.csv`
+
+It also reports twelve tracked files missing from the current manifest:
+- `FRICTION-GOVERNING-PRINCIPLE-v0.1.md`
+- `encyclopedia-of-chaos/2026-12-26-operational-enforcement-investigation-stopping-point.md`
+- `research/BT-SI-FORCE-XREF-2026-12-22-v0.1.md`
+- `research/KNOWLEDGE-PRESERVATION-AND-SOVEREIGNTY-STANDARD-v0.1.md`
+- `research/backlog/continuity/BACKLOG-CONTINUITY-2026-12-22.md`
+- `research/candidates/BT-CEaaS-IR-CHALLENGE-001-independent-blind-routing-v0.1.md`
+- `research/candidates/BT-CEaaS-IR-CHALLENGE-001-outreach-status-2026-12-27.md`
+- `research/evidence/BT-ACQ-UKAISI-2026-001-specialist-handoff-v0.1.md`
+- `research/evidence/BT-EXTRACT-REPORT-PROVENANCE-RECONCILIATION-2026-12-27.md`
+- `research/evidence/BT-METR-20261222-specialist-handoff-ledger-v0.1.md`
+- `research/evidence/BT-PUC-06-REVIEWER-CONTESTABILITY-SPECIALIST-HANDOFF-20261219-v0.1.md`
+- `research/specifications/CR-01-FOUNDATION-SPEC-v0.1.md`
+
+These failures concern repository-wide manifest reconciliation. They do not demonstrate that the research dossier's substantive claims are false, nor do the passing tests establish that the dossier is correct. The research branch does not silently rewrite these unrelated records.
+
+**Disposition:** doctrine alignment is supported at the principle level; claim-level source pinpoints, primary-source capture, independent counterevidence, complete 51-50 resolution, and full WordPress inventory remain open. The dossier remains a working paper. PR remains draft and unmerged. No publication, certification, or release is authorized.
