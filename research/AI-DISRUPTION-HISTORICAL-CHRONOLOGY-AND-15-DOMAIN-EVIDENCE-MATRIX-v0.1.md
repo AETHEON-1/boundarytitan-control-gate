@@ -69,15 +69,15 @@ This chronology is deliberately plural and non-Eurocentric. It follows recordkee
 | 1954 | Brown v. Board of Education | H08 | State-sponsored school segregation violates Equal Protection | Implementation was contested and incomplete |
 | 1964 | Civil Rights Act | H09 | Federal statutory protections address discrimination in specified areas | Scope depends on statutory title and later case law |
 | 1966 | Freedom of Information Act | H10 | Public right to request federal agency records | Exemptions/exclusions; not state/local or private records |
-| 1974–1975 | National Research Act and Privacy Act | H07, H11 | Human-subject protections and federal personal-record safeguards develop | Different laws, purposes, coverage, and remedies; H07 is an institutional historical summary, so retrieve the original Act for exact legal claims |
+| 1974–1975 | National Research Act and Privacy Act | H07, H11 | Human-subject protections and federal personal-record safeguards develop | Different laws, purposes, coverage, and remedies; the original Act is now cited at §§ 201–202 and 212; distinguish Commission duties from the covered IRB-assurance provision |
 | 1979 | Belmont Report | H12 | Respect for persons, beneficence, justice; consent includes information, comprehension, voluntariness | Ethical framework, not a universal consent statute |
 | 1990 | Americans with Disabilities Act | H13 | Disability discrimination protections apply across covered domains | Application depends on title, entity, and facts |
 | 1996 | HIPAA | H14 | Federal health privacy and administrative simplification framework enacted | Applies to covered entities/business associates as defined; not all health data |
 | 1998–2000 | COPPA and implementing rule | H15 | Specific online privacy protections for children under 13 | Defined operators, data, and exceptions; not all minors or all services |
 | 2019 | CARE Principles for Indigenous Data Governance | H16 | Data governance must account for collective benefit, authority, responsibility, and ethics | Principles, not by themselves a universal law |
 | 2021 | European Commission proposes AI Act | H17 | Risk-based AI regulation enters formal legislative process | Proposal differs from final enacted text |
-| 2022 | CFPB Circular 2022-03 | H18 | Complex algorithms do not excuse failure to provide required specific and accurate adverse-action reasons | U.S. credit law context; agency circular status and current validity must be checked at publication |
-| 2023 | Generative AI adoption and governance debate accelerates | H19, H20 | AI literacy, media literacy, and institutional accountability become prominent | Avoid unsupported claims about universal adoption or causal effects |
+| 2022–2025 | CFPB Circular 2022-03 issued, then withdrawn | H18 | Historical agency interpretation of ECOA/Regulation B adverse-action reason requirements | Circular withdrawn May 12, 2025; current claim must rest on statute, regulation, and current controlling law |
+| 2023 | Generative AI adoption and governance debate accelerates | H19, H20, H44, H45, H46 | AI literacy and governance debates expand; later controlled studies show both gains and context-dependent learning risks | Avoid unsupported claims about universal adoption or causal effects |
 | 2024 | EU AI Act enters into force | H17 | Comprehensive EU AI regulation enters legal force | Entry into force is not the same as all provisions applying |
 | 2025 | Initial AI Act provisions apply | H17 | Prohibitions, general provisions and AI literacy obligations begin applying under the published timeline | Verify current amended timetable |
 | 2026 | Main AI Act application milestones begin, with amended transition dates | H17 | Implementation proceeds on a phased basis | Current Commission service-desk timeline reflects later amendments; do not repeat original dates uncritically |
@@ -149,7 +149,7 @@ Access date for all web sources below: **2027-01-01**. URLs are source locators,
 | H25 | New York Courts, Advisory Committee on AI and the Courts Annual Report 2025 | I/C | Court systems are experimenting with retrieval-grounded self-help; reliability and monitoring concerns identified | Jurisdiction-specific; inspect underlying evaluations |
 | H26 | EEOC, AI and Title VII guidance; NYC Local Law 144 DCWP guidance | P/I | Existing employment law applies to algorithmic selection; NYC AEDT law requires bias audits and notices within its scope | Distinguish federal guidance from local law; audit compliance is not proof of fairness |
 | H27 | DOJ ADA.gov, Algorithms, Artificial Intelligence, and Disability Discrimination in Hiring, 2022 | I | Hiring algorithms can create disability discrimination risks; existing obligations apply | Guidance, not a finding that every tool discriminates |
-| H28 | CFPB, 2022 Circular 2022-03 and 2023 AI credit guidance | I | Creditors must provide specific and accurate adverse-action reasons | Check current status and legal developments before publication |
+| H28 | CFPB Circular 2022-03 (withdrawn May 12, 2025); ECOA § 701(d) and Regulation B § 1002.9 are the continuing statutory/regulatory anchors | P/I | The underlying statutory/regulatory notice duties remain distinct from withdrawn agency guidance | Circular 2022-03 is historical guidance only; verify current law and case developments |
 | H29 | FTC, Surveillance Pricing market study, 2024–2025 | I/C | FTC investigated use of personal data and behavior in individualized pricing; initial staff findings reported data categories used | Investigation/staff findings do not establish prevalence across all commerce |
 | H30 | Government of Canada, Directive on Automated Decision-Making and Algorithmic Impact Assessment | P/I | Canadian federal automated administrative decision systems are subject to impact assessment, transparency, recourse, and reporting requirements within scope | Federal Canadian scope and exclusions must be stated |
 | H31 | Government of Canada, Guide on Scope of Directive | I | Scope includes systems that replace or assist judgment in covered administrative decisions | Does not apply to every AI tool in government |
@@ -165,6 +165,9 @@ Access date for all web sources below: **2027-01-01**. URLs are source locators,
 | H41 | USDA ERS, Precision Agriculture in the Digital Era, 2023 | S/I | Digital agriculture adoption varies by crop and technology; data and advisory services affect uptake | U.S. crop-specific data, 1996–2019 survey period |
 | H42 | UNESCO, Ethical Generative AI Use of Indigenous Data, 2023/2024 | I | Indigenous data and knowledge require attention to community rights, ownership, interpretation, and use | UNESCO article is guidance; consult affected communities and applicable law |
 | H43 | OECD, AI in Civic Participation and Open Government | S/I | AI may support or threaten civic and electoral processes | Separate hypothetical opportunity from measured outcomes |
+| H44 | Bastani et al., PNAS (2025), “Generative AI without guardrails can harm learning” | S/C | Field experiment finds practice gains but possible unaided learning losses without safeguards in a high-school math context | Context-specific; not a universal anti-AI finding |
+| H45 | Randomized college trial of a pedagogically designed AI tutor (2025) | S/C | Custom AI tutor outperformed comparison active-learning class on measured learning outcomes in that setting | Does not generalize to generic chatbots or all learners |
+| H46 | Systematic review of K-12 AI tutoring systems (2025) | S | 28 studies / 4,597 students; generally positive effects, attenuated against non-intelligent tutoring comparators | Varied quasi-experimental designs; longer and more diverse studies needed |
 
 ## 6. Domain-specific claim cards
 
@@ -471,7 +474,7 @@ The source register above names the sources and assigns claim IDs. This locator 
 | H25 | https://webfiles.nycourts.gov/public/2026-01/ai-annual-report-2025.pdf |
 | H26 | https://www.eeoc.gov/ai ; https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page |
 | H27 | https://www.ada.gov/resources/ai-guidance/ |
-| H28 | https://www.consumerfinance.gov/compliance/circulars/circular-2022-03-adverse-action-notification-requirements-in-connection-with-credit-decisions-based-on-complex-algorithms/ ; https://www.consumerfinance.gov/archive/newsroom/cfpb-issues-guidance-on-credit-denials-by-lenders-using-artificial-intelligence/ |
+| H28 | https://www.consumerfinance.gov/compliance/guidance/withdrawn-guidance/ ; https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title15-section1691 ; https://www.ecfr.gov/current/title-12/chapter-X/part-1002/section-1002.9 ; historical circular: https://www.consumerfinance.gov/compliance/circulars/circular-2022-03-adverse-action-notification-requirements-in-connection-with-credit-decisions-based-on-complex-algorithms/ |
 | H29 | https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-surveillance-pricing-study-indicates-wide-range-personal-data-used-set-individualized-consumer |
 | H30 | https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/automated-decision-making/algorithmic-impact-assessment.html ; https://publications.gc.ca/collections/collection_2021/sct-tbs/BT48-31-2021-eng.pdf |
 | H31 | https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/automated-decision-making/guide-scope-directive-automated-decision-making.html |
@@ -626,3 +629,82 @@ A targeted public-site search found an existing article corpus that materially o
 **Editorial synthesis:** The new article should not introduce CAN ⊬ MAY as a fresh discovery or repeat the existing architecture overview. Its distinct contribution should be a historically grounded, evidence-led public guide to how ordinary people can inspect decisions in education, healthcare, work, finance, government, media, and everyday life: identify the decision, locate the actual authority, request the record and reasons, test whether consent was informed and voluntary, find the appeal/denial/revocation path, identify who can stop or correct the consequence, and preserve uncertainty where no remedy is established. The article must also show where this framework does not apply or where legitimate expertise, privacy, safety, collective rights, and lawful confidentiality constrain access.
 
 **Public-source review note:** The article titles, dates, and contents above were checked against targeted live WordPress search results and page text on 2027-01-01. This is a selective crosswalk, not a complete site crawl, archival capture, or proof that all linked content remains unchanged.
+
+
+## 17. Pinpoint legal and historical source audit
+
+**Audit date:** 2027-01-01. Pinpoints identify operative provisions or report passages. They do not establish that every provision applies to every person or institution. Current codifications may differ from original enactments. Primary instruments control over agency summaries.
+
+### 17.1 Primary legal instruments
+
+| Source | Pinpoint | Narrow proposition supported | Scope / qualification |
+|---|---|---|---|
+| H07 — National Research Act, Pub. L. 93-348, 88 Stat. 342 (1974) | §§ 201–202, 88 Stat. 349; § 212, adding PHS Act § 474, 88 Stat. 352–353 | § 201 establishes the National Commission; § 202 assigns ethical-principle, guideline, and informed-consent study duties; § 212 adds an IRB assurance requirement for entities applying for covered PHS grants/contracts involving human-subject research | Not a universal IRB requirement for every human-subject activity. |
+| H10 — FOIA, current 5 U.S.C. § 552 | § 552(a)(1)–(3), (a)(6), (a)(8), and (b)(1)–(9) | Agency publication and access duties, request processing, foreseeable-harm/segregability rule, and exemptions | Federal agency records only; exemptions and exclusions apply. State/local laws are separate. |
+| H11 — Privacy Act, current 5 U.S.C. § 552a | § 552a(a)(1)–(5), (d)(1)–(5), (e)(1), (e)(5), (g) | Defines covered agency records/systems; provides qualifying individuals access and amendment/review mechanisms; specifies recordkeeping duties and remedies | Federal agencies and qualifying systems of records, with exemptions; not a general private-sector access law. |
+| H12 — Belmont Report (1979) | Part C, § 1, “Informed Consent,” Information, Comprehension, Voluntariness | Consent analysis includes disclosure, comprehension, and voluntariness; presentation context and coercion/undue influence matter | Ethical guidance for human-subject research, not a universal consent statute. |
+| H13 — ADA of 1990, original text | Title I § 102(a)–(b), 42 U.S.C. § 12112; Title II § 202, 42 U.S.C. § 12132; Title III § 302, 42 U.S.C. § 12182 | Prohibits covered disability discrimination in employment, public services, and public accommodations | Use current amended text and applicable regulations for present claims. |
+| H14 — HIPAA Privacy Rule | 45 C.F.R. § 164.524(a)–(d); scope at §§ 160.102, 160.103 | Individual access to PHI in a designated record set, subject to exclusions and denial grounds | Covered entities and business associates as defined, not every entity holding health-related information. |
+| H15 — COPPA Rule | 16 C.F.R. §§ 312.4, 312.5, 312.6, 312.7 | Notice and verifiable parental consent in covered contexts; parental review, refusal/future collection stop, and deletion rights | Covered operators and services only; rule definitions and exceptions apply. |
+| H17 — Regulation (EU) 2024/1689 (AI Act), EUR-Lex consolidated version dated 27 July 2026 | Arts. 4, 5, 85–86, 113; relevant Annex III categories | Art. 4 AI-literacy measures; Art. 85 complaints; Art. 86 a bounded explanation right for specified affected persons and high-risk AI decisions | Not a general right to explanation of every AI decision. Check consolidated text and application dates. |
+| H18 — ECOA and Regulation B | 15 U.S.C. § 1691(d); 12 C.F.R. § 1002.9(a)–(b) | Statutory/regulatory adverse-action notice framework for specified reasons in covered credit decisions | CFPB Circular 2022-03 withdrawn May 12, 2025; historical interpretation only. Withdrawal does not itself repeal ECOA or Regulation B. |
+| H09 — Civil Rights Act of 1964, Title VI | §§ 601–602; 42 U.S.C. §§ 2000d, 2000d-1 | § 601 prohibits specified discrimination under programs receiving federal financial assistance; § 602 authorizes agency implementation | Not a universal prohibition covering every transaction or protected characteristic. |
+
+**Verified primary locators and review notes:**
+
+- H07: [Pub. L. 93-348, 88 Stat. 342 (1974), pp. 349, 352–353](https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg342.pdf). Sections 201–202 concern the Commission; § 212 adds PHS Act § 474 on IRB assurances.
+- H10: [Current FOIA text, 5 U.S.C. § 552](https://www.foia.gov/foia-statute.html). Subsection (a) covers publication/access and requests; subsection (b) lists exemptions; subsection (a)(8) includes foreseeable-harm and segregability provisions.
+- H11: [Current Privacy Act, 5 U.S.C. § 552a](https://uscode.house.gov/us/usc/119-124/t5/s552a/). Subsection (d) contains access, amendment, and review rights; subsection (e) agency duties; subsection (g) civil remedies and limits.
+- H12: [Belmont Report, Part C, § 1](https://www.hhs.gov/ohrp/sites/default/files/the-belmont-report-508c_FINAL.pdf). The report distinguishes information, comprehension, and voluntariness; it is an ethical report, not a general statute.
+- H13: [ADA original text, Title I § 102](https://www.eeoc.gov/americans-disabilities-act-1990-original-text) and [current ADA materials](https://www.ada.gov/law-and-regs/ada/).
+- H14: [45 C.F.R. § 164.524](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.524) and [HHS explanation of designated-record-set access](https://www.hhs.gov/hipaa/for-professionals/faq/does-an-individual-have-a-right-to-access/index.html).
+- H15: [16 C.F.R. § 312.4](https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/xhtml/CFR-2026-title16-vol1-sec312-4.html) and [§ 312.6](https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/xhtml/CFR-2026-title16-vol1-sec312-6.html).
+- H17: [Regulation (EU) 2024/1689, consolidated text](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689), especially Arts. 4, 85–86 and 113.
+- H18: [ECOA, 15 U.S.C. § 1691(d)](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title15-section1691) and [Regulation B, 12 C.F.R. § 1002.9](https://www.ecfr.gov/current/title-12/chapter-X/part-1002/section-1002.9). [CFPB withdrawn-guidance register](https://www.consumerfinance.gov/compliance/guidance/withdrawn-guidance/) records Circular 2022-03 as withdrawn May 12, 2025.
+- H09: [42 U.S.C. § 2000d](https://uscode.house.gov/us/usc/119-120/t42/s2000d/) and [§ 2000d-1](https://uscode.house.gov/us/usc/119-120/t42/s2000d-1/).
+
+### 17.2 Historical chronology pinpoints and limits
+
+| Historical claim | Pinpoint / source | Correction or qualification |
+|---|---|---|
+| East Asian printing predates Gutenberg | H01: Tang/Song woodblock printing and dated 868 Diamond Sutra; Princeton printing-technology study | Diamond Sutra is a surviving dated example, not the beginning of printing. Distinguish woodblock from movable type. |
+| Bi Sheng's movable type | H01: historical account of Bi Sheng, c. 1040s | Ceramic movable type in China predates Gutenberg; adoption depended on script, economics, and use. |
+| Gutenberg and European printing | H02: Library of Congress, “The Printer” section; Oxford reference | Gutenberg did not invent printing globally. Describe European commercial diffusion narrowly. |
+| Chetham's Library (1653) | H03: institutional history, foundation and access history | “Public” must be historically qualified; do not imply modern universal access. |
+| Library Company of Philadelphia (1731) | H04: ALA history and subscription model | Subscription library is not equivalent to a free municipal public library. |
+| Library of Congress (1800) | H05: LOC official history and timeline | Initially established for Congress; later public and research functions developed over time. |
+| Peterborough Town Library (1833) | H04: DPLA / ALA historical accounts | Specific municipal milestone; does not establish universal literacy or equal access. |
+| Carnegie libraries | H06: LOC and Carnegie Corporation histories | Philanthropic expansion did not remove local exclusion, segregation, or unequal distribution. |
+| Brown v. Board (1954) | H08: 347 U.S. 483 (1954), especially 495 | Holding concerns state-sponsored racial segregation in public schools; implementation was contested and incomplete. |
+| Civil Rights Act (1964) | H09: Pub. L. 88-352, Title VI §§ 601–602; 78 Stat. 252 | Multiple titles have distinct scopes; Title VI concerns federally assisted programs. |
+| FOIA (1966) | H10: Pub. L. 89-487, § 3; 80 Stat. 250; compare current 5 U.S.C. § 552 | Original law is historical; current access and exemptions have been amended. |
+| Privacy Act (1974) | H11: Pub. L. 93-579, §§ 2–3; 88 Stat. 1896; current 5 U.S.C. § 552a | Enacted Dec. 31, 1974; effective Sept. 27, 1975. Federal agency systems only, subject to exemptions. |
+| National Research Act (1974) | H07: Pub. L. 93-348, §§ 201–202, 212; 88 Stat. 349, 352–353 | Distinguish Commission duties from the narrower IRB-assurance provision. |
+| Belmont Report (1979) | H12: Part C, § 1, “Informed Consent” | Ethical report; not a universal transaction law. |
+
+### 17.3 Independent empirical counterevidence added
+
+**H44 — Bastani et al., “Generative AI without guardrails can harm learning: Evidence from high school mathematics,” PNAS (2025), DOI 10.1073/pnas.2422633122.** Field experiment reports practice gains but possible unaided learning losses when AI is removed; teacher-designed hint safeguards mitigated the effect. Bounded to a high-school math context. https://www.pnas.org/doi/10.1073/pnas.2422633122
+
+**H45 — “AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting” (2025).** Randomized college trial reports higher learning outcomes with a custom tutor designed around established pedagogical practices than the comparison active-learning class. It does not establish that generic chatbots outperform teachers. https://pubmed.ncbi.nlm.nih.gov/40537565/
+
+**H46 — “A systematic review of AI-driven intelligent tutoring systems (ITS) in K-12 education” (2025).** Review of 28 studies and 4,597 students reports generally positive effects, moderated against non-intelligent tutoring comparators; it calls for longer interventions and more diverse samples. https://www.nature.com/articles/s41539-025-00320-7
+
+**Interpretation:** H44–H46 evaluate different ages, interventions, comparisons, and outcomes. The defensible claim is conditional: outcomes depend on pedagogical design, task, learner, and whether success is measured with or without AI assistance.
+
+### 17.4 Corrected finance claim and status
+
+The previous dossier described CFPB Circular 2022-03 as current source material. The CFPB withdrew the circular on May 12, 2025. The research claim is now anchored to ECOA § 701(d), 15 U.S.C. § 1691(d), and Regulation B, 12 C.F.R. § 1002.9. Cite the circular only as historical withdrawn guidance. Re-check current controlling law, regulation, litigation, and agency actions before publication.
+
+### 17.5 Evidence limitations and independent challenge queue
+
+1. The chronology remains a selected overview, not a comprehensive world history of literacy, recordkeeping, or knowledge systems.
+2. H01's East Asian chronology needs historian review of dates, transmission, and distinctions among woodblock and movable type.
+3. Library milestones require local histories of exclusion, membership, race, class, disability, language, and geographic access.
+4. The 2025 education studies are context-specific; no causal generalization across all educational settings is justified.
+5. The credit-law claim requires review of current ECOA/Regulation B text and case law after the 2025 withdrawal of CFPB Circular 2022-03.
+6. The EU AI Act is dynamic; the cited consolidated version is dated 27 July 2026. Recheck amendments and application dates.
+7. The Belmont Report is ethical guidance for human-subject research, not a universal legal test.
+8. Rights to records, reasons, review, or appeal are jurisdiction- and context-specific.
+9. No empirical validation of CAN ⊬ MAY as a universal intervention is established. It remains a read-only question set, not a legal test or certification.
+10. Independent specialist review remains outstanding. Preserve dissent and unresolved contradictions.
