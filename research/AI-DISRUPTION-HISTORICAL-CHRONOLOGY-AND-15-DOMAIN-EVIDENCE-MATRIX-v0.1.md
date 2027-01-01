@@ -139,7 +139,7 @@ Access date for all web sources below: **2027-01-01**. URLs are source locators,
 | H15 | FTC, COPPA FAQs and 16 CFR 312.5 | P/I | COPPA Rule requires verifiable parental consent for covered collection/use/disclosure involving children under 13, subject to rule details | Age, operator, data, and educational exceptions matter |
 | H16 | Global Indigenous Data Alliance, CARE Principles | I / community governance | CARE foregrounds collective benefit, authority to control, responsibility, and ethics in Indigenous data governance | Principles are not a universal statutory code; community-specific authority matters |
 | H17 | EU AI Act, Regulation (EU) 2024/1689; European Commission implementation timeline | P/I | AI Act entered into force 1 Aug 2024; phased application and later amendments affect dates | Always use current consolidated law and amended timetable |
-| H18 | CFPB Circular 2022-03, 26 May 2022 | P/I | ECOA/Regulation B specific-reason requirements apply even when complex algorithms are used | U.S. credit context; verify current legal status and subsequent agency actions |
+| H18 | CFPB Circular 2022-03, 26 May 2022 (withdrawn 12 May 2025) | P/I | Historical agency interpretation of ECOA/Regulation B specific-reason requirements for complex algorithmic credit decisions | Withdrawn guidance; current claim must rest on ECOA, Regulation B, current case law, and current agency action |
 | H19 | UNESCO, Media and Information Literacy in the Age of AI | I | AI literacy and media/information literacy are policy and education concerns | Any numerical literacy statistic requires exact survey, year, sample and definition |
 | H20 | UNESCO, Reporting on Artificial Intelligence: Handbook for Journalism Educators, 2023 | I/S | AI reporting should examine power relations, exclusion, unequal benefits and rights impacts | Educational guidance, not empirical proof of all media effects |
 | H21 | U.S. Department of Education, IDEA history | P/I | EHA enacted 1975; renamed IDEA in 1990; reauthorized 2004 | U.S. education law; current implementation requires separate review |
@@ -204,10 +204,10 @@ These cards are the minimum publishable claim units. Expand each with source exc
 - **Next:** Enforcement records, independent audits, worker testimony, collective bargaining.
 
 ### D05 — Finance and insurance
-- **Claim:** In U.S. credit decisions, algorithmic complexity does not excuse failure to provide required specific adverse-action reasons.
-- **Source chain:** H18/H28 → CFPB circular and subsequent guidance.
-- **Counterclaim:** Credit explanation duties do not automatically create a right to full model disclosure or establish that every adverse decision is unlawful.
-- **Falsifier:** Current controlling law or agency action materially changes the cited interpretation.
+- **Claim:** In covered U.S. credit decisions, ECOA and Regulation B impose adverse-action notice and specific-reason requirements; this dossier does not treat withdrawn CFPB Circular 2022-03 as current interpretive authority for algorithm-specific applications.
+- **Source chain:** ECOA § 701(d), 15 U.S.C. § 1691(d); Regulation B, 12 C.F.R. § 1002.9. H18/H28 are retained as historical withdrawn agency interpretation only.
+- **Counterclaim:** These notice duties do not automatically create a right to full model disclosure or establish that every adverse decision is unlawful.
+- **Falsifier:** Current controlling statute, regulation, judicial interpretation, or agency action changes the applicable notice requirement.
 - **Next:** Insurance-specific statutes, NAIC materials, case law, consumer dispute outcomes.
 
 ### D06 — Government
