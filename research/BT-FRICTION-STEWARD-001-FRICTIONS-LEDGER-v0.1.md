@@ -292,3 +292,14 @@ CAN ⊬ MAY. ⚒
 - Artifact: `research/BT-FRICTION-STEWARD-001-BLIND-RECONSTRUCTION-PREREGISTRATION-TEMPLATE-v0.1.md`.
 - Template is intentionally empty. No names, acceptances, conflict declarations, custody evidence, corpus, ground-truth manifest or freeze attestations are supplied.
 - Readiness remains NOT READY TO EXECUTE.
+
+
+### FLS-0017 — Establishment package indexed; repository verification started
+- State: DOCUMENTED; CI IN PROGRESS AT OBSERVATION TIME.
+- Added establishment dossier and empty preregistration template; README index updated.
+- Draft PR #330 updated to disclose unfilled roles, absent custody domains, absent corpus, empty preregistration and author/sponsor conflicts.
+- Branch comparison at observation: 19 commits ahead of main, 0 behind; 8 changed files; 1,247 additions; 0 deletions. Main base remains `237ce6f322cb4c7d785348b06d50caecb398bd80`.
+- Latest observed branch head before this ledger append: `a9735f02e232eff02331202e5f7179eec09b2b43`.
+- GitHub Actions `bounded verification` had two `verify` check runs in progress for that head. The workflow includes `npm ci`, typecheck, Jest, Python handoff tests, repository-state verification and synthetic Foundry package checks. No conclusion had been returned at the time of inspection.
+- These repository checks do not execute Friction or the blind reconstruction challenge. They verify the repository's existing bounded workflow only.
+- No merge, implementation, deployment, external outreach or challenge execution.
