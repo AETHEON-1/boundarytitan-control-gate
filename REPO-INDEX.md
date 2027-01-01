@@ -208,3 +208,10 @@ This index is an inventory and navigation aid. It is not a certification, releas
 | `BT-MSI-001-SPECIALIST-HANDOFF-v0.1.md` | Prepared role-based independent challenge request; not assigned or sent |
 
 Final recorded CI: [50448476127](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50448476127). Synthetic-only verification. Empirical comparison, independent specialist reproduction, and physical validation are not established.
+
+
+## BT-RESEARCH-FOUR-AS-001 — Four As governance examination
+
+| File | Role |
+|---|---|
+| `research/BT-RESEARCH-FOUR-AS-001-INDEPENDENT-EXAMINATION-OF-THE-FOUR-AS-v0.1.md` | Static examination of Prakash and van der Linde's Four As framework; crosswalk against existing BoundaryTitan doctrine and research; Allocation and cross-locus displacement gaps; independent challenge requirements. YELLOW / no doctrine change / no implementation. |
