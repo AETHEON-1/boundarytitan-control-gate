@@ -215,3 +215,4 @@ Final recorded CI: [50448476127](https://github.com/AETHEON-1/boundarytitan-cont
 | File | Role |
 |---|---|
 | `research/evidence/BT-ALLOCATION-CHALLENGE-001-CASE-001-PJM-LARGE-LOAD-PRIMARY-ALLOCATION-RECONSTRUCTION-v0.1.md` | First primary-source integration test of the six Allocation dimensions against PJM RBP, Flagship SAA/Piketon project records, SEC leases/guaranties and utility disclosures. Research only; final allocation, actual cash flows and the RBP-to-Piketon link remain unproven. |
+| `research/evidence/BT-PJM-LARGE-LOAD-SPECIALIST-ROUTING-001-v0.1.md` | Candidate screen, public conflict indicators, disclosure-first handoff scope and routing record for independent specialist challenge. Candidate conflicts remain unverified until disclosed; no appointment or claim upgrade. |
