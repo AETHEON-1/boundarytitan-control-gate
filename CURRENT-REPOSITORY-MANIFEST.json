@@ -892,8 +892,8 @@
     },
     {
       "path": "REPO-INDEX.md",
-      "size_bytes": 12241,
-      "sha256": "7606d3616b74bea362cb4549fafa6e7cbd2a7dd2521fe6ac81576031599c2c46"
+      "size_bytes": 12603,
+      "sha256": "9e88efe3017186d1ca72a7f4d45e308b6afb8b9b3c3687b608773e854ee5e09e"
     },
     {
       "path": "research-edition/BRANCH-INDEX.json",
@@ -954,6 +954,11 @@
       "path": "research-edition/RIGHTS-REVIEW.md",
       "size_bytes": 3426,
       "sha256": "be0f212c1d3f22366978250f2df35e1bc75a580a499a4d26bc83794c44ad6a44"
+    },
+    {
+      "path": "research/BT-ALLOCATION-CHALLENGE-001-ADDENDUM-001-REPOSITORY-WIDE-CONSEQUENCE-CROSSWALK-v0.1.md",
+      "size_bytes": 24976,
+      "sha256": "66520e9fe2a72f560ab1fca0099a6ddab7299695836e0ecea64d72816831cd94"
     },
     {
       "path": "research/BT-ALLOCATION-CHALLENGE-001-CONSEQUENCE-ARCHITECTURE-CROSSWALK-v0.1.md",
