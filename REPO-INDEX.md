@@ -215,3 +215,5 @@ Final recorded CI: [50448476127](https://github.com/AETHEON-1/boundarytitan-cont
 | File | Role |
 |---|---|
 | `research/BT-ALLOCATION-CHALLENGE-001-CONSEQUENCE-ARCHITECTURE-CROSSWALK-v0.1.md` | Research-only crosswalk testing whether existing Consequence architecture can identify power accumulation, agency loss, benefit distribution, involuntary exposure, effective contestability, and structural persistence. No doctrine or implementation change. |
+
+| `research/BT-ALLOCATION-CHALLENGE-001-ADDENDUM-001-REPOSITORY-WIDE-CONSEQUENCE-CROSSWALK-v0.1.md` | Expanded read-only examination of existing Consequence methods and records, including cost transfer, benefit retention, affected-population denominators, agency, contestability, and persistence. Corrects initial sample limits; no schema or doctrine change. |
