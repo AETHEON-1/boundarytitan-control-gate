@@ -1,6 +1,6 @@
 # BT-FRSI-001 — FrontierRSI Evidence Integrity and Independent Challenge Instrument
 
-**Status:** PREPARED FOR REPOSITORY PLACEMENT — NOT PLACED  
+**Status:** PLACED ON REVIEW BRANCH — NOT MERGED  
 **Disposition:** YELLOW | EVIDENCE RECONCILIATION INCOMPLETE | INDEPENDENT v1.2 CHALLENGE PENDING  
 **Version:** 0.1  
 **Governing invariant:** CAN ⊬ MAY  
@@ -172,11 +172,11 @@ A successful local reconstruction is not independent verification.
 
 ## 11. Current disposition
 
-**YELLOW — PREPARATION ONLY**
+**YELLOW — RESEARCH PREPARATION; EVIDENCE RECONCILIATION NOT EXECUTED**
 
 The initial investigation has identified substantial public evidence and several concrete audit pathways. It has not completed the trial archive reconstruction, authenticated the complete v1.2 evidence set, or obtained an independent v1.2 review.
 
-No implementation, benchmark execution, external submission, or repository modification is implied by this document.
+Repository placement is recorded on the review branch. No implementation, benchmark execution, external submission, or merge is implied by this document.
 
 **Governing rules:**
 
