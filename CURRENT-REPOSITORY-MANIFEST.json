@@ -892,8 +892,8 @@
     },
     {
       "path": "REPO-INDEX.md",
-      "size_bytes": 11835,
-      "sha256": "5381a380d04087cfb3db5f33304cadb60489ac8a249760c56ad87de07656179a"
+      "size_bytes": 12603,
+      "sha256": "9e88efe3017186d1ca72a7f4d45e308b6afb8b9b3c3687b608773e854ee5e09e"
     },
     {
       "path": "research-edition/BRANCH-INDEX.json",
@@ -954,6 +954,16 @@
       "path": "research-edition/RIGHTS-REVIEW.md",
       "size_bytes": 3426,
       "sha256": "be0f212c1d3f22366978250f2df35e1bc75a580a499a4d26bc83794c44ad6a44"
+    },
+    {
+      "path": "research/BT-ALLOCATION-CHALLENGE-001-ADDENDUM-001-REPOSITORY-WIDE-CONSEQUENCE-CROSSWALK-v0.1.md",
+      "size_bytes": 25026,
+      "sha256": "7ce230b31089fcd4282ce50dc48bec88e3aec30f17177d3e8c8a628b8e11e491"
+    },
+    {
+      "path": "research/BT-ALLOCATION-CHALLENGE-001-CONSEQUENCE-ARCHITECTURE-CROSSWALK-v0.1.md",
+      "size_bytes": 16158,
+      "sha256": "7455e9b3c19e9b2ca1b0565b258c1a77c7a0d54750d9cec4ac1fe238e6c862f1"
     },
     {
       "path": "research/BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY-BENCHMARK-v0.1.md",
