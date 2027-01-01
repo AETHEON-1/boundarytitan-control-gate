@@ -297,7 +297,7 @@ No primary instrument reviewed here connects CoreWeave debt, lender syndicates, 
 
 The following primary records are required before any stronger conclusion:
 
-1. The complete PUCO case file for 26-1236-EL-AEC, including the application, SAA agreement, exhibits, comments, proposed orders and final order.
+1. The complete PUCO docket file for the companion Flagship SAA / reasonable-arrangement proceeding, including the verified docket identifier, application, SAA agreement, exhibits, comments, proposed orders and final order.
 2. The executed Definitive Cost Allocation Agreement, Transmission Agreement, equipment purchase agreement, retail service agreement, and all related collateral/security instruments.
 3. Actual collateral posting confirmations, invoices, payment histories, true-ups, refunds and cost-recovery schedules for the Piketon project.
 4. The final PJM System Upgrade Report and associated CEII model/data package, reviewed by an independent qualified reviewer.
