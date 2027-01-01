@@ -450,13 +450,13 @@ The source register above names the sources and assigns claim IDs. This locator 
 | H04 | https://www.ala.org/aboutala/1833 ; https://www.dp.la/exhibitions/history-us-public-libraries/beginnings/first-public-libraries |
 | H05 | https://www.loc.gov/about/history-of-the-library/ ; https://www.loc.gov/about/history-of-the-library/timeline/ |
 | H06 | https://guides.loc.gov/chronicling-america-carnegie-libraries/introduction ; https://carnegie.org/article/andrew-carnegies-library-legacy/ |
-| H07 | https://www.hhs.gov/ohrp/regulations-and-policy/guidance/faq/45-cfr-46/index.html ; https://cihr-irsc.gc.ca/e/53101.html |
+| H07 | https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg342.pdf ; https://www.hhs.gov/ohrp/regulations-and-policy/guidance/faq/45-cfr-46/index.html ; https://cihr-irsc.gc.ca/e/53101.html |
 | H08 | https://www.archives.gov/milestone-documents/brown-v-board-of-education |
 | H09 | https://www.archives.gov/milestone-documents/civil-rights-act |
-| H10 | https://www.ed.gov/about/ed-overview/required-notices/freedom-of-information-act-foia ; https://www.archives.gov/files/foia/pdf/your-right-to-federal-records.pdf |
-| H11 | https://www.justice.gov/opcl/overview-privacy-act-1974-2020-edition/introduction |
-| H12 | https://www.hhs.gov/ohrp/sites/default/files/the-belmont-report-508c_FINAL.pdf |
-| H13 | https://www.ada.gov/law-and-regs/ada/ |
+| H10 | https://www.justice.gov/sites/default/files/jmd/legacy/2014/01/25/act-pl89-487-1966.pdf ; https://www.justice.gov/jmd/ls/freedom-information-act-pl-89-487 ; https://www.ed.gov/about/ed-overview/required-notices/freedom-of-information-act-foia ; https://www.archives.gov/files/foia/pdf/your-right-to-federal-records.pdf |
+| H11 | https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg1896.pdf ; https://www.justice.gov/opcl/overview-privacy-act-1974-2020-edition/introduction |
+| H12 | https://www.hhs.gov/ohrp/sites/default/files/the-belmont-report-508c_FINAL.pdf ; https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html |
+| H13 | https://www.eeoc.gov/americans-disabilities-act-1990-original-text ; https://www.ada.gov/law-and-regs/ada/ |
 | H14 | https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html |
 | H15 | https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions ; https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/xhtml/CFR-2026-title16-vol1-sec312-5.html |
 | H16 | https://www.gida-global.org/careprinciples |
@@ -593,3 +593,18 @@ It also reports twelve tracked files missing from the current manifest:
 These failures concern repository-wide manifest reconciliation. They do not demonstrate that the research dossier's substantive claims are false, nor do the passing tests establish that the dossier is correct. The research branch does not silently rewrite these unrelated records.
 
 **Disposition:** doctrine alignment is supported at the principle level; claim-level source pinpoints, primary-source capture, independent counterevidence, complete 51-50 resolution, and full WordPress inventory remain open. The dossier remains a working paper. PR remains draft and unmerged. No publication, certification, or release is authorized.
+
+
+### 16.5 Primary-source locator pass
+
+A focused primary-source retrieval pass was completed for five U.S. historical/legal anchors. This improves locator quality but does not substitute for line-by-line legal analysis or a full jurisdictional review.
+
+| Claim IDs | Retrieved primary instrument | Exact locator / bounded finding | Remaining limit |
+|---|---|---|---|
+| H07 | National Research Act, Pub. L. 93-348, 88 Stat. 342 (12 July 1974) | GovInfo Statutes at Large PDF: https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg342.pdf . Title II establishes the National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research; the Act also requires institutional review board arrangements for covered federally supported research. | This supports the 1974 institutional and statutory history. It does not make the later Belmont Report itself a statute. Retrieve and cite exact sections/pages for any detailed claim about IRB obligations or statutory scope. |
+| H10 | FOIA, Pub. L. 89-487, 80 Stat. 250 (4 July 1966) | DOJ-hosted original public-law PDF: https://www.justice.gov/sites/default/files/jmd/legacy/2014/01/25/act-pl89-487-1966.pdf . The enacted text provides for agency records access on request, subject to statutory exemptions, and states an effective date one year after enactment. | The original Act was later amended substantially. Any present-day description must cite the current 5 U.S.C. § 552 and distinguish the 1966 enactment from current law. |
+| H11 | Privacy Act of 1974, Pub. L. 93-579, 88 Stat. 1896 (31 December 1974) | GovInfo Statutes at Large PDF: https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg1896.pdf . The original Act states its purpose includes safeguarding privacy from misuse of federal records and granting individuals access to records about them held by federal agencies. | Enactment date and effective date are distinct; current scope and exceptions require the amended 5 U.S.C. § 552a, not the original enactment alone. |
+| H12 | Belmont Report (18 April 1979) | HHS-hosted original report: https://www.hhs.gov/ohrp/sites/default/files/the-belmont-report-508c_FINAL.pdf . HHS also provides the report's official HTML transcription: https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html . | Ethical principles and research-ethics guidance must not be mislabeled as a universally binding consent statute. |
+| H13 | Americans with Disabilities Act of 1990, Pub. L. 101-336 | EEOC-hosted original text: https://www.eeoc.gov/americans-disabilities-act-1990-original-text . The page explicitly identifies the text as the original law without subsequent amendments. | For current legal claims, use the ADA as amended and identify the applicable title, covered entity, and facts. |
+
+**Source-chain rule reinforced:** original enactment, current codification, agency explanation, and ethical/institutional guidance are different source objects. Do not substitute one for another. For FOIA and the Privacy Act in particular, the original public law establishes historical enactment; current statutory coverage requires current codified text and amendments.
