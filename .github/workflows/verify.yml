@@ -29,11 +29,6 @@ jobs:
         run: npm test -- --coverage=false
       - name: Run Python handoff tests
         run: npm run test:python
-      - name: Diagnostic manifest artifact bytes (temporary)
-        run: |
-          wc -c research/evidence/BT-PR334-VERIFY-FAILURE-RECONCILIATION-001-v0.1.md
-          sha256sum research/evidence/BT-PR334-VERIFY-FAILURE-RECONCILIATION-001-v0.1.md
-          node -e "const m=require('./CURRENT-REPOSITORY-MANIFEST.json'); console.log(m.files.find(x=>x.path==='research/evidence/BT-PR334-VERIFY-FAILURE-RECONCILIATION-001-v0.1.md'))"
       - name: Verify repository state
         run: npm run verify:state
       - name: Reproduce pinned Foundry package (synthetic only)
