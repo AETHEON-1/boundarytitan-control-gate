@@ -16,7 +16,7 @@ Your first question does not have to be whether the system used artificial intel
 
 That question belongs in offices, classrooms, hospitals, banks, courts, workplaces, public agencies, online platforms, and family decisions. AI makes it more urgent in some settings, but it did not invent the underlying problem. Institutions have always controlled records, expertise, procedures, and access to decisions.
 
-The history is not a straight march from ignorance to enlightenment. Writing made records durable. Printing made texts reproducible at greater scale. Libraries organized access, but access was shaped by membership, geography, race, class, language, and institutional priorities. Civil-rights, privacy, public-records, and research-ethics frameworks later created specific ways to contest certain decisions and practices. Each development opened doors. Each also left gates, exceptions, and people outside.
+The history is not a straight march from ignorance to enlightenment. Writing made records durable. Printing made texts reproducible at greater scale. Libraries organized access, but access was shaped by membership, geography, race, class, language, and institutional priorities. In the Jim Crow South, public libraries excluded Black readers or offered separate and unequal services; historical research documents white-only Carnegie facilities and uneven branch access. A library could be public in name and still deny equal access in practice. Civil-rights, privacy, public-records, and research-ethics frameworks later created specific ways to contest certain decisions and practices. Each development opened doors. Each also left gates, exceptions, and people outside.
 
 AI adds a new intermediary. It can translate dense documents, compare policies, help prepare questions, and make unfamiliar procedures easier to inspect. It can also produce confident errors, hide the source of a claim, reproduce a flawed classification, or become another gatekeeper between a person and the institution.
 
@@ -146,5 +146,7 @@ When a decision affects your life, you are allowed to ask how it was made. The e
 11. Bastani et al., “Generative AI without guardrails can harm learning,” *PNAS* (2025), DOI: 10.1073/pnas.2422633122: https://www.pnas.org/doi/10.1073/pnas.2422633122
 12. “AI tutoring outperforms in-class active learning,” randomized controlled trial (2025): https://pubmed.ncbi.nlm.nih.gov/40537565/
 13. “A systematic review of AI-driven intelligent tutoring systems in K-12 education” (2025): https://www.nature.com/articles/s41539-025-00320-7
+14. Digital Public Library of America, “Segregated Libraries” and “Southern Services for African Americans”: https://dp.la/exhibitions/history-us-public-libraries/segregated-libraries and https://dp.la/exhibitions/history-us-public-libraries/segregated-libraries/services-african-americans
+15. Cheryl Knott, *Not Free, Not for All: Public Libraries in the Age of Jim Crow* (University of Massachusetts Press, 2015): https://www.jstor.org/stable/j.ctt1hd1917
 
 **Editorial holds:** Verify current law and jurisdiction before publication; obtain historian review of the global chronology; add affected-party perspectives; check all links and pinpoint references; preserve counterevidence; secure independent editorial review. This draft does not claim the BoundaryTitan kernel is empirically validated.
