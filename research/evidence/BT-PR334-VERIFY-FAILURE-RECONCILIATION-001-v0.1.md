@@ -97,3 +97,53 @@ This reconciliation repairs a repository evidence ledger. It does not establish 
 The Allocation finding remains **PARTIAL TRACEABILITY / CROSS-RECORD INTEGRATION GAP / MATERIAL PRIMARY EVIDENCE STILL MISSING**. The Four As remain diagnostic lenses.
 
 **CAN ⊬ MAY. Freeze the evidence. Never freeze the search.**
+
+
+## 7. Repair execution and final verification
+
+**Repair commit:** `313542f6e45027dd1f4a51970035c21f650aa942`  
+**Repair:** Updated `CURRENT-REPOSITORY-MANIFEST.json` from the exact branch contents. Five existing digest entries were refreshed and fourteen tracked-file entries were added: the thirteen entries exposed by the latest failure set plus this reconciliation artifact. The updated index, both PJM research artifacts, and this failure record are now represented. No source file content was rewritten to suppress a discrepancy. The historical release manifest and release-check records were not changed.
+
+### All failed PR workflow runs inspected
+
+Nine failed PR-event runs were enumerated and their job summaries checked. Every one had exactly one failed step: `Verify repository state`. No TypeScript, Jest, Python, or Foundry failure was recorded in those job summaries.
+
+- 53195324761
+- 53195433292
+- 53195480460
+- 53195529596
+- 53195552493
+- 53198976996
+- 53198986388
+- 53199217749
+- 53199590599
+
+These runs refer to earlier immutable commit snapshots. They were not individually rerun: doing so would retest obsolete trees with the known stale manifest. The repaired current PR head was tested by fresh push and pull-request events instead.
+
+### Fresh verification on repaired head
+
+Head: `313542f6e45027dd1f4a51970035c21f650aa942`
+
+| Workflow | Run | Result |
+|---|---:|---|
+| Push | [53199868802](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/53199868802) | SUCCESS |
+| Pull request | [53199876525](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/53199876525) | SUCCESS |
+
+Both fresh runs completed all workflow steps successfully:
+- Dependency installation: PASS.
+- TypeScript typecheck: PASS.
+- Jest: 36 suites / 112 tests PASS.
+- Python handoff tests: 16 PASS.
+- Repository-state verification: PASS — 411 repository files; current tree ledger matches.
+- Synthetic Foundry package reproduction: PASS. The run reports 35/35 atomic, 1,225/1,225 pair, 42,875/42,875 triple, 35/35 injection and 10/10 boundary cases, with no reported failures. This is a synthetic reproduction only; it is not independent or empirical validation.
+
+Non-failing warnings remain:
+- npm reports one moderate-severity dependency vulnerability.
+- Deprecated `inflight` and `glob` packages are reported during installation.
+- GitHub warns that actions pinned to Node.js 20 are being forced to Node.js 24.
+
+These warnings are not silently reclassified as failures or as resolved. They remain separate maintenance observations for a later dependency/action review.
+
+**Current PR state:** #334 remains OPEN, DRAFT, unmerged. Main remains at base SHA `237ce6f322cb4c7d785348b06d50caecb398bd80`. No merge, approval, deployment, certification, doctrine change, schema change, Allocation lane or implementation was performed.
+
+**Final CI disposition on current head:** BOUNDED VERIFICATION PASS. Historical failed runs remain preserved as failed historical observations; the repaired head now passes both push and PR workflows.
