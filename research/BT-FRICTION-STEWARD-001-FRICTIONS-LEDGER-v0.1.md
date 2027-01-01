@@ -200,3 +200,35 @@ Not established:
 Freeze the evidence. Never freeze the search.
 
 CAN ⊬ MAY. ⚒
+
+
+## 11. Further challenge of the v0.2 candidate — 2027-01-01
+
+### FLS-0006 — Common-mode source compromise
+- State: DESIGN GAP IDENTIFIED.
+- Finding: An investigator who does not trust Friction may still rely on the same compromised source, source administrator, event pipeline, parser, clock or storage domain.
+- Consequence: Investigator independence alone does not establish source independence or event truth.
+- Required v0.2 challenge: disclose common-mode dependencies and identify cases where source-side omission is not detectable.
+
+### FLS-0007 — Repository history is not immutable custody
+- State: DESIGN LIMITATION IDENTIFIED.
+- Finding: A Git branch and its commit history are useful versioned records, but repository administrators and actors with sufficient permissions may alter refs or history. A repository copy is not automatically independent or immutable evidence custody.
+- Consequence: This branch is a reviewable working record, not a tamper-proof archive. Independent snapshots or separately controlled custody would be needed for stronger claims.
+
+### FLS-0008 — Hashes do not establish event reality
+- State: DESIGN LIMITATION IDENTIFIED.
+- Finding: Integrity checks can detect byte changes relative to a known digest. They cannot prove that an event was not omitted before capture, that the source was truthful, or that the event description corresponds to reality.
+- Consequence: v0.2 must separate byte integrity, source authenticity, source completeness and event truth.
+
+### FLS-0009 — Independent reconstruction protocol drafted
+- State: PROPOSED; NOT EXECUTED.
+- Artifact: `BT-FRICTION-STEWARD-001-INDEPENDENT-RECONSTRUCTION-CHALLENGE-PROTOCOL-v0.1.md`.
+- Includes 24 seeded challenge conditions, including common-mode source compromise, shared parser failure, repository history rewrite and ground-truth custodian failure.
+- No fixture corpus, independent custodian, investigator, test execution or result currently exists.
+
+### FLS-0010 — Repository documentation placement
+- State: EXECUTED; REMOTE CONTENT VERIFIED AFTER WRITE.
+- Branch: `research/frictions-ledger-reconstruction-2027-01-01`.
+- Base: `237ce6f322cb4c7d785348b06d50caecb398bd80`.
+- Three initial research artifacts were created in separate commits. A reconstruction challenge protocol and README index update are being added to this branch.
+- No main-branch change, merge, implementation or deployment is authorized.
