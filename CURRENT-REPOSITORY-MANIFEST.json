@@ -52,8 +52,8 @@
     },
     {
       "path": "03-DOCTRINE-INVARIANT-REGISTER.md",
-      "size_bytes": 3902,
-      "sha256": "21082289d968373eab56c79ec522197abdd051d1673fb62575864bfb9b1e492e"
+      "size_bytes": 4570,
+      "sha256": "9c5995a5c391764ede33ab9949379d1e8cf4c0d164f89b031f151bae18c32f55"
     },
     {
       "path": "04-GLOSSARY.md",
@@ -137,8 +137,8 @@
     },
     {
       "path": "19-TRACEABILITY-LEDGER.md",
-      "size_bytes": 1192,
-      "sha256": "0a2fdb519064a9c87f7652a696392185325c066ed23cd882fd67dc8cd3aa26b5"
+      "size_bytes": 5597,
+      "sha256": "e8c7694c9cb169a75ce86a80ccfdb0ef1d67fe897025d1445723fca83103d938"
     },
     {
       "path": "20-BREAK-PASS-REPORT.md",
@@ -511,6 +511,11 @@
       "sha256": "074d2816158d7cca02bc0191aa1f01ca09b75d54c8e260b484cc72a4c393098b"
     },
     {
+      "path": "encyclopedia-of-chaos/2026-12-26-operational-enforcement-investigation-stopping-point.md",
+      "size_bytes": 11008,
+      "sha256": "6b429a57e5517eb672586e97907e317c60c264c622a9b0ed98dc508ff45d6775"
+    },
+    {
       "path": "encyclopedia-of-chaos/implementation/candidates.json",
       "size_bytes": 10488,
       "sha256": "420cb4dfe4c64050418cd478efb8396f8e6b61e0a3fe63ec814d05b1442db15d"
@@ -696,6 +701,11 @@
       "sha256": "55715acb1b53cc2456220a82b34e088e71555d43669b7806a1712fcef54f3b35"
     },
     {
+      "path": "FRICTION-GOVERNING-PRINCIPLE-v0.1.md",
+      "size_bytes": 4495,
+      "sha256": "3e097456b3b8df3ebd41a4bb96615ea790ef4af096289373c3204ed14c713f01"
+    },
+    {
       "path": "GITHUB_RELEASE_STAGING.md",
       "size_bytes": 824,
       "sha256": "e4a3cdab98302131c58054bcb0d1d448f1c4a881eb8e41908f75911dbf3bb8b2"
@@ -852,13 +862,18 @@
     },
     {
       "path": "public-outreach-log/README.md",
-      "size_bytes": 4309,
-      "sha256": "c551ff5371ffefb75d5a2ae9888a2d7bf2c6f02f268180176d946be9e98d8d8d"
+      "size_bytes": 11526,
+      "sha256": "59d086c5e8915aee1bfaaa5c1189a62901bb305b4848061bb842b7bf901aea10"
     },
     {
       "path": "PUBLICATION_MANIFEST.md",
       "size_bytes": 1017,
       "sha256": "9e7686e73f1863fb743ece618b5b888fb89422ff5e89446a3dd8a06891222042"
+    },
+    {
+      "path": "publications/wordpress/drafts/the-decision-is-yours-to-question-v0.1.md",
+      "size_bytes": 15040,
+      "sha256": "e5567da82215ba7eccd552569e5affcf71b594d37021dcaa9949c57c3e8895b3"
     },
     {
       "path": "publications/wordpress/the-carpenter-who-checked-the-code.md",
@@ -957,13 +972,23 @@
     },
     {
       "path": "research/AI-DISRUPTION-HISTORICAL-CHRONOLOGY-AND-15-DOMAIN-EVIDENCE-MATRIX-v0.1.md",
-      "size_bytes": 77185,
-      "sha256": "9c9b9e3ffa9d9b6fa7d961416dd7115f9b19c530991367121545d815e14382c1"
+      "size_bytes": 90562,
+      "sha256": "2cf00fa4b0688e5ddb2bea5c2d229b25556227fcf0ad120a512def33d986722e"
+    },
+    {
+      "path": "research/backlog/continuity/BACKLOG-CONTINUITY-2026-12-22.md",
+      "size_bytes": 9766,
+      "sha256": "a1f805d6818894d338f328c15677fc89fbd9e21b8cb76d3f684663f07729ecb7"
     },
     {
       "path": "research/BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY-BENCHMARK-v0.1.md",
       "size_bytes": 5212,
       "sha256": "d367c793babdc5f19a5695754186f36bf5756a5a8f65fa8e1df12086c9061a75"
+    },
+    {
+      "path": "research/BT-SI-FORCE-XREF-2026-12-22-v0.1.md",
+      "size_bytes": 13877,
+      "sha256": "9214db560b61cc72b82a65b021d9f28e3a1e0266b8d21ececc226d477e15036f"
     },
     {
       "path": "research/candidates/2026-10-16-external-evidence/BT-OWKS-20261016-C3-C5-REVOCATION-GAP.json",
@@ -1091,9 +1116,24 @@
       "sha256": "28352476bf95209ede145a657954c0a1a5ef7518446ec5de9ce2a465e9c0e669"
     },
     {
+      "path": "research/candidates/BT-CEaaS-IR-CHALLENGE-001-independent-blind-routing-v0.1.md",
+      "size_bytes": 11188,
+      "sha256": "24a4982981618679de2d12cba2820906d875b7c9048f52cdebc504323756d3cf"
+    },
+    {
+      "path": "research/candidates/BT-CEaaS-IR-CHALLENGE-001-outreach-status-2026-12-27.md",
+      "size_bytes": 4353,
+      "sha256": "1c5c20200ce6a5dcf4bb7e8ce0ac160a67bcf0805d63e53b370c5ec037e507c6"
+    },
+    {
       "path": "research/candidates/NSA-NSANET-OUTAGE-BT-HC-004-EVIDENCE-MAP-2026-11-20.md",
       "size_bytes": 10808,
       "sha256": "d210398a2e804d0e0c72691242e0c6353e87e7bb080d9cd45443b0a0f335dfe4"
+    },
+    {
+      "path": "research/evidence/BT-ACQ-UKAISI-2026-001-specialist-handoff-v0.1.md",
+      "size_bytes": 25864,
+      "sha256": "3b7487219d0146cd49f282cfca9977a5ae9b1719872e38871cc9f2563c5fc5ac"
     },
     {
       "path": "research/evidence/BT-BCS-AZURE-20261213-blind-first-pass-packet-v0.1.md",
@@ -1161,6 +1201,11 @@
       "sha256": "756625ce821980897545b68ca27ebf5b562372e23b261ff8de8953ea04f239e2"
     },
     {
+      "path": "research/evidence/BT-EXTRACT-REPORT-PROVENANCE-RECONCILIATION-2026-12-27.md",
+      "size_bytes": 12264,
+      "sha256": "d8b8f7e60da836cb3d1458afbcdb70e88d96f8010c97df1538bc0c3edeb9d152"
+    },
+    {
       "path": "research/evidence/BT-FINANCIAL-SYSTEM-AI-CYBER-SPECIALIST-HANDOFF-20261215-v0.1.md",
       "size_bytes": 21813,
       "sha256": "e6e902bf47dfaabeee2f45a002132075c203200b3ea9e60426e3f2d9c22ec9db"
@@ -1169,6 +1214,16 @@
       "path": "research/evidence/BT-GLOBAL-AC-LEDGER-001-v0.1.md",
       "size_bytes": 21932,
       "sha256": "0effb6ab37ae0767d8ad5be811cfb80f783cb2e0e0230a52303c53ef574e80c8"
+    },
+    {
+      "path": "research/evidence/BT-METR-20261222-specialist-handoff-ledger-v0.1.md",
+      "size_bytes": 10632,
+      "sha256": "fa7aa25b3c6bd287905c659abd1b614ac2bdde8ccd9337efe7c8c842d612a14e"
+    },
+    {
+      "path": "research/evidence/BT-PUC-06-REVIEWER-CONTESTABILITY-SPECIALIST-HANDOFF-20261219-v0.1.md",
+      "size_bytes": 28161,
+      "sha256": "6a9706c402d994b6cf98d5537defbd086954a1b8fb3694494a7b74879b9be618"
     },
     {
       "path": "research/evidence/BT-SCI-2026-001-mitochondrial-71THz.md",
@@ -1184,6 +1239,11 @@
       "path": "research/evidence/DOCUMENTATION-RECONCILIATION-REGISTER-20261215-v0.1.md",
       "size_bytes": 11838,
       "sha256": "b7e4285fe0097f93f59d2ad828d3b608103b33119f5167268b854461d89307d5"
+    },
+    {
+      "path": "research/KNOWLEDGE-PRESERVATION-AND-SOVEREIGNTY-STANDARD-v0.1.md",
+      "size_bytes": 3792,
+      "sha256": "7b4b4746cf18a3383e671040790e8febf8d254d536a9c560aa4a6e09cf6e1017"
     },
     {
       "path": "research/quora-lane/RESPONSE-RECONCILIATION-v0.1.md",
@@ -1214,6 +1274,11 @@
       "path": "research/repository-integrity/MANIFEST-FAILURE-REPAIR-20261019.md",
       "size_bytes": 3177,
       "sha256": "ae8dfed4c64aa77d0d19bdba5a94b89cd4fe787f9d6d8e58a69a214c845daf80"
+    },
+    {
+      "path": "research/specifications/CR-01-FOUNDATION-SPEC-v0.1.md",
+      "size_bytes": 28418,
+      "sha256": "1f486b8e05356330e5ff00bd8dcced587595271ee9f7ff9878446d54933f701e"
     },
     {
       "path": "REVIEW-SURFACE-BOUNDARY.md",
@@ -1287,8 +1352,8 @@
     },
     {
       "path": "source-manifest.csv",
-      "size_bytes": 2373,
-      "sha256": "b469137f63bf6d19f7cb540da29e26b8d884e8f8f5ccbdf8608c85683d453030"
+      "size_bytes": 2921,
+      "sha256": "404c5866d7116c42e66229b743361304f9f90aaf31e4ee299290a9cf0107b4fe"
     },
     {
       "path": "SPECIALIST-HANDOFF-PR8-PR11-v0.1.md",
