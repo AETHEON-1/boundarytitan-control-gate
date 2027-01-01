@@ -33,7 +33,7 @@ No reviewed primary record establishes that PORTS-Pike was included in a specifi
 
 ## 3. Candidate register and public conflict screen
 
-Public qualifications and contact channels were checked against official professional or institutional pages on 2027-01-01. This is a preliminary public-source screen, not a completed conflict check. No candidate has disclosed current clients, engagements, financial interests, prior participation in the relevant dockets, or relationships with the named project parties. Do not describe any candidate as conflict-free or independent.
+Public qualifications and contact channels were checked against official professional or institutional pages on 2027-01-01. This is a preliminary public-source screen, not a completed conflict check. Public source pages: [Bojko](https://carpenterlipps.com/attorneys/Kimberly-W-Bojko); [Eldean](https://www.wrightlaw.com/professional/adam-eldean/); [Proaño](https://www.bakerlaw.com/professionals/david-f-proano/); [Nelson](https://www.powersystem.org/team-members/nick-nelson/); [CRA Energy Practice](https://www.crai.com/industries/energy/) and [CRA market-design practice](https://www.crai.com/industries/energy/developers-ipps/market-design-competition/); [Hissom](https://www.utilityeducation.com/) (profile/contact page used for the email address); [OCC contact](https://www.occ.ohio.gov/contact-us). No candidate has disclosed current clients, engagements, financial interests, prior participation in the relevant dockets, or relationships with the named project parties. Do not describe any candidate as conflict-free or independent.
 
 | Workstream | Candidate / contact | Publicly documented fit | Public conflict indicators / limits | Screen status |
 |---|---|---|---|---|
@@ -154,7 +154,19 @@ BoundaryTitan research routing
 
 **Candidate status at preparation:** No conflict disclosures received. No candidate cleared. No acceptance or independent finding established.
 
-**Message status:** Pending dispatch and post-send receipt recording.
+**Message status:** Seven messages SENT via the connected Gmail account on 2027-01-01. The Gmail send action returned message/thread identifiers for all seven. This establishes dispatch through the account, not recipient delivery, reading, acceptance or conflict clearance.
+
+| Candidate / route | Recipient | Gmail message ID | Thread ID | Status |
+|---|---|---|---|---|
+| Kimberly W. Bojko — PUCO / SAA | bojko@carpenterlipps.com | 1a2d30e623d59559 | 1a2d30e623d59559 | SENT; delivery not independently confirmed |
+| Adam Eldean — FERC / PJM tariff | eldean@wrightlaw.com | 1a2d30e84b0e0d2c | 1a2d30e84b0e0d2c | SENT; delivery not independently confirmed |
+| David F. Proaño — project contracts | dproano@bakerlaw.com | 1a2d30eb9b041cfb | 1a2d30eb9b041cfb | SENT; elevated conflict risk disclosed in request |
+| Nick Nelson — rates / retail contracts | nickn@powersystem.org | 1a2d30ee12447521 | 1a2d30ee12447521 | SENT; elevated conflict risk disclosed in request |
+| CRA Energy Practice — named PJM market specialist referral | energypractice@crai.com | 1a2d30f00b5e73e6 | 1a2d30f00b5e73e6 | SENT; institutional referral, named candidate pending |
+| Russ Hissom — utility accounting | russ.hissom@utilityeducation.com | 1a2d30f63f29fa7b | 1a2d30f63f29fa7b | SENT; elevated conflict risk disclosed in request |
+| Office of the Ohio Consumers' Counsel — external consumer-side referral | occ@occ.ohio.gov | 1a2d30f804bdd156 | 1a2d30f804bdd156 | SENT; referral request only, not independent review |
+
+No attachments or nonpublic materials were sent. Each message asked for disclosures before substantive document sharing. The market-data specialist workstream remains only partially routed: CRA was asked for a named referral; no named independent PJM load-registry / EDC-to-LSE data reconstruction specialist has yet been identified.
 
 ## 8. Stop conditions and review controls
 
