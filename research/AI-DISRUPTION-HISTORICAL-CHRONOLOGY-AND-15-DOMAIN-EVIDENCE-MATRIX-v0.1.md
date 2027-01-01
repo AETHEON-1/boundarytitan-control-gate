@@ -436,3 +436,56 @@ The following remain unresolved and must not be hidden by the size of the source
 - **Authority state:** no permission, certification, legal conclusion, or release is created by this record.
 
 > Freeze the evidence. Never freeze the search.
+
+
+## 14. Canonical source locators
+
+The source register above names the sources and assigns claim IDs. This locator table makes the chain directly traversable. Where a source is a summary rather than the original instrument, the publication team must retrieve the original instrument before making a legal or historical quotation.
+
+| ID | Canonical locator |
+|---|---|
+| H01 | https://education.asianart.org/resources/the-invention-of-woodblock-printing-in-the-tang-and-song-dynasties/ ; https://www.une.edu.au/info-for/visitors/museums/museum-of-antiquities/exhibitions-and-programs/codebreaker-challenge/printing |
+| H02 | https://guides.loc.gov/gutenberg/the-printer ; https://academic.oup.com/reference/62338/reference-article-abstract/554183151 |
+| H03 | https://library.chethams.com/about/history/ |
+| H04 | https://www.ala.org/aboutala/1833 ; https://www.dp.la/exhibitions/history-us-public-libraries/beginnings/first-public-libraries |
+| H05 | https://www.loc.gov/about/history-of-the-library/ ; https://www.loc.gov/about/history-of-the-library/timeline/ |
+| H06 | https://guides.loc.gov/chronicling-america-carnegie-libraries/introduction ; https://carnegie.org/article/andrew-carnegies-library-legacy/ |
+| H07 | https://www.hhs.gov/ohrp/regulations-and-policy/guidance/faq/45-cfr-46/index.html ; https://cihr-irsc.gc.ca/e/53101.html |
+| H08 | https://www.archives.gov/milestone-documents/brown-v-board-of-education |
+| H09 | https://www.archives.gov/milestone-documents/civil-rights-act |
+| H10 | https://www.ed.gov/about/ed-overview/required-notices/freedom-of-information-act-foia ; https://www.archives.gov/files/foia/pdf/your-right-to-federal-records.pdf |
+| H11 | https://www.justice.gov/opcl/overview-privacy-act-1974-2020-edition/introduction |
+| H12 | https://www.hhs.gov/ohrp/sites/default/files/the-belmont-report-508c_FINAL.pdf |
+| H13 | https://www.ada.gov/law-and-regs/ada/ |
+| H14 | https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html |
+| H15 | https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions ; https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/xhtml/CFR-2026-title16-vol1-sec312-5.html |
+| H16 | https://www.gida-global.org/careprinciples |
+| H17 | https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=OJ%3AL_202401689 ; https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline |
+| H18 | https://www.consumerfinance.gov/compliance/circulars/circular-2022-03-adverse-action-notification-requirements-in-connection-with-credit-decisions-based-on-complex-algorithms/ |
+| H19 | https://www.unesco.org/en/artificial-intelligence/mil-age-ai |
+| H20 | https://www.unesco.org/en/articles/reporting-artificial-intelligence |
+| H21 | https://sites.ed.gov/idea/IDEA-History |
+| H22 | https://www.archives.gov/milestone-documents/brown-v-board-of-education |
+| H23 | https://www.fda.gov/medical-devices/super-intelligence-enabled-medical-devices/transparency-machine-learning-enabled-medical-devices-guiding-principles |
+| H24 | https://nysba.org/wp-content/uploads/2023/02/Approved-Report-and-Recommendations-on-AI-and-Access-to-Justice-in-2025.pdf |
+| H25 | https://webfiles.nycourts.gov/public/2026-01/ai-annual-report-2025.pdf |
+| H26 | https://www.eeoc.gov/ai ; https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page |
+| H27 | https://www.ada.gov/resources/ai-guidance/ |
+| H28 | https://www.consumerfinance.gov/compliance/circulars/circular-2022-03-adverse-action-notification-requirements-in-connection-with-credit-decisions-based-on-complex-algorithms/ ; https://www.consumerfinance.gov/archive/newsroom/cfpb-issues-guidance-on-credit-denials-by-lenders-using-artificial-intelligence/ |
+| H29 | https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-surveillance-pricing-study-indicates-wide-range-personal-data-used-set-individualized-consumer |
+| H30 | https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/automated-decision-making/algorithmic-impact-assessment.html ; https://publications.gc.ca/collections/collection_2021/sct-tbs/BT48-31-2021-eng.pdf |
+| H31 | https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/automated-decision-making/guide-scope-directive-automated-decision-making.html |
+| H32 | https://www.oecd.org/en/publications/governing-with-artificial-intelligence_795de142-en/full-report/ai-in-civic-participation-and-open-government_51227ce7.html |
+| H33 | https://www.undp.org/sites/g/files/zskgke326/files/2026-10/global_landscape_undp_analysis_ai_in_electoral_administration.pdf |
+| H34 | https://www.oecd.org/en/publications/artificial-intelligence-in-science_a8d820bd-en/full-report/improving-reproducibility-of-artificial-intelligence-research-to-increase-trust-and-productivity_ba027c51.html |
+| H35 | https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf |
+| H36 | https://www.cambridge.org/core/journals/cambridge-forum-on-ai-culture-and-society/article/ai-assistants-in-the-archive-and-the-lure-of-instant-history/FE6E0D82623088BE58D7D070B432E753 |
+| H37 | https://www.nist.gov/programs-projects/building-digitization-and-semantic-interoperability |
+| H38 | https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf |
+| H39 | https://www.ftc.gov/news-events/news/press-releases/2026/08/ftc-finalizes-orders-cox-media-group-two-other-firms-settling-charges-they-deceived-customers-about |
+| H40 | https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=OJ%3AL_202401689 ; https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf |
+| H41 | https://ers.usda.gov/publications/105893 |
+| H42 | https://www.unesco.org/en/articles/leveraging-unesco-normative-instruments-ethical-generative-ai-use-indigenous-data |
+| H43 | https://www.oecd.org/en/publications/governing-with-artificial-intelligence_795de142-en/full-report/ai-in-civic-participation-and-open-government_51227ce7.html |
+
+**Locator note:** Links are canonical entry points discovered during the bounded search. Before publication, capture stable document versions, publication dates, authorship, page/paragraph pinpoint, and any current legal amendments. A link resolving successfully is not a source-integrity check.
