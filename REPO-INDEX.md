@@ -208,3 +208,10 @@ This index is an inventory and navigation aid. It is not a certification, releas
 | `BT-MSI-001-SPECIALIST-HANDOFF-v0.1.md` | Prepared role-based independent challenge request; not assigned or sent |
 
 Final recorded CI: [50448476127](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/50448476127). Synthetic-only verification. Empirical comparison, independent specialist reproduction, and physical validation are not established.
+
+
+## Allocation challenge research
+
+| File | Role |
+|---|---|
+| `research/BT-ALLOCATION-CHALLENGE-001-CONSEQUENCE-ARCHITECTURE-CROSSWALK-v0.1.md` | Research-only crosswalk testing whether existing Consequence architecture can identify power accumulation, agency loss, benefit distribution, involuntary exposure, effective contestability, and structural persistence. No doctrine or implementation change. |
