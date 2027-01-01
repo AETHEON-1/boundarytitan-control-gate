@@ -168,6 +168,8 @@ Access date for all web sources below: **2027-01-01**. URLs are source locators,
 | H44 | Bastani et al., PNAS (2025), “Generative AI without guardrails can harm learning” | S/C | Field experiment finds practice gains but possible unaided learning losses without safeguards in a high-school math context | Context-specific; not a universal anti-AI finding |
 | H45 | Randomized college trial of a pedagogically designed AI tutor (2025) | S/C | Custom AI tutor outperformed comparison active-learning class on measured learning outcomes in that setting | Does not generalize to generic chatbots or all learners |
 | H46 | Systematic review of K-12 AI tutoring systems (2025) | S | 28 studies / 4,597 students; generally positive effects, attenuated against non-intelligent tutoring comparators | Varied quasi-experimental designs; longer and more diverse studies needed |
+| H47 | Digital Public Library of America, “Segregated Libraries” and “Southern Services for African Americans” | I/C | Documents racial exclusion, segregated branches, uneven services, and local organizing in U.S. public-library history | Curated historical synthesis; follow linked archival objects and local records for specific claims |
+| H48 | Cheryl Knott, *Not Free, Not for All: Public Libraries in the Age of Jim Crow* (2015) | S | Scholarly monograph documents exclusion and separate, smaller facilities/collections for Black Americans | Focused on U.S. Jim Crow public-library history, not all library systems or countries |
 
 ## 6. Domain-specific claim cards
 
@@ -452,7 +454,7 @@ The source register above names the sources and assigns claim IDs. This locator 
 | H03 | https://library.chethams.com/about/history/ |
 | H04 | https://www.ala.org/aboutala/1833 ; https://www.dp.la/exhibitions/history-us-public-libraries/beginnings/first-public-libraries |
 | H05 | https://www.loc.gov/about/history-of-the-library/ ; https://www.loc.gov/about/history-of-the-library/timeline/ |
-| H06 | https://guides.loc.gov/chronicling-america-carnegie-libraries/introduction ; https://carnegie.org/article/andrew-carnegies-library-legacy/ |
+| H06 | https://guides.loc.gov/chronicling-america-carnegie-libraries/introduction ; https://carnegie.org/article/andrew-carnegies-library-legacy/ ; counterevidence: H47/H48 on segregated Carnegie and public libraries |
 | H07 | https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg342.pdf ; https://www.hhs.gov/ohrp/regulations-and-policy/guidance/faq/45-cfr-46/index.html ; https://cihr-irsc.gc.ca/e/53101.html |
 | H08 | https://www.archives.gov/milestone-documents/brown-v-board-of-education |
 | H09 | https://www.archives.gov/milestone-documents/civil-rights-act |
@@ -490,6 +492,8 @@ The source register above names the sources and assigns claim IDs. This locator 
 | H41 | https://ers.usda.gov/publications/105893 |
 | H42 | https://www.unesco.org/en/articles/leveraging-unesco-normative-instruments-ethical-generative-ai-use-indigenous-data |
 | H43 | https://www.oecd.org/en/publications/governing-with-artificial-intelligence_795de142-en/full-report/ai-in-civic-participation-and-open-government_51227ce7.html |
+| H47 | https://dp.la/exhibitions/history-us-public-libraries/segregated-libraries ; https://dp.la/exhibitions/history-us-public-libraries/segregated-libraries/services-african-americans |
+| H48 | https://www.jstor.org/stable/j.ctt1hd1917 |
 
 **Locator note:** Links are canonical entry points discovered during the bounded search. Before publication, capture stable document versions, publication dates, authorship, page/paragraph pinpoint, and any current legal amendments. A link resolving successfully is not a source-integrity check.
 
@@ -674,7 +678,7 @@ A targeted public-site search found an existing article corpus that materially o
 | Library Company of Philadelphia (1731) | H04: ALA history and subscription model | Subscription library is not equivalent to a free municipal public library. |
 | Library of Congress (1800) | H05: LOC official history and timeline | Initially established for Congress; later public and research functions developed over time. |
 | Peterborough Town Library (1833) | H04: DPLA / ALA historical accounts | Specific municipal milestone; does not establish universal literacy or equal access. |
-| Carnegie libraries | H06: LOC and Carnegie Corporation histories | Philanthropic expansion did not remove local exclusion, segregation, or unequal distribution. |
+| Carnegie libraries | H06: LOC and Carnegie Corporation histories; H47/H48: segregated-library historical evidence | Philanthropic expansion coexisted with racially segregated branches and unequal access; analyze local histories rather than infer universal inclusion. |
 | Brown v. Board (1954) | H08: 347 U.S. 483 (1954), especially 495 | Holding concerns state-sponsored racial segregation in public schools; implementation was contested and incomplete. |
 | Civil Rights Act (1964) | H09: Pub. L. 88-352, Title VI §§ 601–602; 78 Stat. 252 | Multiple titles have distinct scopes; Title VI concerns federally assisted programs. |
 | FOIA (1966) | H10: Pub. L. 89-487, § 3; 80 Stat. 250; compare current 5 U.S.C. § 552 | Original law is historical; current access and exemptions have been amended. |
@@ -699,8 +703,8 @@ The previous dossier described CFPB Circular 2022-03 as current source material.
 ### 17.5 Evidence limitations and independent challenge queue
 
 1. The chronology remains a selected overview, not a comprehensive world history of literacy, recordkeeping, or knowledge systems.
-2. H01's East Asian chronology needs historian review of dates, transmission, and distinctions among woodblock and movable type.
-3. Library milestones require local histories of exclusion, membership, race, class, disability, language, and geographic access.
+2. H01's East Asian chronology needs historian review of dates, transmission, and distinctions among woodblock and movable type. The 868 Diamond Sutra is a surviving dated example, not the beginning of printing; specialist conservation research describes it as a complete surviving printed book.
+3. Library milestones require local histories of exclusion, membership, race, class, disability, language, and geographic access. DPLA's historical synthesis and Knott's scholarly monograph document Jim Crow-era exclusion and segregated library provision; specific local claims still require archival corroboration.
 4. The 2025 education studies are context-specific; no causal generalization across all educational settings is justified.
 5. The credit-law claim requires review of current ECOA/Regulation B text and case law after the 2025 withdrawal of CFPB Circular 2022-03.
 6. The EU AI Act is dynamic; the cited consolidated version is dated 27 July 2026. Recheck amendments and application dates.
