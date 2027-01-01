@@ -246,3 +246,11 @@ CAN ⊬ MAY. ⚒
 - Tests: no repository test suite or Friction runtime test executed. This was documentation-only work.
 - Main: no changes made.
 - Merge/deployment/implementation: not performed or authorized.
+
+
+### FLS-0012 — Reconstruction protocol challenged before execution
+- State: DESIGN CHALLENGE RECORDED; NOT EXECUTED.
+- Artifact: `BT-FRICTION-STEWARD-001-RECONSTRUCTION-PROTOCOL-CHALLENGE-ADDENDUM-v0.1.md`.
+- Findings: ground-truth custodian compromise; same-source ground truth; public attack-catalogue overfitting; selected evidence; shared parser/clock/administrator; synthetic-to-real transfer limits; lack of preregistration; aggregate metric masking; investigator conflicts; observer effects; omitted failed acquisitions; shared design assumptions; and events absent from all sources.
+- Required response: protocol-level independence and custody disclosures, preregistration, blind variants, independent acquisition, raw-byte preservation, independent parsing, explicit denominators and unanticipated challenge rights.
+- No protocol execution or independent reviewer engagement occurred.
