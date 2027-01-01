@@ -254,3 +254,14 @@ CAN ⊬ MAY. ⚒
 - Findings: ground-truth custodian compromise; same-source ground truth; public attack-catalogue overfitting; selected evidence; shared parser/clock/administrator; synthetic-to-real transfer limits; lack of preregistration; aggregate metric masking; investigator conflicts; observer effects; omitted failed acquisitions; shared design assumptions; and events absent from all sources.
 - Required response: protocol-level independence and custody disclosures, preregistration, blind variants, independent acquisition, raw-byte preservation, independent parsing, explicit denominators and unanticipated challenge rights.
 - No protocol execution or independent reviewer engagement occurred.
+
+
+### FLS-0013 — Protocol self-challenge and review package state
+- State: DOCUMENTED; REMOTE CONTENT VERIFIED.
+- Protocol challenge addendum: `research/BT-FRICTION-STEWARD-001-RECONSTRUCTION-PROTOCOL-CHALLENGE-ADDENDUM-v0.1.md`.
+- It records 15 protocol-level risks, including ground-truth custodian compromise, common-source ground truth, public-case overfitting, investigator selection, shared parser/clock/admin, synthetic-to-real limits, preregistration gaps, conflicts, observer effects and unknowable events.
+- README index includes the protocol challenge addendum.
+- Draft PR #330 opened: https://github.com/AETHEON-1/boundarytitan-control-gate/pull/330.
+- PR state at last response: OPEN, DRAFT, NOT MERGED. GitHub reported mergeable=false and status=pending with zero reported status checks. This is not a test failure result; mergeability/check completion remains unresolved.
+- No independent reviewer has been engaged. No fixtures were generated or executed. No repository test suite was run.
+- Main remains the recorded base; no merge or implementation.
