@@ -867,8 +867,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 5737,
-      "sha256": "868ffa3417cc10b09855ba9210da1ef1eb94c6e4c3c252d46a78167e49f89766"
+      "size_bytes": 6019,
+      "sha256": "a4d4b489b99f201342a7f81ad67d4c52309e33396d6d7979d6a4576ae81400a1"
     },
     {
       "path": "RELEASE_CANDIDATE_CHECKS.json",
@@ -892,8 +892,8 @@
     },
     {
       "path": "REPO-INDEX.md",
-      "size_bytes": 11835,
-      "sha256": "5381a380d04087cfb3db5f33304cadb60489ac8a249760c56ad87de07656179a"
+      "size_bytes": 12278,
+      "sha256": "7aea6acd41fccf237adeacc9b221ab2d559fb6706c16caabeed134ffd97ba0b8"
     },
     {
       "path": "research-edition/BRANCH-INDEX.json",
@@ -959,6 +959,11 @@
       "path": "research/BT-MSI-001-MINIMUM-SUFFICIENT-INTELLIGENCE-OBSERVABILITY-BENCHMARK-v0.1.md",
       "size_bytes": 5212,
       "sha256": "d367c793babdc5f19a5695754186f36bf5756a5a8f65fa8e1df12086c9061a75"
+    },
+    {
+      "path": "research/BT-RESEARCH-FOUR-AS-001-INDEPENDENT-EXAMINATION-OF-THE-FOUR-AS-v0.1.md",
+      "size_bytes": 21407,
+      "sha256": "b62e58f7305fc8d53b162fcace46f00845572f51ef794d5e1ec5a8cfc0bd3537"
     },
     {
       "path": "research/candidates/2026-10-16-external-evidence/BT-OWKS-20261016-C3-C5-REVOCATION-GAP.json",
