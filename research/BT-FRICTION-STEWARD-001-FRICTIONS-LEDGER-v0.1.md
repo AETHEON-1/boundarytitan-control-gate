@@ -283,3 +283,12 @@ CAN ⊬ MAY. ⚒
 - The challenge cannot honestly be called established until role independence, custody separation, preregistration and source access are evidenced.
 - A design document or Git branch is not independent custody. Different role labels are not proof of independence.
 - The next work product is a completed role/dependency register and a custodian-controlled corpus plan, followed by an independent protocol challenge before Stage 1 execution.
+
+
+### FLS-0016 — Author conflict and preregistration control
+- State: DISCLOSED; DOCUMENTED.
+- The assistant that authored the v0.2 design candidate, reconstruction protocol and establishment dossier is disqualified from serving as the independent fixture custodian, investigator or protocol challenger.
+- The project sponsor/repository owner is not independent merely by changing role labels. Any role appointment requires conflict and dependency evidence.
+- Artifact: `research/BT-FRICTION-STEWARD-001-BLIND-RECONSTRUCTION-PREREGISTRATION-TEMPLATE-v0.1.md`.
+- Template is intentionally empty. No names, acceptances, conflict declarations, custody evidence, corpus, ground-truth manifest or freeze attestations are supplied.
+- Readiness remains NOT READY TO EXECUTE.
