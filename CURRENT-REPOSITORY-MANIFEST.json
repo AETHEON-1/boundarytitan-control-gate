@@ -862,8 +862,8 @@
     },
     {
       "path": "public-outreach-log/README.md",
-      "size_bytes": 20704,
-      "sha256": "63da32633da93d06a1f9d71190b2f121c39d0b326809c7bb9fd2c77069a7c3dc"
+      "size_bytes": 24548,
+      "sha256": "da4bc56c4ae9dc70af50e270ce1cc055c4a06ef2589927938b49638c06b229fd"
     },
     {
       "path": "PUBLICATION_MANIFEST.md",
@@ -1132,8 +1132,8 @@
     },
     {
       "path": "research/evidence/AI-DISRUPTION-PR335-SPECIALIST-CHALLENGE-HANDOFF-v0.1.md",
-      "size_bytes": 13585,
-      "sha256": "bf395759b64e394b1c82d0a7cdb7a188c002dbc20283ab2bb0586210b5ddcab0"
+      "size_bytes": 17181,
+      "sha256": "42f2cf44f39663cf784098b2f6cda6f84bc3d105748a24155eedefb06388cf23"
     },
     {
       "path": "research/evidence/BT-ACQ-UKAISI-2026-001-specialist-handoff-v0.1.md",
