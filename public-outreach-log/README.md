@@ -208,3 +208,41 @@ No review work may begin until disclosures are received and assessed and a separ
 - H46 limitation: K–12 review excludes studies focused exclusively on disability-related student groups; its positive findings cannot be generalized to those populations.
 
 No direct disability-user interview or Indigenous community consultation has been received. These remain explicit gaps.
+
+
+## 2027-01-02 — PR #335 correction-phase review and final verification
+
+**Current review snapshot:** dossier commit `6370eab80e1dd43280ce3007fc84cdeccdd6fc01`.  
+**PR head at final review:** `8966ce193ad5dbacce0e22dbb572b6a753b5a645`.  
+**Independent review:** COMMENT review [6588312971](https://github.com/AETHEON-1/boundarytitan-control-gate/pull/335#pullrequestreview-6588312971); no approval.  
+**Public snapshot update:** [PR comment 8299848474](https://github.com/AETHEON-1/boundarytitan-control-gate/pull/335#issuecomment-8299848474).  
+**Open specialist invitation:** [PR comment 8299719126](https://github.com/AETHEON-1/boundarytitan-control-gate/pull/335#issuecomment-8299719126).
+
+### Final current-head verification
+
+- [GitHub Actions push run 53254406215](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/53254406215): SUCCESS.
+- [GitHub Actions pull-request run 53254413427](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/53254413427): SUCCESS.
+- TypeScript typecheck: PASS.
+- Jest: PASS.
+- Python handoff tests: PASS.
+- Repository-state verification: PASS.
+- Synthetic Foundry package reproduction: PASS.
+
+### Final manifest reconciliation
+
+At PR head `8966ce193ad5dbacce0e22dbb572b6a753b5a645`, the recursive Git tree was complete and untruncated: 412 tracked blobs; 411 manifest entries excluding the manifest itself; zero missing paths; zero unlisted paths; zero size mismatches. UTF-8 byte counts and SHA-256 values for the dossier, WordPress draft, outreach log, and specialist handoff matched both the manifest and Git tree.
+
+- Dossier: 132,497 bytes; SHA-256 `11903fad9d19ff591e12d875e780da5b9dfa056825927afead0aec402ee369f9`.
+- WordPress draft: 17,619 bytes; SHA-256 `c5645b56744641d0840139c143d8110e425a13e695ba05cdb5e904186bdeaa9d`.
+- Outreach log: 15,602 bytes; SHA-256 `da9ad67daf7d4d542d6379abea9015b75dd93e4b3f519243325191f5632cf718`.
+- Specialist handoff: 7,245 bytes; SHA-256 `fcc4804ed4d5b152351eb46c9a3122ee39eb35b2f06e3e253a6afc3ded47188d`.
+
+### Failures and corrections retained
+
+An interim manifest refresh failed repository verification because the SHA-256 routine used for the first update had an incomplete constant table. CI detected hash drift; the routine was replaced, checked against the standard `abc` SHA-256 test vector, and all modified files were rehashed. Subsequent interim commits also exposed stale manifest entries while edits were still being applied. These failures remain in the Actions history. The final complete-tree reconciliation and both final CI runs passed.
+
+### Remaining open work
+
+The public invitation is open, but no named specialist has been individually contacted or recorded as a reviewer. No specialist responses or dissent have been received. Direct disability-user interviews and Indigenous community consultation remain absent. The UCLA oral-history transcript was not accessed; the EEOC underlying complaint/docket and case disposition were not retrieved. The source-lineage register records duplicates and limits but does not establish independent replication across all domains.
+
+**Disposition:** YELLOW | CORRECTIONS RECORDED | FINAL CI PASS | SPECIALIST CHALLENGE OPEN | NO APPROVAL | HUMAN MERGE/PUBLICATION AUTHORITY RETAINED.
