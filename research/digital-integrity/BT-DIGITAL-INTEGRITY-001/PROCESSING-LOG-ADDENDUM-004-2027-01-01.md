@@ -97,8 +97,9 @@ Preserved unchanged:
 - Confirmed BTDI-021 appears as a separate incident record.
 - Confirmed the source register records the new locators and explicitly distinguishes link identification from source acquisition.
 - Confirmed the README identifies v0.7 as current and links Addendum 008 and Processing Log 004.
+- Resolved all 19 local artifact links in the README against the working branch; all 19 target files were retrieved successfully.
+- GitHub comparison against main: working branch is 51 commits ahead, 0 behind, with 31 changed files in the branch diff. Main HEAD is `237ce6f322cb4c7d785348b06d50caecb398bd80`. No writes were directed to main and no merge was performed.
 - No code was changed; no code test suite was run.
-- Main branch was not targeted for writes. The working branch remains separate. Final branch comparison is recorded in the completion message, not inferred here.
 
 ## 5. Custody and authority limits
 
