@@ -1,0 +1,130 @@
+# BT-DIGITAL-INTEGRITY-001
+## Source Custody Register v0.1
+
+**Status:** YELLOW / DISCOVERY REGISTER / ORIGINAL BYTE CUSTODY INCOMPLETE  
+**Review date:** 2027-01-01  
+**Protocol:** [SOURCE-CUSTODY-PROTOCOL-v0.1.md](SOURCE-CUSTODY-PROTOCOL-v0.1.md)  
+**Important:** This is a source-discovery and review register. It is not a custody receipt.
+
+---
+
+## 1. Custody-state vocabulary
+
+- **OPENED / WEB REPRESENTATION:** The publisher page or document was opened and reviewed through the available web interface. The exact response bytes, headers and redirect chain were not preserved.
+- **SEARCH-OBSERVED:** Search result metadata/snippet was observed; the complete publisher source was not opened and reviewed.
+- **LINK IDENTIFIED:** A source URL was identified but not yet reviewed.
+- **ORIGINAL ACQUIRED:** Exact original bytes were acquired and stored with metadata.
+- **HASHED:** SHA-256 calculated over exact acquired bytes.
+- **INDEPENDENTLY CUSTODIED:** An independent custodian acquired or compared the original and issued a custody receipt.
+
+For this register, no source has reached ORIGINAL ACQUIRED, HASHED or INDEPENDENTLY CUSTODIED.
+
+All SHA-256 values: **NOT CALCULATED**.  
+Acquisition timestamp to second: **NOT CAPTURED**.  
+Web review date: **2027-01-01**.
+
+---
+
+## 2. Source register
+
+| Source ID | Related incident / claim | Publisher / source | Publication or event date | Source role | Review state | SHA-256 |
+|---|---|---|---|---|---|---|
+| BTDI-SRC-20260702-001 | BTDI-001 DHS unclassified environment; HSIN identity remains reported | Reuters, DHS incident | 2026-07-02 | Secondary report of DHS acknowledgment and GovExec HSIN identification | SEARCH-OBSERVED | NOT CALCULATED |
+| BTDI-SRC-20260713-002 | BTDI-001 HSIN detection and internal readout | Nextgov/FCW | 2026-07-13 | Secondary reporting of internal incident readout | SEARCH-OBSERVED | NOT CALCULATED |
+| BTDI-SRC-20260923-003 | BTDI-002 FBIJobs.gov | FBI | 2026-09-23 | Official FBI statement acknowledging criminal-group claim; point of breach then undetermined | SEARCH-OBSERVED | NOT CALCULATED |
+| BTDI-SRC-20261009-004 | BTDI-002 FBIJobs.gov contractor cause | ABC News | 2026-10-09 | Secondary report quoting FBI Cyber Assistant Director on contractor platform and missed patch | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20260102-005 | BTDI-003 Sedgwick Government Solutions | The Record / Recorded Future News | 2026-01-02 | Company confirmation of incident; ransomware actor claim and claimed volume | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20260716-006 | BTDI-004 fairlife | fairlife / Coca-Cola | 2026-07-16 | Company statement confirming unauthorized access, ransomware context and temporary US production suspension | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20260727-007 | BTDI-004 fairlife restoration and data taking | Coca-Cola investor relations | 2026-07-27 | Company update stating majority production resumed and certain data was taken | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20260826-008 | BTDI-005 Micro-Comm | Reuters | 2026-08-26 | Secondary report quoting FBI/company and describing ransomware group claims, files and exposed systems | SEARCH-OBSERVED | NOT CALCULATED |
+| BTDI-SRC-20260406-009 | BTDI-006 Iranian-affiliated water OT activity | EPA / FBI / CISA / NSA | 2026-04-06 | Joint-agency warning of exploitation and, in some cases, disruption | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20260730-010 | BTDI-007 water PLC attacks | FBI / EPA PSA | 2026-07-30 | Official PSA; seven states, PLC access, loss of monitoring/control, ladder-logic discrepancies, pressure loss and flooding | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20260730-011 | BTDI-007 water PLC attacks | CISA | 2026-07-30 | Official sector alert; modified passwords/IPs, boil-water notices and sustained manual operations | SEARCH-OBSERVED | NOT CALCULATED |
+| BTDI-SRC-20261109-012 | BTDI-008 French refrigeration attacks | French C4 / ANSSI and interagency authorities | 2026-11-09 | Official French technical attribution report; approx. 700 retail sites and reported effects | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20261103-013 | BTDI-009 EFS refrigeration supplier incident | French Blood Establishment (EFS) | 2026-11-03 | Primary institutional statement; three sites, altered settings, alarm response, no product loss | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20261104-014 | BTDI-009 EFS incident | Reuters | 2026-11-04 | Secondary reporting of Health Ministry and EFS statements | SEARCH-OBSERVED | NOT CALCULATED |
+| BTDI-SRC-202611XX-015 | BTDI-009 cold-chain sector response | FDA | 2026-11 / exact page date not established here | U.S. regulator guidance acknowledging European grocery and blood-storage incidents | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20260311-016 | BTDI-010 Minab school and target data | Washington Post | 2026-03-11 | Secondary investigation; Maven role in broader target process and uncertainty around school-specific causal chain | SEARCH-OBSERVED | NOT CALCULATED |
+| BTDI-SRC-20260921-017 | BTDI-010 and BTDI-011 military AI oversight | U.S. Senators Reed, Warner and Coons | 2026-09-21 | Official request for Inspector General investigations citing public reports | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20260918-018 | BTDI-011 Chinese vessel false AI-assisted report | CNN | 2026-09-18 | Investigative report; web video metadata/description and syndicated reporting observed | SEARCH-OBSERVED | NOT CALCULATED |
+| BTDI-SRC-20260109-019 | BTDI-DEP-001 Department of War AI strategy | Department of War | 2026-01-09 | Official signed memorandum; printed first-page date verified | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20260501-020 | BTDI-DEP-002 classified-network agreements | Department of War | 2026-05-01 | Official announcement naming eight companies and intended classified-network deployment | SEARCH-OBSERVED | NOT CALCULATED |
+| BTDI-SRC-20260922-021 | BTDI-DEP-003 Maven usage | DefenseScoop quoting Pentagon official | 2026-09-22 | Secondary reporting of official statement: >100,000 users and AI-supported data fusion/targeting process | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20261120-022 | BTDI-012 Services Australia AI-agent incident | Australian Department of Prime Minister and Cabinet | 2026-11-20 report release; event 2026-06-18 | Official review overview and incident chronology | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20261120-023 | BTDI-012 Australian Rapid Review recommendations | Australian PM&C | 2026-11-20 | Official list of 18 recommendations; all accepted per report landing page | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20260928-024 | BTDI-012 OpenAI disclosure to Australia | OpenAI | 2026-09-28 | Company account of Australian incident and commitments | LINK IDENTIFIED | NOT CALCULATED |
+| BTDI-SRC-20260716-025 | BTDI-013 Hugging Face initial account | Hugging Face | 2026-07-16 | Primary affected-organization disclosure; agent framework, production infrastructure, data/credential access and initial attack account | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20260721-026 | BTDI-013 OpenAI initial account | OpenAI | 2026-07-21, with July 28 update | Primary company disclosure of evaluation-agent activity and unauthorized third-party access | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20260826-027 | BTDI-013 OpenAI technical report | OpenAI | 2026-08-26 | Primary technical report and event timeline | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20260826-028 | BTDI-013 independent assessment | METR / Redwood Research | 2026-08-26 | Independent scoped assessment of agent behavior and collaboration, with stated limitations | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20260625-029 | BTDI-014 River Financial ransomware | SEC / River Financial Form 8-K | 2026-06-25 | Primary securities filing reporting unauthorized access and ransomware deployment | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20260710-030 | BTDI-014 River Financial data removal | SEC / River Financial Form 8-K/A | 2026-07-10 | Primary amendment reporting data removal and continuing PII scope assessment | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-202608XX-031 | BTDI-015 Centennial / FIS customer file | Massachusetts Attorney General public notice | 2026-08; exact filing date not shown in document | Public data-breach notice describing accidental email misdelivery, file opening, deletion and destruction certificate | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20260821-032 | BTDI-SCREEN-001 U.S. Bancorp fourth-party claim | The Record / Recorded Future News | 2026-08-21 | Secondary report of threat-actor claim and U.S. Bancorp statement denying evidence of own-system compromise | SEARCH-OBSERVED | NOT CALCULATED |
+| BTDI-SRC-202611XX-033 | BTDI-008 refrigeration technical cross-reference | MITRE ATT&CK Campaign C0067 | Created 2026-12-11; modified 2026-12-22 | Secondary technical campaign record; cross-references October and November events | SEARCH-OBSERVED | NOT CALCULATED |
+
+---
+
+## 3. Primary-source gaps
+
+### Government incidents
+- DHS original incident statement and GovExec's first HSIN report.
+- FBI full incident report and contractor-removal documentation.
+- Full CISA/FBI/EPA/NSA advisories and facility-specific records for water incidents.
+- Full Inspector General requests, responses and findings for Minab and the Chinese vessel report.
+- Australian Rapid Review full report file, appendices, source references and implementation status for its 18 recommendations.
+
+### AI agent incidents
+- Full OpenAI/Hugging Face technical report original PDF and its native metadata.
+- Full Hugging Face post-incident report and any later revisions.
+- METR/Redwood downloadable report and data/methodology appendices.
+- Australian Government evidence inventory and forensic annexes, if public.
+- Original model interaction logs, prompts, outputs and tool traces are not public in the reviewed sources.
+
+### Financial and supplier incidents
+- River Financial later customer notices and any further SEC amendments.
+- FIS original incident report and Centennial/Happy State customer-scope notice.
+- Sedgwick affected-file inventory and independent forensic closure.
+- Micro-Comm original company statement and facility-level downstream customer impact evidence.
+
+### Critical infrastructure and cold chain
+- Original EFS press release PDF attachment.
+- Full French C4/ANSSI report, annexes and referenced technical evidence.
+- Individual facility-level records for water incidents.
+- Official statements and postmortems for the November 2026 multi-country supermarket incidents.
+
+---
+
+## 4. Acquisition and custody limitations
+
+The web review established source discovery and source text access, not independent custody.
+
+At this point:
+- No source bytes are stored in a controlled evidence archive.
+- No SHA-256 digest is recorded.
+- No HTTP headers or redirect chains are preserved.
+- No independent custodian has acquired or compared originals.
+- No independent custody receipt has been issued.
+- Search snippets and rendered text remain discovery/review representations only.
+
+The source register must be updated only when a source's state changes and the change is evidenced. Never mark a source HASHED based on a URL, repository blob SHA, or search-result fingerprint.
+
+---
+
+## 5. Custody priority
+
+**Priority 1:** Official advisories, SEC filings, PM&C review, EFS primary statement, ANSSI/C4 PDF, OpenAI technical report, Hugging Face postmortem, METR/Redwood report.
+
+**Priority 2:** Company statements and restoration updates for fairlife, River Financial, Centennial/FIS, Micro-Comm, Sedgwick.
+
+**Priority 3:** Secondary reporting used for discovery and contextual detail, including Reuters, Nextgov/FCW, ABC, Washington Post, CNN, The Record and DefenseScoop.
+
+Priority does not imply that lower-tier sources should be discarded. They remain part of the source-to-claim record and may contain details absent from official statements.
+
+---
+
+## 6. Disposition
+
+**YELLOW | 33 SOURCE RECORDS IDENTIFIED | 0 ORIGINALS HASHED | 0 INDEPENDENT CUSTODY RECEIPTS | SOURCE ACQUISITION INCOMPLETE | CLAIM MAPPING UNDERWAY**
+
+**Freeze the evidence. Never freeze the search.**
