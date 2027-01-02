@@ -862,8 +862,8 @@
     },
     {
       "path": "public-outreach-log/README.md",
-      "size_bytes": 11526,
-      "sha256": "59d086c5e8915aee1bfaaa5c1189a62901bb305b4848061bb842b7bf901aea10"
+      "size_bytes": 13151,
+      "sha256": "d5e69b0e9b08c2184919999e5f4bcc8014b2350f0e47647d5bca5c65fee08703"
     },
     {
       "path": "PUBLICATION_MANIFEST.md",
@@ -872,8 +872,8 @@
     },
     {
       "path": "publications/wordpress/drafts/the-decision-is-yours-to-question-v0.1.md",
-      "size_bytes": 15773,
-      "sha256": "ee8ff95e3c27e1131556e6c9180bcc31345892be0a74be76198170c32f0c3fa2"
+      "size_bytes": 17619,
+      "sha256": "c5645b56744641d0840139c143d8110e425a13e695ba05cdb5e904186bdeaa9d"
     },
     {
       "path": "publications/wordpress/the-carpenter-who-checked-the-code.md",
@@ -972,8 +972,8 @@
     },
     {
       "path": "research/AI-DISRUPTION-HISTORICAL-CHRONOLOGY-AND-15-DOMAIN-EVIDENCE-MATRIX-v0.1.md",
-      "size_bytes": 92319,
-      "sha256": "94b75d4c1c102e2badd1ff0c752e1edea4d77471457f6d64be213f6cd895116e"
+      "size_bytes": 108199,
+      "sha256": "3ffc9beabc9d2e920ff25379215de682ac56ce99229ec27ab1b1e4265af28904"
     },
     {
       "path": "research/backlog/continuity/BACKLOG-CONTINUITY-2026-12-22.md",
@@ -1129,6 +1129,11 @@
       "path": "research/candidates/NSA-NSANET-OUTAGE-BT-HC-004-EVIDENCE-MAP-2026-11-20.md",
       "size_bytes": 10808,
       "sha256": "d210398a2e804d0e0c72691242e0c6353e87e7bb080d9cd45443b0a0f335dfe4"
+    },
+    {
+      "path": "research/evidence/AI-DISRUPTION-PR335-SPECIALIST-CHALLENGE-HANDOFF-v0.1.md",
+      "size_bytes": 6639,
+      "sha256": "f33fdb35aac976944461bca097e47b9ec22f0c21916ab18b20361815e6ed3b18"
     },
     {
       "path": "research/evidence/BT-ACQ-UKAISI-2026-001-specialist-handoff-v0.1.md",
