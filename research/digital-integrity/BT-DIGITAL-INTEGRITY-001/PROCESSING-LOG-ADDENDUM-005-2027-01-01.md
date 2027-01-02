@@ -35,7 +35,9 @@ The repository-state failed runs were already processed first in the separate BT
 ### FOIA path
 
 - Reviewed FOIA.gov's official procedural guidance: requests should reasonably describe existing records, may specify electronic format, and do not require agencies to create analyses or answer questions.
-- Added procedural guidance as a source record. No request was submitted.
+- Located Washington Headquarters Services OSW/JS FOIA guidance that explicitly lists DMDC as a component it serves, while excluding other components and Combatant Commands from its general remit.
+- Located USSOCOM's separate FOIA Requester Service Center and e-request channel for SOCOM-held records.
+- Added the two agency-specific routing pages as source records. No request was submitted, no account created and no external contact occurred.
 
 ## 3. Repository changes
 
@@ -44,7 +46,7 @@ Created:
 - PROCESSING-LOG-ADDENDUM-005-2027-01-01.md
 
 Updated:
-- SOURCE-CUSTODY-REGISTER-v0.7.md: expanded from 62 to 66 source records.
+- SOURCE-CUSTODY-REGISTER-v0.7.md: expanded from 62 to 68 source records.
 - INCIDENT-REGISTER-v0.7-working.md: refined BTDI-011 and BTDI-019 with explicit provenance and confidence limits.
 - README.md: add links and current counts.
 
@@ -53,10 +55,12 @@ The source records added are:
 - SecurityWeek reproduction of DMDC notice and attributed population figure.
 - BreachTally transcription of Texas AG record BR-0005555 (derivative, not source filing).
 - FOIA.gov procedural guidance (official process source, not evidence of a request).
+- Washington Headquarters Services OSW/JS component list naming DMDC.
+- USSOCOM FOIA Requester Service Center page.
 
 ## 4. Verification
 
-- Confirmed source register contains 66 source rows.
+- Confirmed source register contains 68 source rows.
 - Confirmed incident register still contains 21 master incident records.
 - Confirmed BTDI-011 explicitly says the model/provider is unknown and the account remains R1.
 - Confirmed BTDI-019 identifies the BreachTally entry as a transcription and says the actual OAG filing remains unacquired.
@@ -79,7 +83,7 @@ The source records added are:
 - Independent source-to-claim review: NOT STARTED.
 - Independent incident-classification challenge: NOT STARTED.
 
-**66 source records are not 66 authenticated originals.** The register is a discovery/review inventory. Byte-level custody remains a separate operation requiring a separately accountable custodian, preserved native metadata, digest, acquisition record and independent receipt.
+**68 source records are not 68 authenticated originals.** The register is a discovery/review inventory. Byte-level custody remains a separate operation requiring a separately accountable custodian, preserved native metadata, digest, acquisition record and independent receipt.
 
 **The repository can preserve evidence about government authority. Its existence cannot establish that authority.**
 
