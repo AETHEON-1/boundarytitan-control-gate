@@ -35,6 +35,7 @@ The repository can preserve evidence about government authority. Its existence c
 12. [Australian Rapid Review recommendation tracker v0.1](AUSTRALIAN-REVIEW-RECOMMENDATION-TRACKER-v0.1.md)
 13. [Processing log v0.1](PROCESSING-LOG-v0.1-2027-01-01.md)
 14. [Processing log addendum 001](PROCESSING-LOG-ADDENDUM-001-2027-01-01.md)
+15. [Processing log addendum 002](PROCESSING-LOG-ADDENDUM-002-2027-01-01.md)
 
 ## Record history
 
