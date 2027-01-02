@@ -106,6 +106,20 @@ Web review date: **2027-01-01**.
 | BTDI-SRC-20270101-066 | BTDI-020 DMDC; BTDI-010/011 military records | FOIA.gov | Current procedural guidance reviewed 2027-01-01 | Official general FOIA guidance: agency-specific requests, reasonably describe existing records, electronic format may be specified; not evidence any request was filed | OPENED / WEB REPRESENTATION | NOT CALCULATED |
 | BTDI-SRC-20270101-067 | BTDI-020 DMDC; DMDC records retrieval route | Washington Headquarters Services / Office of Secretary of War and Joint Staff FOIA | Current guidance reviewed 2027-01-01 | Official FOIA component guidance explicitly lists DMDC among records handled by OSW/JS requester service center; office warns it does not process all DoW components | OPENED / WEB REPRESENTATION | NOT CALCULATED |
 | BTDI-SRC-20270101-068 | BTDI-011 SOCOM Pacific intelligence/after-action record retrieval route | U.S. Special Operations Command FOIA Requester Service Center | Current guidance reviewed 2027-01-01 | Official USSOCOM FOIA page provides initial request channel and service-center contact; no request submitted | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20270101-069 | BTDI-012 Services Australia AI-agent incident | Australian Department of the Prime Minister and Cabinet | 2026-09 / report published after September 24 review announcement | Official Rapid Review PDF; government account of unauthorized agent access, data scope, containment, coordination and recommendations | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20270101-070 | BTDI-002 FBIJobs.gov | Nextgov/FCW | 2026-10 | Report quoting FBI cybersecurity chief on third-party patch failure and contractor removal; reporting source, not underlying patch/deployment records | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20270101-071 | BTDI-015 Centennial / Happy State / FIS | Massachusetts Attorney General public notice | 2026-08 / document date field not populated in rendered notice | Official-hosted notice describing misdelivery, recipient access, deletion confirmation and Certificate of Destruction | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20270101-072 | BTDI-008 French refrigeration campaign; cross-incident boundary | MITRE ATT&CK | Created 2026-12-11; modified 2026-12-22 | Curated campaign entry summarizing October 2026 French attacks and distinguishing later/similar campaigns; secondary knowledge-base source | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20270101-073 | BTDI-009 EFS refrigeration supplier incident | Associated Press | 2026-11-04 (article date from result) | Reporting on EFS supplier incident; no blood products compromised and no health consequence identified according to EFS/authorities | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+
+### Source URL locators for records 069–073
+
+- **069 — Australian Government Rapid Review:** https://www.pmc.gov.au/sites/default/files/resource/download/rapid-review-ai-cyber-incident.pdf
+- **070 — FBI contractor patch failure report:** https://www.nextgov.com/cybersecurity/2026/10/fbi-removes-accenture-contractor-after-missed-security-patch-led-breach/416441/
+- **071 — Centennial / Happy State Bank Massachusetts notice:** https://www.mass.gov/doc/2026-1555-centennial-bank-including-its-division-happy-state-bank/download
+- **072 — MITRE ATT&CK Campaign C0067:** https://attack.mitre.org/campaigns/C0067/
+- **073 — AP EFS refrigeration incident report:** https://apnews.com/article/12b80bcf93b8404264209e519c204919
+
 ### Source URL locators for records 049–062
 
 - **049 — UN A/HRC/63/61:** https://digitallibrary.un.org/record/4132476/files/A_HRC_63_61-EN.pdf#page=13
@@ -190,6 +204,6 @@ Priority does not imply that lower-tier sources should be discarded. They remain
 
 ## 6. Disposition
 
-**YELLOW | 68 SOURCE RECORDS IDENTIFIED | 0 ORIGINALS HASHED | 0 INDEPENDENT CUSTODY RECEIPTS | SOURCE ACQUISITION INCOMPLETE | CLAIM MAPPING UNDERWAY**
+**YELLOW | 73 SOURCE RECORDS IDENTIFIED | 0 ORIGINALS HASHED | 0 INDEPENDENT CUSTODY RECEIPTS | SOURCE ACQUISITION INCOMPLETE | CLAIM MAPPING UNDERWAY**
 
 **Freeze the evidence. Never freeze the search.**
