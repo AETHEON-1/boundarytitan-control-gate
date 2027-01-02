@@ -585,7 +585,7 @@ Keep three artifacts distinct:
 - **Editorial article:** accessible narrative and practical challenge guidance, with every factual claim mapped back to the dossier and sources. It must not turn project doctrine into external law or imply that AI access automatically creates rights or remedies.
 - **BoundaryTitan method note:** a bounded explanation of how the CAN ⊬ MAY kernel can help people inspect a decision pathway. It must state that the kernel is preparatory, does not adjudicate rights, and has not been empirically validated as a universal intervention.
 
-### 16.4 Latest verification
+### 16.4 Verification at the recorded historical commit
 
 GitHub Actions run `53213655286`, commit `f3a47f17d2786e3d7e720eb6c4a10b42de078718`, completed with:
 
@@ -734,7 +734,7 @@ The previous dossier described CFPB Circular 2022-03 as current source material.
 10. Independent specialist review remains outstanding. Preserve dissent and unresolved contradictions.
 
 
-### 17.6 Current-head verification reconciliation (append-only correction)
+### 17.6 Verification reconciliation at the initial review head (append-only historical correction)
 
 Earlier failures in Sections 15 and 16.4 remain valid historical events for their respective commits. They are not the current PR-head status.
 
@@ -742,13 +742,13 @@ Earlier failures in Sections 15 and 16.4 remain valid historical events for thei
 - Run `53213576563`, commit `270cf8363d8f7096ad817c820e1340e0d9e256e8`: FAILED.
 - Run `53213655286`, commit `f3a47f17d2786e3d7e720eb6c4a10b42de078718`: FAILED; repository-state verification failed and synthetic Foundry reproduction was skipped.
 
-**Subsequent current-head runs:**
+**Successful runs for the initial review head (subsequent to the earlier failures):**
 - [Run 53215582430](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/53215582430), created 2027-01-01 23:21:37 UTC, completed 23:22:02 UTC: SUCCESS.
 - [Run 53215587764](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/53215587764), created 2027-01-01 23:21:40 UTC, completed 23:22:07 UTC: SUCCESS.
 - Both runs tested head commit `cc22314788ace20d786baf22ec5326c79d4bf0e6`.
 - Both completed TypeScript typecheck, Jest, Python handoff tests, repository-state verification, and synthetic Foundry package reproduction successfully.
 
-**Current-head disposition at the inspected commit:** repository verification PASS. This supersedes earlier FAILED status as current state; it does not erase or invalidate earlier failures. Independent manifest/tree reconciliation at that head: 411 tracked blobs, 410 manifest entries excluding the manifest itself, zero missing paths, zero unlisted paths, zero byte-size mismatches. Later edits in this correction commit require a new CI run and new manifest/hash verification.
+**Disposition at the initial review-head commit:** repository verification PASS. This supersedes earlier FAILED status as current state; it does not erase or invalidate earlier failures. Independent manifest/tree reconciliation at that head: 411 tracked blobs, 410 manifest entries excluding the manifest itself, zero missing paths, zero unlisted paths, zero byte-size mismatches. Later edits in this correction commit require a new CI run and new manifest/hash verification.
 
 ### 17.7 Source lineage, primary-source status, and independence register
 
