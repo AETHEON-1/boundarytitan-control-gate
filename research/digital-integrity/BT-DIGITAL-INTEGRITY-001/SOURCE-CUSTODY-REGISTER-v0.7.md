@@ -104,6 +104,8 @@ Web review date: **2027-01-01**.
 | BTDI-SRC-20260929-064 | BTDI-020 DMDC | SecurityWeek, quoting recipient-shared September 18 notice and CNN-sourced official population figures | 2026-09-29 | Secondary reproduction of notice text; independently reports 2.76m living + 294k deceased as official's statement; not original notice or population reconciliation | SEARCH-OBSERVED | NOT CALCULATED |
 | BTDI-SRC-20261124-065 | BTDI-019 Herring Bancorp | BreachTally transcription/index of Texas AG record BR-0005555 | 2026-11-24 | Third-party transcription attributes breach dates Sep 17–18, discovery Oct 19, 422,332 total and 306,043 Texas residents to filing; not the underlying AG submission or attachments | OPENED / WEB REPRESENTATION | NOT CALCULATED |
 | BTDI-SRC-20270101-066 | BTDI-020 DMDC; BTDI-010/011 military records | FOIA.gov | Current procedural guidance reviewed 2027-01-01 | Official general FOIA guidance: agency-specific requests, reasonably describe existing records, electronic format may be specified; not evidence any request was filed | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20270101-067 | BTDI-020 DMDC; DMDC records retrieval route | Washington Headquarters Services / Office of Secretary of War and Joint Staff FOIA | Current guidance reviewed 2027-01-01 | Official FOIA component guidance explicitly lists DMDC among records handled by OSW/JS requester service center; office warns it does not process all DoW components | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20270101-068 | BTDI-011 SOCOM Pacific intelligence/after-action record retrieval route | U.S. Special Operations Command FOIA Requester Service Center | Current guidance reviewed 2027-01-01 | Official USSOCOM FOIA page provides initial request channel and service-center contact; no request submitted | OPENED / WEB REPRESENTATION | NOT CALCULATED |
 ### Source URL locators for records 049–062
 
 - **049 — UN A/HRC/63/61:** https://digitallibrary.un.org/record/4132476/files/A_HRC_63_61-EN.pdf#page=13
@@ -188,6 +190,6 @@ Priority does not imply that lower-tier sources should be discarded. They remain
 
 ## 6. Disposition
 
-**YELLOW | 66 SOURCE RECORDS IDENTIFIED | 0 ORIGINALS HASHED | 0 INDEPENDENT CUSTODY RECEIPTS | SOURCE ACQUISITION INCOMPLETE | CLAIM MAPPING UNDERWAY**
+**YELLOW | 68 SOURCE RECORDS IDENTIFIED | 0 ORIGINALS HASHED | 0 INDEPENDENT CUSTODY RECEIPTS | SOURCE ACQUISITION INCOMPLETE | CLAIM MAPPING UNDERWAY**
 
 **Freeze the evidence. Never freeze the search.**
