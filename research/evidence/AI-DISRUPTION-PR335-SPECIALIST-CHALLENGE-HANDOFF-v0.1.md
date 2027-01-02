@@ -4,7 +4,7 @@
 **Prepared:** 2027-01-01  
 **PR:** #335  
 **Initial review baseline:** `cc22314788ace20d786baf22ec5326c79d4bf0e6`  
-**Corrected dossier snapshot for specialist review:** `e4a5b9f62226d1d5bf9ab99a8480fa43bc6c897b`  
+**Corrected dossier snapshot for specialist review:** `62901a3d544cb177e88067c1a3884b380018ac34`  
 **Public invitation:** posted on PR #335, comment [8299719126](https://github.com/AETHEON-1/boundarytitan-control-gate/pull/335#issuecomment-8299719126), 2027-01-02 05:23:00 UTC  
 **Disposition:** YELLOW — OPEN PUBLIC INVITATION POSTED; NO NAMED SPECIALIST REVIEW CLAIMED  
 **Authority:** Preparation only. No publication, merge, payment, or release authority.
