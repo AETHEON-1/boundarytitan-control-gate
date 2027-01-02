@@ -42,12 +42,14 @@ The repository can preserve evidence about government authority. Its existence c
 19. [Processing log addendum 004](PROCESSING-LOG-ADDENDUM-004-2027-01-01.md)
 20. [Source reconciliation addendum 009](SOURCE-RECONCILIATION-ADDENDUM-009-2027-01-01.md)
 21. [Processing log addendum 005](PROCESSING-LOG-ADDENDUM-005-2027-01-01.md)
-22. [Source reconciliation addendum 009](SOURCE-RECONCILIATION-ADDENDUM-009-2027-01-01.md)
+22. [Source reconciliation addendum 010](SOURCE-RECONCILIATION-ADDENDUM-010-2027-01-01.md)
 23. [DMDC FOIA request draft 001](REQUEST-DRAFT-001-DMDC-FOIA-2027-01-01.md) (unsent / unpopulated)
 24. [Texas OAG BR-0005555 request draft 002](REQUEST-DRAFT-002-TEXAS-OAG-BR-0005555-2027-01-01.md) (unsent / unpopulated)
 25. [USSOCOM FOIA request draft 003](REQUEST-DRAFT-003-USSOCOM-FOIA-2027-01-01.md) (unsent / unpopulated)
 26. [DoD OIG FOIA request draft 004](REQUEST-DRAFT-004-DOD-OIG-FOIA-2027-01-01.md) (unsent / unpopulated)
 27. [Processing log addendum 006](PROCESSING-LOG-ADDENDUM-006-2027-01-01.md)
+28. [Independent custodian intake specification v0.1](INDEPENDENT-CUSTODIAN-INTAKE-SPECIFICATION-v0.1.md)
+29. [Processing log addendum 007](PROCESSING-LOG-ADDENDUM-007-2027-01-01.md)
 
 ## Record history
 
@@ -70,12 +72,13 @@ The repository can preserve evidence about government authority. Its existence c
 - **2027-01-01:** Created Source Reconciliation Addendum 008, Incident Register v0.7-working (21 master records), Source Custody Register v0.7 (62 source records), and Processing Log Addendum 004. Main remains unchanged; original source byte custody and independent challenge remain open.
 - **2027-01-01:** Added CNN Newsource syndication for the Chinese-vessel report, a third-party transcription of Texas AG record BR-0005555, an additional reproduction of the DMDC notice, and FOIA.gov procedural guidance. Source register v0.7 now contains 68 records; incident register remains 21 records. Source Reconciliation Addendum 009 and Processing Log Addendum 005 record the limits. No original source bytes were acquired; no agency request or contact was made.
 - **2027-01-01:** Owner approved transfer of four record-specific request drafts to the research branch, expressly leaving them unsent and unpopulated. Added DMDC, Texas OAG BR-0005555, USSOCOM, and DoD OIG drafts plus Processing Log Addendum 006. No request was submitted, no requester data or fee limit was populated, no agency was contacted, and no fee commitment was made.
+- **2027-01-01:** Completed an incident-by-incident contrary-source pass across BTDI-001–021. Addendum 010 records institutional counterevidence, source-lineage limits, claim boundaries and falsifiers. Added five source records (069–073), bringing the inventory to 73. Created an independent custodian intake specification and Processing Log Addendum 007. No custodian was appointed or contacted; no original bytes, hashes or custody receipts were acquired; the four agency drafts remain unsent and unpopulated.
 
 ## Evidence and custody state
 
 The working register v0.7 contains 21 master incident records and two screened claims/source anomalies not counted as confirmed breaches. A separate Australian Rapid Review tracker records the government's acceptance of 18 recommendations without treating acceptance as implementation. This is a purposive public-source sample, not a national or global census.
 
-The source custody register v0.7 identifies 68 source records; earlier versions are retained as historical snapshots. v0.4 is retained as a prior snapshot; its last nine source rows contained literal backslash-n sequences and did not render as separate Markdown rows. v0.5 restores row breaks and corrects source states and dates. v0.7 adds source locators and institutional/oversight records, but the 62 entries are not 62 authenticated originals. No original source bytes have been acquired into a dedicated evidence archive, SHA-256 hashes have not been calculated, and no independent custody receipts have been issued. The September 18 DMDC notice is available only through recipient-shared/media reproductions; the underlying affected-population reconciliation remains unavailable. Texas AG record BR-0005555 is now represented by a third-party transcription, but the individual state filing and attachments remain unretrieved. A CNN Newsource syndicated copy improves the source description for the Chinese-vessel AI incident but is the same CNN investigation, not independent corroboration.
+The source custody register v0.7 identifies 73 source records; earlier versions are retained as historical snapshots. v0.4 is retained as a prior snapshot; its last nine source rows contained literal backslash-n sequences and did not render as separate Markdown rows. v0.5 restores row breaks and corrects source states and dates. v0.7 adds source locators and institutional/oversight records, but the 62 entries are not 62 authenticated originals. No original source bytes have been acquired into a dedicated evidence archive, SHA-256 hashes have not been calculated, and no independent custody receipts have been issued. The September 18 DMDC notice is available only through recipient-shared/media reproductions; the underlying affected-population reconciliation remains unavailable. Texas AG record BR-0005555 is now represented by a third-party transcription, but the individual state filing and attachments remain unretrieved. A CNN Newsource syndicated copy improves the source description for the Chinese-vessel AI incident but is the same CNN investigation, not independent corroboration. Addendum 010 records a contrary-source pass across all 21 master incidents; it does not convert negative institutional findings into proof of universal absence or completeness.
 
 The DMDC recipient-shared image is a discovery lead, not an authenticated original. The September 18 notification, as reproduced, does not state the aggregate affected population; 2.76 million living plus 294,000 deceased remains an official's attributed figure, not a reconciled population dataset. The Texas AG individual Herring filing BR-0005555 remains not retrieved; a third-party transcription provides more precise filing fields but does not substitute for the source filing. The final DoD Minab investigation, Chinese-vessel intelligence/after-action records, FBI report to Congress, and NCIC forensic scope remain not publicly located in this review. FOIA.gov procedural guidance and component-specific routing were reviewed: the OSW/JS FOIA office lists DMDC, while USSOCOM has its own FOIA requester channel. Four record-specific request drafts are now preserved on the working branch, but remain unsent and unpopulated. No request, account creation or external contact was made. The source-custody protocol is proposed procedure, not evidence that custody has been executed. Reuse the role-separation and custody-receipt architecture already present in PR #252 rather than creating a competing general custody doctrine.
 
@@ -110,6 +113,6 @@ No new mechanism ID, doctrine lane, taxonomy, permission or authority is created
 
 The owner authorized preservation and continued research on this separate branch. That authorization does not authorize live probing, access to external systems, credential use, operational testing, specialist outreach, publication outside the repository, or merge.
 
-Independent source custody and independent challenge remain open gates.
+Independent source custody and independent challenge remain open gates. No independent custodian has been appointed; the intake specification is preparation only.
 
 **The machine cannot certify itself. The government cannot simply certify the machine.**
