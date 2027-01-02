@@ -25,11 +25,11 @@ The repository can preserve evidence about government authority. Its existence c
 4. [Incident expansion addendum 003](INCIDENT-EXPANSION-ADDENDUM-003-2027-01-01.md)
 5. [Financial-sector expansion addendum 004](FINANCIAL-SECTOR-EXPANSION-ADDENDUM-004-2027-01-01.md)
 6. [Government personnel data expansion addendum 005](GOVERNMENT-PERSONNEL-DATA-EXPANSION-ADDENDUM-005-2027-01-01.md)
-5. [Corrected incident register v0.4-working](INCIDENT-REGISTER-v0.4-working.md) (earlier versions retained as prior snapshots)
-6. [Government AI deployment baseline v0.1](GOVERNMENT-AI-DEPLOYMENT-BASELINE-v0.1.md)
-7. [Source custody protocol v0.1](SOURCE-CUSTODY-PROTOCOL-v0.1.md)
-8. [Source custody register v0.4](SOURCE-CUSTODY-REGISTER-v0.4.md) (earlier versions retained as prior snapshots)
-9. [Australian Rapid Review recommendation tracker v0.1](AUSTRALIAN-REVIEW-RECOMMENDATION-TRACKER-v0.1.md)
+7. [Corrected incident register v0.4-working](INCIDENT-REGISTER-v0.4-working.md) (earlier versions retained as prior snapshots)
+8. [Government AI deployment baseline v0.1](GOVERNMENT-AI-DEPLOYMENT-BASELINE-v0.1.md)
+9. [Source custody protocol v0.1](SOURCE-CUSTODY-PROTOCOL-v0.1.md)
+10. [Source custody register v0.4](SOURCE-CUSTODY-REGISTER-v0.4.md) (earlier versions retained as prior snapshots)
+11. [Australian Rapid Review recommendation tracker v0.1](AUSTRALIAN-REVIEW-RECOMMENDATION-TRACKER-v0.1.md)
 
 ## Record history
 
@@ -39,6 +39,8 @@ The repository can preserve evidence about government authority. Its existence c
 - **2027-01-01:** Added claim-level source audit and append-only correction records. A source-audit mistake about the January 9 memorandum date and water PLC effects was itself corrected and preserved.
 - **2027-01-01:** Expanded the working incident set with Services Australia AI-agent unauthorized access, OpenAI/Hugging Face agent activity, River Financial ransomware, and Centennial/FIS accidental disclosure.
 - **2027-01-01:** Created a corrected working register, a separate deployment baseline, and project-specific custody protocol/register.
+- **2027-01-01:** Expanded the financial-sector sample with IBC, Third Coast Bancshares, Travis County Credit Union and Herring Bank; preserved the DCU/First Technology source-identity anomaly.
+- **2027-01-01:** Added the DMDC personnel-data exposure after locating the notification-letter reporting and official affected-population statement; preserved the early four-million estimate separately from the later defense-official figure.
 
 ## Evidence and custody state
 
