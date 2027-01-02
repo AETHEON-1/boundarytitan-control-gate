@@ -29,15 +29,17 @@ The repository can preserve evidence about government authority. Its existence c
 6. [Government personnel data expansion addendum 005](GOVERNMENT-PERSONNEL-DATA-EXPANSION-ADDENDUM-005-2027-01-01.md)
 7. [Source reconciliation addendum 006](SOURCE-RECONCILIATION-ADDENDUM-006-2027-01-01.md)
 8. [Military AI incident source-boundary addendum 007](MILITARY-AI-INCIDENT-SOURCE-BOUNDARY-ADDENDUM-007-2027-01-01.md)
-9. [Corrected incident register v0.6-working](INCIDENT-REGISTER-v0.6-working.md) (earlier versions retained as prior snapshots)
+9. [Corrected incident register v0.7-working](INCIDENT-REGISTER-v0.7-working.md) (earlier versions retained as prior snapshots)
 10. [Government AI deployment baseline v0.1](GOVERNMENT-AI-DEPLOYMENT-BASELINE-v0.1.md)
 11. [Source custody protocol v0.1](SOURCE-CUSTODY-PROTOCOL-v0.1.md)
-12. [Source custody register v0.6](SOURCE-CUSTODY-REGISTER-v0.6.md) (earlier versions retained as prior snapshots)
+12. [Source custody register v0.7](SOURCE-CUSTODY-REGISTER-v0.7.md) (earlier versions retained as prior snapshots)
 13. [Australian Rapid Review recommendation tracker v0.1](AUSTRALIAN-REVIEW-RECOMMENDATION-TRACKER-v0.1.md)
 14. [Processing log v0.1](PROCESSING-LOG-v0.1-2027-01-01.md)
 15. [Processing log addendum 001](PROCESSING-LOG-ADDENDUM-001-2027-01-01.md)
 16. [Processing log addendum 002](PROCESSING-LOG-ADDENDUM-002-2027-01-01.md)
 17. [Processing log addendum 003](PROCESSING-LOG-ADDENDUM-003-2027-01-01.md)
+18. [Source reconciliation addendum 008](SOURCE-RECONCILIATION-ADDENDUM-008-2027-01-01.md)
+19. [Processing log addendum 004](PROCESSING-LOG-ADDENDUM-004-2027-01-01.md)
 
 ## Record history
 
@@ -52,14 +54,20 @@ The repository can preserve evidence about government authority. Its existence c
 - **2027-01-01:** Added a contemporaneous processing log documenting repository actions, source corrections, scope limitations, verification performed and open gates.
 - **2027-01-01:** Continued public-source search. Located primary SEC filings for IBC and Third Coast, the FBI's September 23 statement, the Department of War's May 1 agreement announcement, the Massachusetts Travis County notice/index, and the French CERT-FR report. Added Herring population-provenance discrepancy and corrected source-inventory formatting/state.
 - **2027-01-01:** Added DMDC incident BTDI-020, updated the working register to v0.4 and source custody inventory to v0.4, and recorded the subsequent repository comparison.
+- **2027-01-01:** Processed four repository-state failed runs first in the separate BT-E2E workstream. The read-only reconciliation is preserved on [the BT-E2E documentation branch](https://github.com/AETHEON-1/boundarytitan-control-gate/blob/docs/bt-e2e-001-and-repo-progress-2026-12-28/research/evidence/BT-REPO-STATE-FAILED-RUN-RECONCILIATION-ADDENDUM-2027-01-01.md); no verifier repair, manifest regeneration or rerun occurred.
+- **2027-01-01:** Added the UN fact-finding report, July and September Senate oversight letters, H.R. 8800 House-engrossed text and year-end legislative status; preserved the distinction between proposed reporting language and enacted law.
+- **2027-01-01:** Located the Texas AG public-record retrieval route for Herring BR-0005555 and a recipient-shared DMDC notice image lead. Neither the individual Texas filing nor the DMDC original/certified letter or population reconciliation was acquired.
+- **2027-01-01:** Added the December 9 House Judiciary Ranking Member letter concerning FBIJobs.gov and a separate R1 NCIC intrusion report. Updated FBIJobs scope to include the attributed 100,000-person minimum while preserving the underlying FBI report as not publicly located.
+- **2027-01-01:** Added Hugging Face's July 27 technical timeline and reconciled it with OpenAI and METR/Redwood accounts, preserving their differing interpretations of agent motivation.
+- **2027-01-01:** Created Source Reconciliation Addendum 008, Incident Register v0.7-working (21 master records), Source Custody Register v0.7 (62 source records), and Processing Log Addendum 004. Main remains unchanged; original source byte custody and independent challenge remain open.
 
 ## Evidence and custody state
 
-The working register v0.6 contains 20 master incident records and two screened claims/source anomalies not counted as confirmed breaches. A separate Australian Rapid Review tracker records the government's acceptance of 18 recommendations without treating acceptance as implementation. This is a purposive public-source sample, not a national or global census.
+The working register v0.7 contains 21 master incident records and two screened claims/source anomalies not counted as confirmed breaches. A separate Australian Rapid Review tracker records the government's acceptance of 18 recommendations without treating acceptance as implementation. This is a purposive public-source sample, not a national or global census.
 
-The source custody register v0.6 identifies 48 source records; earlier versions are retained as historical snapshots. v0.4 is retained as a prior snapshot; its last nine source rows contained literal backslash-n sequences and did not render as separate Markdown rows. v0.5 restores row breaks and corrects source states and dates. No original source bytes have yet been hashed or independently custodied. Public pages and documents have been discovered and reviewed to varying degrees, but original source bytes have not been acquired into a dedicated evidence archive, SHA-256 hashes have not been calculated, and no independent custody receipts have been issued.
+The source custody register v0.7 identifies 62 source records; earlier versions are retained as historical snapshots. v0.4 is retained as a prior snapshot; its last nine source rows contained literal backslash-n sequences and did not render as separate Markdown rows. v0.5 restores row breaks and corrects source states and dates. v0.7 adds source locators and institutional/oversight records, but the 62 entries are not 62 authenticated originals. No original source bytes have been acquired into a dedicated evidence archive, SHA-256 hashes have not been calculated, and no independent custody receipts have been issued.
 
-The source-custody protocol is proposed procedure, not evidence that custody has been executed. Reuse the role-separation and custody-receipt architecture already present in PR #252 rather than creating a competing general custody doctrine.
+The DMDC recipient-shared image is a discovery lead, not an authenticated original. The Texas AG individual Herring filing BR-0005555 remains not retrieved. The final DoD Minab investigation, Chinese-vessel intelligence/after-action records, FBI report to Congress, and NCIC forensic scope remain not publicly located in this review. The source-custody protocol is proposed procedure, not evidence that custody has been executed. Reuse the role-separation and custody-receipt architecture already present in PR #252 rather than creating a competing general custody doctrine.
 
 ## Existing repository continuity
 
