@@ -3,8 +3,10 @@
 **Version:** 0.1  
 **Prepared:** 2027-01-01  
 **PR:** #335  
-**Baseline reviewed:** `cc22314788ace20d786baf22ec5326c79d4bf0e6`  
-**Disposition:** YELLOW — INVITATION PREPARED; NO SPECIALIST REVIEW CLAIMED  
+**Initial review baseline:** `cc22314788ace20d786baf22ec5326c79d4bf0e6`  
+**Corrected dossier snapshot for specialist review:** `9e5729255a11dbed77d43fc9cd73ef175e82d5ac`  
+**Public invitation:** posted on PR #335, comment [8299719126](https://github.com/AETHEON-1/boundarytitan-control-gate/pull/335#issuecomment-8299719126), 2027-01-02 05:23:00 UTC  
+**Disposition:** YELLOW — OPEN PUBLIC INVITATION POSTED; NO NAMED SPECIALIST REVIEW CLAIMED  
 **Authority:** Preparation only. No publication, merge, payment, or release authority.
 
 ## Purpose and frozen scope
@@ -65,7 +67,7 @@ Allowed dispositions: SUPPORTED / PARTIALLY SUPPORTED / CONTRADICTED / REQUIRES 
 
 | Invitation ID | Discipline | Candidate / route | Sent | Response | Independence/conflict check | Evidence received | State |
 |---|---|---|---|---|---|---|---|
-| AIH-001 | History / archives | Not identified | No | None | Not started | None | PREPARED |
+| AIH-001 | History / archives | Not identified | No | None | Not started | None | OPEN PUBLIC CALL; NO NAMED REVIEWER |
 | AIH-002 | Legal research | Not identified | No | None | Not started | None | PREPARED |
 | AIH-003 | Library / information science | Not identified | No | None | Not started | None | PREPARED |
 | AIH-004 | Education / learning science | Not identified | No | None | Not started | None | PREPARED |
@@ -73,7 +75,7 @@ Allowed dispositions: SUPPORTED / PARTIALLY SUPPORTED / CONTRADICTED / REQUIRES 
 | AIH-006 | Indigenous / community knowledge | Community route not identified | No | None | Not started | None | PREPARED |
 | AIH-007 | AI evaluation / methods | Not identified | No | None | Not started | None | PREPARED |
 
-**Current status:** invitation packet prepared. No named specialist has been contacted through this artifact. No specialist is represented as qualified, independent, available, accepting, or having reviewed. Candidate selection and external dispatch remain open. No fee or paid engagement is authorized.
+**Current status:** open public invitation posted. No named specialist has been individually contacted or requested. No specialist is represented as qualified, independent, available, accepting, or having reviewed. Candidate identification, conflict screening, individual outreach, and response remain open. No fee or paid engagement is authorized.
 
 ## Review priority
 
