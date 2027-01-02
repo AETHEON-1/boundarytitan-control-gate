@@ -293,6 +293,13 @@ Event occurrence, access, exfiltration, disclosure, disruption, physical consequ
 - **Disposition:** Not counted as a U.S. Bancorp breach. Keep as a screened fourth-party exposure lead.
 - **Source:** The Record, August 21, 2026 https://therecord.media/us-bank-says-breach-claims-related-to-fourth-party-incident
 
+### BTDI-SCREEN-002 | Massachusetts notice filename/body identity mismatch: First Technology FCU vs DCU
+
+- The Massachusetts URL/filename identifies First Technology Federal Credit Union, but the document body and branding identify DCU (Digital Federal Credit Union).
+- The notice is dated September 23, 2026 and describes an incident on or about August 18, 2026; several material details are redacted or absent.
+- **Disposition:** Do not create a First Technology incident from the filename. Do not silently reassign to DCU without the original filing metadata and direct institutional confirmation. Preserve as a source-identity discrepancy.
+- **Source:** https://www.mass.gov/doc/2026-1610-first-technology-federal-credit-union/download
+
 ---
 
 ## 4. Separate government AI deployment baseline
@@ -318,7 +325,7 @@ Deployment records are not incidents and must not be included in incident counts
 
 ## 6. Working-set totals and limits
 
-- Master incident records: **19** (BTDI-001 through BTDI-015).
+- Master incident records: **19** (BTDI-001 through BTDI-019).
 - Screened claims/source anomalies not admitted as confirmed breaches: **2**.
 - Government AI deployment records: separate register.
 - Confirmed event classification does not mean every associated detail is confirmed.
