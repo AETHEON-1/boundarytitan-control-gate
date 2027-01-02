@@ -1,0 +1,81 @@
+# BT-DIGITAL-INTEGRITY-001
+## Government Digital Integrity, Machine Inference and Adversarial Compromise
+
+**Research state:** YELLOW  
+**Working branch:** `research/bt-digital-integrity-001-preservation-2027-01-01`  
+**Main branch:** unchanged  
+**Implementation:** NOT AUTHORIZED  
+**Independent custody:** NOT COMPLETE  
+**Independent review:** NOT STARTED  
+**Kernel:** CAN ⊬ MAY.
+
+## Purpose
+
+Investigate the integrity of information, identity, machine-generated assessments, delegated permissions and human authorization underlying consequential government decisions and critical infrastructure operations.
+
+The repository can preserve evidence about government authority. Its existence cannot establish that authority.
+
+**Freeze the evidence. Never freeze the search.**
+
+## Current artifacts
+
+1. [Review package v0.1, preserved historical draft](REVIEW-PACKAGE-v0.1.md)
+2. [Source audit addendum 001](SOURCE-AUDIT-ADDENDUM-001-2027-01-01.md)
+3. [Source audit correction addendum 002](SOURCE-AUDIT-CORRECTION-ADDENDUM-002-2027-01-01.md)
+4. [Incident expansion addendum 003](INCIDENT-EXPANSION-ADDENDUM-003-2027-01-01.md)
+5. [Corrected incident register v0.2-working](INCIDENT-REGISTER-v0.2-working.md)
+6. [Government AI deployment baseline v0.1](GOVERNMENT-AI-DEPLOYMENT-BASELINE-v0.1.md)
+7. [Source custody protocol v0.1](SOURCE-CUSTODY-PROTOCOL-v0.1.md)
+8. [Source custody register v0.1](SOURCE-CUSTODY-REGISTER-v0.1.md)
+
+## Record history
+
+- **2027-01-01:** Owner directed preservation of the complete review draft before further processing.
+- **2027-01-01:** Created separate research branch and preserved review package v0.1 without rewriting its text.
+- **2027-01-01:** Read back the preserved file from GitHub and verified representative content.
+- **2027-01-01:** Added claim-level source audit and append-only correction records. A source-audit mistake about the January 9 memorandum date and water PLC effects was itself corrected and preserved.
+- **2027-01-01:** Expanded the working incident set with Services Australia AI-agent unauthorized access, OpenAI/Hugging Face agent activity, River Financial ransomware, and Centennial/FIS accidental disclosure.
+- **2027-01-01:** Created a corrected working register, a separate deployment baseline, and project-specific custody protocol/register.
+
+## Evidence and custody state
+
+The working register currently contains 15 master incident records and one screened claim not counted as a confirmed breach. This is a purposive public-source sample, not a national or global census.
+
+The source custody register identifies 33 source records. Public pages and documents have been discovered and reviewed to varying degrees, but original source bytes have not been acquired into a dedicated evidence archive, SHA-256 hashes have not been calculated, and no independent custody receipts have been issued.
+
+The source-custody protocol is proposed procedure, not evidence that custody has been executed. Reuse the role-separation and custody-receipt architecture already present in PR #252 rather than creating a competing general custody doctrine.
+
+## Existing repository continuity
+
+This work extends and cross-references, not duplicates:
+
+- [PR #252 — Global consequence source-level delta](https://github.com/AETHEON-1/boundarytitan-control-gate/pull/252): source custody and adversarial review workpaper.
+- [Issue #254 — Cyber identity, security burden and independently verified recovery](https://github.com/AETHEON-1/boundarytitan-control-gate/issues/254).
+- [Issue #260 — Cross-service dependency propagation and common-mode failure atlas](https://github.com/AETHEON-1/boundarytitan-control-gate/issues/260).
+- [Issue #162 — Global omissions and specialist handoffs](https://github.com/AETHEON-1/boundarytitan-control-gate/issues/162).
+- [Issue #127 — Independent enforcement](https://github.com/AETHEON-1/boundarytitan-control-gate/issues/127).
+
+No new mechanism ID, doctrine lane, taxonomy, permission or authority is created by this work.
+
+## Required distinctions
+
+- Confirmed breach ≠ confirmed attribution.
+- Supplier incident ≠ downstream customer compromise.
+- Vulnerability ≠ exploitation.
+- Attempted intrusion ≠ successful access.
+- Accidental disclosure ≠ malicious intrusion.
+- Government AI deployment ≠ machine contribution to a specific decision.
+- Machine recommendation ≠ human authorization.
+- Human presence ≠ independent human judgment.
+- Containment statement ≠ independent consequence closure.
+- Repository preservation ≠ legal authority.
+
+## Current gate
+
+**YELLOW / REVIEW ONLY / MAIN UNCHANGED / NO MERGE / NO IMPLEMENTATION / NO DEPLOYMENT / NO EXTERNAL PUBLICATION.**
+
+The owner authorized preservation and continued research on this separate branch. That authorization does not authorize live probing, access to external systems, credential use, operational testing, specialist outreach, publication outside the repository, or merge.
+
+Independent source custody and independent challenge remain open gates.
+
+**The machine cannot certify itself. The government cannot simply certify the machine.**
