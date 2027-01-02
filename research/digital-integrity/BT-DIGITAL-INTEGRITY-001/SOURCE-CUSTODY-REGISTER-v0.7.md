@@ -108,7 +108,7 @@ Web review date: **2027-01-01**.
 - **052 — H.R. 8800 Engrossed in House, proposed §1089G:** https://www.govinfo.gov/content/pkg/BILLS-119hr8800eh/html/BILLS-119hr8800eh.htm
 - **053 — FY2027 NDAA year-end status:** https://apnews.com/article/a05558a7b161da1850f05771858df0cc ; https://www.reuters.com/world/us/us-senate-blocks-defense-policy-bill-approves-fisa-renewal-2026-12-20/
 - **054 — Hugging Face July 27 technical timeline:** https://huggingface.co/blog/agent-intrusion-technical-timeline
-- **055 — Recipient-shared DMDC notice image lead:** https://www.reddit.com/r/AirForce/comments/1wmotdr/ ; Cybernews pointer: https://cybernews.com/security/military-data-breach-dmdc/
+- **055 — Recipient-shared DMDC notice image lead:** https://www.reddit.com/r/AirForce/comments/1wmotdr/
 - **056 — Texas OAG Data Breach Reporting:** https://www.texasattorneygeneral.gov/consumer-protection/data-breach-reporting
 - **057 — Texas OAG How to Request Public Information:** https://www.texasattorneygeneral.gov/open-government/members-public/how-request-public-information
 - **058 — House Judiciary Ranking Member Raskin letter, December 9:** https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf
