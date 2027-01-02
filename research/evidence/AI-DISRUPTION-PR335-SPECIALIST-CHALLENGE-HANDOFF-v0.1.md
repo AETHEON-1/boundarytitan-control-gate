@@ -91,3 +91,37 @@ Allowed dispositions: SUPPORTED / PARTIALLY SUPPORTED / CONTRADICTED / REQUIRES 
 This handoff requests criticism. It does not request endorsement, certification, legal advice, publication clearance, or merge approval. The authorized human maintainer retains all consequential decisions.
 
 **CAN ⊬ MAY. Review invitation ⊬ endorsement. Evidence received ⊬ approval.**
+
+
+## Candidate identification register — 2027-01-02
+
+**Purpose:** identify plausible independent reviewers by publicly documented subject-matter fit and an official/public contact route. This is a research shortlist, not an endorsement, conflict clearance, or evidence that any person has been contacted. Candidates may decline, redirect, or identify a more appropriate community-controlled review route. No response is presumed.
+
+### Publicly documented candidates
+
+| Candidate ID | Discipline / bounded assignment | Candidate and publicly documented fit | Public contact route | Current status |
+|---|---|---|---|---|
+| AIH-001A | Ancient writing / Mesopotamian chronology | **Jacob Dahl**, Oxford Professor of Assyriology; early Near Eastern writing systems, Sumerian literature, Proto-Elamite and cuneiform source corpora. | jacob.dahl@orinst.ox.ac.uk; [Oxford profile](https://www.hsmt.ox.ac.uk/people/professor-jacob-dahl) | Identified only; not contacted; conflicts unknown. |
+| AIH-001B | Korean printing / book history | **Graeme Reynolds**, USC Assistant Professor; premodern Korean history, book history, printing technology, historiography and archives. | graemere@usc.edu; [USC profile](https://dornsife.usc.edu/profile/graeme-reynolds/) | Identified only; not contacted; conflicts unknown. |
+| AIH-002A | Human-subjects research law / public health law | **Jennifer S. Bard**, University of Cincinnati Professor of Law and Internal Medicine; public health law, health law, human-subject testing and research-related law. | bardjr@uc.mail.uc.edu; [University of Cincinnati profile](https://www.law.uc.edu/faculty/directory/jennifer-s-bard.html) | Identified only; not contacted; conflicts unknown. |
+| AIH-003A | Information science / digital provenance / misinformation | **Shawn Walker**, Arizona State University Assistant Professor of Social Data Science; information science, digital trace-data preservation, misinformation, responsible AI and research methods. | shawn.w@asu.edu; [profile and research](https://shawnw.io/) | Identified only; not contacted; conflicts unknown. |
+| AIH-004A | AI tutors / learning sciences / evaluation | **Rene F. Kizilcec**, Cornell Associate Professor of Information Science; builds and evaluates AI tutors and learning technologies. | kizilcec@cornell.edu; [Cornell-linked faculty/lab profile](https://rene.kizilcec.com/) | Identified only; not contacted; conflicts unknown. |
+| AIH-005A | Disability access / human-computer interaction / accessible AI | **Earl Huff Jr.**, UT Austin Assistant Professor; participatory accessibility research, learning technologies, AI and students with disabilities. | ewhuff@utexas.edu; [UT Austin profile](https://ischool.utexas.edu/profiles/earl-huff-jr) | Identified only; not contacted; conflicts unknown. |
+| AIH-005B | Accessibility / machine learning / lived experience | **Jennifer Mankoff**, University of Washington Professor; accessible technology, machine learning, generative AI, and disability-related research. | jmankoff@uw.edu; [University of Washington profile](https://www.washington.edu/news/people/jennifer-mankoff/) | Identified only; not contacted; conflicts unknown. |
+| AIH-006A | Indigenous data sovereignty / governance | **Stephanie Russo Carroll**, University of Arizona faculty member and Director of the Collaboratory for Indigenous Data Governance; co-led CARE Principles and works on Indigenous data sovereignty. | stephaniecarroll@arizona.edu; [University of Arizona profile](https://profiles.arizona.edu/person/stephaniecarroll) | Identified only; not contacted; conflicts unknown. This individual must not be treated as a proxy for any Nation or community. |
+| AIH-007A | Statistical methods / causal inference / AI reproducibility | **Joshua Loftus**, London School of Economics Assistant Professor of Statistics; causal inference, statistical methods, bias and scientific reproducibility in machine learning. | j.r.loftus@lse.ac.uk; [LSE profile](https://www.lse.ac.uk/people/joshua-loftus) | Identified only; not contacted; conflicts unknown. |
+
+### Selection and independence caveats
+
+1. Candidate fit is based on public institutional or professional profiles inspected on 2027-01-02. It does not establish willingness, availability, independence, or endorsement.
+2. No candidate has been contacted by this project in this phase. The public PR invitation is not an individual invitation and must not be represented as one.
+3. Before treating any response as independent review, request disclosure of prior involvement with the project, authorship or citation dependencies, institutional/funding relationships, financial interests, and other relevant conflicts.
+4. The two history candidates have deliberately narrow remits: early Mesopotamian writing and Korean printing are different specialist fields. Neither is a substitute for a broader global historian or archivist.
+5. The disability lane should include affected people and community organizations, not only academic accessibility researchers. A scholar's lived experience or research profile does not confer authority to represent other disabled people.
+6. The Indigenous lane is especially authority-sensitive. Dr. Carroll's published expertise makes her a possible scholarly contact about data governance; it does not authorize her to represent a Nation, community, or knowledge custodian. Seek community-directed routing and consent before requesting review of community-held knowledge. No community consultation is claimed.
+7. No honorarium, consulting agreement, access promise, or paid engagement is authorized. Any such proposal requires a separate human decision.
+8. Do not send bulk or CC invitations. If individually invited, provide the same frozen dossier snapshot, disclose the project relationship and requested scope, and allow independent initial assessments before sharing other reviewers' findings.
+
+### Outreach ledger update
+
+The seven discipline lanes now have nine identified candidate routes. All nine remain **IDENTIFIED / NOT CONTACTED / RESPONSE NONE / CONFLICTS UNKNOWN**. The existing public invitation remains open. The next recorded state change must be an actual individual invitation, a documented decline, a routing response, or evidence received. Candidate identification alone is not specialist challenge completed.
