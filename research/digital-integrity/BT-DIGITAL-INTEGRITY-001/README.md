@@ -26,7 +26,7 @@ The repository can preserve evidence about government authority. Its existence c
 5. [Corrected incident register v0.2-working](INCIDENT-REGISTER-v0.2-working.md)
 6. [Government AI deployment baseline v0.1](GOVERNMENT-AI-DEPLOYMENT-BASELINE-v0.1.md)
 7. [Source custody protocol v0.1](SOURCE-CUSTODY-PROTOCOL-v0.1.md)
-8. [Source custody register v0.1](SOURCE-CUSTODY-REGISTER-v0.1.md)
+8. [Source custody register v0.2](SOURCE-CUSTODY-REGISTER-v0.2.md) (corrected successor; v0.1 retained as historical record)
 
 ## Record history
 
@@ -41,7 +41,7 @@ The repository can preserve evidence about government authority. Its existence c
 
 The working register currently contains 15 master incident records and one screened claim not counted as a confirmed breach. This is a purposive public-source sample, not a national or global census.
 
-The source custody register identifies 33 source records. Public pages and documents have been discovered and reviewed to varying degrees, but original source bytes have not been acquired into a dedicated evidence archive, SHA-256 hashes have not been calculated, and no independent custody receipts have been issued.
+The source custody register v0.2 identifies 33 source records; v0.1 is retained as the initial record and v0.2 corrects three source identifiers and defines the date-segment rule. Public pages and documents have been discovered and reviewed to varying degrees, but original source bytes have not been acquired into a dedicated evidence archive, SHA-256 hashes have not been calculated, and no independent custody receipts have been issued.
 
 The source-custody protocol is proposed procedure, not evidence that custody has been executed. Reuse the role-separation and custody-receipt architecture already present in PR #252 rather than creating a competing general custody doctrine.
 
