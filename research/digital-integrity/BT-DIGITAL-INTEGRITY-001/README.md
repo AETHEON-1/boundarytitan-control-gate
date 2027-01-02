@@ -27,13 +27,14 @@ The repository can preserve evidence about government authority. Its existence c
 4. [Incident expansion addendum 003](INCIDENT-EXPANSION-ADDENDUM-003-2027-01-01.md)
 5. [Financial-sector expansion addendum 004](FINANCIAL-SECTOR-EXPANSION-ADDENDUM-004-2027-01-01.md)
 6. [Government personnel data expansion addendum 005](GOVERNMENT-PERSONNEL-DATA-EXPANSION-ADDENDUM-005-2027-01-01.md)
-7. [Corrected incident register v0.4-working](INCIDENT-REGISTER-v0.4-working.md) (earlier versions retained as prior snapshots)
-8. [Government AI deployment baseline v0.1](GOVERNMENT-AI-DEPLOYMENT-BASELINE-v0.1.md)
-9. [Source custody protocol v0.1](SOURCE-CUSTODY-PROTOCOL-v0.1.md)
-10. [Source custody register v0.4](SOURCE-CUSTODY-REGISTER-v0.4.md) (earlier versions retained as prior snapshots)
-11. [Australian Rapid Review recommendation tracker v0.1](AUSTRALIAN-REVIEW-RECOMMENDATION-TRACKER-v0.1.md)
-12. [Processing log v0.1](PROCESSING-LOG-v0.1-2027-01-01.md)
-13. [Processing log addendum 001](PROCESSING-LOG-ADDENDUM-001-2027-01-01.md)
+7. [Source reconciliation addendum 006](SOURCE-RECONCILIATION-ADDENDUM-006-2027-01-01.md)
+8. [Corrected incident register v0.5-working](INCIDENT-REGISTER-v0.5-working.md) (earlier versions retained as prior snapshots)
+9. [Government AI deployment baseline v0.1](GOVERNMENT-AI-DEPLOYMENT-BASELINE-v0.1.md)
+10. [Source custody protocol v0.1](SOURCE-CUSTODY-PROTOCOL-v0.1.md)
+11. [Source custody register v0.5](SOURCE-CUSTODY-REGISTER-v0.5.md) (earlier versions retained as prior snapshots)
+12. [Australian Rapid Review recommendation tracker v0.1](AUSTRALIAN-REVIEW-RECOMMENDATION-TRACKER-v0.1.md)
+13. [Processing log v0.1](PROCESSING-LOG-v0.1-2027-01-01.md)
+14. [Processing log addendum 001](PROCESSING-LOG-ADDENDUM-001-2027-01-01.md)
 
 ## Record history
 
@@ -46,13 +47,14 @@ The repository can preserve evidence about government authority. Its existence c
 - **2027-01-01:** Expanded the financial-sector sample with IBC, Third Coast Bancshares, Travis County Credit Union and Herring Bank; preserved the DCU/First Technology source-identity anomaly.
 - **2027-01-01:** Added the DMDC personnel-data exposure after locating the notification-letter reporting and official affected-population statement; preserved the early four-million estimate separately from the later defense-official figure.
 - **2027-01-01:** Added a contemporaneous processing log documenting repository actions, source corrections, scope limitations, verification performed and open gates.
+- **2027-01-01:** Continued public-source search. Located primary SEC filings for IBC and Third Coast, the FBI's September 23 statement, the Department of War's May 1 agreement announcement, the Massachusetts Travis County notice/index, and the French CERT-FR report. Added Herring population-provenance discrepancy and corrected source-inventory formatting/state.
 - **2027-01-01:** Added DMDC incident BTDI-020, updated the working register to v0.4 and source custody inventory to v0.4, and recorded the subsequent repository comparison.
 
 ## Evidence and custody state
 
-The working register v0.4 contains 20 master incident records and two screened claims/source anomalies not counted as confirmed breaches. A separate Australian Rapid Review tracker records the government's acceptance of 18 recommendations without treating acceptance as implementation. This is a purposive public-source sample, not a national or global census.
+The working register v0.5 contains 20 master incident records and two screened claims/source anomalies not counted as confirmed breaches. A separate Australian Rapid Review tracker records the government's acceptance of 18 recommendations without treating acceptance as implementation. This is a purposive public-source sample, not a national or global census.
 
-The source custody register v0.4 identifies 42 source records; earlier versions are retained as historical snapshots. No original source bytes have yet been hashed or independently custodied. Public pages and documents have been discovered and reviewed to varying degrees, but original source bytes have not been acquired into a dedicated evidence archive, SHA-256 hashes have not been calculated, and no independent custody receipts have been issued.
+The source custody register v0.5 identifies 46 source records; earlier versions are retained as historical snapshots. v0.4 is retained as a prior snapshot; its last nine source rows contained literal backslash-n sequences and did not render as separate Markdown rows. v0.5 restores row breaks and corrects source states and dates. No original source bytes have yet been hashed or independently custodied. Public pages and documents have been discovered and reviewed to varying degrees, but original source bytes have not been acquired into a dedicated evidence archive, SHA-256 hashes have not been calculated, and no independent custody receipts have been issued.
 
 The source-custody protocol is proposed procedure, not evidence that custody has been executed. Reuse the role-separation and custody-receipt architecture already present in PR #252 rather than creating a competing general custody doctrine.
 
