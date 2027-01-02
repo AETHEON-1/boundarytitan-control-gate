@@ -33,6 +33,7 @@ The repository can preserve evidence about government authority. Its existence c
 10. [Source custody register v0.4](SOURCE-CUSTODY-REGISTER-v0.4.md) (earlier versions retained as prior snapshots)
 11. [Australian Rapid Review recommendation tracker v0.1](AUSTRALIAN-REVIEW-RECOMMENDATION-TRACKER-v0.1.md)
 12. [Processing log v0.1](PROCESSING-LOG-v0.1-2027-01-01.md)
+13. [Processing log addendum 001](PROCESSING-LOG-ADDENDUM-001-2027-01-01.md)
 
 ## Record history
 
@@ -45,6 +46,7 @@ The repository can preserve evidence about government authority. Its existence c
 - **2027-01-01:** Expanded the financial-sector sample with IBC, Third Coast Bancshares, Travis County Credit Union and Herring Bank; preserved the DCU/First Technology source-identity anomaly.
 - **2027-01-01:** Added the DMDC personnel-data exposure after locating the notification-letter reporting and official affected-population statement; preserved the early four-million estimate separately from the later defense-official figure.
 - **2027-01-01:** Added a contemporaneous processing log documenting repository actions, source corrections, scope limitations, verification performed and open gates.
+- **2027-01-01:** Added DMDC incident BTDI-020, updated the working register to v0.4 and source custody inventory to v0.4, and recorded the subsequent repository comparison.
 
 ## Evidence and custody state
 
