@@ -134,19 +134,22 @@ When a decision affects your life, you are allowed to ask how it was made. The e
 ## Source notes for editorial review
 
 1. National Research Act, Pub. L. 93-348, §§ 201–202, 212, 88 Stat. 342, 349, 352–353 (1974): https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg342.pdf
-2. FOIA, 5 U.S.C. § 552: https://www.foia.gov/foia-statute.html
-3. Privacy Act, 5 U.S.C. § 552a: https://uscode.house.gov/us/usc/119-124/t5/s552a/
+2. FOIA, current 5 U.S.C. § 552: https://www.foia.gov/foia-statute.html
+3. Privacy Act, current 5 U.S.C. § 552a: https://uscode.house.gov/us/usc/119-124/t5/s552a/
 4. Belmont Report (1979), Part C, § 1: https://www.hhs.gov/ohrp/sites/default/files/the-belmont-report-508c_FINAL.pdf
-5. ADA of 1990, Titles I–III: https://www.eeoc.gov/americans-disabilities-act-1990-original-text
-6. HIPAA Privacy Rule, 45 C.F.R. § 164.524: https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.524
-7. COPPA Rule, 16 C.F.R. §§ 312.4–312.7: https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/xhtml/CFR-2026-title16-vol1-sec312-6.html
+5. ADA: original 1990 text (historical enactment) https://www.eeoc.gov/americans-disabilities-act-1990-original-text; current amended statutory text, 42 U.S.C. ch. 126: https://uscode.house.gov/view.xhtml?path=/prelim@title42/chapter126&edition=prelim; DOJ current ADA materials: https://www.ada.gov/law-and-regs/ada/
+6. HIPAA scope and access: 45 C.F.R. §§ 160.102, 160.103, 164.524: https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-160/subpart-A/section-160.102 ; https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-160/subpart-A/section-160.103 ; https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.524
+7. COPPA Rule, 16 C.F.R. §§ 312.4–312.7: notice https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/xhtml/CFR-2026-title16-vol1-sec312-4.html ; parental consent https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/xhtml/CFR-2026-title16-vol1-sec312-5.html ; parental review/refusal/deletion https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/xhtml/CFR-2026-title16-vol1-sec312-6.html ; limitations https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/xhtml/CFR-2026-title16-vol1-sec312-7.html
 8. Regulation (EU) 2024/1689, Arts. 4, 85–86: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689
-9. ECOA, 15 U.S.C. § 1691(d), and Regulation B, 12 C.F.R. § 1002.9. CFPB Circular 2022-03 was withdrawn May 12, 2025: https://www.consumerfinance.gov/compliance/guidance/withdrawn-guidance/
-10. Noy & Zhang, “Experimental evidence on the productivity effects of generative artificial intelligence,” *Science* 381 (2023), 187–192, DOI: 10.1126/science.adh2586: https://pubmed.ncbi.nlm.nih.gov/37440646/
-11. Bastani et al., “Generative AI without guardrails can harm learning,” *PNAS* (2025), DOI: 10.1073/pnas.2422633122: https://www.pnas.org/doi/10.1073/pnas.2422633122
-12. “AI tutoring outperforms in-class active learning,” randomized controlled trial (2025): https://pubmed.ncbi.nlm.nih.gov/40537565/
-13. “A systematic review of AI-driven intelligent tutoring systems in K-12 education” (2025): https://www.nature.com/articles/s41539-025-00320-7
-14. Digital Public Library of America, “Segregated Libraries” and “Southern Services for African Americans”: https://dp.la/exhibitions/history-us-public-libraries/segregated-libraries and https://dp.la/exhibitions/history-us-public-libraries/segregated-libraries/services-african-americans
-15. Cheryl Knott, *Not Free, Not for All: Public Libraries in the Age of Jim Crow* (University of Massachusetts Press, 2015): https://www.jstor.org/stable/j.ctt1hd1917
+9. ECOA, 15 U.S.C. § 1691(d): https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title15-section1691 ; Regulation B, 12 C.F.R. § 1002.9: https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol8/xhtml/CFR-2026-title12-vol8-sec1002-9.html . CFPB Circular 2022-03 is withdrawn historical guidance; withdrawal record effective May 12, 2025: https://www.govinfo.gov/content/pkg/FR-2025-05-12/html/2025-08286.htm
+10. Nuremberg Doctors' Trial judgment, “Permissible Medical Experiments,” 19 Aug. 1947, Harvard Law School Library transcript sequence 11512: https://nuremberg.law.harvard.edu/transcripts/1?seq=11512 . Primary judgment transcript; not a universal consent statute.
+11. Brown v. Board of Education, 347 U.S. 483 (1954), opinion and syllabus, especially 495: https://tile.loc.gov/storage-services/service/ll/usrep/usrep347/usrep347483/usrep347483.pdf . National Archives historical presentation: https://www.archives.gov/milestone-documents/brown-v-board-of-education
+12. Civil Rights Act of 1964, Pub. L. 88-352, Title VI §§ 601–602, 78 Stat. 252–253: https://www.govinfo.gov/content/pkg/STATUTE-78/pdf/STATUTE-78-Pg241.pdf . Title VI is limited to federally assisted programs.
+13. Noy & Zhang, “Experimental evidence on the productivity effects of generative artificial intelligence,” *Science* 381 (2023), 187–192, DOI: 10.1126/science.adh2586: https://pubmed.ncbi.nlm.nih.gov/37440646/
+14. Bastani et al., “Generative AI without guardrails can harm learning,” *PNAS* (2025), DOI: 10.1073/pnas.2422633122: https://www.pnas.org/doi/10.1073/pnas.2422633122
+15. “AI tutoring outperforms in-class active learning,” randomized controlled trial (2025): https://pubmed.ncbi.nlm.nih.gov/40537565/
+16. “A systematic review of AI-driven intelligent tutoring systems in K-12 education” (2025): https://www.nature.com/articles/s41539-025-00320-7
+17. Digital Public Library of America, “Segregated Libraries” and “Southern Services for African Americans”: https://dp.la/exhibitions/history-us-public-libraries/segregated-libraries and https://dp.la/exhibitions/history-us-public-libraries/segregated-libraries/services-african-americans
+18. Cheryl Knott, *Not Free, Not for All: Public Libraries in the Age of Jim Crow* (University of Massachusetts Press, 2015): https://www.jstor.org/stable/j.ctt1hd1917
 
 **Editorial holds:** Verify current law and jurisdiction before publication; obtain historian review of the global chronology; add affected-party perspectives; check all links and pinpoint references; preserve counterevidence; secure independent editorial review. This draft does not claim the BoundaryTitan kernel is empirically validated.
