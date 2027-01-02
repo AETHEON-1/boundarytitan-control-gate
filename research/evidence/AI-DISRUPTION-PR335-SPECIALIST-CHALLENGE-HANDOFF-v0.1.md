@@ -125,3 +125,52 @@ This handoff requests criticism. It does not request endorsement, certification,
 ### Outreach ledger update
 
 The seven discipline lanes now have nine identified candidate routes. All nine remain **IDENTIFIED / NOT CONTACTED / RESPONSE NONE / CONFLICTS UNKNOWN**. The existing public invitation remains open. The next recorded state change must be an actual individual invitation, a documented decline, a routing response, or evidence received. Candidate identification alone is not specialist challenge completed.
+
+
+## 2027-01-02 — Individual invitations dispatched; candidate register superseded by dispatch evidence
+
+**Authority / source:** Individual invitations were sent after explicit user authorization. Dispatch details are reconciled from Gmail SENT records and PR #335 issue comment [8300004910](https://github.com/AETHEON-1/boundarytitan-control-gate/pull/335#issuecomment-8300004910). This addendum supersedes earlier statements in this handoff that candidates had not been individually contacted. Those earlier statements are retained as historically accurate at their recording time.
+
+**Frozen review object:** dossier snapshot `6370eab80e1dd43280ce3007fc84cdeccdd6fc01`. The dossier itself was not changed by this outreach update.
+
+### Dispatch ledger
+
+| Candidate | Individual recipient | Gmail thread | Dispatch state |
+|---|---|---|---|
+| Jacob L. Dahl | `jacob.dahl@ames.ox.ac.uk` | `1a2d4e9d60a8c971` | Corrected invitation sent after initial address returned SMTP 550 unknown recipient |
+| Graeme Reynolds | `graemere@usc.edu` | `1a2d4e9433cfd3e8` | SENT |
+| Jennifer S. Bard | `jennifer.bard@uc.edu` | `1a2d4e9f954a0b4f` | Corrected invitation sent after initial address/domain failure |
+| Shawn Walker | `shawn.w@asu.edu` | `1a2d4e96692416ab` | SENT |
+| Rene F. Kizilcec | `kizilcec@cornell.edu` | `1a2d4e98b08b6e46` | SENT |
+| Earl Huff Jr. | `ewhuff@utexas.edu` | `1a2d4e89c44e86a5` | SENT |
+| Jennifer Mankoff | `jmankoff@uw.edu` | `1a2d4e8c10e233b4` | SENT |
+| Stephanie Russo Carroll | `stephaniecarroll@arizona.edu` | `1a2d4e8e21ae7fc9` | SENT |
+| Joshua Loftus | `j.r.loftus@lse.ac.uk` | `1a2d4e9042b4e7d2` | SENT |
+
+### Address corrections and evidence limits
+
+Two initial recipient routes produced explicit non-delivery notices:
+- Jacob Dahl: `jacob.dahl@orinst.ox.ac.uk` returned SMTP 550 unknown recipient. The corrected institutional address was `jacob.dahl@ames.ox.ac.uk`.
+- Jennifer S. Bard: `bardjr@uc.mail.uc.edu` returned address/domain not found. The corrected address was `jennifer.bard@uc.edu`.
+
+The corrected messages have Gmail SENT records. At the time of the dispatch reconciliation, no subsequent bounce for either corrected address was observed. A SENT record establishes dispatch acceptance by Gmail, not inbox delivery, reading, acceptance, willingness, or review completion.
+
+### Review and governance state at this addendum
+
+- Candidates individually invited: 9 of 9.
+- Gmail SENT dispatch records: 9.
+- Initial address failures: 2, both followed by corrected individual sends.
+- Reviewer responses / acceptance: not established.
+- Conflict disclosures: requested; not received or assessed.
+- Reviewer independence: unknown.
+- Independent review work: not started; no review-start authorization issued.
+- Evidence, counterevidence, corrections, and dissent received from these invitations: none recorded at this entry.
+- Disability affected-user participation: remains an open requirement; academic invitations do not substitute for affected-party participation.
+- Indigenous community-directed routing and consent: remains unresolved; Dr. Carroll was not asked to represent any Nation or community.
+- Fifteen-domain research scope remains frozen.
+- Frozen dossier remains unchanged.
+- PR #335 remains open, draft, and unmerged. No publication, merge, release, payment, or expanded access is authorized.
+
+**Disposition:** YELLOW | NINE INDIVIDUAL INVITATIONS DISPATCHED | TWO INITIAL ADDRESS FAILURES CORRECTED | DELIVERY/ACCEPTANCE UNCONFIRMED | CONFLICTS PENDING | REVIEW NOT STARTED | HUMAN DISPOSITION RETAINED.
+
+**Governing invariant:** CAN ⊬ MAY.
