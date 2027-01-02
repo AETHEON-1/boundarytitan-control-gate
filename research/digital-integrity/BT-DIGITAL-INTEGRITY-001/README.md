@@ -24,10 +24,11 @@ The repository can preserve evidence about government authority. Its existence c
 3. [Source audit correction addendum 002](SOURCE-AUDIT-CORRECTION-ADDENDUM-002-2027-01-01.md)
 4. [Incident expansion addendum 003](INCIDENT-EXPANSION-ADDENDUM-003-2027-01-01.md)
 5. [Financial-sector expansion addendum 004](FINANCIAL-SECTOR-EXPANSION-ADDENDUM-004-2027-01-01.md)
-5. [Corrected incident register v0.3-working](INCIDENT-REGISTER-v0.3-working.md) (v0.2 retained as prior working snapshot)
+6. [Government personnel data expansion addendum 005](GOVERNMENT-PERSONNEL-DATA-EXPANSION-ADDENDUM-005-2027-01-01.md)
+5. [Corrected incident register v0.4-working](INCIDENT-REGISTER-v0.4-working.md) (earlier versions retained as prior snapshots)
 6. [Government AI deployment baseline v0.1](GOVERNMENT-AI-DEPLOYMENT-BASELINE-v0.1.md)
 7. [Source custody protocol v0.1](SOURCE-CUSTODY-PROTOCOL-v0.1.md)
-8. [Source custody register v0.3](SOURCE-CUSTODY-REGISTER-v0.3.md) (v0.2 retained as prior snapshot; v0.3 adds financial-sector sources)
+8. [Source custody register v0.4](SOURCE-CUSTODY-REGISTER-v0.4.md) (earlier versions retained as prior snapshots)
 9. [Australian Rapid Review recommendation tracker v0.1](AUSTRALIAN-REVIEW-RECOMMENDATION-TRACKER-v0.1.md)
 
 ## Record history
@@ -41,9 +42,9 @@ The repository can preserve evidence about government authority. Its existence c
 
 ## Evidence and custody state
 
-The working register v0.3 contains 19 master incident records and two screened claims/source anomalies not counted as confirmed breaches. A separate Australian Rapid Review tracker records the government's acceptance of 18 recommendations without treating acceptance as implementation. This is a purposive public-source sample, not a national or global census.
+The working register v0.4 contains 20 master incident records and two screened claims/source anomalies not counted as confirmed breaches. A separate Australian Rapid Review tracker records the government's acceptance of 18 recommendations without treating acceptance as implementation. This is a purposive public-source sample, not a national or global census.
 
-The source custody register v0.3 identifies 39 source records; earlier versions are retained as historical snapshots. No original source bytes have yet been hashed or independently custodied. Public pages and documents have been discovered and reviewed to varying degrees, but original source bytes have not been acquired into a dedicated evidence archive, SHA-256 hashes have not been calculated, and no independent custody receipts have been issued.
+The source custody register v0.4 identifies 42 source records; earlier versions are retained as historical snapshots. No original source bytes have yet been hashed or independently custodied. Public pages and documents have been discovered and reviewed to varying degrees, but original source bytes have not been acquired into a dedicated evidence archive, SHA-256 hashes have not been calculated, and no independent custody receipts have been issued.
 
 The source-custody protocol is proposed procedure, not evidence that custody has been executed. Reuse the role-separation and custody-receipt architecture already present in PR #252 rather than creating a competing general custody doctrine.
 
