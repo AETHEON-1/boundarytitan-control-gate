@@ -4,7 +4,7 @@
 **Prepared:** 2027-01-01  
 **PR:** #335  
 **Initial review baseline:** `cc22314788ace20d786baf22ec5326c79d4bf0e6`  
-**Corrected dossier snapshot for specialist review:** `9e5729255a11dbed77d43fc9cd73ef175e82d5ac`  
+**Corrected dossier snapshot for specialist review:** `e4a5b9f62226d1d5bf9ab99a8480fa43bc6c897b`  
 **Public invitation:** posted on PR #335, comment [8299719126](https://github.com/AETHEON-1/boundarytitan-control-gate/pull/335#issuecomment-8299719126), 2027-01-02 05:23:00 UTC  
 **Disposition:** YELLOW — OPEN PUBLIC INVITATION POSTED; NO NAMED SPECIALIST REVIEW CLAIMED  
 **Authority:** Preparation only. No publication, merge, payment, or release authority.
@@ -17,7 +17,7 @@ Invite independent specialists to challenge claims and source lineage in the AI 
 
 1. `research/AI-DISRUPTION-HISTORICAL-CHRONOLOGY-AND-15-DOMAIN-EVIDENCE-MATRIX-v0.1.md`
 2. `publications/wordpress/drafts/the-decision-is-yours-to-question-v0.1.md`
-3. Source-lineage register and exact claim map in dossier §§17.7–17.8.
+3. Source-lineage register, exact claim map, counterevidence and affected-party analysis, and direct source locators in dossier §§17.7–17.11.
 4. Exact Git commit identified in each invitation. Later correction commits must be identified separately.
 
 Do not silently edit the frozen review copy. Submit corrections and dissent separately.
