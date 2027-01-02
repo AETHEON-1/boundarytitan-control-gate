@@ -100,6 +100,10 @@ Web review date: **2027-01-01**.
 | BTDI-SRC-20260610-060 | BTDI-002 FBIJobs.gov patch-history allegation | Oracle Security Alert CVE-2026-35273 | 2026-06-10 | Vendor primary advisory confirming PeopleSoft PeopleTools 8.61/8.62 vulnerability and alert; does not establish FBI deployment or patch state | OPENED / WEB REPRESENTATION | NOT CALCULATED |
 | BTDI-SRC-20261210-061 | BTDI-002 FBIJobs.gov; BTDI-021 NCIC | The Record / Recorded Future News | 2026-12-10 | Secondary report of FBI response to the House letter; quotes FBI Response statement disputing concealment and saying Congress was informed | OPENED / WEB REPRESENTATION | NOT CALCULATED |
 | BTDI-SRC-20261121-062 | BTDI-021 NCIC reported intrusion | Associated Press, November 21, 2026 | 2026-11-21 | Initial secondary report of an apparent NCIC intrusion, cited by the December 9 House letter; no FBI forensic scope or independent source bytes obtained | SEARCH-OBSERVED | NOT CALCULATED |
+| BTDI-SRC-20260918-063 | BTDI-011 Chinese-vessel AI-assisted intelligence | CNN report syndicated by Yahoo / CNN Newsource | 2026-09-18 | Full text of original CNN investigative report carried by syndication; four-source account; remains secondary reporting, not underlying intelligence or operational record | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20260929-064 | BTDI-020 DMDC | SecurityWeek, quoting recipient-shared September 18 notice and CNN-sourced official population figures | 2026-09-29 | Secondary reproduction of notice text; independently reports 2.76m living + 294k deceased as official's statement; not original notice or population reconciliation | SEARCH-OBSERVED | NOT CALCULATED |
+| BTDI-SRC-20261124-065 | BTDI-019 Herring Bancorp | BreachTally transcription/index of Texas AG record BR-0005555 | 2026-11-24 | Third-party transcription attributes breach dates Sep 17–18, discovery Oct 19, 422,332 total and 306,043 Texas residents to filing; not the underlying AG submission or attachments | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20270101-066 | BTDI-020 DMDC; BTDI-010/011 military records | FOIA.gov | Current procedural guidance reviewed 2027-01-01 | Official general FOIA guidance: agency-specific requests, reasonably describe existing records, electronic format may be specified; not evidence any request was filed | OPENED / WEB REPRESENTATION | NOT CALCULATED |
 ### Source URL locators for records 049–062
 
 - **049 — UN A/HRC/63/61:** https://digitallibrary.un.org/record/4132476/files/A_HRC_63_61-EN.pdf#page=13
@@ -184,6 +188,6 @@ Priority does not imply that lower-tier sources should be discarded. They remain
 
 ## 6. Disposition
 
-**YELLOW | 62 SOURCE RECORDS IDENTIFIED | 0 ORIGINALS HASHED | 0 INDEPENDENT CUSTODY RECEIPTS | SOURCE ACQUISITION INCOMPLETE | CLAIM MAPPING UNDERWAY**
+**YELLOW | 66 SOURCE RECORDS IDENTIFIED | 0 ORIGINALS HASHED | 0 INDEPENDENT CUSTODY RECEIPTS | SOURCE ACQUISITION INCOMPLETE | CLAIM MAPPING UNDERWAY**
 
 **Freeze the evidence. Never freeze the search.**
