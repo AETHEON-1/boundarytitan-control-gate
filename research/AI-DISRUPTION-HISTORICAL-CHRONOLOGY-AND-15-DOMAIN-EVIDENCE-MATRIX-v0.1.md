@@ -53,11 +53,11 @@ This chronology is deliberately plural and non-Eurocentric. It follows recordkee
 
 | Period/date | Development | Evidence anchor | What it supports | Qualification |
 |---|---|---|---|---|
-| c. 3200 BCE | Early Mesopotamian writing and administrative records | H52 | Archaic Uruk IV writing is attested within the broader c. 3500–3200 BCE range; early texts are predominantly administrative | Approximate periodization; scholarly corpus/reference sources, not direct examination of excavated tablets; historian review remains required |
+| c. 3200 BCE (Uruk IV/III; c. 3350–3000 BCE) | Early Mesopotamian writing and administrative records | H52, H53 | Proto-cuneiform is attested at Uruk within a broader fourth-millennium sequence; early tablets largely document administration, while seals and other symbolic systems may have contributed to sign development | Absolute dating between sites is problematic; token-to-sign relations are rarely demonstrable beyond numerical notation, and sign origins may be diverse; not a precise invention date |
 | 7th–9th c. CE | Chinese woodblock printing | H01 | Printing in East Asia predates Gutenberg and supports reproduction of texts | Technology and use varied by region and period |
 | 868 | Diamond Sutra printed in China | H01 | Important surviving dated example of woodblock printing | Not the beginning of printing |
 | 1041–1048 | Bi Sheng's ceramic movable type in China | H01 | Movable type developed in East Asia centuries before Gutenberg | Practical adoption depended on scripts, economics, and use |
-| 13th c. | Korean metal movable type | H01 | Further independent East Asian printing developments | More specific chronology requires specialist verification |
+| 13th c. | Korean metal movable type | H01, H54 | Korean metal movable type predates Gutenberg; the 1234 Gogeum sangjeong yemun account is not extant, while the 1377 Jikji is the oldest surviving book printed with movable metal type | Distinguish early historical accounts of use from surviving artifacts; the Jikji is evidence of a mature process, not necessarily the first use |
 | 1450s | European movable-type printing expands | H02 | Commercial reproduction of books accelerates | Gutenberg did not invent printing globally |
 | 1653 | Chetham's Library founded | H03 | Long-lived public reference library established in Manchester | Access was historically bounded; do not imply universal inclusion |
 | 1731 | Library Company of Philadelphia founded | H04 | Subscription library model develops in colonial America | Membership model, not a free universal public library |
@@ -122,7 +122,7 @@ Access date for all web sources below: **2027-01-01**. URLs are source locators,
 
 | ID | Source / issuer / date | Class | Narrow claim supported | Limitation / challenge |
 |---|---|---|---|---|
-| H01 | Asian Art Museum, “Invention of Woodblock Printing in the Tang and Song Dynasties”; UNE Museum of Antiquities, “Printing Era” | I/S | Chinese woodblock printing and Bi Sheng movable type predate Gutenberg | Museum/educational syntheses; use specialist scholarship for fine chronology |
+| H01 | Asian Art Museum, “Invention of Woodblock Printing in the Tang and Song Dynasties”; UNE Museum of Antiquities, “Printing Era” | I/S | Chinese woodblock printing and Bi Sheng movable type predate Gutenberg; UNE account also discusses Korean movable type | Museum/educational syntheses; distinguish 1234 historical account from surviving 1377 Jikji; use specialist scholarship for fine chronology |
 | H02 | Library of Congress, “Johannes Gutenberg” research guide; Oxford Bibliographies, Cynthia Brokaw, 2023 | I/S | Gutenberg was not inventor of printing globally; European movable type belongs in a wider history | Do not collapse distinct printing systems into one invention |
 | H03 | Chetham’s Library, institutional history | I | Founded 1653; oldest surviving public library in Britain | Institutional self-description; clarify historical access and definition of public |
 | H04 | American Library Association, 1833 milestone; DPLA, “A History of US Public Libraries” | I/S | Peterborough 1833 is identified as first municipally funded free modern public library | Distinguish earlier subscription and charitable libraries |
@@ -167,13 +167,20 @@ Access date for all web sources below: **2027-01-01**. URLs are source locators,
 | H43 | Alias of H32; same OECD, AI in Civic Participation and Open Government report | I (duplicate locator) | Reuse of the OECD report for a second civic-participation claim | Not an independent source and must not be counted as corroboration |
 | H44 | Bastani et al., PNAS (2025), “Generative AI without guardrails can harm learning” | S/C | Field experiment finds practice gains but possible unaided learning losses without safeguards in a high-school math context | Context-specific; not a universal anti-AI finding |
 | H45 | Randomized college trial of a pedagogically designed AI tutor (2025) | S/C | Custom AI tutor outperformed comparison active-learning class on measured learning outcomes in that setting | Does not generalize to generic chatbots or all learners |
-| H46 | Systematic review of K-12 AI tutoring systems (2025) | S | 28 studies / 4,597 students; generally positive effects, attenuated against non-intelligent tutoring comparators | Varied quasi-experimental designs; longer and more diverse studies needed |
+| H46 | Létourneau et al., “A systematic review of AI-driven intelligent tutoring systems (ITS) in K-12 education,” *npj Science of Learning* 10, 29 (2025) | S | 28 studies / 4,597 students; generally positive effects, attenuated against non-intelligent tutoring comparators | Studies were quasi-experimental; search ended 14 Jan. 2025; formal K–12 only; studies focused exclusively on learning disabilities, social impairments, or emotional disorders were excluded; funder: IVADO; authors declared no competing interests |
 | H47 | Digital Public Library of America, “Segregated Libraries” and “Southern Services for African Americans” | I/C | Documents racial exclusion, segregated branches, uneven services, and local organizing in U.S. public-library history | Curated historical synthesis; follow linked archival objects and local records for specific claims |
 | H48 | Cheryl Knott, *Not Free, Not for All: Public Libraries in the Age of Jim Crow* (2015) | S | Scholarly monograph documents exclusion and separate, smaller facilities/collections for Black Americans | Focused on U.S. Jim Crow public-library history, not all library systems or countries |
 | H49 | National Research Act, Pub. L. 93-348, 88 Stat. 342 (1974), GovInfo Statutes at Large | P | Establishes the National Commission and separately provides covered PHS IRB assurance provisions | Primary statute; §§ 201–202 and § 212 have distinct functions and limited scope |
 | H50 | Brown v. Board of Education, 347 U.S. 483 (1954), U.S. Reports opinion, Library of Congress scan | P | Supreme Court holding on state-mandated public-school racial segregation under the Equal Protection Clause | Primary judicial opinion; implementation history and later remedies require separate evidence |
 | H51 | Civil Rights Act of 1964, Pub. L. 88-352, 78 Stat. 241, GovInfo Statutes at Large | P | Enacted federal civil-rights protections; Title VI §§ 601–602 addresses federally assisted programs | Primary statute; do not generalize Title VI to all transactions or protected classes |
 | H52 | ORACC Digital Corpus of Cuneiform Lexical Texts, “Archaic Administrative Corpus”; Unicode Standard 17.0 § 11.1 | S/I | Late Uruk administrative corpus and Uruk IV cuneiform chronology, broadly c. 3500–3200 BCE | Scholarly/reference sources, not primary tablet or excavation records; specialist review remains open |
+| H53 | Kelley, Cartolano & Ferrara, “Seals and signs: tracing the origins of writing in ancient South-west Asia,” *Antiquity* 99 (2025), published online 5 Nov. 2024, DOI 10.15184/aqy.2024.165 | S | Examines seals and symbolic precursors to proto-cuneiform; argues sign origins may be diverse and token-to-sign comparisons are rarely demonstrable beyond numerical notations | Scholarly interpretation, not primary excavation record; absolute dating between sites is problematic; alternative interpretations remain |
+| H54 | Bibliothèque nationale de France, “Jikji, a treasure of the world of printing”; UNESCO/Jikji Memory of the World materials | I / documentary-heritage record | Identifies the 1377 Jikji as the oldest known surviving book printed with movable metal type; records its preservation and inscription | Institutional artifact record, not the artifact itself; distinguish “oldest surviving” from “first ever”; the 1234 Gogeum sangjeong yemun is not extant |
+| H55 | Black Caucus of the American Library Association, organizational history | P / affected-community organizational record | Records Black librarians’ organizing, exclusion from professional leadership, founding of BCALA in 1970, and advocacy for African American library services | Primary organizational self-history; does not independently establish every local library condition |
+| H56 | UCLA Library, Miriam Matthews oral history, personal papers, and photograph collection | P / archival collection and oral history | Preserves a Black librarian’s first-person oral history and documentary record of Black life and professional work in Los Angeles | First-person/archival perspective; not representative of all Black librarians or regions |
+| H57 | ALA150 and ALA Social Responsibilities Round Table histories of segregation and internal dissent | I / institutional history | Records member-led efforts, institutional inconsistency, Southern association resistance, and limits of ALA authority over local libraries | ALA institutional self-history; not independent of ALA; pair with BCALA and local archival sources |
+| H58 | DOJ, “Algorithms, Artificial Intelligence, and Disability Discrimination in Hiring” (12 May 2022) | I / official guidance | Explains how hiring technologies may disadvantage applicants with disabilities and identifies ADA obligations within covered employment contexts | Agency guidance, not a finding that a particular system violated the law |
+| H59 | EEOC, *EEOC v. Digital Intelligence Systems, LLC* public complaint/press release (25 Sept. 2025) | P/C / agency litigation record | EEOC alleged a recruiter stopped pursuing a qualified deaf applicant after learning of the applicant’s accommodation request | Allegations in a filed lawsuit, not a final judgment; applicant’s direct testimony and case disposition require separate verification |
 
 ### 5.1 Additional primary and historical locators
 
@@ -819,3 +826,61 @@ Earlier failures in Sections 15 and 16.4 remain valid historical events for thei
 | AI evaluation / methods specialist | Study independence, reproducibility, causal inference, dataset overlap | AI evaluation, statistics, reproducibility | INVITATION PREPARED; RECIPIENT NOT IDENTIFIED |
 
 **Independence protocol:** separate invitations and initial reviews; request expertise and prior involvement; disclose financial, institutional, personal, and other conflicts; do not share preliminary findings between reviewers; preserve dissent where authorized; distinguish acceptance, review performed, evidence received, and human disposition. No response is not support or rejection. No fee or paid engagement is authorized.
+
+
+### 17.10 Counterevidence, affected-party perspectives, and alternative interpretations
+
+This pass adds evidence that complicates the dossier's initial framing. It does not convert the added sources into a representative or complete affected-party sample.
+
+**A. Origins of writing: administrative need is important, but not a single-cause explanation.**
+
+- ORACC's archaic administrative corpus and the Unicode reference support a broad late-Uruk / Uruk IV chronology and the administrative character of many early tablets.
+- Kelley, Cartolano, and Ferrara's 2025 *Antiquity* article (H53, especially Introduction and §§ “Information technologies and the Uruk phenomenon” / “Inter-related systems of symbols”) argues that seals and pre-literate visual systems contributed to the development of proto-cuneiform. It notes that token-to-sign comparisons, apart from numerical notation, are rarely demonstrable and that sign origins may be diverse. This qualifies any simple token-to-writing or accounting-only origin story.
+- Absolute dates between sites and phases are problematic. Use a range and identify the periodization; do not state c. 3200 BCE as a precise invention date.
+
+**B. Printing history: distinguish process, earliest attestation, and surviving artifact.**
+
+- H01 supports Chinese woodblock printing and Bi Sheng's ceramic movable type; H54 adds the BnF/UNESCO record for the 1377 Korean Jikji.
+- UNESCO's Memory of the World nomination materials describe Korean metal movable type as being used in the early thirteenth century, including a 1234 account of the Gogeum sangjeong yemun, which is no longer extant. The Jikji (1377) is the oldest surviving book printed with movable metal type. These are different claims.
+- The Jikji demonstrates that Korean metal movable type existed well before Gutenberg's 1450s European printing enterprise. It does not by itself establish the first date metal type was invented or used. Avoid “Gutenberg invented printing” and avoid replacing that Eurocentric error with a new unsupported claim that the surviving Jikji marks the invention.
+
+**C. Library history: include Black institutional agency, professional activism, and internal conflict.**
+
+- DPLA and Knott document segregation, underfunding, unequal facilities, and limited access. H55 (BCALA) adds the organizational history of Black librarians' own organizing and professional advocacy. H56 (UCLA) adds Miriam Matthews's oral history, papers, and photographic archive. H57 records ALA's internal debates, member-led efforts, and institutional limits.
+- The alternative history is not simply “libraries excluded Black people.” Black librarians and communities created, maintained, and defended their own library services, organized professionally, challenged exclusion, and contested the institutions that claimed to represent the profession.
+- BCALA's organizational history is a primary source for its own formation and stated goals; it is not independent verification of every event. Miriam Matthews's oral history is a first-person archival source, not a representative sample. Specific local claims still need local archival records and affected-community context.
+- ALA's own histories report institutional inconsistency and the limits of its authority over local library operations. Formal association policy did not itself guarantee equal access in every public library.
+
+**D. Indigenous knowledge governance: open-data assumptions are contested by Indigenous-led governance principles.**
+
+- H16 / the Global Indigenous Data Alliance CARE Principles state that open-data frameworks focused on findability, accessibility, interoperability, and reuse can overlook power differences, historical context, Indigenous rights, and self-determination. CARE emphasizes collective benefit, authority to control, responsibility, and ethics.
+- This is an Indigenous-led normative framework, not a universal statute and not a substitute for community-specific protocols. The review has not consulted a named community or custodian. No community endorsement or consent is claimed.
+
+**E. Disability and accessibility: current evidence reveals a material representativeness gap.**
+
+- H46's systematic review searched peer-reviewed English-language research through 14 January 2025, limited inclusion to formal K–12 settings, and excluded studies focused exclusively on students with learning disabilities, social impairments, or emotional disorders. Its positive aggregate result therefore cannot be generalized to those populations.
+- H58 is DOJ guidance explaining how hiring algorithms may disadvantage applicants with disabilities; it is guidance, not a finding that every tool discriminates.
+- H59 records an EEOC lawsuit alleging a recruiter stopped pursuing a qualified deaf applicant after learning the applicant needed an interview accommodation. This is a complaint allegation, not a final adjudication. The public source does not substitute for the applicant's full testimony or the case's final disposition.
+- No direct disability-user interviews or disability-community review have been received for this dossier. That is an explicit gap, not a finding that such perspectives do not exist.
+
+**F. Education evidence: outcomes depend on intervention design, population, comparator, and measurement.**
+
+- H44 (Bastani et al., 25 June 2025) reports improved supported practice performance with GPT-4 access, but possible deterioration when access is removed for students using the unguarded tutor; the guarded tutor mitigated that effect. The August 2025 correction changed an author affiliation, not the reported results.
+- H45 (Kestin et al., 3 June 2025) reports a randomized college study of a custom AI tutor designed around pedagogical practices, compared with active-learning instruction in a specific Harvard introductory physics course. It is not evidence that generic chatbots outperform all teachers or improve all learning outcomes.
+- H46 reports generally positive K–12 ITS findings, but effects are attenuated against non-intelligent tutoring comparators and the included studies are quasi-experimental, not 28 randomized controlled trials.
+- H46's search ended 14 January 2025. H44 and the final journal publication of H45 appeared later in 2025 and could not have been included as those published studies. A preprint of the H45 work circulated in 2024; whether that preprint met H46's peer-reviewed inclusion criteria is not established here. Do not count H44/H45 and H46 as fully independent evidence without a study-level inclusion/citation crosswalk.
+- Noy & Zhang's 2023 randomized online experiment involved 453 college-educated professionals performing midlevel professional writing tasks. It is not a universal productivity estimate across occupations, populations, or long-term outcomes.
+
+**G. Counterevidence disposition.**
+
+| Claim / assumption challenged | Counterevidence or alternative interpretation | Current disposition |
+|---|---|---|
+| Writing arose through one simple accounting/token pathway | Seals, bullae, numerical tablets, visual systems, and uncertain token-to-sign links suggest a more diverse symbolic environment | NARROWED; specialist review open |
+| Gutenberg represents the origin of printing | Chinese woodblock and movable type, plus Korean metal type and the surviving Jikji, predate Gutenberg | CONTRADICTED as a global-origin claim; distinctions retained |
+| Public libraries expanded access in a uniform or linear way | Segregated branches, exclusion, underfunding, Black community libraries, and librarian activism show uneven and contested access | PARTIALLY SUPPORTED; local histories required |
+| More open data always improves access and benefit | CARE identifies power, collective authority, and self-determination concerns | CONTRADICTED as a universal proposition |
+| AI tutoring has a single average effect | Positive custom-tutor results coexist with unaided-learning harms and heterogeneous review findings | NOT SUPPORTED as a universal claim; context-specific |
+| K–12 AI tutoring evidence generalizes to disabled learners | H46 excludes disability-focused populations | NOT TESTED / MATERIAL OMISSION |
+| Accessibility duties guarantee accessible outcomes | DOJ guidance and EEOC allegations show implementation risks; no user-level outcome audit is included | PARTIALLY SUPPORTED; direct affected-party review absent |
+
+**Review boundary:** These sources broaden the counterevidence set, but they do not constitute a representative survey of affected people. No specialist has yet reviewed the dossier. No Indigenous community consultation, disability-user interview, or local archival case study is claimed.
