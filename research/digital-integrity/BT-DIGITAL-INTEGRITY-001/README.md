@@ -9,6 +9,8 @@
 **Independent review:** NOT STARTED  
 **Kernel:** CAN ⊬ MAY.
 
+**Universal application:** The same boundary applies to every actor and layer in scope: government, contractors, vendors, AI systems, reviewers and repository processes. No exemption is inferred from role, capability, institutional status or successful execution. This is an application of the existing kernel, not a doctrine amendment.
+
 ## Purpose
 
 Investigate the integrity of information, identity, machine-generated assessments, delegated permissions and human authorization underlying consequential government decisions and critical infrastructure operations.
