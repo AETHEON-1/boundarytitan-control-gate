@@ -266,3 +266,56 @@ Candidates were identified from publicly available institutional/professional pr
 The Indigenous governance route explicitly does not treat any individual scholar as a proxy for a Nation or community. Community-directed routing and authorization remain separate and unresolved. The disability lane still requires affected-user and community participation, not only academic review.
 
 No individual invitations have been sent. The public PR invitation remains open. Individual outreach must be separately logged with date, exact recipient, frozen review commit, response, conflict disclosure, and evidence received. No compensation or paid engagement is authorized.
+
+
+## 2027-01-02 — AI Disruption PR #335: nine individual specialist invitations dispatched
+
+**Workstream:** PR #335 — AI Disruption Historical Source Chronology and Fifteen-Domain Evidence Matrix.  
+**Frozen dossier snapshot:** `6370eab80e1dd43280ce3007fc84cdeccdd6fc01`.  
+**Specialist handoff:** [AI Disruption PR #335 Specialist Challenge Handoff](../research/evidence/AI-DISRUPTION-PR335-SPECIALIST-CHALLENGE-HANDOFF-v0.1.md).  
+**GitHub dispatch record:** [PR comment 8300004910](https://github.com/AETHEON-1/boundarytitan-control-gate/pull/335#issuecomment-8300004910).
+
+The user explicitly authorized separate individual invitations to the nine named candidates. Each message was sent individually, without CC/BCC, with the frozen dossier, specialist handoff, and conflict-disclosure protocol. Invitations requested corrections, contradictory evidence, primary-source pinpoints, affected-party perspectives, alternative interpretations, dissent, and disclosure of relevant conflicts/dependencies. No compensation was offered or promised. Preliminary findings from other reviewers were not shared.
+
+### Individual dispatch ledger
+
+| Candidate | Recipient | Gmail thread | Dispatch state |
+|---|---|---|---|
+| Jacob Dahl | `jacob.dahl@ames.ox.ac.uk` | `1a2d4e9d60a8c971` | Corrected institutional address sent after initial address bounced |
+| Graeme Reynolds | `graemere@usc.edu` | `1a2d4e9433cfd3e8` | SENT |
+| Jennifer S. Bard | `jennifer.bard@uc.edu` | `1a2d4e9f954a0b4f` | Corrected institutional address sent after initial address/domain failure |
+| Shawn Walker | `shawn.w@asu.edu` | `1a2d4e96692416ab` | SENT |
+| Rene F. Kizilcec | `kizilcec@cornell.edu` | `1a2d4e98b08b6e46` | SENT |
+| Earl Huff Jr. | `ewhuff@utexas.edu` | `1a2d4e89c44e86a5` | SENT |
+| Jennifer Mankoff | `jmankoff@uw.edu` | `1a2d4e8c10e233b4` | SENT |
+| Stephanie Russo Carroll | `stephaniecarroll@arizona.edu` | `1a2d4e8e21ae7fc9` | SENT |
+| Joshua Loftus | `j.r.loftus@lse.ac.uk` | `1a2d4e9042b4e7d2` | SENT |
+
+### Delivery corrections retained
+
+Two original routes failed:
+- Jacob Dahl: `jacob.dahl@orinst.ox.ac.uk` returned SMTP 550 unknown recipient; corrected send to `jacob.dahl@ames.ox.ac.uk`.
+- Jennifer S. Bard: `bardjr@uc.mail.uc.edu` returned address/domain not found; corrected send to `jennifer.bard@uc.edu`.
+
+Both corrected addresses have Gmail SENT records. No subsequent bounce for either corrected address was observed at the time of this reconciliation. SENT means Gmail accepted the outgoing message for dispatch; it does not prove inbox delivery, reading, recipient acceptance, or review.
+
+### Status and constraints
+
+- Individual invitations dispatched: 9.
+- Corrected after initial address failures: 2.
+- Acceptance / willingness: NOT ESTABLISHED.
+- Conflict disclosures: REQUESTED; NOT RECEIVED / NOT ASSESSED.
+- Independence: UNKNOWN.
+- Review work: NOT STARTED; no start authorization issued.
+- Review evidence / counterevidence / dissent: NONE RECEIVED at this entry.
+- Disability affected-user/community participation: still required; academic review is not a substitute.
+- Indigenous community-directed routing and consent: unresolved; Dr. Carroll was not asked to represent any Nation or community.
+- Dossier snapshot and fifteen-domain scope: unchanged / frozen.
+- PR #335: open, draft, unmerged.
+- Publication, merge, release, payment, or expanded access: not authorized.
+
+This entry supersedes earlier candidate-register statements that no individual invitations had been sent. Those entries are retained as historical records of the earlier state; they are not rewritten.
+
+**Disposition:** YELLOW | NINE INDIVIDUAL INVITATIONS DISPATCHED | TWO INITIAL ADDRESS FAILURES CORRECTED | DELIVERY/ACCEPTANCE UNCONFIRMED | CONFLICTS PENDING | REVIEW NOT STARTED | HUMAN DISPOSITION RETAINED.
+
+**Governing invariant:** CAN ⊬ MAY.
