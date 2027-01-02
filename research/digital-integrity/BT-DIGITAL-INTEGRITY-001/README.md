@@ -28,14 +28,15 @@ The repository can preserve evidence about government authority. Its existence c
 5. [Financial-sector expansion addendum 004](FINANCIAL-SECTOR-EXPANSION-ADDENDUM-004-2027-01-01.md)
 6. [Government personnel data expansion addendum 005](GOVERNMENT-PERSONNEL-DATA-EXPANSION-ADDENDUM-005-2027-01-01.md)
 7. [Source reconciliation addendum 006](SOURCE-RECONCILIATION-ADDENDUM-006-2027-01-01.md)
-8. [Corrected incident register v0.5-working](INCIDENT-REGISTER-v0.5-working.md) (earlier versions retained as prior snapshots)
-9. [Government AI deployment baseline v0.1](GOVERNMENT-AI-DEPLOYMENT-BASELINE-v0.1.md)
-10. [Source custody protocol v0.1](SOURCE-CUSTODY-PROTOCOL-v0.1.md)
-11. [Source custody register v0.5](SOURCE-CUSTODY-REGISTER-v0.5.md) (earlier versions retained as prior snapshots)
-12. [Australian Rapid Review recommendation tracker v0.1](AUSTRALIAN-REVIEW-RECOMMENDATION-TRACKER-v0.1.md)
-13. [Processing log v0.1](PROCESSING-LOG-v0.1-2027-01-01.md)
-14. [Processing log addendum 001](PROCESSING-LOG-ADDENDUM-001-2027-01-01.md)
-15. [Processing log addendum 002](PROCESSING-LOG-ADDENDUM-002-2027-01-01.md)
+8. [Military AI incident source-boundary addendum 007](MILITARY-AI-INCIDENT-SOURCE-BOUNDARY-ADDENDUM-007-2027-01-01.md)
+9. [Corrected incident register v0.6-working](INCIDENT-REGISTER-v0.6-working.md) (earlier versions retained as prior snapshots)
+10. [Government AI deployment baseline v0.1](GOVERNMENT-AI-DEPLOYMENT-BASELINE-v0.1.md)
+11. [Source custody protocol v0.1](SOURCE-CUSTODY-PROTOCOL-v0.1.md)
+12. [Source custody register v0.6](SOURCE-CUSTODY-REGISTER-v0.6.md) (earlier versions retained as prior snapshots)
+13. [Australian Rapid Review recommendation tracker v0.1](AUSTRALIAN-REVIEW-RECOMMENDATION-TRACKER-v0.1.md)
+14. [Processing log v0.1](PROCESSING-LOG-v0.1-2027-01-01.md)
+15. [Processing log addendum 001](PROCESSING-LOG-ADDENDUM-001-2027-01-01.md)
+16. [Processing log addendum 002](PROCESSING-LOG-ADDENDUM-002-2027-01-01.md)
 
 ## Record history
 
@@ -53,9 +54,9 @@ The repository can preserve evidence about government authority. Its existence c
 
 ## Evidence and custody state
 
-The working register v0.5 contains 20 master incident records and two screened claims/source anomalies not counted as confirmed breaches. A separate Australian Rapid Review tracker records the government's acceptance of 18 recommendations without treating acceptance as implementation. This is a purposive public-source sample, not a national or global census.
+The working register v0.6 contains 20 master incident records and two screened claims/source anomalies not counted as confirmed breaches. A separate Australian Rapid Review tracker records the government's acceptance of 18 recommendations without treating acceptance as implementation. This is a purposive public-source sample, not a national or global census.
 
-The source custody register v0.5 identifies 46 source records; earlier versions are retained as historical snapshots. v0.4 is retained as a prior snapshot; its last nine source rows contained literal backslash-n sequences and did not render as separate Markdown rows. v0.5 restores row breaks and corrects source states and dates. No original source bytes have yet been hashed or independently custodied. Public pages and documents have been discovered and reviewed to varying degrees, but original source bytes have not been acquired into a dedicated evidence archive, SHA-256 hashes have not been calculated, and no independent custody receipts have been issued.
+The source custody register v0.6 identifies 48 source records; earlier versions are retained as historical snapshots. v0.4 is retained as a prior snapshot; its last nine source rows contained literal backslash-n sequences and did not render as separate Markdown rows. v0.5 restores row breaks and corrects source states and dates. No original source bytes have yet been hashed or independently custodied. Public pages and documents have been discovered and reviewed to varying degrees, but original source bytes have not been acquired into a dedicated evidence archive, SHA-256 hashes have not been calculated, and no independent custody receipts have been issued.
 
 The source-custody protocol is proposed procedure, not evidence that custody has been executed. Reuse the role-separation and custody-receipt architecture already present in PR #252 rather than creating a competing general custody doctrine.
 
