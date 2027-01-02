@@ -68,12 +68,12 @@ Allowed dispositions: SUPPORTED / PARTIALLY SUPPORTED / CONTRADICTED / REQUIRES 
 | Invitation ID | Discipline | Candidate / route | Sent | Response | Independence/conflict check | Evidence received | State |
 |---|---|---|---|---|---|---|---|
 | AIH-001 | History / archives | Not identified | No | None | Not started | None | OPEN PUBLIC CALL; NO NAMED REVIEWER |
-| AIH-002 | Legal research | Not identified | No | None | Not started | None | PREPARED |
-| AIH-003 | Library / information science | Not identified | No | None | Not started | None | PREPARED |
-| AIH-004 | Education / learning science | Not identified | No | None | Not started | None | PREPARED |
-| AIH-005 | Disability / accessibility | Not identified | No | None | Not started | None | PREPARED |
-| AIH-006 | Indigenous / community knowledge | Community route not identified | No | None | Not started | None | PREPARED |
-| AIH-007 | AI evaluation / methods | Not identified | No | None | Not started | None | PREPARED |
+| AIH-002 | Legal research | Not identified | No | None | Not started | None | OPEN PUBLIC CALL; NO NAMED REVIEWER |
+| AIH-003 | Library / information science | Not identified | No | None | Not started | None | OPEN PUBLIC CALL; NO NAMED REVIEWER |
+| AIH-004 | Education / learning science | Not identified | No | None | Not started | None | OPEN PUBLIC CALL; NO NAMED REVIEWER |
+| AIH-005 | Disability / accessibility | Not identified | No | None | Not started | None | OPEN PUBLIC CALL; NO NAMED REVIEWER |
+| AIH-006 | Indigenous / community knowledge | Community route not identified | No | None | Not started | None | OPEN PUBLIC CALL; NO NAMED REVIEWER |
+| AIH-007 | AI evaluation / methods | Not identified | No | None | Not started | None | OPEN PUBLIC CALL; NO NAMED REVIEWER |
 
 **Current status:** open public invitation posted. No named specialist has been individually contacted or requested. No specialist is represented as qualified, independent, available, accepting, or having reviewed. Candidate identification, conflict screening, individual outreach, and response remain open. No fee or paid engagement is authorized.
 
