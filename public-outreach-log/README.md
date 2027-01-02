@@ -160,3 +160,162 @@ No review work may begin until disclosures are received and assessed and a separ
 - Project disposition: YELLOW | PREPARATION ONLY.
 
 **Governing invariant:** CAN ⊬ MAY.
+
+
+## 2027-01-01 — AI Disruption PR #335 specialist challenge invitation prepared
+
+**Workstream:** PR #335 — AI Disruption Historical Source Chronology and Fifteen-Domain Evidence Matrix.
+
+**Handoff:** [AI Disruption PR #335 Specialist Challenge Handoff](../research/evidence/AI-DISRUPTION-PR335-SPECIALIST-CHALLENGE-HANDOFF-v0.1.md).
+
+**Purpose:** Seek independent adversarial review across historical/archival research, legal research, library and information science, education/learning science, disability/accessibility, Indigenous/community knowledge governance, and AI evaluation/methodology.
+
+**Frozen scope:** Fifteen existing domains. No inventory expansion is part of this phase.
+
+**Invitation status:** Packet prepared. No named specialist has been contacted through this record. No specialist is represented as qualified, independent, available, accepting, or having reviewed. No paid engagement or compensation is authorized.
+
+**Independence controls:** Separate initial reviews; identify expertise and prior involvement; disclose institutional, financial, personal, and other conflicts; do not share preliminary findings between reviewers; preserve dissent and no-response states distinctly.
+
+**Open routing gap:** Named candidates and recipient routes remain to be identified and screened. The PR had no requested reviewers at inspection. A public invitation comment may solicit volunteers, but it does not substitute for conflict screening or specialist acceptance.
+
+**Disposition:** YELLOW | INVITATION PREPARED | RECIPIENTS NOT YET IDENTIFIED | NO SPECIALIST REVIEW CLAIMED | HUMAN DISPOSITION RETAINED.
+
+
+## 2027-01-01 — Public specialist challenge invitation posted to PR #335
+
+**Dispatch:** COMMENT POSTED, 2027-01-02 05:23:00 UTC (verified from GitHub issue-comment record).
+**Comment ID:** 8299719126.
+**Record:** https://github.com/AETHEON-1/boundarytitan-control-gate/pull/335#issuecomment-8299719126
+**Handoff:** [AI Disruption PR #335 Specialist Challenge Handoff](../research/evidence/AI-DISRUPTION-PR335-SPECIALIST-CHALLENGE-HANDOFF-v0.1.md).
+
+**Invited disciplines:** historians/archivists; legal researchers and administrative-law specialists; librarians/information scientists; educators/learning-science researchers; disability/accessibility specialists; Indigenous/community knowledge custodians; AI evaluation and research-method specialists.
+
+**Recipient status:** Open public invitation; no named specialist directly contacted or individually requested. No specialist response, acceptance, qualification, independence, or review is claimed.
+
+**Requested safeguards:** separate initial reviews; claim-level pinpoints; primary/derivative distinction; source-lineage disclosures; relevant expertise and conflict disclosures; counterevidence and falsifiers; preserve dissent; do not post confidential or community-restricted information publicly.
+
+**Authority boundary:** no endorsement, certification, paid engagement, publication approval, or merge approval requested or implied. PR remains draft; human merge/publication authority unchanged.
+
+
+## 2027-01-02 — Counterevidence and affected-party source pass added
+
+**Dossier:** Sections 17.7–17.10 now include H53–H59 and explicit limitations.
+
+- H53: alternative scholarly interpretation of proto-cuneiform origins; token-to-sign claims are not straightforward.
+- H54: BnF / UNESCO Jikji records; separates early Korean movable-type accounts from the surviving 1377 artifact.
+- H55–H57: BCALA organizational history, Miriam Matthews oral-history/archive record, and ALA institutional histories; adds Black librarians' agency and internal institutional dissent.
+- H58–H59: DOJ disability-hiring guidance and EEOC lawsuit; the latter is a complaint allegation, not a final judgment.
+- H46 limitation: K–12 review excludes studies focused exclusively on disability-related student groups; its positive findings cannot be generalized to those populations.
+
+No direct disability-user interview or Indigenous community consultation has been received. These remain explicit gaps.
+
+
+## 2027-01-02 — PR #335 correction-phase review and final verification
+
+**Current review snapshot:** dossier commit `6370eab80e1dd43280ce3007fc84cdeccdd6fc01`.  
+**PR head at final review:** `8966ce193ad5dbacce0e22dbb572b6a753b5a645`.  
+**Independent review:** COMMENT review [6588312971](https://github.com/AETHEON-1/boundarytitan-control-gate/pull/335#pullrequestreview-6588312971); no approval.  
+**Public snapshot update:** [PR comment 8299848474](https://github.com/AETHEON-1/boundarytitan-control-gate/pull/335#issuecomment-8299848474).  
+**Open specialist invitation:** [PR comment 8299719126](https://github.com/AETHEON-1/boundarytitan-control-gate/pull/335#issuecomment-8299719126).
+
+### Final current-head verification
+
+- [GitHub Actions push run 53254406215](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/53254406215): SUCCESS.
+- [GitHub Actions pull-request run 53254413427](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/53254413427): SUCCESS.
+- TypeScript typecheck: PASS.
+- Jest: PASS.
+- Python handoff tests: PASS.
+- Repository-state verification: PASS.
+- Synthetic Foundry package reproduction: PASS.
+
+### Final manifest reconciliation
+
+At PR head `8966ce193ad5dbacce0e22dbb572b6a753b5a645`, the recursive Git tree was complete and untruncated: 412 tracked blobs; 411 manifest entries excluding the manifest itself; zero missing paths; zero unlisted paths; zero size mismatches. UTF-8 byte counts and SHA-256 values for the dossier, WordPress draft, outreach log, and specialist handoff matched both the manifest and Git tree.
+
+- Dossier: 132,497 bytes; SHA-256 `11903fad9d19ff591e12d875e780da5b9dfa056825927afead0aec402ee369f9`.
+- WordPress draft: 17,619 bytes; SHA-256 `c5645b56744641d0840139c143d8110e425a13e695ba05cdb5e904186bdeaa9d`.
+- Outreach log: 15,602 bytes; SHA-256 `da9ad67daf7d4d542d6379abea9015b75dd93e4b3f519243325191f5632cf718`.
+- Specialist handoff: 7,245 bytes; SHA-256 `fcc4804ed4d5b152351eb46c9a3122ee39eb35b2f06e3e253a6afc3ded47188d`.
+
+### Failures and corrections retained
+
+An interim manifest refresh failed repository verification because the SHA-256 routine used for the first update had an incomplete constant table. CI detected hash drift; the routine was replaced, checked against the standard `abc` SHA-256 test vector, and all modified files were rehashed. Subsequent interim commits also exposed stale manifest entries while edits were still being applied. These failures remain in the Actions history. The final complete-tree reconciliation and both final CI runs passed.
+
+### Remaining open work
+
+The public invitation is open, but no named specialist has been individually contacted or recorded as a reviewer. No specialist responses or dissent have been received. Direct disability-user interviews and Indigenous community consultation remain absent. The UCLA oral-history transcript was not accessed; the EEOC underlying complaint/docket and case disposition were not retrieved. The source-lineage register records duplicates and limits but does not establish independent replication across all domains.
+
+**Disposition:** YELLOW | CORRECTIONS RECORDED | FINAL CI PASS | SPECIALIST CHALLENGE OPEN | NO APPROVAL | HUMAN MERGE/PUBLICATION AUTHORITY RETAINED.
+
+
+## 2027-01-02 — Individual specialist candidate identification
+
+A bounded candidate shortlist was added to `research/evidence/AI-DISRUPTION-PR335-SPECIALIST-CHALLENGE-HANDOFF-v0.1.md` (candidate register, nine possible routes across seven review lanes).
+
+Candidates were identified from publicly available institutional/professional profiles for:
+- Jacob Dahl and Graeme Reynolds (separate historical remits: early Mesopotamian writing; Korean printing/book history).
+- Jennifer S. Bard (human-subjects research and public health law).
+- Shawn Walker (information science, digital trace-data provenance, misinformation, responsible AI).
+- Rene F. Kizilcec (AI tutors and learning technology evaluation).
+- Earl Huff Jr. and Jennifer Mankoff (accessibility and disability-related technology research).
+- Stephanie Russo Carroll (Indigenous data sovereignty and CARE governance scholarship).
+- Joshua Loftus (causal inference, statistical methods, and reproducibility).
+
+**State for every candidate:** identified only; not individually contacted; no response; independence and conflicts not assessed. Public institutional contact routes are recorded in the handoff. No person is described as accepting, independent, endorsing, or having reviewed the dossier.
+
+The Indigenous governance route explicitly does not treat any individual scholar as a proxy for a Nation or community. Community-directed routing and authorization remain separate and unresolved. The disability lane still requires affected-user and community participation, not only academic review.
+
+No individual invitations have been sent. The public PR invitation remains open. Individual outreach must be separately logged with date, exact recipient, frozen review commit, response, conflict disclosure, and evidence received. No compensation or paid engagement is authorized.
+
+
+## 2027-01-02 — AI Disruption PR #335: nine individual specialist invitations dispatched
+
+**Workstream:** PR #335 — AI Disruption Historical Source Chronology and Fifteen-Domain Evidence Matrix.  
+**Frozen dossier snapshot:** `6370eab80e1dd43280ce3007fc84cdeccdd6fc01`.  
+**Specialist handoff:** [AI Disruption PR #335 Specialist Challenge Handoff](../research/evidence/AI-DISRUPTION-PR335-SPECIALIST-CHALLENGE-HANDOFF-v0.1.md).  
+**GitHub dispatch record:** [PR comment 8300004910](https://github.com/AETHEON-1/boundarytitan-control-gate/pull/335#issuecomment-8300004910).
+
+The user explicitly authorized separate individual invitations to the nine named candidates. Each message was sent individually, without CC/BCC, with the frozen dossier, specialist handoff, and conflict-disclosure protocol. Invitations requested corrections, contradictory evidence, primary-source pinpoints, affected-party perspectives, alternative interpretations, dissent, and disclosure of relevant conflicts/dependencies. No compensation was offered or promised. Preliminary findings from other reviewers were not shared.
+
+### Individual dispatch ledger
+
+| Candidate | Recipient | Gmail thread | Dispatch state |
+|---|---|---|---|
+| Jacob Dahl | `jacob.dahl@ames.ox.ac.uk` | `1a2d4e9d60a8c971` | Corrected institutional address sent after initial address bounced |
+| Graeme Reynolds | `graemere@usc.edu` | `1a2d4e9433cfd3e8` | SENT |
+| Jennifer S. Bard | `jennifer.bard@uc.edu` | `1a2d4e9f954a0b4f` | Corrected institutional address sent after initial address/domain failure |
+| Shawn Walker | `shawn.w@asu.edu` | `1a2d4e96692416ab` | SENT |
+| Rene F. Kizilcec | `kizilcec@cornell.edu` | `1a2d4e98b08b6e46` | SENT |
+| Earl Huff Jr. | `ewhuff@utexas.edu` | `1a2d4e89c44e86a5` | SENT |
+| Jennifer Mankoff | `jmankoff@uw.edu` | `1a2d4e8c10e233b4` | SENT |
+| Stephanie Russo Carroll | `stephaniecarroll@arizona.edu` | `1a2d4e8e21ae7fc9` | SENT |
+| Joshua Loftus | `j.r.loftus@lse.ac.uk` | `1a2d4e9042b4e7d2` | SENT |
+
+### Delivery corrections retained
+
+Two original routes failed:
+- Jacob Dahl: `jacob.dahl@orinst.ox.ac.uk` returned SMTP 550 unknown recipient; corrected send to `jacob.dahl@ames.ox.ac.uk`.
+- Jennifer S. Bard: `bardjr@uc.mail.uc.edu` returned address/domain not found; corrected send to `jennifer.bard@uc.edu`.
+
+Both corrected addresses have Gmail SENT records. No subsequent bounce for either corrected address was observed at the time of this reconciliation. SENT means Gmail accepted the outgoing message for dispatch; it does not prove inbox delivery, reading, recipient acceptance, or review.
+
+### Status and constraints
+
+- Individual invitations dispatched: 9.
+- Corrected after initial address failures: 2.
+- Acceptance / willingness: NOT ESTABLISHED.
+- Conflict disclosures: REQUESTED; NOT RECEIVED / NOT ASSESSED.
+- Independence: UNKNOWN.
+- Review work: NOT STARTED; no start authorization issued.
+- Review evidence / counterevidence / dissent: NONE RECEIVED at this entry.
+- Disability affected-user/community participation: still required; academic review is not a substitute.
+- Indigenous community-directed routing and consent: unresolved; Dr. Carroll was not asked to represent any Nation or community.
+- Dossier snapshot and fifteen-domain scope: unchanged / frozen.
+- PR #335: open, draft, unmerged.
+- Publication, merge, release, payment, or expanded access: not authorized.
+
+This entry supersedes earlier candidate-register statements that no individual invitations had been sent. Those entries are retained as historical records of the earlier state; they are not rewritten.
+
+**Disposition:** YELLOW | NINE INDIVIDUAL INVITATIONS DISPATCHED | TWO INITIAL ADDRESS FAILURES CORRECTED | DELIVERY/ACCEPTANCE UNCONFIRMED | CONFLICTS PENDING | REVIEW NOT STARTED | HUMAN DISPOSITION RETAINED.
+
+**Governing invariant:** CAN ⊬ MAY.
