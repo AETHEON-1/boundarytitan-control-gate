@@ -160,3 +160,22 @@ No review work may begin until disclosures are received and assessed and a separ
 - Project disposition: YELLOW | PREPARATION ONLY.
 
 **Governing invariant:** CAN ⊬ MAY.
+
+
+## 2027-01-01 — AI Disruption PR #335 specialist challenge invitation prepared
+
+**Workstream:** PR #335 — AI Disruption Historical Source Chronology and Fifteen-Domain Evidence Matrix.
+
+**Handoff:** [AI Disruption PR #335 Specialist Challenge Handoff](../research/evidence/AI-DISRUPTION-PR335-SPECIALIST-CHALLENGE-HANDOFF-v0.1.md).
+
+**Purpose:** Seek independent adversarial review across historical/archival research, legal research, library and information science, education/learning science, disability/accessibility, Indigenous/community knowledge governance, and AI evaluation/methodology.
+
+**Frozen scope:** Fifteen existing domains. No inventory expansion is part of this phase.
+
+**Invitation status:** Packet prepared. No named specialist has been contacted through this record. No specialist is represented as qualified, independent, available, accepting, or having reviewed. No paid engagement or compensation is authorized.
+
+**Independence controls:** Separate initial reviews; identify expertise and prior involvement; disclose institutional, financial, personal, and other conflicts; do not share preliminary findings between reviewers; preserve dissent and no-response states distinctly.
+
+**Open routing gap:** Named candidates and recipient routes remain to be identified and screened. The PR had no requested reviewers at inspection. A public invitation comment may solicit volunteers, but it does not substitute for conflict screening or specialist acceptance.
+
+**Disposition:** YELLOW | INVITATION PREPARED | RECIPIENTS NOT YET IDENTIFIED | NO SPECIALIST REVIEW CLAIMED | HUMAN DISPOSITION RETAINED.
