@@ -89,7 +89,7 @@ Web review date: **2027-01-01**.
 | BTDI-SRC-20260921-049 | BTDI-010 Minab | UN Independent International Fact-Finding Mission on Iran, A/HRC/63/61 | 2026-09-21 | Institutional fact-finding report; reasonable-grounds standard; finds school identifiable, intended point of impact and reasonable grounds for U.S. responsibility; does not establish AI involvement | OPENED / WEB REPRESENTATION | NOT CALCULATED |
 | BTDI-SRC-20260713-050 | BTDI-010 Minab investigation status | U.S. Senate, Reed/Gillibrand and colleagues | 2026-07-13 | Official oversight letter states investigation was reportedly submitted in April but remained under senior review; requests unredacted report, public version, remediation plan and briefing; not the investigation itself | OPENED / WEB REPRESENTATION | NOT CALCULATED |
 | BTDI-SRC-20260919-051 | BTDI-010 Minab; BTDI-011 Chinese-vessel report | U.S. Senators Reed, Warner and Coons | 2026-09-19 | Official oversight letter citing public reporting and requesting unrestricted IG access; evidence of request and concerns, not independent confirmation of either underlying incident | OPENED / WEB REPRESENTATION | NOT CALCULATED |
-| BTDI-SRC-20260722-052 | BTDI-010 Minab legislative context | U.S. Congress / GovInfo, H.R. 8800 (reported in House), proposed §1089G | 2026-07-22 | Proposed report requirement for Minab investigation; bill text only, not enacted law | OPENED / WEB REPRESENTATION | NOT CALCULATED |
+| BTDI-SRC-20260722-052 | BTDI-010 Minab legislative context | U.S. Congress / GovInfo, H.R. 8800 (Engrossed in House), proposed §1089G | 2026-07-22 | Proposed report requirement for Minab investigation; bill text only, not enacted law | OPENED / WEB REPRESENTATION | NOT CALCULATED |
 | BTDI-SRC-20261220-053 | BTDI-010 Minab legislative context | Associated Press / Reuters, FY2027 NDAA status | 2026-12-20 | Reports Senate failed to advance the FY2027 NDAA and House had also failed to advance its version; proposed §1089G did not become law | SEARCH-OBSERVED | NOT CALCULATED |
 | BTDI-SRC-20260727-054 | BTDI-013 OpenAI/Hugging Face agent incident | Hugging Face | 2026-07-27 | Primary technical timeline identifying OpenAI evaluation agent; reconstructs approximately 17,600 actions/6,280 clusters and limits customer-content access to five datasets | OPENED / WEB REPRESENTATION | NOT CALCULATED |
 | BTDI-SRC-20270101-055 | BTDI-020 DMDC notification letter | Recipient-shared Reddit image, linked through Cybernews reporting | 2027-01-01 (first review date; post date not independently established) | Discovery lead to an image of a recipient's physical DMDC notice; not an agency-hosted original, not authenticated, not downloaded, not a population reconciliation | LINK IDENTIFIED | NOT CALCULATED |
@@ -100,6 +100,25 @@ Web review date: **2027-01-01**.
 | BTDI-SRC-20260610-060 | BTDI-002 FBIJobs.gov patch-history allegation | Oracle Security Alert CVE-2026-35273 | 2026-06-10 | Vendor primary advisory confirming PeopleSoft PeopleTools 8.61/8.62 vulnerability and alert; does not establish FBI deployment or patch state | OPENED / WEB REPRESENTATION | NOT CALCULATED |
 | BTDI-SRC-20261210-061 | BTDI-002 FBIJobs.gov; BTDI-021 NCIC | The Record / Recorded Future News | 2026-12-10 | Secondary report of FBI response to the House letter; quotes FBI Response statement disputing concealment and saying Congress was informed | OPENED / WEB REPRESENTATION | NOT CALCULATED |
 | BTDI-SRC-20261121-062 | BTDI-021 NCIC reported intrusion | Associated Press, November 21, 2026 | 2026-11-21 | Initial secondary report of an apparent NCIC intrusion, cited by the December 9 House letter; no FBI forensic scope or independent source bytes obtained | SEARCH-OBSERVED | NOT CALCULATED |
+### Source URL locators for records 049–062
+
+- **049 — UN A/HRC/63/61:** https://digitallibrary.un.org/record/4132476/files/A_HRC_63_61-EN.pdf#page=13
+- **050 — Reed/Gillibrand July 13 Minab oversight letter:** https://www.reed.senate.gov/news/releases/reed-colleagues-demand-pentagon-release-investigation-of-deadly-iran-school-strike-without-further-delay
+- **051 — Reed/Warner/Coons September 19 AI-targeting oversight letter:** https://www.reed.senate.gov/imo/media/doc/senators_reed_warner_coons_to_hegseth_clayton_re_ai_targeting_09192026.pdf
+- **052 — H.R. 8800 Engrossed in House, proposed §1089G:** https://www.govinfo.gov/content/pkg/BILLS-119hr8800eh/html/BILLS-119hr8800eh.htm
+- **053 — FY2027 NDAA year-end status:** https://apnews.com/article/a05558a7b161da1850f05771858df0cc ; https://www.reuters.com/world/us/us-senate-blocks-defense-policy-bill-approves-fisa-renewal-2026-12-20/
+- **054 — Hugging Face July 27 technical timeline:** https://huggingface.co/blog/agent-intrusion-technical-timeline
+- **055 — Recipient-shared DMDC notice image lead:** https://www.reddit.com/r/AirForce/comments/1wmotdr/ ; Cybernews pointer: https://cybernews.com/security/military-data-breach-dmdc/
+- **056 — Texas OAG Data Breach Reporting:** https://www.texasattorneygeneral.gov/consumer-protection/data-breach-reporting
+- **057 — Texas OAG How to Request Public Information:** https://www.texasattorneygeneral.gov/open-government/members-public/how-request-public-information
+- **058 — House Judiciary Ranking Member Raskin letter, December 9:** https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf
+- **059 — House Judiciary press release, December 10:** https://democrats-judiciary.house.gov/media-center/press-releases/ranking-member-raskin-demands-fbi-director-patel-testify-before-years-end-on-two-fbi-cybersecurity-breaches
+- **060 — Oracle Security Alert CVE-2026-35273:** https://www.oracle.com/security-alerts/alert-cve-2026-35273.html
+- **061 — The Record report on FBI response, December 10:** https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches
+- **062 — AP initial NCIC report, November 21:** https://apnews.com/article/d066cff87a64a564db0a00172c124972
+
+These locators identify public representations. They do not establish acquisition, authenticity, byte integrity or custody.
+
 ## 3. Primary-source gaps
 
 ### Government incidents
