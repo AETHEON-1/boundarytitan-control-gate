@@ -32,6 +32,7 @@ The repository can preserve evidence about government authority. Its existence c
 9. [Source custody protocol v0.1](SOURCE-CUSTODY-PROTOCOL-v0.1.md)
 10. [Source custody register v0.4](SOURCE-CUSTODY-REGISTER-v0.4.md) (earlier versions retained as prior snapshots)
 11. [Australian Rapid Review recommendation tracker v0.1](AUSTRALIAN-REVIEW-RECOMMENDATION-TRACKER-v0.1.md)
+12. [Processing log v0.1](PROCESSING-LOG-v0.1-2027-01-01.md)
 
 ## Record history
 
@@ -43,6 +44,7 @@ The repository can preserve evidence about government authority. Its existence c
 - **2027-01-01:** Created a corrected working register, a separate deployment baseline, and project-specific custody protocol/register.
 - **2027-01-01:** Expanded the financial-sector sample with IBC, Third Coast Bancshares, Travis County Credit Union and Herring Bank; preserved the DCU/First Technology source-identity anomaly.
 - **2027-01-01:** Added the DMDC personnel-data exposure after locating the notification-letter reporting and official affected-population statement; preserved the early four-million estimate separately from the later defense-official figure.
+- **2027-01-01:** Added a contemporaneous processing log documenting repository actions, source corrections, scope limitations, verification performed and open gates.
 
 ## Evidence and custody state
 
