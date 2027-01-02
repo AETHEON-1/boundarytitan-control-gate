@@ -179,3 +179,19 @@ No review work may begin until disclosures are received and assessed and a separ
 **Open routing gap:** Named candidates and recipient routes remain to be identified and screened. The PR had no requested reviewers at inspection. A public invitation comment may solicit volunteers, but it does not substitute for conflict screening or specialist acceptance.
 
 **Disposition:** YELLOW | INVITATION PREPARED | RECIPIENTS NOT YET IDENTIFIED | NO SPECIALIST REVIEW CLAIMED | HUMAN DISPOSITION RETAINED.
+
+
+## 2027-01-01 — Public specialist challenge invitation posted to PR #335
+
+**Dispatch:** COMMENT POSTED, 2027-01-02 05:xx UTC (GitHub API response; exact server timestamp not returned by the create-comment wrapper).
+**Comment ID:** 8299719126.
+**Record:** https://github.com/AETHEON-1/boundarytitan-control-gate/pull/335#issuecomment-8299719126
+**Handoff:** [AI Disruption PR #335 Specialist Challenge Handoff](../research/evidence/AI-DISRUPTION-PR335-SPECIALIST-CHALLENGE-HANDOFF-v0.1.md).
+
+**Invited disciplines:** historians/archivists; legal researchers and administrative-law specialists; librarians/information scientists; educators/learning-science researchers; disability/accessibility specialists; Indigenous/community knowledge custodians; AI evaluation and research-method specialists.
+
+**Recipient status:** Open public invitation; no named specialist directly contacted or individually requested. No specialist response, acceptance, qualification, independence, or review is claimed.
+
+**Requested safeguards:** separate initial reviews; claim-level pinpoints; primary/derivative distinction; source-lineage disclosures; relevant expertise and conflict disclosures; counterevidence and falsifiers; preserve dissent; do not post confidential or community-restricted information publicly.
+
+**Authority boundary:** no endorsement, certification, paid engagement, publication approval, or merge approval requested or implied. PR remains draft; human merge/publication authority unchanged.
