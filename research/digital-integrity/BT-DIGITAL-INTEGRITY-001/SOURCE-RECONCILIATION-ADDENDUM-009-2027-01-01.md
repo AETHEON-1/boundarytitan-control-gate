@@ -75,17 +75,25 @@ No original intelligence product, chatbot prompt/output, vessel manifest, source
 
 ## 4. FOIA procedure and record-request boundaries
 
-FOIA.gov states that a request must reasonably describe existing agency records, may specify electronic format, and does not require an agency to create new records, conduct analysis or answer questions. This supports targeted requests for existing DMDC, DoD, SOCOM, and FBI records. It does not mean the records are releasable; exemptions, classification and other restrictions may apply.
+FOIA.gov states that a request must reasonably describe existing agency records, may specify electronic format, and does not require an agency to create new records, conduct analysis or answer questions. Agency routing is not one-size-fits-all: the Washington Headquarters Services OSW/JS FOIA page explicitly lists DMDC among components whose records it handles, while warning that it does not process requests for the entire Department of War and directs Combatant Command requests to the appropriate component. USSOCOM publishes its own FOIA Requester Service Center and e-request channel. This provides a more precise initial route for DMDC and SOCOM records. It does not mean the records are releasable; exemptions, classification and other restrictions may apply.
 
 The repository may draft request language for inspection. Submission, external contact, fee commitments, appeals, or acceptance of release conditions remain separate human-controlled actions. No request was submitted in this pass.
 
+### 4.1 Component-specific routing located
+
+- **DMDC:** Washington Headquarters Services / OSW-JS FOIA requester page lists Defense Manpower Data Center in the component list it serves. The office states its remit is limited to OSW/JS and listed agencies/activities, and that other components and Combatant Commands must be approached directly. DMDC is expressly named, making this a supported initial route for the notification, population extract, query logic and reconciliation memorandum.
+- **SOCOM:** USSOCOM has a separate FOIA Requester Service Center and an e-FOIA request form; the official page identifies FOIA@socom.mil and the SOCOM FOIA office. This is the supported initial route for records held by USSOCOM/SOCOM Pacific, subject to referral or coordination if another component controls the records.
+- **DoD IG:** No definitive component-specific routing for the Minab investigation or IG access records was established in this pass. Do not send a broad request to OSW/JS and assume it covers DoD IG or Combatant Command records.
+
+No request was submitted, no account created, and no external contact occurred.
+
 ## 5. Register updates
 
-- Source Custody Register v0.7 expanded from 62 to 66 source records.
+- Source Custody Register v0.7 expanded from 62 to 68 source records.
 - Added the CNN Newsource syndicated copy as a direct review representation of the CNN report, not independent corroboration.
 - Added SecurityWeek's reproduction of the DMDC notice and attributed population figure.
 - Added BreachTally's transcription of Texas AG record BR-0005555, explicitly marked as a third-party transcription rather than the source filing.
-- Added FOIA.gov procedural guidance as an official procedural source.
+- Added FOIA.gov procedural guidance, the official OSW/JS FOIA component list naming DMDC, and the USSOCOM FOIA Requester Service Center page.
 - Incident Register v0.7 refined BTDI-011 and BTDI-019 to preserve these distinctions.
 
 ## 6. Remaining priority gaps
@@ -98,7 +106,7 @@ The repository may draft request language for inspection. Submission, external c
 6. Source-by-source reconciliation of all remaining incidents against original institutional records and credible contrary sources.
 7. Byte acquisition only through a separately accountable custodian with native metadata, SHA-256 digest, acquisition record and independent custody receipt.
 
-**66 source records are not 66 authenticated originals.** The source register remains a discovery/review inventory. No original source bytes were acquired or hashed in this pass.
+**68 source records are not 68 authenticated originals.** The source register remains a discovery/review inventory. No original source bytes were acquired or hashed in this pass.
 
 **The repository can preserve evidence about government authority. Its existence cannot establish that authority.**
 
