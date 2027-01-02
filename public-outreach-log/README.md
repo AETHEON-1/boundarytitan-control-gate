@@ -183,7 +183,7 @@ No review work may begin until disclosures are received and assessed and a separ
 
 ## 2027-01-01 — Public specialist challenge invitation posted to PR #335
 
-**Dispatch:** COMMENT POSTED, 2027-01-02 05:xx UTC (GitHub API response; exact server timestamp not returned by the create-comment wrapper).
+**Dispatch:** COMMENT POSTED, 2027-01-02 05:23:00 UTC (verified from GitHub issue-comment record).
 **Comment ID:** 8299719126.
 **Record:** https://github.com/AETHEON-1/boundarytitan-control-gate/pull/335#issuecomment-8299719126
 **Handoff:** [AI Disruption PR #335 Specialist Challenge Handoff](../research/evidence/AI-DISRUPTION-PR335-SPECIALIST-CHALLENGE-HANDOFF-v0.1.md).
@@ -195,3 +195,16 @@ No review work may begin until disclosures are received and assessed and a separ
 **Requested safeguards:** separate initial reviews; claim-level pinpoints; primary/derivative distinction; source-lineage disclosures; relevant expertise and conflict disclosures; counterevidence and falsifiers; preserve dissent; do not post confidential or community-restricted information publicly.
 
 **Authority boundary:** no endorsement, certification, paid engagement, publication approval, or merge approval requested or implied. PR remains draft; human merge/publication authority unchanged.
+
+
+## 2027-01-02 — Counterevidence and affected-party source pass added
+
+**Dossier:** Sections 17.7–17.10 now include H53–H59 and explicit limitations.
+
+- H53: alternative scholarly interpretation of proto-cuneiform origins; token-to-sign claims are not straightforward.
+- H54: BnF / UNESCO Jikji records; separates early Korean movable-type accounts from the surviving 1377 artifact.
+- H55–H57: BCALA organizational history, Miriam Matthews oral-history/archive record, and ALA institutional histories; adds Black librarians' agency and internal institutional dissent.
+- H58–H59: DOJ disability-hiring guidance and EEOC lawsuit; the latter is a complaint allegation, not a final judgment.
+- H46 limitation: K–12 review excludes studies focused exclusively on disability-related student groups; its positive findings cannot be generalized to those populations.
+
+No direct disability-user interview or Indigenous community consultation has been received. These remain explicit gaps.
