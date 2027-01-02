@@ -68,15 +68,15 @@ No request has been submitted. The individual filing remains NOT RETRIEVED.
 
 The UN Independent International Fact-Finding Mission report A/HRC/63/61, dated September 21, 2026, is a new institutional source. The report describes a methodology including 73 interviews, satellite imagery, video, photographs, and information from credible organizations and subject-matter experts. It applies a reasonable-grounds-to-believe standard.
 
-The Mission reports that the school was a distinct, walled compound separated from the adjacent IRGC naval complex, that it was clearly identifiable as a functioning primary school, and that no information indicated it was being used for military purposes at the time. It concludes that the school building was the intended point of impact rather than collateral damage from an attack on the adjacent complex. The Mission finds reasonable grounds to believe the strike was carried out by the United States. It also records Admiral Brad Cooper's May 19 statement that preliminary DoD findings correlated the school strike with a U.S. strike.
+The Mission reports that the school was a distinct, walled compound separated from the adjacent IRGC naval complex, that it was clearly identifiable as a functioning primary school, and that no information indicated it was being used for military purposes at the time. It concludes that the school building was the intended point of impact rather than collateral damage from an attack on the adjacent complex. This is a finding about the intended impact location; it does not by itself establish an intent to strike a school as a school. The Mission finds reasonable grounds to believe the strike was carried out by the United States. It also records Admiral Brad Cooper's May 19 statement that preliminary DoD findings correlated the school strike with a U.S. strike.
 
 The report records that the Mission's June requests to the U.S. Government for information and meetings had not received a response by the report's finalization. This report is an independent fact-finding source; it is not the DoD investigation, targeting file, intelligence product, or after-action report. It does not identify an AI model, prove that an AI system selected the school, or establish that AI materially caused the target designation or authorization.
 
-A July 13 Senate oversight letter states that the DoD investigation was reportedly submitted in April but remained under senior-official review. The senators requested the complete unredacted investigation, an unclassified version suitable for public release, a prevention/remediation plan, and a congressional briefing. The letter is an official record of the request and the senators' account of reporting. It is not the investigation itself.
+A July 13 Senate oversight letter states that the DoD investigation was reportedly submitted in April but remained under senior-official review. The senators requested the complete unredacted investigation, an unclassified version suitable for public release, a prevention/remediation plan, and a congressional briefing. The letter also relays reports that a 2019 analyst note was entered into a digital tool not connected to the authoritative targeting database, the site was reviewed multiple times without the database being updated, imagery was several years old, and warnings about outdated target data were reportedly disregarded for expediency. These are reported claims in the oversight letter, not primary military records. The letter is an official record of the request and the senators' account of reporting. It is not the investigation itself.
 
 A September 19 letter from Senators Reed, Warner and Coons requests that relevant Inspectors General receive unrestricted access to the Minab and Chinese-vessel incidents and any additional unreported incidents. The letter explicitly describes the incidents as public reports and states that oversight committees await a more comprehensive accounting, including root-cause analyses. The letter is dated September 19; the Senate press release was published September 21. It does not establish that IG access was granted or that an investigation was completed.
 
-H.R. 8800, as reported in the House, contained proposed section 1089G requiring a report to the congressional defense committees within 30 days after completion of the Minab civilian-harm investigation, in unclassified form with a possible classified annex, and public release of the unclassified portion. H.R. 8800 passed the House but the FY2027 NDAA was not enacted by January 1, 2027. The provision was proposed bill text, not an enacted statutory reporting requirement.
+H.R. 8800, Engrossed in House, contained proposed section 1089G requiring a report to the congressional defense committees within 30 days after completion of the Minab civilian-harm investigation, in unclassified form with a possible classified annex, and public release of the unclassified portion. H.R. 8800 passed the House but the FY2027 NDAA was not enacted by January 1, 2027. The provision was proposed bill text, not an enacted statutory reporting requirement.
 
 **Current conclusion:** the strike and the U.S. responsibility finding have stronger institutional support than in v0.6. The school-specific AI causal claim remains NOT ESTABLISHED. The original target folder, Basic Encyclopedia/target-record history, 2019 analyst note, database synchronization history, target validation and collateral-damage records, Maven Smart System logs, model inputs/outputs, human review and approval records, final DoD investigation, and IG findings have not been publicly located in this review.
 
@@ -96,7 +96,7 @@ The proposed H.R. 8800 reporting language is relevant evidence of congressional 
 
 ### 5.1 FBIJobs.gov / BTDI-002
 
-A December 9, 2026 letter from the House Judiciary Committee's Ranking Member states that an FBI report to Congress identified at least 100,000 people whose personal information had been compromised and warned that the total would likely be significantly higher. The letter describes personnel records of FBI and other federal, state and local law-enforcement officers, as well as security-clearance investigation material concerning White House personnel, federal judges and congressional staff.
+A December 9, 2026 letter from House Judiciary Ranking Member Jamie Raskin states that an FBI report to Congress identified at least 100,000 people whose personal information had been compromised and warned that the total would likely be significantly higher. The letter describes personnel records of FBI and other federal, state and local law-enforcement officers, as well as security-clearance investigation material concerning White House personnel, federal judges and congressional staff.
 
 The December 10 House Judiciary press release repeats the reported minimum and record categories. The underlying FBI report to Congress has not been publicly located or acquired. Therefore the population and detailed data categories remain attributed to the congressional account of that report, not direct inspection of the report.
 
@@ -110,7 +110,7 @@ Attribution to ShinyHunters remains attributed to the threat group's claim and t
 
 ### 5.2 NCIC / new BTDI-021
 
-The same December 9 House Judiciary letter reports that press accounts on November 21 said the FBI was investigating an intrusion involving the National Crime Information Center. It says the Committee had received information that FBI officials learned of the intrusion earlier that week and that the Bureau had not publicly disclosed how access occurred or the extent of the breach.
+The same December 9 letter from Ranking Member Raskin reports that press accounts on November 21 said the FBI was investigating an intrusion involving the National Crime Information Center. It says the Committee had received information that FBI officials learned of the intrusion earlier that week and that the Bureau had not publicly disclosed how access occurred or the extent of the breach.
 
 The letter describes NCIC as holding more than 18 million records. That is a description of the system's overall holdings, not a count of compromised records. No public primary FBI disclosure of the incident's scope, affected records, exfiltration, alteration, deletion, or operational consequence was located in this review.
 
@@ -145,6 +145,34 @@ This pass does not close the entire 21-record register. The following gaps remai
 - **BTDI-021 NCIC:** R1 only; no public FBI incident scope or primary forensic record located.
 
 The source register is a discovery inventory. A source record is not an authenticated original, a custody receipt, or independent corroboration.
+
+### 7.1 Cross-incident reconciliation snapshot
+
+| Incident | Current primary-source position | Remaining boundary |
+|---|---|---|
+| BTDI-001 DHS/HSIN | DHS acknowledgment exists for an unnamed unclassified legacy environment. | HSIN identity and detailed incident chronology remain attributed to secondary reporting; original DHS incident record not located. |
+| BTDI-002 FBIJobs | FBI public statement and later FBI determination as quoted by ABC; House Ranking Member's letter quotes an FBI report to Congress. | Underlying FBI report, population reconciliation, patch/deployment history and forensic package not public. |
+| BTDI-003 Sedgwick | Public reporting exists. | No primary company notice, regulator filing or forensic statement located in this pass. |
+| BTDI-004 fairlife | Company statement and restoration updates are in the register. | No independent forensic package or independent closure. |
+| BTDI-005 Micro-Comm | Public reporting exists. | No primary company or law-enforcement incident record located in this pass; do not use general water advisories as proof of this specific event. |
+| BTDI-006 water/OT advisory | Joint CISA/FBI/EPA/NSA advisory is primary evidence of a threat assessment and observed campaign. | Facility-specific event evidence and consequences require local source records. |
+| BTDI-007 water/PLC advisory | FBI/EPA public service announcement is primary evidence of reported PLC activity. | Individual utility attribution, access, process changes and physical effects remain to be verified from facility records. |
+| BTDI-008 French refrigeration | CERT-FR institutional report is a primary public source for the campaign assessment. | Attribution is an official assessment, not a judicial finding; original controller logs not in custody. |
+| BTDI-009 EFS / blood-supply | EFS and French institutional reporting are in the register. | Supplier-level records and independent operational impact evidence remain open. |
+| BTDI-010 Minab | UN fact-finding report plus July and September Senate oversight letters. | DoD investigation, targeting records and IG findings remain unavailable; school-specific AI causation not established. |
+| BTDI-011 Chinese vessel | CNN investigative reporting and September 19 Senate request. | R1 only for underlying event; no original intelligence product, manifest or after-action record. |
+| BTDI-012 Services Australia | Australian Government rapid review is a primary institutional source. | Original system logs and independently held evidence not in project custody. |
+| BTDI-013 Hugging Face | OpenAI and Hugging Face technical disclosures plus METR/Redwood assessment. | Company-held logs not independently custodied; METR scope and access limitations remain. |
+| BTDI-014 River Financial | SEC filing is a primary issuer disclosure. | Issuer report is not independent forensic closure. |
+| BTDI-015 Centennial/FIS | Massachusetts notice is a primary state-hosted notification. | Underlying forensic report and vendor records not in custody. |
+| BTDI-016 IBC | SEC Form 8-K is a primary issuer filing. | Company-reported containment and impact not independently verified. |
+| BTDI-017 Third Coast | SEC Form 10-Q is a primary issuer filing. | Potential exfiltration remains potential, not confirmed. |
+| BTDI-018 Travis County CU | Massachusetts-hosted notice and official index are primary state-hosted records. | Customer-specific access/acquisition remains S1. |
+| BTDI-019 Herring | Bank notice and official Texas AG retrieval instructions. | Individual BR-0005555 filing and attachments not retrieved; population and discovery-date fields unresolved. |
+| BTDI-020 DMDC | Military Times reports review of a letter authenticated by two defense officials; recipient-shared image is a discovery lead. | Original or certified letter and population reconciliation not acquired. |
+| BTDI-021 NCIC | Ranking Member Raskin's letter and secondary reporting establish an R1 public claim and oversight concern. | No public FBI incident scope or primary forensic record. |
+
+This matrix is a source-status snapshot, not a claim that all incidents have been fully reconciled. "Primary source located" means a public institutional or issuer record exists; it does not mean original bytes are in project custody or the record has been independently authenticated.
 
 ## 8. Custody, authority and preservation
 
