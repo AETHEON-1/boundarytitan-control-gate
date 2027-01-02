@@ -37,6 +37,7 @@ The repository can preserve evidence about government authority. Its existence c
 14. [Processing log v0.1](PROCESSING-LOG-v0.1-2027-01-01.md)
 15. [Processing log addendum 001](PROCESSING-LOG-ADDENDUM-001-2027-01-01.md)
 16. [Processing log addendum 002](PROCESSING-LOG-ADDENDUM-002-2027-01-01.md)
+17. [Processing log addendum 003](PROCESSING-LOG-ADDENDUM-003-2027-01-01.md)
 
 ## Record history
 
