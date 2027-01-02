@@ -246,3 +246,23 @@ An interim manifest refresh failed repository verification because the SHA-256 r
 The public invitation is open, but no named specialist has been individually contacted or recorded as a reviewer. No specialist responses or dissent have been received. Direct disability-user interviews and Indigenous community consultation remain absent. The UCLA oral-history transcript was not accessed; the EEOC underlying complaint/docket and case disposition were not retrieved. The source-lineage register records duplicates and limits but does not establish independent replication across all domains.
 
 **Disposition:** YELLOW | CORRECTIONS RECORDED | FINAL CI PASS | SPECIALIST CHALLENGE OPEN | NO APPROVAL | HUMAN MERGE/PUBLICATION AUTHORITY RETAINED.
+
+
+## 2027-01-02 — Individual specialist candidate identification
+
+A bounded candidate shortlist was added to `research/evidence/AI-DISRUPTION-PR335-SPECIALIST-CHALLENGE-HANDOFF-v0.1.md` (candidate register, nine possible routes across seven review lanes).
+
+Candidates were identified from publicly available institutional/professional profiles for:
+- Jacob Dahl and Graeme Reynolds (separate historical remits: early Mesopotamian writing; Korean printing/book history).
+- Jennifer S. Bard (human-subjects research and public health law).
+- Shawn Walker (information science, digital trace-data provenance, misinformation, responsible AI).
+- Rene F. Kizilcec (AI tutors and learning technology evaluation).
+- Earl Huff Jr. and Jennifer Mankoff (accessibility and disability-related technology research).
+- Stephanie Russo Carroll (Indigenous data sovereignty and CARE governance scholarship).
+- Joshua Loftus (causal inference, statistical methods, and reproducibility).
+
+**State for every candidate:** identified only; not individually contacted; no response; independence and conflicts not assessed. Public institutional contact routes are recorded in the handoff. No person is described as accepting, independent, endorsing, or having reviewed the dossier.
+
+The Indigenous governance route explicitly does not treat any individual scholar as a proxy for a Nation or community. Community-directed routing and authorization remain separate and unresolved. The disability lane still requires affected-user and community participation, not only academic review.
+
+No individual invitations have been sent. The public PR invitation remains open. Individual outreach must be separately logged with date, exact recipient, frozen review commit, response, conflict disclosure, and evidence received. No compensation or paid engagement is authorized.
