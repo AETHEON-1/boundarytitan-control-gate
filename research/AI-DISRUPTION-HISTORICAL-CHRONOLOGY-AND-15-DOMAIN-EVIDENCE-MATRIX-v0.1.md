@@ -53,7 +53,7 @@ This chronology is deliberately plural and non-Eurocentric. It follows recordkee
 
 | Period/date | Development | Evidence anchor | What it supports | Qualification |
 |---|---|---|---|---|
-| c. 3200 BCE | Early Mesopotamian writing and administrative records | General historical research required | Writing enabled durable administration and recordkeeping | Approximate dating; separate evidence review required before publication |
+| c. 3200 BCE | Early Mesopotamian writing and administrative records | H52 | Archaic Uruk IV writing is attested within the broader c. 3500–3200 BCE range; early texts are predominantly administrative | Approximate periodization; scholarly corpus/reference sources, not direct examination of excavated tablets; historian review remains required |
 | 7th–9th c. CE | Chinese woodblock printing | H01 | Printing in East Asia predates Gutenberg and supports reproduction of texts | Technology and use varied by region and period |
 | 868 | Diamond Sutra printed in China | H01 | Important surviving dated example of woodblock printing | Not the beginning of printing |
 | 1041–1048 | Bi Sheng's ceramic movable type in China | H01 | Movable type developed in East Asia centuries before Gutenberg | Practical adoption depended on scripts, economics, and use |
@@ -69,7 +69,7 @@ This chronology is deliberately plural and non-Eurocentric. It follows recordkee
 | 1954 | Brown v. Board of Education | H08 | State-sponsored school segregation violates Equal Protection | Implementation was contested and incomplete |
 | 1964 | Civil Rights Act | H09 | Federal statutory protections address discrimination in specified areas | Scope depends on statutory title and later case law |
 | 1966 | Freedom of Information Act | H10 | Public right to request federal agency records | Exemptions/exclusions; not state/local or private records |
-| 1974–1975 | National Research Act and Privacy Act | H07, H11 | Human-subject protections and federal personal-record safeguards develop | Different laws, purposes, coverage, and remedies; the original Act is now cited at §§ 201–202 and 212; distinguish Commission duties from the covered IRB-assurance provision |
+| 1974–1975 | National Research Act and Privacy Act | H49, H11 | Human-subject protections and federal personal-record safeguards develop | Different laws, purposes, coverage, and remedies; distinguish National Commission duties from the narrower covered IRB-assurance provision |
 | 1979 | Belmont Report | H12 | Respect for persons, beneficence, justice; consent includes information, comprehension, voluntariness | Ethical framework, not a universal consent statute |
 | 1990 | Americans with Disabilities Act | H13 | Disability discrimination protections apply across covered domains | Application depends on title, entity, and facts |
 | 1996 | HIPAA | H14 | Federal health privacy and administrative simplification framework enacted | Applies to covered entities/business associates as defined; not all health data |
@@ -128,9 +128,9 @@ Access date for all web sources below: **2027-01-01**. URLs are source locators,
 | H04 | American Library Association, 1833 milestone; DPLA, “A History of US Public Libraries” | I/S | Peterborough 1833 is identified as first municipally funded free modern public library | Distinguish earlier subscription and charitable libraries |
 | H05 | Library of Congress, history and timeline | I | LOC began in 1800; legislative research service developed in 1914 | Initially a congressional institution, not a universal public service |
 | H06 | Library of Congress Carnegie Libraries guide; Carnegie Corporation library history | I/P | Carnegie philanthropy funded extensive library infrastructure from 1881 onward | Funding counts vary by inclusion criteria and records |
-| H07 | HHS OHRP, 45 CFR 46 historical FAQ; CIHR ethics resources | I | Contemporary human-subject protections trace foundational principles to Nuremberg Code (1947) | FAQ is a summary; cite original Code for exact wording |
-| H08 | National Archives, Brown v. Board of Education, 1954 | P/I | Supreme Court held state-mandated school segregation unconstitutional | Decision did not itself guarantee immediate effective integration |
-| H09 | National Archives, Civil Rights Act of 1964 | P/I | Major federal statutory protections were enacted | Analyze individual titles and statutory scope |
+| H07 | Doctors' Trial (United States v. Karl Brandt et al.), judgment, “Permissible Medical Experiments,” 19 Aug. 1947, Harvard Law School Library Nuremberg Trials Project transcript; HHS OHRP / CIHR historical context | P/I | The tribunal judgment states principles for permissible medical experiments, beginning with voluntary consent and describing capacity, freedom from coercion, and sufficient knowledge/comprehension | The transcript is a primary record of the judgment; do not treat the Nuremberg Code as a universally enacted statute or conflate its later influence with current jurisdiction-specific law |
+| H08 | National Archives, Brown v. Board of Education, 1954; see primary opinion H50 | I (official archival presentation) | Supreme Court held state-mandated school segregation unconstitutional | H08 is an institutional presentation of the opinion, not independent corroboration of H50; implementation did not follow automatically |
+| H09 | National Archives, Civil Rights Act of 1964; see enacted statute H51 | I (official historical summary) | Major federal statutory protections were enacted | H09 is a summary of H51, not independent corroboration; analyze individual titles and statutory scope |
 | H10 | U.S. Department of Education FOIA guide; National Archives FOIA history | P/I | FOIA enacted in 1966; federal agency records request right subject to exemptions | Does not apply to state/local records or private actors |
 | H11 | DOJ, Overview of the Privacy Act of 1974 | P/I | Privacy Act enacted in 1974, effective 1975, governs federal agency records about individuals | Federal records scope and statutory exceptions |
 | H12 | HHS, Belmont Report, 1979; National Research Act history | P/I | Belmont principles include respect for persons, beneficence, justice; informed consent involves information, comprehension, voluntariness | Research ethics framework; not universal consent law |
@@ -143,7 +143,7 @@ Access date for all web sources below: **2027-01-01**. URLs are source locators,
 | H19 | UNESCO, Media and Information Literacy in the Age of AI | I | AI literacy and media/information literacy are policy and education concerns | Any numerical literacy statistic requires exact survey, year, sample and definition |
 | H20 | UNESCO, Reporting on Artificial Intelligence: Handbook for Journalism Educators, 2023 | I/S | AI reporting should examine power relations, exclusion, unequal benefits and rights impacts | Educational guidance, not empirical proof of all media effects |
 | H21 | U.S. Department of Education, IDEA history | P/I | EHA enacted 1975; renamed IDEA in 1990; reauthorized 2004 | U.S. education law; current implementation requires separate review |
-| H22 | National Archives, Brown v. Board of Education | P/I | Educational access and equal protection are constitutional issues | Do not conflate formal legal access with current equality of outcomes |
+| H22 | Alias of H08; same National Archives Brown v. Board of Education page | I (duplicate locator) | Reuse of the Brown historical source for the education domain claim | Not an independent source and must not be counted as corroboration; primary opinion is H50 |
 | H23 | FDA, Transparency for Machine Learning-Enabled Medical Devices: Guiding Principles | I | Transparency supports understanding intended use, inputs/outputs, limitations, risks, and clinical workflow | Guiding principles; not every AI medical application is an FDA-regulated device |
 | H24 | New York State Bar Association, AI and Access to Justice report | I | AI may lower barriers to plain-language legal information and document preparation; reliability risks remain | Professional association report; validate claims against primary cases and independent studies |
 | H25 | New York Courts, Advisory Committee on AI and the Courts Annual Report 2025 | I/C | Court systems are experimenting with retrieval-grounded self-help; reliability and monitoring concerns identified | Jurisdiction-specific; inspect underlying evaluations |
@@ -159,12 +159,12 @@ Access date for all web sources below: **2027-01-01**. URLs are source locators,
 | H35 | NIST, AI Risk Management Framework 1.0 | P/I | Validity, reliability, robustness, safety, monitoring, and human intervention are risk-management concerns | Framework is voluntary unless adopted by a governing authority |
 | H36 | Cambridge, “AI Assistants in the Archive and the Lure of Instant History” | S | AI-mediated archival interpretation risks treating incomplete records as instant history | Read full article and identify its precise thesis and case base |
 | H37 | NIST, Building Digitization and Semantic Interoperability | I | Building digital twins and semantic interoperability can integrate lifecycle data and support intelligent services | Research project, not evidence of safety or authority transfer |
-| H38 | NIST AI RMF | P/I | Safety and risk controls require context-sensitive evaluation and evidence | General framework; engineering codes remain domain-specific |
+| H38 | Alias of H35; same NIST AI Risk Management Framework 1.0 | I (duplicate locator) | Reuse of NIST AI RMF for a second domain claim | Not an independent source and must not be counted as corroboration |
 | H39 | FTC, Active Listening AI Marketing Service enforcement, 2026 | P/I/C | FTC alleged deceptive claims about AI-powered listening/targeting and consent; finalized orders in August 2026 | State allegations and settlement terms precisely; do not claim the product actually listened when FTC found claims were false |
-| H40 | EU AI Act and NIST AI RMF | P/I | AI systems are subject to risk-based governance and lifecycle risk-management frameworks in relevant scopes | Does not establish cybersecurity adequacy of a particular system |
+| H40 | Composite reference to H17 (EU AI Act) and H35 (NIST AI RMF) | P/I (composite) | Cross-reference to two distinct governance instruments | Not a third source; each instrument has separate legal status, scope, and lineage; no independence inference from the composite |
 | H41 | USDA ERS, Precision Agriculture in the Digital Era, 2023 | S/I | Digital agriculture adoption varies by crop and technology; data and advisory services affect uptake | U.S. crop-specific data, 1996–2019 survey period |
 | H42 | UNESCO, Ethical Generative AI Use of Indigenous Data, 2023/2024 | I | Indigenous data and knowledge require attention to community rights, ownership, interpretation, and use | UNESCO article is guidance; consult affected communities and applicable law |
-| H43 | OECD, AI in Civic Participation and Open Government | S/I | AI may support or threaten civic and electoral processes | Separate hypothetical opportunity from measured outcomes |
+| H43 | Alias of H32; same OECD, AI in Civic Participation and Open Government report | I (duplicate locator) | Reuse of the OECD report for a second civic-participation claim | Not an independent source and must not be counted as corroboration |
 | H44 | Bastani et al., PNAS (2025), “Generative AI without guardrails can harm learning” | S/C | Field experiment finds practice gains but possible unaided learning losses without safeguards in a high-school math context | Context-specific; not a universal anti-AI finding |
 | H45 | Randomized college trial of a pedagogically designed AI tutor (2025) | S/C | Custom AI tutor outperformed comparison active-learning class on measured learning outcomes in that setting | Does not generalize to generic chatbots or all learners |
 | H46 | Systematic review of K-12 AI tutoring systems (2025) | S | 28 studies / 4,597 students; generally positive effects, attenuated against non-intelligent tutoring comparators | Varied quasi-experimental designs; longer and more diverse studies needed |
@@ -510,7 +510,7 @@ The dossier and canonical source-locator table were committed to the research br
 - Repository-state verification: FAIL.
 - Foundry synthetic reproduction: SKIPPED because the earlier verification step failed.
 
-The verifier's latest output no longer reports the new dossier as missing. It reports existing repository-manifest discrepancies elsewhere:
+At the earlier recorded commit, the verifier no longer reported the new dossier as missing, but reported the following repository-manifest discrepancies elsewhere:
 
 - Drift: `03-DOCTRINE-INVARIANT-REGISTER.md`
 - Drift: `19-TRACEABILITY-LEDGER.md`
@@ -529,9 +529,9 @@ The verifier's latest output no longer reports the new dossier as missing. It re
 - Missing from current manifest: `research/evidence/BT-PUC-06-REVIEWER-CONTESTABILITY-SPECIALIST-HANDOFF-20261219-v0.1.md`
 - Missing from current manifest: `research/specifications/CR-01-FOUNDATION-SPEC-v0.1.md`
 
-This is a repository-wide reconciliation issue, not a failure of the research document's content. The baseline already had an older current-state record; this research branch does not silently regenerate or overwrite unrelated manifest entries. The discrepancies require a separate bounded repository-state reconciliation, with exact tree hashes and provenance preserved.
+This was a repository-wide reconciliation issue at that historical commit, not a finding about the research document's content. Subsequent current-head verification passed, as recorded in §17.6. The earlier discrepancies and failures remain preserved as historical evidence.
 
-**Disposition:** Research artifact synchronized to branch and manifest entry included. Full repository verification remains FAILED. PR remains draft and unmerged. No publication or release is authorized by this record.
+**Disposition:** Research artifact synchronized to branch and manifest entry included. Earlier repository-state verification FAILED at the recorded historical commits; current-head verification subsequently passed (§17.6). PR remains draft and unmerged. No publication or release is authorized by this record.
 
 
 ## 16. BoundaryTitan doctrine, publication, and traceability audit
@@ -577,7 +577,7 @@ GitHub Actions run `53213655286`, commit `f3a47f17d2786e3d7e720eb6c4a10b42de0787
 - Repository-state verification: FAIL.
 - Synthetic Foundry reproduction: SKIPPED after the repository-state verifier failed.
 
-The verifier reports four manifest hash drifts:
+At that earlier commit, the verifier reported four manifest hash drifts:
 - `03-DOCTRINE-INVARIANT-REGISTER.md`
 - `19-TRACEABILITY-LEDGER.md`
 - `public-outreach-log/README.md`
@@ -597,7 +597,7 @@ It also reports twelve tracked files missing from the current manifest:
 - `research/evidence/BT-PUC-06-REVIEWER-CONTESTABILITY-SPECIALIST-HANDOFF-20261219-v0.1.md`
 - `research/specifications/CR-01-FOUNDATION-SPEC-v0.1.md`
 
-These failures concern repository-wide manifest reconciliation. They do not demonstrate that the research dossier's substantive claims are false, nor do the passing tests establish that the dossier is correct. The research branch does not silently rewrite these unrelated records.
+These failures were recorded at the earlier commit and remain preserved as historical evidence. Subsequent current-head verification passed, as recorded in §17.6. Neither earlier failure nor later CI success establishes that the dossier's substantive claims are true.
 
 **Disposition:** doctrine alignment is supported at the principle level; claim-level source pinpoints, primary-source capture, independent counterevidence, complete 51-50 resolution, and full WordPress inventory remain open. The dossier remains a working paper. PR remains draft and unmerged. No publication, certification, or release is authorized.
 
@@ -643,7 +643,7 @@ A targeted public-site search found an existing article corpus that materially o
 
 | Source | Pinpoint | Narrow proposition supported | Scope / qualification |
 |---|---|---|---|
-| H07 — National Research Act, Pub. L. 93-348, 88 Stat. 342 (1974) | §§ 201–202, 88 Stat. 349; § 212, adding PHS Act § 474, 88 Stat. 352–353 | § 201 establishes the National Commission; § 202 assigns ethical-principle, guideline, and informed-consent study duties; § 212 adds an IRB assurance requirement for entities applying for covered PHS grants/contracts involving human-subject research | Not a universal IRB requirement for every human-subject activity. |
+| H49 — National Research Act, Pub. L. 93-348, 88 Stat. 342 (1974) | §§ 201–202, 88 Stat. 349; § 212, adding PHS Act § 474, 88 Stat. 352–353 | § 201 establishes the National Commission; § 202 assigns ethical-principle, guideline, and informed-consent study duties; § 212 adds an IRB assurance requirement for entities applying for covered PHS grants/contracts involving human-subject research | Not a universal IRB requirement for every human-subject activity. |
 | H10 — FOIA, current 5 U.S.C. § 552 | § 552(a)(1)–(3), (a)(6), (a)(8), and (b)(1)–(9) | Agency publication and access duties, request processing, foreseeable-harm/segregability rule, and exemptions | Federal agency records only; exemptions and exclusions apply. State/local laws are separate. |
 | H11 — Privacy Act, current 5 U.S.C. § 552a | § 552a(a)(1)–(5), (d)(1)–(5), (e)(1), (e)(5), (g) | Defines covered agency records/systems; provides qualifying individuals access and amendment/review mechanisms; specifies recordkeeping duties and remedies | Federal agencies and qualifying systems of records, with exemptions; not a general private-sector access law. |
 | H12 — Belmont Report (1979) | Part C, § 1, “Informed Consent,” Information, Comprehension, Voluntariness | Consent analysis includes disclosure, comprehension, and voluntariness; presentation context and coercion/undue influence matter | Ethical guidance for human-subject research, not a universal consent statute. |
@@ -656,7 +656,8 @@ A targeted public-site search found an existing article corpus that materially o
 
 **Verified primary locators and review notes:**
 
-- H07: [Pub. L. 93-348, 88 Stat. 342 (1974), pp. 349, 352–353](https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg342.pdf). Sections 201–202 concern the Commission; § 212 adds PHS Act § 474 on IRB assurances.
+- H49: [Pub. L. 93-348, 88 Stat. 342 (1974), pp. 349, 352–353](https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg342.pdf). Sections 201–202 concern the Commission; § 212 adds PHS Act § 474 on IRB assurances.
+- H07: [Doctors' Trial judgment, “Permissible Medical Experiments,” 19 August 1947, transcript sequence 11512](https://nuremberg.law.harvard.edu/transcripts/1?seq=11512). Primary judgment text. It states the voluntary-consent principle and elaborates on capacity, freedom of choice, coercion, and knowledge/comprehension. HHS/CIHR materials remain secondary historical context.
 - H10: [Current FOIA text, 5 U.S.C. § 552](https://www.foia.gov/foia-statute.html). Subsection (a) covers publication/access and requests; subsection (b) lists exemptions; subsection (a)(8) includes foreseeable-harm and segregability provisions.
 - H11: [Current Privacy Act, 5 U.S.C. § 552a](https://uscode.house.gov/us/usc/119-124/t5/s552a/). Subsection (d) contains access, amendment, and review rights; subsection (e) agency duties; subsection (g) civil remedies and limits.
 - H12: [Belmont Report, Part C, § 1](https://www.hhs.gov/ohrp/sites/default/files/the-belmont-report-508c_FINAL.pdf). The report distinguishes information, comprehension, and voluntariness; it is an ethical report, not a general statute.
@@ -671,6 +672,7 @@ A targeted public-site search found an existing article corpus that materially o
 
 | Historical claim | Pinpoint / source | Correction or qualification |
 |---|---|---|
+| Early Mesopotamian writing | H52: ORACC Digital Corpus of Cuneiform Lexical Texts, “Archaic Administrative Corpus”; Unicode Standard 17.0, § 11.1, p. 547 | ORACC dates late Uruk administrative texts to c. 3500–3100 BCE; Unicode describes earliest complete-system cuneiform at Uruk IV c. 3500–3200 BCE. Use c. 3200 BCE as an approximate point within a broader period, not a precise invention date. Neither source is the original tablet or excavation record. |
 | East Asian printing predates Gutenberg | H01: Tang/Song woodblock printing and dated 868 Diamond Sutra; Princeton printing-technology study | Diamond Sutra is a surviving dated example, not the beginning of printing. Distinguish woodblock from movable type. |
 | Bi Sheng's movable type | H01: historical account of Bi Sheng, c. 1040s | Ceramic movable type in China predates Gutenberg; adoption depended on script, economics, and use. |
 | Gutenberg and European printing | H02: Library of Congress, “The Printer” section; Oxford reference | Gutenberg did not invent printing globally. Describe European commercial diffusion narrowly. |
@@ -679,11 +681,11 @@ A targeted public-site search found an existing article corpus that materially o
 | Library of Congress (1800) | H05: LOC official history and timeline | Initially established for Congress; later public and research functions developed over time. |
 | Peterborough Town Library (1833) | H04: DPLA / ALA historical accounts | Specific municipal milestone; does not establish universal literacy or equal access. |
 | Carnegie libraries | H06: LOC and Carnegie Corporation histories; H47/H48: segregated-library historical evidence | Philanthropic expansion coexisted with racially segregated branches and unequal access; analyze local histories rather than infer universal inclusion. |
-| Brown v. Board (1954) | H08: 347 U.S. 483 (1954), especially 495 | Holding concerns state-sponsored racial segregation in public schools; implementation was contested and incomplete. |
-| Civil Rights Act (1964) | H09: Pub. L. 88-352, Title VI §§ 601–602; 78 Stat. 252 | Multiple titles have distinct scopes; Title VI concerns federally assisted programs. |
+| Brown v. Board (1954) | H50: 347 U.S. 483 (1954), opinion and syllabus, especially 495; H08 is the National Archives presentation of the same decision | Holding concerns state-sponsored racial segregation in public schools; implementation was contested and incomplete. H08 and H50 are different presentations of one judicial decision, not independent adjudications. |
+| Civil Rights Act (1964) | H51: Pub. L. 88-352, Title VI §§ 601–602; 78 Stat. 252–253; 78 Stat. 241 is the statute's opening page | Multiple titles have distinct scopes; Title VI concerns federally assisted programs. H09 is an official historical summary of the same enactment, not independent corroboration. |
 | FOIA (1966) | H10: Pub. L. 89-487, § 3; 80 Stat. 250; compare current 5 U.S.C. § 552 | Original law is historical; current access and exemptions have been amended. |
 | Privacy Act (1974) | H11: Pub. L. 93-579, §§ 2–3; 88 Stat. 1896; current 5 U.S.C. § 552a | Enacted Dec. 31, 1974; effective Sept. 27, 1975. Federal agency systems only, subject to exemptions. |
-| National Research Act (1974) | H07: Pub. L. 93-348, §§ 201–202, 212; 88 Stat. 349, 352–353 | Distinguish Commission duties from the narrower IRB-assurance provision. |
+| National Research Act (1974) | H49: Pub. L. 93-348, §§ 201–202, 212; 88 Stat. 349, 352–353 | Distinguish Commission duties from the narrower IRB-assurance provision. H07 is reserved for the 1947 Doctors' Trial judgment. |
 | Belmont Report (1979) | H12: Part C, § 1, “Informed Consent” | Ethical report; not a universal transaction law. |
 
 ### 17.3 Independent empirical counterevidence added
@@ -712,3 +714,97 @@ The previous dossier described CFPB Circular 2022-03 as current source material.
 8. Rights to records, reasons, review, or appeal are jurisdiction- and context-specific.
 9. No empirical validation of CAN ⊬ MAY as a universal intervention is established. It remains a read-only question set, not a legal test or certification.
 10. Independent specialist review remains outstanding. Preserve dissent and unresolved contradictions.
+
+
+### 17.6 Current-head verification reconciliation (append-only correction)
+
+Earlier failures in Sections 15 and 16.4 remain valid historical events for their respective commits. They are not the current PR-head status.
+
+**Earlier failed runs retained:**
+- Run `53213576563`, commit `270cf8363d8f7096ad817c820e1340e0d9e256e8`: FAILED.
+- Run `53213655286`, commit `f3a47f17d2786e3d7e720eb6c4a10b42de078718`: FAILED; repository-state verification failed and synthetic Foundry reproduction was skipped.
+
+**Subsequent current-head runs:**
+- [Run 53215582430](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/53215582430), created 2027-01-01 23:21:37 UTC, completed 23:22:02 UTC: SUCCESS.
+- [Run 53215587764](https://github.com/AETHEON-1/boundarytitan-control-gate/actions/runs/53215587764), created 2027-01-01 23:21:40 UTC, completed 23:22:07 UTC: SUCCESS.
+- Both runs tested head commit `cc22314788ace20d786baf22ec5326c79d4bf0e6`.
+- Both completed TypeScript typecheck, Jest, Python handoff tests, repository-state verification, and synthetic Foundry package reproduction successfully.
+
+**Current-head disposition at the inspected commit:** repository verification PASS. This supersedes earlier FAILED status as current state; it does not erase or invalidate earlier failures. Independent manifest/tree reconciliation at that head: 411 tracked blobs, 410 manifest entries excluding the manifest itself, zero missing paths, zero unlisted paths, zero byte-size mismatches. Later edits in this correction commit require a new CI run and new manifest/hash verification.
+
+### 17.7 Source lineage, primary-source status, and independence register
+
+“Independent” means a distinct source object or research operation, not necessarily an independent author, dataset, institution, funding stream, or underlying event. Different URLs do not prove independence. “Primary” means the original instrument, judgment, record, or empirical study for the proposition stated. An official summary is not primary merely because its publisher is authoritative.
+
+| IDs | Source lineage / relationship | Primary-source status | Independence / conflict assessment |
+|---|---|---|---|
+| H01 | Asian Art Museum and UNE Museum of Antiquities | Institutional secondary accounts, not primary artifacts | Distinct institutions; underlying scholarship/curatorial sources not fully cross-checked |
+| H02 | Library of Congress guide and Oxford Bibliographies | Institutional/scholarly reference syntheses | Distinct publishers; secondary/reference sources |
+| H03 | Chetham's Library institutional history | Institutional self-history | Single source; “public” definition and institutional interest require review |
+| H04 | ALA and DPLA histories | Institutional secondary syntheses | Distinct organizations; shared source ancestry not fully audited |
+| H05 | Library of Congress institutional history/timeline | Institutional self-history | Single institutional lineage |
+| H06 | LOC and Carnegie Corporation histories | Institutional sources; Carnegie is a funding institution | Separate organizations; philanthropic claims need independent local/archival evidence |
+| H07 | Doctors' Trial judgment, Harvard transcript seq. 11512; HHS OHRP/CIHR context | Primary tribunal judgment transcript plus secondary histories | Distinct source classes; legal status and later influence need specialist interpretation |
+| H08/H22/H50 | National Archives Brown page; H22 alias of H08; H50 U.S. Reports opinion | H50 primary judicial opinion; H08 archival presentation | H08/H22 are one source; H50 is the same decision, not independent adjudication |
+| H09/H51 | National Archives Civil Rights Act history; H51 Pub. L. 88-352 | H51 primary statute; H09 historical summary | Same enactment; not independent corroboration |
+| H10 | DOJ guide, NARA history, original 1966 Act, current 5 U.S.C. § 552 | Original Act/current codification primary; guides secondary | Different historical/current source objects; not evidence of practical access |
+| H11 | DOJ overview, Pub. L. 93-579, current 5 U.S.C. § 552a | Statute/codification primary; overview secondary | One legal lineage |
+| H12 | Belmont Report and National Research Act history | Original ethics report plus separate primary statute | Different instruments and legal status |
+| H13 | EEOC original ADA text, ADA.gov/DOJ, current amended U.S. Code | Statute/current codification primary; agency materials explanatory | Same statutory lineage; original 1990 text alone is not current law |
+| H14 | HIPAA history and current Privacy Rule/scope regulations | Statute and CFR primary; HHS explanations secondary | Same regulatory lineage; coverage definitions control |
+| H15 | FTC COPPA FAQs and 16 C.F.R. Part 312 | Current regulation primary; FAQs secondary | Same regulatory lineage; §§ 312.4–312.7 have distinct requirements |
+| H16 | Global Indigenous Data Alliance CARE Principles | Community-governance principles, not statute | Not interchangeable with legal authority or every community protocol |
+| H17 | EU AI Act and Commission implementation timeline | Regulation primary law; timeline explanatory | Timeline derives from same law/amendments |
+| H18/H28 | CFPB Circular 2022-03 and withdrawal notice; H28 also points to ECOA/Reg B | Agency instruments and statute/CFR primary | H28 cross-reference, not independent; circular is withdrawn historical guidance |
+| H19/H20/H42 | UNESCO literacy and Indigenous data guidance | Institutional policy guidance | Same broad institution, separate publications; not empirical proof or community consent |
+| H21 | Department of Education IDEA history and statutory materials | Agency history secondary; statute primary | Verify current statutory provisions |
+| H23 | FDA transparency guiding principles | Official agency guidance | Not a regulation or universal legal duty |
+| H24 | NY State Bar Association AI/access-to-justice report | Professional association report | Secondary analysis; validate legal claims and outcomes independently |
+| H25 | New York Courts AI and Courts annual report | Official court-system report | Primary for committee reporting, not independent evaluation of its own systems |
+| H26 | EEOC guidance and NYC Local Law 144/DCWP materials | Official guidance and local legal instruments | Different jurisdictions; audits do not establish fairness |
+| H27 | DOJ ADA algorithmic-hiring guidance | Official agency guidance | Secondary interpretation; statutes/regulations/case law control |
+| H29 | FTC surveillance-pricing market study/staff findings | Official investigation/staff report | One agency research stream; not prevalence estimate for all commerce |
+| H30/H31 | Canadian automated-decision Directive and scope guide | Directive primary policy instrument; guide secondary | Same government/Directive lineage |
+| H32/H43 | OECD AI in Civic Participation report; H43 alias | Institutional policy synthesis | One report, not two independent sources |
+| H33 | UNDP AI in Electoral Administration analysis | Institutional analysis | Single research stream; country examples need local primary corroboration |
+| H34 | OECD Artificial Intelligence in Science | Institutional synthesis | Distinguish underlying studies from OECD synthesis |
+| H35/H38/H40 | NIST AI RMF; H38 alias; H40 composite with H17 | Official voluntary framework, not law unless adopted | H35/H38 one source; H40 composite, not a third independent source |
+| H36 | Cambridge scholarly article on AI assistants in archives | Scholarly secondary analysis | Full article and case base require review |
+| H37 | NIST building digitization/semantic interoperability research | Institutional research report | Distinct from AI RMF; not evidence of operational safety |
+| H39 | FTC active-listening marketing matter/orders | Primary agency records for allegations/findings/settlement terms | One enforcement matter; distinguish complaint allegations from settlement obligations |
+| H41 | USDA ERS precision-agriculture report | Official statistical/research analysis | Bounded population/period; not global adoption evidence |
+| H44 | Bastani et al. PNAS high-school mathematics field experiment | Primary empirical study | Treatment, comparator, setting, and outcomes constrain generalization |
+| H45 | Randomized college AI-tutor study | Primary empirical study | Separate study/intervention from H44; not generic chatbot evidence |
+| H46 | K–12 systematic review, 28 studies / 4,597 students | Secondary systematic review | Study overlap with H44/H45 not mapped; do not count review and included studies as independent confirmations |
+| H47 | DPLA segregated-libraries exhibition | Curated historical synthesis | Follow linked archival objects/local records; affected-community perspectives remain necessary |
+| H48 | Cheryl Knott, *Not Free, Not for All* (2015) | Scholarly monograph | Distinct from DPLA; local examples require archival records |
+| H49 | National Research Act, Pub. L. 93-348, 88 Stat. 342 | Primary enacted statute | Original law; current regulatory obligations need current scope analysis |
+| H50 | Brown v. Board, 347 U.S. 483 (1954), U.S. Reports opinion | Primary judicial opinion | Primary for holding; implementation history separate |
+| H51 | Civil Rights Act of 1964, Pub. L. 88-352, 78 Stat. 241 | Primary enacted statute | Title VI §§ 601–602 at 78 Stat. 252–253; other titles differ |
+| H52 | ORACC archaic administrative corpus; Unicode Standard 17.0 § 11.1 | Scholarly corpus introduction and technical reference, not primary tablet records | Distinct publishers; common underlying literature not fully traced; archaeological primary records remain open |
+
+**Independence conclusion:** duplicate and composite references are explicit. The register does not claim all H01–H52 sources are independent. Many domain claims still rely on single institutional syntheses or one study. Author, institution, funder, dataset, citation ancestry, sample overlap, and shared case material require further work before independent corroboration is claimed.
+
+### 17.8 Exact claim-to-source locator map
+
+| Claim ID | Claim | Primary locator | Supporting/context source | Independence statement |
+|---|---|---|---|---|
+| HC-HIST-001 | Earliest complete-system cuneiform at Uruk IV c. 3500–3200 BCE; archaic administrative texts late Uruk c. 3500–3100 BCE | No direct tablet/excavation report captured | H52: ORACC corpus introduction; Unicode 17.0 § 11.1, p. 547 | Two distinct reference sources, neither primary archaeological record |
+| HC-HIST-002 | Nuremberg Doctors' Trial judgment states voluntary consent, capacity, freedom from coercion, knowledge/comprehension | H07: “Permissible Medical Experiments,” Harvard transcript seq. 11512, 19 Aug. 1947 | HHS OHRP / CIHR histories | Primary judgment plus secondary context; not universal statute |
+| HC-LAW-001 | National Research Act creates Commission and separately provides covered IRB assurance | H49: Pub. L. 93-348 §§ 201–202, 212; 88 Stat. 349, 352–353 | HHS historical explanations | Original enacted statute controls |
+| HC-LAW-002 | Brown v. Board holds state-mandated racial segregation in public schools unconstitutional | H50: 347 U.S. 483 (1954), opinion and syllabus, especially 495 | H08 National Archives presentation | One judicial decision; archival presentation is derivative |
+| HC-LAW-003 | Title VI prohibits specified discrimination in federally assisted programs and authorizes agency implementation | H51: Pub. L. 88-352, Title VI §§ 601–602, 78 Stat. 252–253 | H09 National Archives history | Original statute controls; historical summary derivative |
+
+### 17.9 Specialist challenge status
+
+| Lane | Requested challenge | Required competence | State |
+|---|---|---|---|
+| Historian / archivist | Chronology, dating, global coverage, archival gaps, library access history | Regional history and archival methods | INVITATION PREPARED; RECIPIENT NOT IDENTIFIED |
+| Legal researcher / administrative-law specialist | Jurisdiction, statutory scope, remedies, effective dates, legal force of Nuremberg/Belmont | Primary-law research | INVITATION PREPARED; RECIPIENT NOT IDENTIFIED |
+| Librarian / information scientist | Discoverability, information literacy, source lineage, retrieval bias | Library/information science, bibliometrics, provenance | INVITATION PREPARED; RECIPIENT NOT IDENTIFIED |
+| Educator / learning-science researcher | AI education evidence, comparator validity, learning transfer, accessibility | Educational research and experimental design | INVITATION PREPARED; RECIPIENT NOT IDENTIFIED |
+| Disability / accessibility specialist | Practical access, assistive technology, ADA scope, affected-user experience | Accessibility practice/research and lived experience | INVITATION PREPARED; RECIPIENT NOT IDENTIFIED |
+| Indigenous/community knowledge custodian | Knowledge sovereignty, disclosure, consent, community authority | Community-recognized authority and protocol | INVITATION PREPARED; COMMUNITY ROUTING REQUIRED |
+| AI evaluation / methods specialist | Study independence, reproducibility, causal inference, dataset overlap | AI evaluation, statistics, reproducibility | INVITATION PREPARED; RECIPIENT NOT IDENTIFIED |
+
+**Independence protocol:** separate invitations and initial reviews; request expertise and prior involvement; disclose financial, institutional, personal, and other conflicts; do not share preliminary findings between reviewers; preserve dissent where authorized; distinguish acceptance, review performed, evidence received, and human disposition. No response is not support or rejection. No fee or paid engagement is authorized.
